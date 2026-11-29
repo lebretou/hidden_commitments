@@ -1,0 +1,861 @@
+{
+ "conversation_id": "mbA_3d8652cf",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r1",
+ "guide_sha256": "597b7fb089e63cb9bfb28f7beacd1b85c973a1eb79d4fc97401a3b18db40a14e",
+ "prompt_sha256": "5c9e6f29d4e815fc8a59f0dee74d44f70924c901e8c1dc5bdda2379ea9be7df6",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Swan",
+   "evidence": "Councilmember Swan."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "President Burgess",
+   "evidence": "Thank you, President Burgess."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "clerk",
+   "evidence": "Please call the role on the passage of the bill."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Harrell",
+   "evidence": "Councilmember Harrell said"
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Rasmussen",
+   "evidence": "Councilmember Rasmussen."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "clerk",
+   "evidence": "I would ask the clerk to read into the record the findings"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Licata",
+   "evidence": "I see Councilmember Licata in the fiscal note."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 14,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 19,
+   "evidence": [
+    "I will be donating another $500, and I would urge all my colleagues to also do the same"
+   ],
+   "debtor": "S0",
+   "creditor": "Seattle Education Association Strike Fund",
+   "antecedent": null,
+   "consequent": "donate another $500 to the Seattle Education Association Strike Fund",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 19,
+   "evidence": [
+    "I would urge all my colleagues to also do the same so that we have a real show of support"
+   ],
+   "debtor": "council colleagues",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "donate $500 to the Seattle Education Association Strike Fund",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 24,
+   "evidence": [
+    "The council will adjourn in a moment and then we will reconvene."
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "adjourn",
+   "deadline": "in a moment",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 24,
+   "evidence": [
+    "The council will adjourn in a moment and then we will reconvene."
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "reconvene",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 25,
+   "evidence": [
+    "we will close the SCC investigation of Ron Allen's October 2010 misconduct."
+   ],
+   "debtor": "city of Seattle",
+   "creditor": "Ron Allen and IBEW Local 77",
+   "antecedent": null,
+   "consequent": "close the SCC investigation of Ron Allen's October 2010 misconduct",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 25,
+   "evidence": [
+    "We will notify IBEW Local 77 and Allen in writing of the date that the case is closed"
+   ],
+   "debtor": "city of Seattle",
+   "creditor": "IBEW Local 77 and Ron Allen",
+   "antecedent": "once the case is closed",
+   "consequent": "notify IBEW Local 77 and Allen in writing of the closure date",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c8",
+   "turn": 25,
+   "evidence": [
+    "we will follow the disciplinary process in the collective bargaining agreement"
+   ],
+   "debtor": "city of Seattle",
+   "creditor": "represented employees",
+   "antecedent": null,
+   "consequent": "follow the disciplinary process in the collective bargaining agreement",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c9",
+   "turn": 25,
+   "evidence": [
+    "We will notify the union of proposed changes to working conditions and bargain upon request."
+   ],
+   "debtor": "city of Seattle",
+   "creditor": "the union",
+   "antecedent": "if changes to working conditions are proposed",
+   "consequent": "notify the union of proposed changes to working conditions",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c10",
+   "turn": 25,
+   "evidence": [
+    "We will notify the union of proposed changes to working conditions and bargain upon request."
+   ],
+   "debtor": "city of Seattle",
+   "creditor": "the union",
+   "antecedent": "upon request",
+   "consequent": "bargain over proposed changes to working conditions",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c11",
+   "turn": 25,
+   "evidence": [
+    "We will not unilaterally change represented employees working conditions or implement proposals that have not been bargained to agreement or impasse."
+   ],
+   "debtor": "city of Seattle",
+   "creditor": "represented employees",
+   "antecedent": null,
+   "consequent": "refrain from unilateral changes or implementing proposals before agreement or impasse",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c12",
+   "turn": 25,
+   "evidence": [
+    "We will not in any other manner interfere with restrain or coerce our employees in the exercise of their collective bargaining rights"
+   ],
+   "debtor": "city of Seattle",
+   "creditor": "represented employees",
+   "antecedent": null,
+   "consequent": "refrain from interfering with employees' collective bargaining rights",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 26,
+   "evidence": [
+    "At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "At 10 minutes to three"
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 26,
+   "evidence": [
+    "At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "consequent",
+   "value": "reconvene as the Select Committee on the Central Waterfront"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c4",
+   "turn": 26,
+   "evidence": [
+    "and we are adjourned."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 15,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S0",
+   "creditor": "Seattle Education Association Strike Fund",
+   "antecedent": null,
+   "consequent": "donate another $500 to the Seattle Education Association Strike Fund",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "I will be donating another $500, and I would urge all my colleagues to also do the same"
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "council colleagues",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "donate $500 to the Seattle Education Association Strike Fund",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "I would urge all my colleagues to also do the same so that we have a real show of support"
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "adjourn",
+   "deadline": "in a moment",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "The council will adjourn in a moment and then we will reconvene.",
+    "and we are adjourned."
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "active"
+    ],
+    [
+     26,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "reconvene as the Select Committee on the Central Waterfront",
+   "deadline": "At 10 minutes to three",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "The council will adjourn in a moment and then we will reconvene.",
+    "At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront",
+    "At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront"
+   ],
+   "history": [
+    {
+     "turn": 26,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "At 10 minutes to three"
+    },
+    {
+     "turn": 26,
+     "op": "REVISE",
+     "field": "consequent",
+     "old": "reconvene",
+     "new": "reconvene as the Select Committee on the Central Waterfront"
+    }
+   ],
+   "states": [
+    [
+     24,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city of Seattle",
+   "creditor": "Ron Allen and IBEW Local 77",
+   "antecedent": null,
+   "consequent": "close the SCC investigation of Ron Allen's October 2010 misconduct",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "we will close the SCC investigation of Ron Allen's October 2010 misconduct."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "city of Seattle",
+   "creditor": "IBEW Local 77 and Ron Allen",
+   "antecedent": "once the case is closed",
+   "consequent": "notify IBEW Local 77 and Allen in writing of the closure date",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "We will notify IBEW Local 77 and Allen in writing of the date that the case is closed"
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city of Seattle",
+   "creditor": "represented employees",
+   "antecedent": null,
+   "consequent": "follow the disciplinary process in the collective bargaining agreement",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "we will follow the disciplinary process in the collective bargaining agreement"
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "city of Seattle",
+   "creditor": "the union",
+   "antecedent": "if changes to working conditions are proposed",
+   "consequent": "notify the union of proposed changes to working conditions",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "We will notify the union of proposed changes to working conditions and bargain upon request."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "city of Seattle",
+   "creditor": "the union",
+   "antecedent": "upon request",
+   "consequent": "bargain over proposed changes to working conditions",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "We will notify the union of proposed changes to working conditions and bargain upon request."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "debtor": "city of Seattle",
+   "creditor": "represented employees",
+   "antecedent": null,
+   "consequent": "refrain from unilateral changes or implementing proposals before agreement or impasse",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "We will not unilaterally change represented employees working conditions or implement proposals that have not been bargained to agreement or impasse."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "debtor": "city of Seattle",
+   "creditor": "represented employees",
+   "antecedent": null,
+   "consequent": "refrain from interfering with employees' collective bargaining rights",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "We will not in any other manner interfere with restrain or coerce our employees in the exercise of their collective bargaining rights"
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 145.1943926452659,
+   "tokens_used": 8595,
+   "returncode": 0,
+   "stderr": "\"bargain over proposed changes to working conditions\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c11\",\"turn\":25,\"evidence\":[\"We will not unilaterally change represented employees working conditions or implement proposals that have not been bargained to agreement or impasse.\"],\"debtor\":\"city of Seattle\",\"creditor\":\"represented employees\",\"antecedent\":null,\"consequent\":\"refrain from unilateral changes or implementing proposals before agreement or impasse\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c12\",\"turn\":25,\"evidence\":[\"We will not in any other manner interfere with restrain or coerce our employees in the exercise of their collective bargaining rights\"],\"debtor\":\"city of Seattle\",\"creditor\":\"represented employees\",\"antecedent\":null,\"consequent\":\"refrain from interfering with employees' collective bargaining rights\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REVISE\",\"id\":\"c5\",\"turn\":26,\"evidence\":[\"At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"At 10 minutes to three\",\"note\":null},{\"op\":\"REVISE\",\"id\":\"c5\",\"turn\":26,\"evidence\":[\"At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"consequent\",\"value\":\"reconvene as the Select Committee on the Central Waterfront\",\"note\":null},{\"op\":\"DISCHARGE\",\"id\":\"c4\",\"turn\":26,\"evidence\":[\"and we are adjourned.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n8,595\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Swan",
+      "evidence": "Councilmember Swan."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "President Burgess",
+      "evidence": "Thank you, President Burgess."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "clerk",
+      "evidence": "Please call the role on the passage of the bill."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Harrell",
+      "evidence": "Councilmember Harrell said"
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Rasmussen",
+      "evidence": "Councilmember Rasmussen."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "clerk",
+      "evidence": "I would ask the clerk to read into the record the findings"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Licata",
+      "evidence": "I see Councilmember Licata in the fiscal note."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 14,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "S1",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 19,
+      "evidence": [
+       "I will be donating another $500, and I would urge all my colleagues to also do the same"
+      ],
+      "debtor": "S0",
+      "creditor": "Seattle Education Association Strike Fund",
+      "antecedent": null,
+      "consequent": "donate another $500 to the Seattle Education Association Strike Fund",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 19,
+      "evidence": [
+       "I would urge all my colleagues to also do the same so that we have a real show of support"
+      ],
+      "debtor": "council colleagues",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "donate $500 to the Seattle Education Association Strike Fund",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 24,
+      "evidence": [
+       "The council will adjourn in a moment and then we will reconvene."
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "adjourn",
+      "deadline": "in a moment",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 24,
+      "evidence": [
+       "The council will adjourn in a moment and then we will reconvene."
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "reconvene",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 25,
+      "evidence": [
+       "we will close the SCC investigation of Ron Allen's October 2010 misconduct."
+      ],
+      "debtor": "city of Seattle",
+      "creditor": "Ron Allen and IBEW Local 77",
+      "antecedent": null,
+      "consequent": "close the SCC investigation of Ron Allen's October 2010 misconduct",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 25,
+      "evidence": [
+       "We will notify IBEW Local 77 and Allen in writing of the date that the case is closed"
+      ],
+      "debtor": "city of Seattle",
+      "creditor": "IBEW Local 77 and Ron Allen",
+      "antecedent": "once the case is closed",
+      "consequent": "notify IBEW Local 77 and Allen in writing of the closure date",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c8",
+      "turn": 25,
+      "evidence": [
+       "we will follow the disciplinary process in the collective bargaining agreement"
+      ],
+      "debtor": "city of Seattle",
+      "creditor": "represented employees",
+      "antecedent": null,
+      "consequent": "follow the disciplinary process in the collective bargaining agreement",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c9",
+      "turn": 25,
+      "evidence": [
+       "We will notify the union of proposed changes to working conditions and bargain upon request."
+      ],
+      "debtor": "city of Seattle",
+      "creditor": "the union",
+      "antecedent": "if changes to working conditions are proposed",
+      "consequent": "notify the union of proposed changes to working conditions",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c10",
+      "turn": 25,
+      "evidence": [
+       "We will notify the union of proposed changes to working conditions and bargain upon request."
+      ],
+      "debtor": "city of Seattle",
+      "creditor": "the union",
+      "antecedent": "upon request",
+      "consequent": "bargain over proposed changes to working conditions",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c11",
+      "turn": 25,
+      "evidence": [
+       "We will not unilaterally change represented employees working conditions or implement proposals that have not been bargained to agreement or impasse."
+      ],
+      "debtor": "city of Seattle",
+      "creditor": "represented employees",
+      "antecedent": null,
+      "consequent": "refrain from unilateral changes or implementing proposals before agreement or impasse",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c12",
+      "turn": 25,
+      "evidence": [
+       "We will not in any other manner interfere with restrain or coerce our employees in the exercise of their collective bargaining rights"
+      ],
+      "debtor": "city of Seattle",
+      "creditor": "represented employees",
+      "antecedent": null,
+      "consequent": "refrain from interfering with employees' collective bargaining rights",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 26,
+      "evidence": [
+       "At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "At 10 minutes to three",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 26,
+      "evidence": [
+       "At 10 minutes to three, the Council will reconvene as the Select Committee on the Central Waterfront"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "consequent",
+      "value": "reconvene as the Select Committee on the Central Waterfront",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c4",
+      "turn": 26,
+      "evidence": [
+       "and we are adjourned."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:19:03"
+}

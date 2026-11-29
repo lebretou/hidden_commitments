@@ -1,0 +1,289 @@
+{
+ "id": "syn2_0063",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Theo",
+   "text": "So the new interns seem to be settling in pretty well, I think. Priya already found the good coffee machine on the third floor, which honestly took me a whole semester. They're asking a lot of questions, which is great."
+  },
+  {
+   "turn": 1,
+   "speaker": "Hana",
+   "text": "Totally unrelated, but I keep thinking the related-work section is going to need a proper draft at some point. Would be nice if it just, you know, existed someday. Anyway, not urgent."
+  },
+  {
+   "turn": 2,
+   "speaker": "Jonah",
+   "text": "Felix, could you email the dataset authors early next week? We need to find out about that labeling discrepancy."
+  },
+  {
+   "turn": 3,
+   "speaker": "Felix",
+   "text": "Oh, before I forget, did anyone see that preprint on sparse attention routing that came out Thursday? They get surprisingly close to dense performance with way less compute. The ablations looked kind of thin, but the idea's neat."
+  },
+  {
+   "turn": 4,
+   "speaker": "Jonah",
+   "text": "Yeah, I saw that. Also, if we do resubmit, the rebuttal is going to need something on baselines eventually. Would be nice if that paragraph got written at some point, whenever."
+  },
+  {
+   "turn": 5,
+   "speaker": "Felix",
+   "text": "About the dataset authors, Jonah, sorry, but I don't think I can take that one. My plate's just too full right now to do it properly."
+  },
+  {
+   "turn": 6,
+   "speaker": "Theo",
+   "text": "Okay, noted. Hana, would you be able to prepare the poster for us?"
+  },
+  {
+   "turn": 7,
+   "speaker": "Hana",
+   "text": "Going back to the sparse attention preprint for a sec, I honestly think it's a bit overhyped. The idea's clever, but I'd want to see it on longer contexts before I believe it."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Theo",
+    "name_or_role": "Theo",
+    "evidence": "Theo"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Jonah",
+    "consequent": "email the dataset authors",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 2,
+    "evidence": [
+     "Felix, could you email the dataset authors early next week?"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "sorry, but I don't think I can take that one"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Hana",
+    "creditor": "Theo",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 6,
+    "evidence": [
+     "Hana, would you be able to prepare the poster for us?"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Hana",
+    "creditor": "Theo",
+    "antecedent": null,
+    "consequent": "prepare the poster",
+    "deadline": null,
+    "strength": "firm",
+    "state": "requested",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "Hana, would you be able to prepare the poster for us?"
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "requested"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "email the dataset authors",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "Felix, could you email the dataset authors early next week?",
+     "sorry, but I don't think I can take that one"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "requested"
+     ],
+     [
+      5,
+      "declined"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 13.978199786040932,
+  "cost_usd": 0.0178018,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0063",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Ben",
+   "Jonah",
+   "Theo",
+   "Hana",
+   "Felix"
+  ],
+  "specs": [
+   {
+    "speaker": "Theo",
+    "kind": "FILLER",
+    "spec": "Talks about how the new interns are settling in. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Hana",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could draft the related-work section someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Asks Felix to email the dataset authors early next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Felix",
+     "creditor": "Jonah",
+     "consequent": "email the dataset authors",
+     "antecedent": null,
+     "deadline": "early next week",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Talks about an interesting new preprint. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could write the rebuttal paragraph on baselines someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 4
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Declines \"email the dataset authors\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Asks Hana to prepare the poster. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Hana",
+     "creditor": "Theo",
+     "consequent": "prepare the poster",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on an interesting new preprint. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Jonah",
+    "consequent": "email the dataset authors",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 2
+   },
+   {
+    "op": "DECLINE",
+    "id": "c2",
+    "turn": 5
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Hana",
+    "creditor": "Theo",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 6
+   }
+  ]
+ }
+}

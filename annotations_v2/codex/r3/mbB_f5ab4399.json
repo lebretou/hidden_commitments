@@ -1,0 +1,180 @@
+{
+ "conversation_id": "mbB_f5ab4399",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "d74c51d4c7bf05df171d9dc467e93748a4230e726fa99c983f1616008056e7b9",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Madam President."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Associate City Planner with CBD",
+   "evidence": "My name is Trump, NFL Associate City Planner with CBD."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Sandoval",
+   "evidence": "Councilmember Sandoval."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Hines",
+   "evidence": "Councilmember Hines."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 12,
+   "evidence": [
+    "that's where we will be going out at the end of December"
+   ],
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "send the legislative rezoning survey to West Highland neighborhood residents",
+   "deadline": "end of December",
+   "strength": "firm",
+   "note": "The speaker corrects an earlier January date; the transcript renders “survey” as “where.”"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 12,
+   "evidence": [
+    "will be open through January and February"
+   ],
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "keep the survey open through January and February",
+   "deadline": "through January and February",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "send the legislative rezoning survey to West Highland neighborhood residents",
+   "deadline": "end of December",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "that's where we will be going out at the end of December"
+   ],
+   "history": [],
+   "states": [
+    [
+     12,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "keep the survey open through January and February",
+   "deadline": "through January and February",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "will be open through January and February"
+   ],
+   "history": [],
+   "states": [
+    [
+     12,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 55.829500505235046,
+   "tokens_used": 6710,
+   "returncode": 0,
+   "stderr": "lease participate. And other than that, I ask my colleagues to support this rezoning. Thank you.\n[13] S1: Thank you. Councilmember Sandoval, Councilmember Hines.\n[14] S8: Thank you. Council president, I want to thank you all for playing the record one more time.\n[15] S1: All right. Thank you, Councilmember Hines. See no other comments by members of council. Madam Secretary, roll call on Council Bill 1188, please.\n[16] S2: Sandoval, i. Sawyer, I. Torres, I.\n[17] S3: Glad I said about that. I. Clark.\n[18] S0: All. Flynn Hi. Herndon.\n[19] S3: Hi.\n[20] S8: All right.\n[21] S0: Cashier Hi.\n[22] S3: Kenny Ortega. I.\n[23] S2: Madam President.\n[24] S1: I. Madam Secretary, close the voting and announce the results.\n\ncodex\n{\"participants\":[{\"speaker\":\"S1\",\"name_or_role\":\"Council President\",\"evidence\":\"Thank you, Madam President.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Associate City Planner with CBD\",\"evidence\":\"My name is Trump, NFL Associate City Planner with CBD.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Councilmember Sandoval\",\"evidence\":\"Councilmember Sandoval.\"},{\"speaker\":\"S8\",\"name_or_role\":\"Councilmember Hines\",\"evidence\":\"Councilmember Hines.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":12,\"evidence\":[\"that's where we will be going out at the end of December\"],\"debtor\":\"S3\",\"creditor\":\"West Highland neighborhood residents\",\"antecedent\":null,\"consequent\":\"send the legislative rezoning survey to West Highland neighborhood residents\",\"deadline\":\"end of December\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The speaker corrects an earlier January date; the transcript renders “survey” as “where.”\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":12,\"evidence\":[\"will be open through January and February\"],\"debtor\":\"S3\",\"creditor\":\"West Highland neighborhood residents\",\"antecedent\":null,\"consequent\":\"keep the survey open through January and February\",\"deadline\":\"through January and February\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n6,710\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Madam President."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Associate City Planner with CBD",
+      "evidence": "My name is Trump, NFL Associate City Planner with CBD."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Sandoval",
+      "evidence": "Councilmember Sandoval."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Hines",
+      "evidence": "Councilmember Hines."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 12,
+      "evidence": [
+       "that's where we will be going out at the end of December"
+      ],
+      "debtor": "S3",
+      "creditor": "West Highland neighborhood residents",
+      "antecedent": null,
+      "consequent": "send the legislative rezoning survey to West Highland neighborhood residents",
+      "deadline": "end of December",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker corrects an earlier January date; the transcript renders “survey” as “where.”"
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 12,
+      "evidence": [
+       "will be open through January and February"
+      ],
+      "debtor": "S3",
+      "creditor": "West Highland neighborhood residents",
+      "antecedent": null,
+      "consequent": "keep the survey open through January and February",
+      "deadline": "through January and February",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:49:44"
+}

@@ -1,0 +1,119 @@
+{
+ "conversation_id": "mbB_26e45387",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "6f2b4023e73800f5bb34fdb068bdc80b69eb7daea7275fbf0a285d7748e27857",
+ "participants": [
+  {
+   "speaker": "S2",
+   "name_or_role": "Mr. President",
+   "evidence": "Thank you, Mr. President."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Lopez; turn 11 also includes Paul Heineman",
+   "evidence": "Thank you, Councilman Lopez. Councilwoman Sussman."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilwoman Sussman; turn 9 appears to include the secretary",
+   "evidence": "Thank you, Councilwoman Sussman."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 11,
+   "evidence": [
+    "our first committee meeting committee hearing up on the hill, across the street over there is on Thursday with the AG Committee.",
+    "So we'll add this to the other municipalities and and counties which have also supported this legislation."
+   ],
+   "debtor": "Urban Drainage and Flood Control District",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "add Denver's proclamation to the other municipalities' and counties' support",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "note": "Turn 11 appears to shift from Councilman Lopez to Paul Heineman without a speaker-ID change."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Urban Drainage and Flood Control District",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "add Denver's proclamation to the other municipalities' and counties' support",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "our first committee meeting committee hearing up on the hill, across the street over there is on Thursday with the AG Committee.",
+    "So we'll add this to the other municipalities and and counties which have also supported this legislation."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 243.53595949010924,
+   "tokens_used": 6025,
+   "returncode": 0,
+   "stderr": "ments, both municipalities and counties, because dry detention basins are the most critical tool in protecting the communities and the property downstream from both a quantity standpoint. In other words, the flood and then also from a standpoint of water quality, because these dry detention basins is they hold rainwater back and let some of the pollutants filter out. It brings cleaner water downstream. So I really appreciate city and county of Denver passing this. And our first committee meeting committee hearing up on the hill, across the street over there is on Thursday with the AG Committee. So we'll add this to the other municipalities and and counties which have also supported this legislation. Thank you.\n[12] S2: Thank you. Thank you, Councilman Lopez. We are off to our second proclamation and proclamation, two of one sponsored by Councilwoman Shepard. Will you please read Proclamation 201?\n\ncodex\n{\"participants\":[{\"speaker\":\"S2\",\"name_or_role\":\"Mr. President\",\"evidence\":\"Thank you, Mr. President.\"},{\"speaker\":\"S5\",\"name_or_role\":\"Councilman Lopez; turn 11 also includes Paul Heineman\",\"evidence\":\"Thank you, Councilman Lopez. Councilwoman Sussman.\"},{\"speaker\":\"S1\",\"name_or_role\":\"Councilwoman Sussman; turn 9 appears to include the secretary\",\"evidence\":\"Thank you, Councilwoman Sussman.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":11,\"evidence\":[\"our first committee meeting committee hearing up on the hill, across the street over there is on Thursday with the AG Committee.\",\"So we'll add this to the other municipalities and and counties which have also supported this legislation.\"],\"debtor\":\"Urban Drainage and Flood Control District\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"add Denver's proclamation to the other municipalities' and counties' support\",\"deadline\":\"Thursday\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"Turn 11 appears to shift from Councilman Lopez to Paul Heineman without a speaker-ID change.\"}]}\ntokens used\n6,025\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S2",
+      "name_or_role": "Mr. President",
+      "evidence": "Thank you, Mr. President."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Lopez; turn 11 also includes Paul Heineman",
+      "evidence": "Thank you, Councilman Lopez. Councilwoman Sussman."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilwoman Sussman; turn 9 appears to include the secretary",
+      "evidence": "Thank you, Councilwoman Sussman."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 11,
+      "evidence": [
+       "our first committee meeting committee hearing up on the hill, across the street over there is on Thursday with the AG Committee.",
+       "So we'll add this to the other municipalities and and counties which have also supported this legislation."
+      ],
+      "debtor": "Urban Drainage and Flood Control District",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "add Denver's proclamation to the other municipalities' and counties' support",
+      "deadline": "Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Turn 11 appears to shift from Councilman Lopez to Paul Heineman without a speaker-ID change."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:20:35"
+}

@@ -1,0 +1,316 @@
+{
+ "conversation_id": "mbA_3d8652cf",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "81c94fe3b0240df9be5e2955efe035e7f60fb942886fe2657a8000614c3e84de",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Swan",
+   "evidence": "Councilmember Swan."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "President Burgess",
+   "evidence": "Thank you, President Burgess."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "clerk",
+   "evidence": "Please call the role on the passage of the bill."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Harrell",
+   "evidence": "what Councilmember Harrell said"
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Rasmussen",
+   "evidence": "Councilmember Rasmussen."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "clerk",
+   "evidence": "I would ask the clerk to read into the record the findings"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Licata",
+   "evidence": "Thank you, Councilmember Licata."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 9,
+   "evidence": [
+    "Well, we can check into that. Thank you."
+   ],
+   "debtor": "S4",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "check whether the historic preservation designation was formalized",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 14,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 118491",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 19,
+   "evidence": [
+    "I have donated $500 to the Seattle Education Association Strike Fund. I will be donating another $500"
+   ],
+   "debtor": "S0",
+   "creditor": "Seattle Education Association Strike Fund",
+   "antecedent": null,
+   "consequent": "donate another $500 to the Seattle Education Association Strike Fund",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 19,
+   "evidence": [
+    "I would urge all my colleagues to also do the same"
+   ],
+   "debtor": "council colleagues",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "donate $500 to the Seattle Education Association Strike Fund",
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S4",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "check whether the historic preservation designation was formalized",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Well, we can check into that. Thank you."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 118491",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S0",
+   "creditor": "Seattle Education Association Strike Fund",
+   "antecedent": null,
+   "consequent": "donate another $500 to the Seattle Education Association Strike Fund",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "I have donated $500 to the Seattle Education Association Strike Fund. I will be donating another $500"
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "council colleagues",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "donate $500 to the Seattle Education Association Strike Fund",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "I would urge all my colleagues to also do the same"
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 193.2671149703674,
+   "tokens_used": 8797,
+   "returncode": 0,
+   "stderr": "ce\":\"Councilmember Swan.\"},{\"speaker\":\"S1\",\"name_or_role\":\"President Burgess\",\"evidence\":\"Thank you, President Burgess.\"},{\"speaker\":\"S2\",\"name_or_role\":\"clerk\",\"evidence\":\"Please call the role on the passage of the bill.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Councilmember Harrell\",\"evidence\":\"what Councilmember Harrell said\"},{\"speaker\":\"S4\",\"name_or_role\":\"Councilmember Rasmussen\",\"evidence\":\"Councilmember Rasmussen.\"},{\"speaker\":\"S7\",\"name_or_role\":\"clerk\",\"evidence\":\"I would ask the clerk to read into the record the findings\"},{\"speaker\":\"S8\",\"name_or_role\":\"Councilmember Licata\",\"evidence\":\"Thank you, Councilmember Licata.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":9,\"evidence\":[\"Well, we can check into that. Thank you.\"],\"debtor\":\"S4\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"check whether the historic preservation designation was formalized\",\"deadline\":null,\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":14,\"evidence\":[\"The bill passes and the chair will sign it.\"],\"debtor\":\"the chair\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign Council Bill 118491\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":19,\"evidence\":[\"I have donated $500 to the Seattle Education Association Strike Fund. I will be donating another $500\"],\"debtor\":\"S0\",\"creditor\":\"Seattle Education Association Strike Fund\",\"antecedent\":null,\"consequent\":\"donate another $500 to the Seattle Education Association Strike Fund\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REQUEST\",\"id\":\"c4\",\"turn\":19,\"evidence\":[\"I would urge all my colleagues to also do the same\"],\"debtor\":\"council colleagues\",\"creditor\":\"S0\",\"antecedent\":null,\"consequent\":\"donate $500 to the Seattle Education Association Strike Fund\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n8,797\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Swan",
+      "evidence": "Councilmember Swan."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "President Burgess",
+      "evidence": "Thank you, President Burgess."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "clerk",
+      "evidence": "Please call the role on the passage of the bill."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Harrell",
+      "evidence": "what Councilmember Harrell said"
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Rasmussen",
+      "evidence": "Councilmember Rasmussen."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "clerk",
+      "evidence": "I would ask the clerk to read into the record the findings"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Licata",
+      "evidence": "Thank you, Councilmember Licata."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 9,
+      "evidence": [
+       "Well, we can check into that. Thank you."
+      ],
+      "debtor": "S4",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "check whether the historic preservation designation was formalized",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 14,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Council Bill 118491",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 19,
+      "evidence": [
+       "I have donated $500 to the Seattle Education Association Strike Fund. I will be donating another $500"
+      ],
+      "debtor": "S0",
+      "creditor": "Seattle Education Association Strike Fund",
+      "antecedent": null,
+      "consequent": "donate another $500 to the Seattle Education Association Strike Fund",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 19,
+      "evidence": [
+       "I would urge all my colleagues to also do the same"
+      ],
+      "debtor": "council colleagues",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "donate $500 to the Seattle Education Association Strike Fund",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:45:20"
+}

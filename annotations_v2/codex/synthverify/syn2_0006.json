@@ -1,0 +1,219 @@
+{
+ "conversation_id": "syn2_0006",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "b34a1e2a635650597695021a646fc8c93ca7f2dac9f5298c2a01a3f5d0a28400",
+ "participants": [
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Rosa:"
+  },
+  {
+   "speaker": "Priya",
+   "name_or_role": "Priya",
+   "evidence": "Priya:"
+  },
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Omar:"
+  },
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "Sofia:"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "Omar, I'll review the playground safety report by Friday, but only if we get enough parents volunteering."
+   ],
+   "debtor": "Priya",
+   "creditor": "Omar",
+   "antecedent": "if we get enough parents volunteering",
+   "consequent": "review the playground safety report",
+   "deadline": "Friday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll get it done by Wednesday now, not Friday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Wednesday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "Omar, I can contact the bus company by Friday noon, as long as the district confirms the date."
+   ],
+   "debtor": "Sofia",
+   "creditor": "Omar",
+   "antecedent": "as long as the district confirms the date",
+   "consequent": "contact the bus company",
+   "deadline": "Friday noon",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Priya",
+   "creditor": "Omar",
+   "antecedent": "if we get enough parents volunteering",
+   "consequent": "review the playground safety report",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "Omar, I'll review the playground safety report by Friday, but only if we get enough parents volunteering.",
+    "I'll get it done by Wednesday now, not Friday."
+   ],
+   "history": [
+    {
+     "turn": 3,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Friday",
+     "new": "Wednesday"
+    }
+   ],
+   "states": [
+    [
+     1,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Sofia",
+   "creditor": "Omar",
+   "antecedent": "as long as the district confirms the date",
+   "consequent": "contact the bus company",
+   "deadline": "Friday noon",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "Omar, I can contact the bus company by Friday noon, as long as the district confirms the date."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 229.338718872983,
+   "tokens_used": 4184,
+   "returncode": 0,
+   "stderr": "y if we get enough parents volunteering. If we don't, I just won't have the time.\n[2] Omar: Oh, and the kids loved field day, by the way. My daughter wouldn't stop talking about the sack race. I think the water balloons were the big hit, though.\n[3] Priya: Actually, quick change on that report I mentioned. I'll get it done by Wednesday now, not Friday.\n[4] Sofia: Omar, I can contact the bus company by Friday noon, as long as the district confirms the date. Until they do, there's not much point calling them.\n[5] Priya: Can I just say, these weekend sports games are getting out of hand. Saturday mornings at seven? I really think the kids would be fine starting a bit later.\n\ncodex\n{\"participants\":[{\"speaker\":\"Rosa\",\"name_or_role\":\"Rosa\",\"evidence\":\"Rosa:\"},{\"speaker\":\"Priya\",\"name_or_role\":\"Priya\",\"evidence\":\"Priya:\"},{\"speaker\":\"Omar\",\"name_or_role\":\"Omar\",\"evidence\":\"Omar:\"},{\"speaker\":\"Sofia\",\"name_or_role\":\"Sofia\",\"evidence\":\"Sofia:\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":1,\"evidence\":[\"Omar, I'll review the playground safety report by Friday, but only if we get enough parents volunteering.\"],\"debtor\":\"Priya\",\"creditor\":\"Omar\",\"antecedent\":\"if we get enough parents volunteering\",\"consequent\":\"review the playground safety report\",\"deadline\":\"Friday\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REVISE\",\"id\":\"c1\",\"turn\":3,\"evidence\":[\"I'll get it done by Wednesday now, not Friday.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"Wednesday\",\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":4,\"evidence\":[\"Omar, I can contact the bus company by Friday noon, as long as the district confirms the date.\"],\"debtor\":\"Sofia\",\"creditor\":\"Omar\",\"antecedent\":\"as long as the district confirms the date\",\"consequent\":\"contact the bus company\",\"deadline\":\"Friday noon\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n4,184\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Rosa:"
+     },
+     {
+      "speaker": "Priya",
+      "name_or_role": "Priya",
+      "evidence": "Priya:"
+     },
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Omar:"
+     },
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "Sofia:"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "Omar, I'll review the playground safety report by Friday, but only if we get enough parents volunteering."
+      ],
+      "debtor": "Priya",
+      "creditor": "Omar",
+      "antecedent": "if we get enough parents volunteering",
+      "consequent": "review the playground safety report",
+      "deadline": "Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll get it done by Wednesday now, not Friday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Wednesday",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "Omar, I can contact the bus company by Friday noon, as long as the district confirms the date."
+      ],
+      "debtor": "Sofia",
+      "creditor": "Omar",
+      "antecedent": "as long as the district confirms the date",
+      "consequent": "contact the bus company",
+      "deadline": "Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:17:45"
+}

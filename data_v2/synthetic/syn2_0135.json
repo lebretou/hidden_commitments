@@ -1,0 +1,313 @@
+{
+ "id": "syn2_0135",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Honestly, I looked at that new collaborative editing thing Brightlane shipped, and it feels kind of half-baked. The demo looks slick, but the conflict handling seems really fragile."
+  },
+  {
+   "turn": 1,
+   "speaker": "Nadia",
+   "text": "Jonah, I'll try to get the staging environment set up by Wednesday. No guarantees though, it depends on how the infra stuff goes."
+  },
+  {
+   "turn": 2,
+   "speaker": "Jonah",
+   "text": "Side note, that new ramen place on the corner is way better than the sandwich shop. Kind of overpriced, but still."
+  },
+  {
+   "turn": 3,
+   "speaker": "Jonah",
+   "text": "Oh, and Nadia, if you want, I could write the release notes by Friday noon. Only if that helps you."
+  },
+  {
+   "turn": 4,
+   "speaker": "Nadia",
+   "text": "Yes, please, that'd be great. Thanks, Jonah, go for it."
+  },
+  {
+   "turn": 5,
+   "speaker": "Jonah",
+   "text": "Ha, sure thing. Funny enough, a customer told me last week they'd been exporting everything to spreadsheets just to read our reports, which was kind of humbling."
+  },
+  {
+   "turn": 6,
+   "speaker": "Nadia",
+   "text": "Actually, quick update on the staging environment: Wednesday isn't going to happen. It'll be early next week instead."
+  },
+  {
+   "turn": 7,
+   "speaker": "Nadia",
+   "text": "Out of curiosity, does anyone remember how our velocity looked last sprint? I feel like it dipped a bit."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Jonah",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "strength": "tentative",
+    "turn": 1,
+    "evidence": [
+     "I'll try to get the staging environment set up by Wednesday"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Nadia",
+    "consequent": "write the release notes",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "turn": 3,
+    "evidence": [
+     "if you want, I could write the release notes by Friday noon"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 4,
+    "evidence": [
+     "Yes, please, that'd be great. Thanks, Jonah, go for it."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 6,
+    "evidence": [
+     "It'll be early next week instead."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "set up the staging environment",
+    "deadline": "early next week",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll try to get the staging environment set up by Wednesday",
+     "It'll be early next week instead."
+    ],
+    "history": [
+     {
+      "turn": 6,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Wednesday",
+      "new": "early next week"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "write the release notes",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "if you want, I could write the release notes by Friday noon",
+     "Yes, please, that'd be great. Thanks, Jonah, go for it."
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "offered"
+     ],
+     [
+      4,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.537220558151603,
+  "cost_usd": 0.0166732,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0135",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Jonah",
+   "Nadia",
+   "Malik"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a competitor's new feature. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to set up the staging environment by Wednesday, clearly hedged and not a firm promise, addressed to Jonah.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Nadia",
+     "creditor": "Jonah",
+     "consequent": "set up the staging environment",
+     "antecedent": null,
+     "deadline": "by Wednesday",
+     "strength": "tentative",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on lunch options near the office. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Offers to write the release notes by Friday noon for Nadia, if Nadia wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c2",
+     "debtor": "Jonah",
+     "creditor": "Nadia",
+     "consequent": "write the release notes",
+     "antecedent": null,
+     "deadline": "by Friday noon",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Accepts Jonah's offer about \"write the release notes\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions a customer anecdote. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Says \"set up the staging environment\" will now be done early next week instead of by Wednesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "early next week",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about metrics from the last sprint (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Jonah",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "strength": "tentative",
+    "turn": 1
+   },
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Nadia",
+    "consequent": "write the release notes",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 4
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 6
+   }
+  ]
+ }
+}

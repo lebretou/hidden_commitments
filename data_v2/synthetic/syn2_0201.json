@@ -1,0 +1,404 @@
+{
+ "id": "syn2_0201",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Maya",
+   "text": "You know, it'd be lovely if the welcome packets got put together at some point. Not urgent, just something that would be nice to have eventually."
+  },
+  {
+   "turn": 1,
+   "speaker": "Marcus",
+   "text": "Sofia, could you update the parent newsletter before our next meeting? A few of the dates in it are out of date now."
+  },
+  {
+   "turn": 2,
+   "speaker": "Sofia",
+   "text": "Sure, Marcus, I'll update the parent newsletter. That's no problem."
+  },
+  {
+   "turn": 3,
+   "speaker": "Maya",
+   "text": "Has anyone been by the library lately? The renovation's coming along. The new reading nook by the windows looks great, even with all the scaffolding still up."
+  },
+  {
+   "turn": 4,
+   "speaker": "Maya",
+   "text": "Oh, and Sofia, I'll contact the bus company by Friday noon. You'll hear from me before then."
+  },
+  {
+   "turn": 5,
+   "speaker": "Lena",
+   "text": "Marcus, would you be able to draft the field-trip permission slip by the 15th? That leaves us time to send it home."
+  },
+  {
+   "turn": 6,
+   "speaker": "Sofia",
+   "text": "Honestly, I think our snow-day policy is a bit too cautious. Half the time the roads are fine by eight, and the kids lose a whole day for nothing."
+  },
+  {
+   "turn": 7,
+   "speaker": "Marcus",
+   "text": "Yeah, Lena, I'll draft the field-trip permission slip. I can do that."
+  },
+  {
+   "turn": 8,
+   "speaker": "Sofia",
+   "text": "Quick update, actually. The parent newsletter is done. I finished updating it this morning."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Marcus",
+    "consequent": "update the parent newsletter",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 1,
+    "evidence": [
+     "Sofia, could you update the parent newsletter before our next meeting?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2,
+    "evidence": [
+     "Sure, Marcus, I'll update the parent newsletter."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Sofia",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "Sofia, I'll contact the bus company by Friday noon."
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Lena",
+    "consequent": "draft the field-trip permission slip",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "turn": 5,
+    "evidence": [
+     "Marcus, would you be able to draft the field-trip permission slip by the 15th?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7,
+    "evidence": [
+     "I'll draft the field-trip permission slip."
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 8,
+    "evidence": [
+     "The parent newsletter is done. I finished updating it"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Sofia",
+    "antecedent": null,
+    "consequent": "contact the bus company",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "Sofia, I'll contact the bus company by Friday noon."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Marcus",
+    "antecedent": null,
+    "consequent": "update the parent newsletter",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Sofia, could you update the parent newsletter before our next meeting?",
+     "Sure, Marcus, I'll update the parent newsletter.",
+     "The parent newsletter is done. I finished updating it"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      2,
+      "active"
+     ],
+     [
+      8,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "draft the field-trip permission slip",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "Marcus, would you be able to draft the field-trip permission slip by the 15th?",
+     "I'll draft the field-trip permission slip."
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.675091327168047,
+  "cost_usd": 0.025317799999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0201",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Sofia",
+   "Lena",
+   "Maya",
+   "Marcus",
+   "Aisha"
+  ],
+  "specs": [
+   {
+    "speaker": "Maya",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could prepare the welcome packets someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Asks Sofia to update the parent newsletter before the next meeting. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Sofia",
+     "creditor": "Marcus",
+     "consequent": "update the parent newsletter",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"update the parent newsletter\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Talks about the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Clearly promises Sofia to contact the bus company by Friday noon.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Sofia",
+     "consequent": "contact the bus company",
+     "antecedent": null,
+     "deadline": "by Friday noon",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Asks Marcus to draft the field-trip permission slip by the 15th. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Marcus",
+     "creditor": "Lena",
+     "consequent": "draft the field-trip permission slip",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on snow-day policies. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"draft the field-trip permission slip\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Reports that \"update the parent newsletter\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 8
+    },
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Marcus",
+    "consequent": "update the parent newsletter",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Sofia",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Lena",
+    "consequent": "draft the field-trip permission slip",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "turn": 5
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 8
+   }
+  ]
+ }
+}

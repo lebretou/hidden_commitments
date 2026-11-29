@@ -1,0 +1,351 @@
+{
+ "conversation_id": "mbB_182ee9a0",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "fea3f5fb064488a2de50a74a827817b5de284dc957dd34f68897d536c96d1c4b",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Sawant",
+   "evidence": "Thank you. Councilmember Sawant"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "clerk",
+   "evidence": "Is that correct, Madam Clerk? Yes, it is."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Herbold",
+   "evidence": "Thank you. Councilmember Herbold."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Mosquito",
+   "evidence": "Go ahead, Councilmember Mosquito."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Council President Juarez",
+   "evidence": "Chair Juarez as council president overseeing it."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 17,
+   "evidence": [
+    "I hope to discuss those bills at our upcoming committee meeting on January 21st."
+   ],
+   "debtor": "S0",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "discuss the rent control and fossil fuel infrastructure bills",
+   "deadline": "January 21st",
+   "strength": "tentative"
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 17,
+   "evidence": [
+    "I am happy to talk to any council member or their staff about these legislation."
+   ],
+   "debtor": "S0",
+   "creditor": "council members or their staff",
+   "antecedent": null,
+   "consequent": "talk with council members or staff about the legislation",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 17,
+   "evidence": [
+    "I intend for the Sustainability and Renters Rights Committee to continue to bolster the organizing efforts of climate change activists and tenant organizers."
+   ],
+   "debtor": "Sustainability and Renters Rights Committee",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "continue supporting climate change activists and tenant organizers",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "OFFER",
+   "id": "c4",
+   "turn": 17,
+   "evidence": [
+    "if a select committee on the climate is formed, I'm happy to chair that"
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": "if a select committee on the climate is formed",
+   "consequent": "chair the select committee on climate",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 39,
+   "evidence": [
+    "the chair will sign it."
+   ],
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the amended resolution",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "discuss the rent control and fossil fuel infrastructure bills",
+   "deadline": "January 21st",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "I hope to discuss those bills at our upcoming committee meeting on January 21st."
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S0",
+   "creditor": "council members or their staff",
+   "antecedent": null,
+   "consequent": "talk with council members or staff about the legislation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "I am happy to talk to any council member or their staff about these legislation."
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "offered"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Sustainability and Renters Rights Committee",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "continue supporting climate change activists and tenant organizers",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "I intend for the Sustainability and Renters Rights Committee to continue to bolster the organizing efforts of climate change activists and tenant organizers."
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": "if a select committee on the climate is formed",
+   "consequent": "chair the select committee on climate",
+   "deadline": null,
+   "strength": "firm",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "if a select committee on the climate is formed, I'm happy to chair that"
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "offered"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the amended resolution",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 39,
+   "evidence": [
+    "the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     39,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 256.8822836377658,
+   "tokens_used": 10248,
+   "returncode": 0,
+   "stderr": "l,\n      \"note\": null\n    },\n    {\n      \"op\": \"OFFER\",\n      \"id\": \"c2\",\n      \"turn\": 17,\n      \"evidence\": [\"I am happy to talk to any council member or their staff about these legislation.\"],\n      \"debtor\": \"S0\",\n      \"creditor\": \"council members or their staff\",\n      \"antecedent\": null,\n      \"consequent\": \"talk with council members or staff about the legislation\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c3\",\n      \"turn\": 17,\n      \"evidence\": [\"I intend for the Sustainability and Renters Rights Committee to continue to bolster the organizing efforts of climate change activists and tenant organizers.\"],\n      \"debtor\": \"Sustainability and Renters Rights Committee\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"continue supporting climate change activists and tenant organizers\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"OFFER\",\n      \"id\": \"c4\",\n      \"turn\": 17,\n      \"evidence\": [\"if a select committee on the climate is formed, I'm happy to chair that\"],\n      \"debtor\": \"S0\",\n      \"creditor\": \"council\",\n      \"antecedent\": \"if a select committee on the climate is formed\",\n      \"consequent\": \"chair the select committee on climate\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c5\",\n      \"turn\": 39,\n      \"evidence\": [\"the chair will sign it.\"],\n      \"debtor\": \"S4\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"sign the amended resolution\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n10,248\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Sawant",
+      "evidence": "Thank you. Councilmember Sawant"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "clerk",
+      "evidence": "Is that correct, Madam Clerk? Yes, it is."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Herbold",
+      "evidence": "Thank you. Councilmember Herbold."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Mosquito",
+      "evidence": "Go ahead, Councilmember Mosquito."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Council President Juarez",
+      "evidence": "Chair Juarez as council president overseeing it."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 17,
+      "evidence": [
+       "I hope to discuss those bills at our upcoming committee meeting on January 21st."
+      ],
+      "debtor": "S0",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "discuss the rent control and fossil fuel infrastructure bills",
+      "deadline": "January 21st",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 17,
+      "evidence": [
+       "I am happy to talk to any council member or their staff about these legislation."
+      ],
+      "debtor": "S0",
+      "creditor": "council members or their staff",
+      "antecedent": null,
+      "consequent": "talk with council members or staff about the legislation",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 17,
+      "evidence": [
+       "I intend for the Sustainability and Renters Rights Committee to continue to bolster the organizing efforts of climate change activists and tenant organizers."
+      ],
+      "debtor": "Sustainability and Renters Rights Committee",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "continue supporting climate change activists and tenant organizers",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c4",
+      "turn": 17,
+      "evidence": [
+       "if a select committee on the climate is formed, I'm happy to chair that"
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": "if a select committee on the climate is formed",
+      "consequent": "chair the select committee on climate",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 39,
+      "evidence": [
+       "the chair will sign it."
+      ],
+      "debtor": "S4",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the amended resolution",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:19:50"
+}

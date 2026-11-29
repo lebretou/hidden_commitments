@@ -1,0 +1,196 @@
+{
+ "conversation_id": "mbB_65f1e001",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "5da1d46c6bec407c842ff5f9c99cce6721b2e6dcd038a2c67d53812ccb695e72",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "President Brooks",
+   "evidence": "Thank you, President Brooks."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilwoman Gilmore",
+   "evidence": "Councilwoman Gilmore."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary. If there are other comments, roll call."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilwoman Black",
+   "evidence": "Councilwoman Black, will you please put a 32 on the floor for adoption?"
+  },
+  {
+   "speaker": "S12",
+   "name_or_role": "Councilwoman Kenney",
+   "evidence": "Councilwoman Kenney."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "we will be having a briefing. I believe in the Finance Committee",
+    "I believe that that is scheduled in the coming weeks."
+   ],
+   "debtor": "Finance Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "hold a briefing about the city's public private partnership advising",
+   "deadline": "in the coming weeks",
+   "strength": "firm",
+   "note": "S12 believes the briefing will be in the Finance Committee."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "I promise we will make sure to alert the entire council.",
+    "I will send everyone the date."
+   ],
+   "debtor": "S12",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "send the council the briefing date",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Finance Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "hold a briefing about the city's public private partnership advising",
+   "deadline": "in the coming weeks",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "we will be having a briefing. I believe in the Finance Committee",
+    "I believe that that is scheduled in the coming weeks."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S12",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "send the council the briefing date",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "I promise we will make sure to alert the entire council.",
+    "I will send everyone the date."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 120.92410397203639,
+   "tokens_used": 5589,
+   "returncode": 0,
+   "stderr": "n. Mr. President.\n[23] S1: I. Police Close voting results.\n[24] S4: 11 Eyes.\n[25] S1: 11 Eyes resolutions have been adopted in the bills have been placed upon final consideration and. Duplass Tonight there will be a required public hearing on Council Bill 599 changes the zoning classification for 17670 East 64th Avenue and 6 to 0 three Panasonic Way. A required public hearing for the Council Bill 624 Change the zoning classification for 16 zero one 1671 Pearl Street and 524538 East 17th Avenue and require public hearing on Council Bill 752 Changes on classification from 4150 North L.A. Street.\n\ncodex\n{\"participants\":[{\"speaker\":\"S1\",\"name_or_role\":\"President Brooks\",\"evidence\":\"Thank you, President Brooks.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilwoman Gilmore\",\"evidence\":\"Councilwoman Gilmore.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Madam Secretary\",\"evidence\":\"Madam Secretary. If there are other comments, roll call.\"},{\"speaker\":\"S8\",\"name_or_role\":\"Councilwoman Black\",\"evidence\":\"Councilwoman Black, will you please put a 32 on the floor for adoption?\"},{\"speaker\":\"S12\",\"name_or_role\":\"Councilwoman Kenney\",\"evidence\":\"Councilwoman Kenney.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":5,\"evidence\":[\"we will be having a briefing. I believe in the Finance Committee\",\"I believe that that is scheduled in the coming weeks.\"],\"debtor\":\"Finance Committee\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"hold a briefing about the city's public private partnership advising\",\"deadline\":\"in the coming weeks\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S12 believes the briefing will be in the Finance Committee.\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":7,\"evidence\":[\"I promise we will make sure to alert the entire council.\",\"I will send everyone the date.\"],\"debtor\":\"S12\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"send the council the briefing date\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,589\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "President Brooks",
+      "evidence": "Thank you, President Brooks."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilwoman Gilmore",
+      "evidence": "Councilwoman Gilmore."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary. If there are other comments, roll call."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilwoman Black",
+      "evidence": "Councilwoman Black, will you please put a 32 on the floor for adoption?"
+     },
+     {
+      "speaker": "S12",
+      "name_or_role": "Councilwoman Kenney",
+      "evidence": "Councilwoman Kenney."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "we will be having a briefing. I believe in the Finance Committee",
+       "I believe that that is scheduled in the coming weeks."
+      ],
+      "debtor": "Finance Committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "hold a briefing about the city's public private partnership advising",
+      "deadline": "in the coming weeks",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S12 believes the briefing will be in the Finance Committee."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "I promise we will make sure to alert the entire council.",
+       "I will send everyone the date."
+      ],
+      "debtor": "S12",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "send the council the briefing date",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:48:11"
+}

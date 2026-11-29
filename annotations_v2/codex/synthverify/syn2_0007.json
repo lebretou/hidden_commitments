@@ -1,0 +1,456 @@
+{
+ "conversation_id": "syn2_0007",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "1d171e4feba7d3c13f08c4ca53d385c158fe868fa437fd6710dd5b93cfeb1bea",
+ "participants": [
+  {
+   "speaker": "Arjun",
+   "name_or_role": "Arjun",
+   "evidence": "Arjun: Honestly, I feel like everyone's been running on fumes lately."
+  },
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Maya: Tomas, I'll set up the ticketing page"
+  },
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Marcus: Parking near that venue is a nightmare"
+  },
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "Sofia: Arjun, I'll recruit volunteers for setup"
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas: Mostly, I think."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I'll set up the ticketing page by the end of the month, as long as the hall is still available."
+   ],
+   "debtor": "Maya",
+   "creditor": "Tomas",
+   "antecedent": "the hall is still available",
+   "consequent": "set up the ticketing page",
+   "deadline": "by the end of the month",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "Arjun, I'll recruit volunteers for setup, you'll have them by Thursday. Count on it."
+   ],
+   "debtor": "Sofia",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 8,
+   "evidence": [
+    "I'll try to write the thank-you emails to sponsors before the next meeting, but no guarantees."
+   ],
+   "debtor": "Maya",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "write thank-you emails to sponsors",
+   "deadline": "before the next meeting",
+   "strength": "tentative"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 12,
+   "evidence": [
+    "the volunteers for setup won't be sorted by Thursday, it'll be early next week instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "early next week"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 14,
+   "evidence": [
+    "I can get that done by Thursday now, rather than waiting until the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 16,
+   "evidence": [
+    "Tomas, I'll arrange the sound system before the next meeting. That one's on me, definitely."
+   ],
+   "debtor": "Maya",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "before the next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "the sponsor thank-you emails, I'll have those done by Friday instead of before the next meeting."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "I'll have those done by Friday instead of before the next meeting."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "strength",
+   "value": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Maya",
+   "creditor": "Tomas",
+   "antecedent": "the hall is still available",
+   "consequent": "set up the ticketing page",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I'll set up the ticketing page by the end of the month, as long as the hall is still available.",
+    "I can get that done by Thursday now, rather than waiting until the end of the month."
+   ],
+   "history": [
+    {
+     "turn": 14,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the end of the month",
+     "new": "by Thursday"
+    }
+   ],
+   "states": [
+    [
+     1,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Sofia",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "Arjun, I'll recruit volunteers for setup, you'll have them by Thursday. Count on it.",
+    "the volunteers for setup won't be sorted by Thursday, it'll be early next week instead."
+   ],
+   "history": [
+    {
+     "turn": 12,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Thursday",
+     "new": "early next week"
+    }
+   ],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Maya",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "write thank-you emails to sponsors",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "I'll try to write the thank-you emails to sponsors before the next meeting, but no guarantees.",
+    "the sponsor thank-you emails, I'll have those done by Friday instead of before the next meeting.",
+    "I'll have those done by Friday instead of before the next meeting."
+   ],
+   "history": [
+    {
+     "turn": 21,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "before the next meeting",
+     "new": "by Friday"
+    },
+    {
+     "turn": 21,
+     "op": "REVISE",
+     "field": "strength",
+     "old": "tentative",
+     "new": "firm"
+    }
+   ],
+   "states": [
+    [
+     8,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Maya",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "Tomas, I'll arrange the sound system before the next meeting. That one's on me, definitely."
+   ],
+   "history": [],
+   "states": [
+    [
+     16,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 238.50648755859584,
+   "tokens_used": 5516,
+   "returncode": 0,
+   "stderr": "ative\",\n      \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"REVISE\", \"id\": \"c2\", \"turn\": 12,\n      \"evidence\": [\"the volunteers for setup won't be sorted by Thursday, it'll be early next week instead.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null,\n      \"consequent\": null, \"deadline\": null, \"strength\": null,\n      \"replaces\": null, \"field\": \"deadline\", \"value\": \"early next week\", \"note\": null\n    },\n    {\n      \"op\": \"REVISE\", \"id\": \"c1\", \"turn\": 14,\n      \"evidence\": [\"I can get that done by Thursday now, rather than waiting until the end of the month.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null,\n      \"consequent\": null, \"deadline\": null, \"strength\": null,\n      \"replaces\": null, \"field\": \"deadline\", \"value\": \"by Thursday\", \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\", \"id\": \"c4\", \"turn\": 16,\n      \"evidence\": [\"Tomas, I'll arrange the sound system before the next meeting. That one's on me, definitely.\"],\n      \"debtor\": \"Maya\", \"creditor\": \"Tomas\", \"antecedent\": null,\n      \"consequent\": \"arrange the sound system\",\n      \"deadline\": \"before the next meeting\", \"strength\": \"firm\",\n      \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"REVISE\", \"id\": \"c3\", \"turn\": 21,\n      \"evidence\": [\"the sponsor thank-you emails, I'll have those done by Friday instead of before the next meeting.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null,\n      \"consequent\": null, \"deadline\": null, \"strength\": null,\n      \"replaces\": null, \"field\": \"deadline\", \"value\": \"by Friday\", \"note\": null\n    },\n    {\n      \"op\": \"REVISE\", \"id\": \"c3\", \"turn\": 21,\n      \"evidence\": [\"I'll have those done by Friday instead of before the next meeting.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null,\n      \"consequent\": null, \"deadline\": null, \"strength\": null,\n      \"replaces\": null, \"field\": \"strength\", \"value\": \"firm\", \"note\": null\n    }\n  ]\n}\ntokens used\n5,516\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Arjun",
+      "name_or_role": "Arjun",
+      "evidence": "Arjun: Honestly, I feel like everyone's been running on fumes lately."
+     },
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Maya: Tomas, I'll set up the ticketing page"
+     },
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Marcus: Parking near that venue is a nightmare"
+     },
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "Sofia: Arjun, I'll recruit volunteers for setup"
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas: Mostly, I think."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I'll set up the ticketing page by the end of the month, as long as the hall is still available."
+      ],
+      "debtor": "Maya",
+      "creditor": "Tomas",
+      "antecedent": "the hall is still available",
+      "consequent": "set up the ticketing page",
+      "deadline": "by the end of the month",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "Arjun, I'll recruit volunteers for setup, you'll have them by Thursday. Count on it."
+      ],
+      "debtor": "Sofia",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "recruit volunteers for setup",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 8,
+      "evidence": [
+       "I'll try to write the thank-you emails to sponsors before the next meeting, but no guarantees."
+      ],
+      "debtor": "Maya",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "write thank-you emails to sponsors",
+      "deadline": "before the next meeting",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 12,
+      "evidence": [
+       "the volunteers for setup won't be sorted by Thursday, it'll be early next week instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "early next week",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 14,
+      "evidence": [
+       "I can get that done by Thursday now, rather than waiting until the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 16,
+      "evidence": [
+       "Tomas, I'll arrange the sound system before the next meeting. That one's on me, definitely."
+      ],
+      "debtor": "Maya",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": "before the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "the sponsor thank-you emails, I'll have those done by Friday instead of before the next meeting."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "I'll have those done by Friday instead of before the next meeting."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "strength",
+      "value": "firm",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:18:06"
+}

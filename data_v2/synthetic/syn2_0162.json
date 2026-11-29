@@ -1,0 +1,284 @@
+{
+ "id": "syn2_0162",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Malik",
+   "text": "You know, it'd be nice if the community hall got reserved at some point, just so we have a backup if the weather turns. Not urgent, just something floating around in my head."
+  },
+  {
+   "turn": 1,
+   "speaker": "Lena",
+   "text": "Arjun, I'll get in touch with the local band early next week, I promise. Leave that one with me."
+  },
+  {
+   "turn": 2,
+   "speaker": "Lena",
+   "text": "Oh, wait, wasn't last year the year someone got stuck under the canopy when it collapsed? I only heard half the story."
+  },
+  {
+   "turn": 3,
+   "speaker": "Arjun",
+   "text": "Ha, that was a mess. Anyway Lena, I'll try to get the street-closure permit application in, hopefully. No guarantees though, my week's looking pretty packed."
+  },
+  {
+   "turn": 4,
+   "speaker": "Lena",
+   "text": "Parking near the venue was rough last time, honestly. The lot behind the library filled up before noon."
+  },
+  {
+   "turn": 5,
+   "speaker": "Arjun",
+   "text": "Oh, quick update actually, the street-closure permit application is submitted. That's done."
+  },
+  {
+   "turn": 6,
+   "speaker": "Omar",
+   "text": "Speaking of parking, Lena, is the side street by the bakery still free on weekends, or did they change that?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Arjun",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll get in touch with the local band early next week"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Lena",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 3,
+    "evidence": [
+     "I'll try to get the street-closure permit application in, hopefully"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "the street-closure permit application is submitted. That's done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "apply for the street-closure permit",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll try to get the street-closure permit application in, hopefully",
+     "the street-closure permit application is submitted. That's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ],
+     [
+      5,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Arjun",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll get in touch with the local band early next week"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 6.9150626682676375,
+  "cost_usd": 0.0209818,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0162",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Omar",
+   "Tomas",
+   "Malik",
+   "Arjun",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Malik",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could reserve the community hall someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Arjun to contact the local band early next week.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Lena",
+     "creditor": "Arjun",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "early next week",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a funny story from setup last year (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to apply for the street-closure permit, clearly hedged and not a firm promise, addressed to Lena.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Arjun",
+     "creditor": "Lena",
+     "consequent": "apply for the street-closure permit",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Talks about parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Reports that \"apply for the street-closure permit\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about parking near the venue (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Arjun",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Lena",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 3
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5
+   }
+  ]
+ }
+}

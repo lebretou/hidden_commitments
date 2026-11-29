@@ -1,0 +1,572 @@
+{
+ "id": "syn2_0094",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "medium",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Clara",
+   "text": "Okay, before we dive in, does anyone remember who actually got stuck inside the bouncy castle last year while it was deflating? I keep hearing different versions."
+  },
+  {
+   "turn": 1,
+   "speaker": "Lena",
+   "text": "Ha, that was chaos. Honestly, it'd be nice if someone looked into the street-closure permit at some point, you know, eventually. Just a thought though, it's not urgent or anything."
+  },
+  {
+   "turn": 2,
+   "speaker": "Felix",
+   "text": "Clara, I'll buy the decorations, I promise. You can cross that off your worry list."
+  },
+  {
+   "turn": 3,
+   "speaker": "Aisha",
+   "text": "Oh nice, Felix. Speaking of shopping, the farmers market on Elm Street has gotten so big lately, it's packed every Saturday."
+  },
+  {
+   "turn": 4,
+   "speaker": "Marcus",
+   "text": "Yeah, it's wild over there. Totally different topic, but I keep wondering if we should switch up the theme this year, or if people still like the summer carnival vibe."
+  },
+  {
+   "turn": 5,
+   "speaker": "Aisha",
+   "text": "Marcus, could you order the food by Tuesday? That'd really help us lock things in."
+  },
+  {
+   "turn": 6,
+   "speaker": "Felix",
+   "text": "Random, but did anyone catch that story on the local news about the old library getting renovated?"
+  },
+  {
+   "turn": 7,
+   "speaker": "Felix",
+   "text": "Oh, and Marcus, the decorations thing I just told Clara I'd handle, could you take that over from me? My week just got a lot messier."
+  },
+  {
+   "turn": 8,
+   "speaker": "Aisha",
+   "text": "I think the farmers market is honestly the best thing this neighborhood has going. The peach guy alone is worth the trip."
+  },
+  {
+   "turn": 9,
+   "speaker": "Lena",
+   "text": "Oh, the peach guy is amazing. Going back to the theme, though, I'm kind of on the fence. Changing it could be fun, but people do get attached to traditions."
+  },
+  {
+   "turn": 10,
+   "speaker": "Marcus",
+   "text": "Is the farmers market still running into October, or does it wrap up earlier now?"
+  },
+  {
+   "turn": 11,
+   "speaker": "Marcus",
+   "text": "And Aisha, yes, I'll order the food. That one's mine."
+  },
+  {
+   "turn": 12,
+   "speaker": "Marcus",
+   "text": "For the kids, I really think a chalk art zone beats face painting. Less mess, and the sidewalk looks great afterward."
+  },
+  {
+   "turn": 13,
+   "speaker": "Marcus",
+   "text": "Actually, scratch Tuesday, the food order will be done by the 15th instead. The caterer needs a bit more lead time."
+  },
+  {
+   "turn": 14,
+   "speaker": "Aisha",
+   "text": "I just love that the farmers market feels like a little festival every week. It's the kind of energy we want, really."
+  },
+  {
+   "turn": 15,
+   "speaker": "Clara",
+   "text": "Totally agree. That reminds me of last year when the canopy blew halfway down the block and Dave chased it in his flip-flops."
+  },
+  {
+   "turn": 16,
+   "speaker": "Marcus",
+   "text": "Ha, classic Dave. Honestly, I feel like the local news only ever covers potholes these days. Something fun would be a nice change."
+  },
+  {
+   "turn": 17,
+   "speaker": "Aisha",
+   "text": "Clara, I'll arrange the sound system before our next meeting, I promise. Consider it handled."
+  },
+  {
+   "turn": 18,
+   "speaker": "Clara",
+   "text": "Aisha, do they still have that bakery stand at the farmers market, the one with the cinnamon knots?"
+  },
+  {
+   "turn": 19,
+   "speaker": "Clara",
+   "text": "Oh well, I'll find out eventually. Anyway, parking near the venue was a nightmare last time, wasn't it?"
+  },
+  {
+   "turn": 20,
+   "speaker": "Clara",
+   "text": "I remember people circling around the school lot for twenty minutes. And the side streets fill up super early on event days."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Clara",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "Clara, I'll buy the decorations, I promise."
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Aisha",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 5,
+    "evidence": [
+     "Marcus, could you order the food by Tuesday?"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c1",
+    "debtor": "Marcus",
+    "turn": 7,
+    "evidence": [
+     "the decorations thing I just told Clara I'd handle, could you take that over from me?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 11,
+    "evidence": [
+     "yes, I'll order the food. That one's mine."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the 15th",
+    "turn": 13,
+    "evidence": [
+     "scratch Tuesday, the food order will be done by the 15th instead."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Aisha",
+    "creditor": "Clara",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 17,
+    "evidence": [
+     "Clara, I'll arrange the sound system before our next meeting"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "Clara, I'll buy the decorations, I promise."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Aisha",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "arrange the sound system",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 17,
+    "evidence": [
+     "Clara, I'll arrange the sound system before our next meeting"
+    ],
+    "history": [],
+    "states": [
+     [
+      17,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Aisha",
+    "antecedent": null,
+    "consequent": "order the food",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "Marcus, could you order the food by Tuesday?",
+     "yes, I'll order the food. That one's mine.",
+     "scratch Tuesday, the food order will be done by the 15th instead."
+    ],
+    "history": [
+     {
+      "turn": 13,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Tuesday",
+      "new": "by the 15th"
+     }
+    ],
+    "states": [
+     [
+      5,
+      "requested"
+     ],
+     [
+      11,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c4",
+    "debtor": "Marcus",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": null,
+    "strength": "firm",
+    "state": "requested",
+    "replaces": "c1",
+    "created_at": 7,
+    "evidence": [
+     "the decorations thing I just told Clara I'd handle, could you take that over from me?"
+    ],
+    "history": [],
+    "states": [
+     [
+      7,
+      "requested"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 20.469830901827663,
+  "cost_usd": 0.0524298,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0094",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "medium",
+  "people": [
+   "Marcus",
+   "Felix",
+   "Lena",
+   "Clara",
+   "Aisha"
+  ],
+  "specs": [
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a funny story from setup last year (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Lena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could apply for the street-closure permit someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Clearly promises Clara to buy the decorations.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Felix",
+     "creditor": "Clara",
+     "consequent": "buy the decorations",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions whether to change the event theme. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Asks Marcus to order the food by Tuesday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Marcus",
+     "creditor": "Aisha",
+     "consequent": "order the food",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the local news (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Asks Marcus to take over the task \"buy the decorations\" [IN THE UTTERANCE refer to this task indirectly, without restating its wording, but unambiguously for listeners, e.g. by one distinctive object word or its current deadline; never mention a different deadline] from Felix. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c4",
+     "replaces": "c1",
+     "debtor": "Marcus",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions whether to change the event theme. No new tasks, promises, offers, or requests.",
+    "turn": 9
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the neighborhood farmers market (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 10
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"order the food\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 11
+    },
+    "turn": 11
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on kids' activities ideas. No new tasks, promises, offers, or requests.",
+    "turn": 12
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Says \"order the food\" will now be done by the 15th instead of by Tuesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by the 15th",
+     "turn": 13
+    },
+    "turn": 13
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 14
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions a funny story from setup last year. No new tasks, promises, offers, or requests.",
+    "turn": 15
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the local news. No new tasks, promises, offers, or requests.",
+    "turn": 16
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Clearly promises Clara to arrange the sound system before the next meeting.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Aisha",
+     "creditor": "Clara",
+     "consequent": "arrange the sound system",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 17
+    },
+    "turn": 17
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the neighborhood farmers market (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 18
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 19
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Talks about parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 20
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Clara",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Aisha",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 5
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c1",
+    "debtor": "Marcus",
+    "turn": 7
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 11
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the 15th",
+    "turn": 13
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Aisha",
+    "creditor": "Clara",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 17
+   }
+  ]
+ }
+}

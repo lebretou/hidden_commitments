@@ -1,0 +1,297 @@
+{
+ "conversation_id": "mbB_fa870b51",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r1",
+ "guide_sha256": "597b7fb089e63cb9bfb28f7beacd1b85c973a1eb79d4fc97401a3b18db40a14e",
+ "prompt_sha256": "68c3622a2d689f7e3ea99ec205f7bdbb26598a585dfa0442714281efc5891e42",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Hi, Mr. President."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilman Lopez",
+   "evidence": "So, Councilman Lopez, now"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Flynn",
+   "evidence": "Flynn I."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary. Please call the voting and announce the results."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilman Espinosa",
+   "evidence": "Councilman Espinosa."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Councilwoman Ortega, did you have a comment on the amendment?"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilwoman Sussman",
+   "evidence": "Councilwoman Sussman, this is the bill I believe that you want to amend."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "legal staff",
+   "evidence": "Legal on the amendment on the floor, or do we need to restate it one more time?"
+  },
+  {
+   "speaker": "S11",
+   "name_or_role": "staff",
+   "evidence": "So I'm going to ask staff and then I'm going to ask somebody representing the development team"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 25,
+   "evidence": [
+    "We're going to vote first on the amended"
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "vote on the amendment",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 25,
+   "evidence": [
+    "and then we'll vote on the bill as amended."
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "vote on Council Bill 1407 as amended",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 33,
+   "evidence": [
+    "11 Eyes Council Bill 1407 has been amended."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 43,
+   "evidence": [
+    "1111 I is council bill 1407 as amended has passed our rate."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "vote on the amendment",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "We're going to vote first on the amended",
+    "11 Eyes Council Bill 1407 has been amended."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "active"
+    ],
+    [
+     33,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "vote on Council Bill 1407 as amended",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "and then we'll vote on the bill as amended.",
+    "1111 I is council bill 1407 as amended has passed our rate."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "active"
+    ],
+    [
+     43,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 46.328390122856945,
+   "tokens_used": 6210,
+   "returncode": 0,
+   "stderr": "opez\",\"evidence\":\"So, Councilman Lopez, now\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilmember Flynn\",\"evidence\":\"Flynn I.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Madam Secretary\",\"evidence\":\"Madam Secretary. Please call the voting and announce the results.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Councilman Espinosa\",\"evidence\":\"Councilman Espinosa.\"},{\"speaker\":\"S6\",\"name_or_role\":\"Councilwoman Ortega\",\"evidence\":\"Councilwoman Ortega, did you have a comment on the amendment?\"},{\"speaker\":\"S8\",\"name_or_role\":\"Councilwoman Sussman\",\"evidence\":\"Councilwoman Sussman, this is the bill I believe that you want to amend.\"},{\"speaker\":\"S10\",\"name_or_role\":\"legal staff\",\"evidence\":\"Legal on the amendment on the floor, or do we need to restate it one more time?\"},{\"speaker\":\"S11\",\"name_or_role\":\"staff\",\"evidence\":\"So I'm going to ask staff and then I'm going to ask somebody representing the development team\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":25,\"evidence\":[\"We're going to vote first on the amended\"],\"debtor\":\"council\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"vote on the amendment\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":25,\"evidence\":[\"and then we'll vote on the bill as amended.\"],\"debtor\":\"council\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"vote on Council Bill 1407 as amended\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DISCHARGE\",\"id\":\"c1\",\"turn\":33,\"evidence\":[\"11 Eyes Council Bill 1407 has been amended.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DISCHARGE\",\"id\":\"c2\",\"turn\":43,\"evidence\":[\"1111 I is council bill 1407 as amended has passed our rate.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n6,210\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Hi, Mr. President."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilman Lopez",
+      "evidence": "So, Councilman Lopez, now"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Flynn",
+      "evidence": "Flynn I."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary. Please call the voting and announce the results."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilman Espinosa",
+      "evidence": "Councilman Espinosa."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Councilwoman Ortega, did you have a comment on the amendment?"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilwoman Sussman",
+      "evidence": "Councilwoman Sussman, this is the bill I believe that you want to amend."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "legal staff",
+      "evidence": "Legal on the amendment on the floor, or do we need to restate it one more time?"
+     },
+     {
+      "speaker": "S11",
+      "name_or_role": "staff",
+      "evidence": "So I'm going to ask staff and then I'm going to ask somebody representing the development team"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 25,
+      "evidence": [
+       "We're going to vote first on the amended"
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "vote on the amendment",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 25,
+      "evidence": [
+       "and then we'll vote on the bill as amended."
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "vote on Council Bill 1407 as amended",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 33,
+      "evidence": [
+       "11 Eyes Council Bill 1407 has been amended."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 43,
+      "evidence": [
+       "1111 I is council bill 1407 as amended has passed our rate."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:19:49"
+}

@@ -1,0 +1,223 @@
+{
+ "conversation_id": "mbB_fcc7291a",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Yes, I will, Mr. President."
+  },
+  {
+   "speaker": "S13",
+   "name_or_role": "Councilman Flynn",
+   "evidence": "Councilman Flynn, will you please put Council Bill 584 on the floor?"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Libby Adams, associate city planner, Community Planning and Development",
+   "evidence": "I am Libby Adams. I'm an associate city planner with community planning and Development"
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Sekou, Black Sox Movement for Self-defense",
+   "evidence": "My name's is Sekou. I represent the Black Sox Movement for Self-defense."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Michael Anderson (public speaker)",
+   "evidence": "Next up, Michael Anderson."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Jesse Paris",
+   "evidence": "Jesse Pierce, represented for Denver Homicide"
+  },
+  {
+   "speaker": "S14",
+   "name_or_role": "Brian Connolly, land use planner and lawyer",
+   "evidence": "I'm Brian Connolly. As some of you know, I'm a land use planner and land use lawyer"
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilwoman Black",
+   "evidence": "Thank you, Councilwoman Black."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Annalise, CPD staff",
+   "evidence": "Annalise It's sort of like you might have an answer to that."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilman Hines",
+   "evidence": "Thank you. Councilman Flynn. Councilman Hines."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 21,
+   "evidence": [
+    "right now we're not proposing any changes, but we can follow up with you more on that."
+   ],
+   "debtor": "Community Planning and Development",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "follow up with Councilwoman Black on possible planned building group changes",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Recorded as a hedged COMMIT, not an OFFER, because there is no 'if you'd like' framing. S1 is taken to be Annalise (CPD) based on turn 20; diarization also uses S1 for the clerk."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Community Planning and Development",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "follow up with Councilwoman Black on possible planned building group changes",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "right now we're not proposing any changes, but we can follow up with you more on that."
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 10.896455668844283,
+   "cost_usd": 0.132722,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13601,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1184,
+    "output_tokens_details": {
+     "thinking_tokens": 280
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 13601,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1184,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 13601,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 13601
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Yes, I will, Mr. President."
+     },
+     {
+      "speaker": "S13",
+      "name_or_role": "Councilman Flynn",
+      "evidence": "Councilman Flynn, will you please put Council Bill 584 on the floor?"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Libby Adams, associate city planner, Community Planning and Development",
+      "evidence": "I am Libby Adams. I'm an associate city planner with community planning and Development"
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Sekou, Black Sox Movement for Self-defense",
+      "evidence": "My name's is Sekou. I represent the Black Sox Movement for Self-defense."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Michael Anderson (public speaker)",
+      "evidence": "Next up, Michael Anderson."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Jesse Paris",
+      "evidence": "Jesse Pierce, represented for Denver Homicide"
+     },
+     {
+      "speaker": "S14",
+      "name_or_role": "Brian Connolly, land use planner and lawyer",
+      "evidence": "I'm Brian Connolly. As some of you know, I'm a land use planner and land use lawyer"
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilwoman Black",
+      "evidence": "Thank you, Councilwoman Black."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Annalise, CPD staff",
+      "evidence": "Annalise It's sort of like you might have an answer to that."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilman Hines",
+      "evidence": "Thank you. Councilman Flynn. Councilman Hines."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 21,
+      "evidence": [
+       "right now we're not proposing any changes, but we can follow up with you more on that."
+      ],
+      "debtor": "Community Planning and Development",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "follow up with Councilwoman Black on possible planned building group changes",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Recorded as a hedged COMMIT, not an OFFER, because there is no 'if you'd like' framing. S1 is taken to be Annalise (CPD) based on turn 20; diarization also uses S1 for the clerk."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:56:38"
+}

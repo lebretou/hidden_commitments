@@ -1,0 +1,227 @@
+{
+ "conversation_id": "mbA_7eeafce0",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "City Prosecutor Doug Halbert",
+   "evidence": "our city prosecutor, Doug Halbert"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Ginetta McAlpin (public commenter; diarization also assigns clerk lines to S1)",
+   "evidence": "My name is Ginetta McAlpin."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "meeting chair",
+   "evidence": "Members, cast your vote."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Mr. Dunn (public commenter)",
+   "evidence": "Thank you, Mr. Dunn."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Richardson",
+   "evidence": "Councilmember Richardson, thank you."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "We're going to continue to do it over the course of the year as more and more convictions are secured."
+   ],
+   "debtor": "the City Prosecutor's Office",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "continue posting convicted johns' names and case information on the website",
+   "deadline": "over the course of the year",
+   "strength": "firm",
+   "note": "Kept because it is a forward-looking undertaking, though close to rule 13. 'As more convictions are secured' describes ongoing timing, so I didn't treat it as an antecedent."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "and to request that your next recommendation include changing the verbiage."
+   ],
+   "debtor": "the task force",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "change the wording from 'johns' to 'statutory rapist' in next recommendation",
+   "deadline": null,
+   "note": "The addressee 'you' could be the task force or the prosecutor's office. The requested wording continues at turn 8 (diarized as S2). 'Next recommendation' is not a time, so the deadline is null."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the City Prosecutor's Office",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "continue posting convicted johns' names and case information on the website",
+   "deadline": "over the course of the year",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "We're going to continue to do it over the course of the year as more and more convictions are secured."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the task force",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "change the wording from 'johns' to 'statutory rapist' in next recommendation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "and to request that your next recommendation include changing the verbiage."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 10.223496708087623,
+   "cost_usd": 0.087026,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8029,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1128,
+    "output_tokens_details": {
+     "thinking_tokens": 342
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8029,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1128,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8029,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8029
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "City Prosecutor Doug Halbert",
+      "evidence": "our city prosecutor, Doug Halbert"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Ginetta McAlpin (public commenter; diarization also assigns clerk lines to S1)",
+      "evidence": "My name is Ginetta McAlpin."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "meeting chair",
+      "evidence": "Members, cast your vote."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Mr. Dunn (public commenter)",
+      "evidence": "Thank you, Mr. Dunn."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Richardson",
+      "evidence": "Councilmember Richardson, thank you."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "We're going to continue to do it over the course of the year as more and more convictions are secured."
+      ],
+      "debtor": "the City Prosecutor's Office",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "continue posting convicted johns' names and case information on the website",
+      "deadline": "over the course of the year",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Kept because it is a forward-looking undertaking, though close to rule 13. 'As more convictions are secured' describes ongoing timing, so I didn't treat it as an antecedent."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "and to request that your next recommendation include changing the verbiage."
+      ],
+      "debtor": "the task force",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "change the wording from 'johns' to 'statutory rapist' in next recommendation",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The addressee 'you' could be the task force or the prosecutor's office. The requested wording continues at turn 8 (diarized as S2). 'Next recommendation' is not a time, so the deadline is null."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:54:13"
+}

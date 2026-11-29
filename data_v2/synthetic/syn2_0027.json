@@ -1,0 +1,352 @@
+{
+ "id": "syn2_0027",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Tomas",
+   "text": "Kenji, about the reimbursement forms: I'll try to get them sent over to you this week, but I can't really promise. My inbox is kind of a disaster right now."
+  },
+  {
+   "turn": 1,
+   "speaker": "Kenji",
+   "text": "Ha, yeah, I know how that goes. Honestly, everything's slow right now. My training runs are taking close to three days each, even on the bigger nodes."
+  },
+  {
+   "turn": 2,
+   "speaker": "Tomas",
+   "text": "Oh, and Theo, I'll email the dataset authors by Tuesday, but only if the advisor approves the budget. If that doesn't come through, it's on hold."
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Omar, I'm going to try to fix that tokenizer bug, but no guarantees. I still haven't figured out where it's coming from, so it might take a while."
+  },
+  {
+   "turn": 4,
+   "speaker": "Arjun",
+   "text": "Random question, but how are the new interns settling in? I haven't really seen them around the lab much."
+  },
+  {
+   "turn": 5,
+   "speaker": "Tomas",
+   "text": "Actually, Theo, quick update on that email to the authors: it'll be Friday now, not Tuesday."
+  },
+  {
+   "turn": 6,
+   "speaker": "Kenji",
+   "text": "Speaking of the lab, I went to that talk last week on sparse attention. It was really good, and the speaker had some surprisingly funny slides about failed experiments."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Theo",
+    "name_or_role": "Theo",
+    "evidence": "Theo"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 0,
+    "evidence": [
+     "I'll try to get them sent over to you this week"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Tomas",
+    "creditor": "Theo",
+    "consequent": "email the dataset authors",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll email the dataset authors by Tuesday, but only if the advisor approves the budget"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Omar",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 3,
+    "evidence": [
+     "I'm going to try to fix that tokenizer bug, but no guarantees"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 5,
+    "evidence": [
+     "it'll be Friday now, not Tuesday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "send the reimbursement forms",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll try to get them sent over to you this week"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Omar",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'm going to try to fix that tokenizer bug, but no guarantees"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Tomas",
+    "creditor": "Theo",
+    "antecedent": "the advisor approves the budget",
+    "consequent": "email the dataset authors",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll email the dataset authors by Tuesday, but only if the advisor approves the budget",
+     "it'll be Friday now, not Tuesday"
+    ],
+    "history": [
+     {
+      "turn": 5,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Tuesday",
+      "new": "by Friday"
+     }
+    ],
+    "states": [
+     [
+      2,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.175113697070628,
+  "cost_usd": 0.0161322,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0027",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Arjun",
+   "Tomas",
+   "Kenji",
+   "Theo",
+   "Omar"
+  ],
+  "specs": [
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to send the reimbursement forms, clearly hedged and not a firm promise, addressed to Kenji.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Tomas",
+     "creditor": "Kenji",
+     "consequent": "send the reimbursement forms",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how long training runs are taking these days. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Promises Theo to email the dataset authors by Tuesday, but only if the advisor approves the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Tomas",
+     "creditor": "Theo",
+     "consequent": "email the dataset authors",
+     "antecedent": "the advisor approves the budget",
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to fix the tokenizer bug, clearly hedged and not a firm promise, addressed to Omar.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Omar",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the new interns are settling in (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Says \"email the dataset authors\" will now be done by Friday instead of by Tuesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by Friday",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Talks about a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Tomas",
+    "creditor": "Theo",
+    "consequent": "email the dataset authors",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Omar",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 3
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 5
+   }
+  ]
+ }
+}

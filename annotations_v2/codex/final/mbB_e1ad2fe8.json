@@ -1,0 +1,260 @@
+{
+ "conversation_id": "mbB_e1ad2fe8",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "ace42287deca9cc731956a6206e03701a537ecf95c9f2381d3c9aff26e7ea638",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "Mayor and members of the city council."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilwoman Mongo",
+   "evidence": "Seeing no other actually counts on Councilwoman Mongo."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Mr. West, city manager",
+   "evidence": "Mr. West, our city manager"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Orson",
+   "evidence": "you're correct, Councilmember Orson"
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Mr. Harrison, interim airport director",
+   "evidence": "you're doing a great job as the interim airport director."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 8,
+   "evidence": [
+    "So we're going to actually use a lot of the material that's currently on the site"
+   ],
+   "debtor": "airport staff",
+   "creditor": "council",
+   "antecedent": "if council approves Item 21",
+   "consequent": "use material on site to rebuild the two taxiways",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "We anticipate that throughout this process we will schedule the work they're done in a manner",
+    "the community can continue to enjoy these taxiways and there'll be no impact to the commercial airlines."
+   ],
+   "debtor": "airport staff",
+   "creditor": "council",
+   "antecedent": "if council approves Item 21",
+   "consequent": "schedule construction to preserve taxiway access and avoid commercial airline disruption",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 14,
+   "evidence": [
+    "All those in favor of the motion. Please raise your hand. Motion carries unanimous."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 14,
+   "evidence": [
+    "All those in favor of the motion. Please raise your hand. Motion carries unanimous."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "airport staff",
+   "creditor": "council",
+   "antecedent": "if council approves Item 21",
+   "consequent": "use material on site to rebuild the two taxiways",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "So we're going to actually use a lot of the material that's currently on the site",
+    "All those in favor of the motion. Please raise your hand. Motion carries unanimous."
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "conditional"
+    ],
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "airport staff",
+   "creditor": "council",
+   "antecedent": "if council approves Item 21",
+   "consequent": "schedule construction to preserve taxiway access and avoid commercial airline disruption",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "We anticipate that throughout this process we will schedule the work they're done in a manner",
+    "the community can continue to enjoy these taxiways and there'll be no impact to the commercial airlines.",
+    "All those in favor of the motion. Please raise your hand. Motion carries unanimous."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "conditional"
+    ],
+    [
+     14,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 159.35237355111167,
+   "tokens_used": 5779,
+   "returncode": 0,
+   "stderr": " the city council.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilwoman Mongo\",\"evidence\":\"Seeing no other actually counts on Councilwoman Mongo.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Mr. West, city manager\",\"evidence\":\"Mr. West, our city manager\"},{\"speaker\":\"S8\",\"name_or_role\":\"Councilmember Orson\",\"evidence\":\"you're correct, Councilmember Orson\"},{\"speaker\":\"S10\",\"name_or_role\":\"Mr. Harrison, interim airport director\",\"evidence\":\"you're doing a great job as the interim airport director.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":8,\"evidence\":[\"So we're going to actually use a lot of the material that's currently on the site\"],\"debtor\":\"airport staff\",\"creditor\":\"council\",\"antecedent\":\"if council approves Item 21\",\"consequent\":\"use material on site to rebuild the two taxiways\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":10,\"evidence\":[\"We anticipate that throughout this process we will schedule the work they're done in a manner\",\"the community can continue to enjoy these taxiways and there'll be no impact to the commercial airlines.\"],\"debtor\":\"airport staff\",\"creditor\":\"council\",\"antecedent\":\"if council approves Item 21\",\"consequent\":\"schedule construction to preserve taxiway access and avoid commercial airline disruption\",\"deadline\":null,\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c1\",\"turn\":14,\"evidence\":[\"All those in favor of the motion. Please raise your hand. Motion carries unanimous.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c2\",\"turn\":14,\"evidence\":[\"All those in favor of the motion. Please raise your hand. Motion carries unanimous.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,779\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "Mayor and members of the city council."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilwoman Mongo",
+      "evidence": "Seeing no other actually counts on Councilwoman Mongo."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Mr. West, city manager",
+      "evidence": "Mr. West, our city manager"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Orson",
+      "evidence": "you're correct, Councilmember Orson"
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Mr. Harrison, interim airport director",
+      "evidence": "you're doing a great job as the interim airport director."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 8,
+      "evidence": [
+       "So we're going to actually use a lot of the material that's currently on the site"
+      ],
+      "debtor": "airport staff",
+      "creditor": "council",
+      "antecedent": "if council approves Item 21",
+      "consequent": "use material on site to rebuild the two taxiways",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "We anticipate that throughout this process we will schedule the work they're done in a manner",
+       "the community can continue to enjoy these taxiways and there'll be no impact to the commercial airlines."
+      ],
+      "debtor": "airport staff",
+      "creditor": "council",
+      "antecedent": "if council approves Item 21",
+      "consequent": "schedule construction to preserve taxiway access and avoid commercial airline disruption",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 14,
+      "evidence": [
+       "All those in favor of the motion. Please raise your hand. Motion carries unanimous."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 14,
+      "evidence": [
+       "All those in favor of the motion. Please raise your hand. Motion carries unanimous."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:57:18"
+}

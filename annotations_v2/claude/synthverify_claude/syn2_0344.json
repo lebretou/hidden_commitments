@@ -1,0 +1,977 @@
+{
+ "conversation_id": "syn2_0344",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "3adf5e8c620f45e0b70f944bd2ec4744534c7c7608cf7eaf1a1f95528e71147b",
+ "participants": [
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Omar, I'll recruit volunteers for setup by Friday noon"
+  },
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "Mm, true, Theo."
+  },
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "Malik, could you take the hall booking over from Theo?"
+  },
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Nadia, could you print the flyers for us?"
+  },
+  {
+   "speaker": "Lena",
+   "name_or_role": "Lena",
+   "evidence": "And Lena, yes, the band thing tomorrow morning"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "Nadia, could you print the flyers for us?"
+   ],
+   "debtor": "Nadia",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "print the flyers",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "Nadia, I'll reserve the community hall, you can count on me for that."
+   ],
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 16,
+   "evidence": [
+    "I'll recruit volunteers for setup by Friday noon, but only if the weather forecast is clear."
+   ],
+   "debtor": "Lena",
+   "creditor": "Omar",
+   "antecedent": "if the weather forecast is clear",
+   "consequent": "recruit volunteers for setup",
+   "deadline": "Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "that Friday noon one I mentioned, Omar, I'll have it done by Wednesday instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Wednesday"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 24,
+   "evidence": [
+    "Nadia, could you contact the local band tomorrow morning?"
+   ],
+   "debtor": "Nadia",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "tomorrow morning"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 29,
+   "evidence": [
+    "And Lena, yes, the band thing tomorrow morning, I'll take care of it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 32,
+   "evidence": [
+    "Theo, I'll set up the ticketing page early next week, promise."
+   ],
+   "debtor": "Malik",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c4",
+   "turn": 37,
+   "evidence": [
+    "I have to back out of the band thing for tomorrow morning. I won't be doing it after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c5",
+   "turn": 43,
+   "evidence": [
+    "Quick update, Theo, the ticketing page is set up and live now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c3",
+   "turn": 47,
+   "evidence": [
+    "By the way, I just checked, and the weather forecast is clear."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "OFFER",
+   "id": "c6",
+   "turn": 52,
+   "evidence": [
+    "Theo, if you want, I could arrange the sound system by the end of the month."
+   ],
+   "debtor": "Malik",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "by the end of the month",
+   "strength": "tentative"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 66,
+   "evidence": [
+    "Malik, yes please, go ahead with the sound system, I'd really appreciate it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 73,
+   "evidence": [
+    "the speakers and mixer thing, I'll have that done by Tuesday instead of the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Tuesday"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c7",
+   "turn": 84,
+   "evidence": [
+    "Malik, could you take the hall booking over from Theo?"
+   ],
+   "debtor": "Malik",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "replaces": "c2",
+   "note": "Theo repeats the same ask at turn 91"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c7",
+   "turn": 95,
+   "evidence": [
+    "Sure, Theo, I'll take over the hall booking from you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 99,
+   "evidence": [
+    "Omar, the Wednesday one from earlier is done, the setup crew is all sorted."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 103,
+   "evidence": [
+    "Nadia, could you order the food?"
+   ],
+   "debtor": "Nadia",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 106,
+   "evidence": [
+    "Oh, and print the flyers, that'll be done by Thursday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Late uptake of the turn-6 flyer request"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 106,
+   "evidence": [
+    "Oh, and print the flyers, that'll be done by Thursday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Thursday"
+  },
+  {
+   "op": "DECLINE",
+   "id": "c8",
+   "turn": 112,
+   "evidence": [
+    "I'm going to have to pass on the catering. I just can't take that one on."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "I read 'catering' as the turn-103 food order"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 20,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Nadia",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "print the flyers",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Nadia, could you print the flyers for us?",
+    "Oh, and print the flyers, that'll be done by Thursday.",
+    "Oh, and print the flyers, that'll be done by Thursday."
+   ],
+   "history": [
+    {
+     "turn": 106,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "Thursday"
+    }
+   ],
+   "states": [
+    [
+     6,
+     "requested"
+    ],
+    [
+     106,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Nadia, I'll reserve the community hall, you can count on me for that."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ],
+    [
+     95,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Lena",
+   "creditor": "Omar",
+   "antecedent": "if the weather forecast is clear",
+   "consequent": "recruit volunteers for setup",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "I'll recruit volunteers for setup by Friday noon, but only if the weather forecast is clear.",
+    "that Friday noon one I mentioned, Omar, I'll have it done by Wednesday instead.",
+    "By the way, I just checked, and the weather forecast is clear.",
+    "Omar, the Wednesday one from earlier is done, the setup crew is all sorted."
+   ],
+   "history": [
+    {
+     "turn": 21,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Friday noon",
+     "new": "Wednesday"
+    }
+   ],
+   "states": [
+    [
+     16,
+     "conditional"
+    ],
+    [
+     47,
+     "active"
+    ],
+    [
+     99,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Nadia",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "Nadia, could you contact the local band tomorrow morning?",
+    "And Lena, yes, the band thing tomorrow morning, I'll take care of it.",
+    "I have to back out of the band thing for tomorrow morning. I won't be doing it after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "requested"
+    ],
+    [
+     29,
+     "active"
+    ],
+    [
+     37,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Malik",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 32,
+   "evidence": [
+    "Theo, I'll set up the ticketing page early next week, promise.",
+    "Quick update, Theo, the ticketing page is set up and live now."
+   ],
+   "history": [],
+   "states": [
+    [
+     32,
+     "active"
+    ],
+    [
+     43,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Malik",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "Tuesday",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 52,
+   "evidence": [
+    "Theo, if you want, I could arrange the sound system by the end of the month.",
+    "Malik, yes please, go ahead with the sound system, I'd really appreciate it.",
+    "the speakers and mixer thing, I'll have that done by Tuesday instead of the end of the month."
+   ],
+   "history": [
+    {
+     "turn": 73,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the end of the month",
+     "new": "Tuesday"
+    }
+   ],
+   "states": [
+    [
+     52,
+     "offered"
+    ],
+    [
+     66,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Malik",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c2",
+   "created_at": 84,
+   "evidence": [
+    "Malik, could you take the hall booking over from Theo?",
+    "Sure, Theo, I'll take over the hall booking from you."
+   ],
+   "history": [],
+   "states": [
+    [
+     84,
+     "requested"
+    ],
+    [
+     95,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "Nadia",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": null,
+   "strength": "firm",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 103,
+   "evidence": [
+    "Nadia, could you order the food?",
+    "I'm going to have to pass on the catering. I just can't take that one on."
+   ],
+   "history": [],
+   "states": [
+    [
+     103,
+     "requested"
+    ],
+    [
+     112,
+     "declined"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 25.453778060153127,
+   "cost_usd": 0.146474,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9325,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3582,
+    "output_tokens_details": {
+     "thinking_tokens": 751
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9325,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3582,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9325,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9325
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Omar, I'll recruit volunteers for setup by Friday noon"
+     },
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "Mm, true, Theo."
+     },
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "Malik, could you take the hall booking over from Theo?"
+     },
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Nadia, could you print the flyers for us?"
+     },
+     {
+      "speaker": "Lena",
+      "name_or_role": "Lena",
+      "evidence": "And Lena, yes, the band thing tomorrow morning"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "Nadia, could you print the flyers for us?"
+      ],
+      "debtor": "Nadia",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "print the flyers",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "Nadia, I'll reserve the community hall, you can count on me for that."
+      ],
+      "debtor": "Theo",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 16,
+      "evidence": [
+       "I'll recruit volunteers for setup by Friday noon, but only if the weather forecast is clear."
+      ],
+      "debtor": "Lena",
+      "creditor": "Omar",
+      "antecedent": "if the weather forecast is clear",
+      "consequent": "recruit volunteers for setup",
+      "deadline": "Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "that Friday noon one I mentioned, Omar, I'll have it done by Wednesday instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Wednesday",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 24,
+      "evidence": [
+       "Nadia, could you contact the local band tomorrow morning?"
+      ],
+      "debtor": "Nadia",
+      "creditor": "Lena",
+      "antecedent": null,
+      "consequent": "contact the local band",
+      "deadline": "tomorrow morning",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 29,
+      "evidence": [
+       "And Lena, yes, the band thing tomorrow morning, I'll take care of it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 32,
+      "evidence": [
+       "Theo, I'll set up the ticketing page early next week, promise."
+      ],
+      "debtor": "Malik",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c4",
+      "turn": 37,
+      "evidence": [
+       "I have to back out of the band thing for tomorrow morning. I won't be doing it after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c5",
+      "turn": 43,
+      "evidence": [
+       "Quick update, Theo, the ticketing page is set up and live now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c3",
+      "turn": 47,
+      "evidence": [
+       "By the way, I just checked, and the weather forecast is clear."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c6",
+      "turn": 52,
+      "evidence": [
+       "Theo, if you want, I could arrange the sound system by the end of the month."
+      ],
+      "debtor": "Malik",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": "by the end of the month",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 66,
+      "evidence": [
+       "Malik, yes please, go ahead with the sound system, I'd really appreciate it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 73,
+      "evidence": [
+       "the speakers and mixer thing, I'll have that done by Tuesday instead of the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Tuesday",
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c7",
+      "turn": 84,
+      "evidence": [
+       "Malik, could you take the hall booking over from Theo?"
+      ],
+      "debtor": "Malik",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": null,
+      "replaces": "c2",
+      "field": null,
+      "value": null,
+      "note": "Theo repeats the same ask at turn 91"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c7",
+      "turn": 95,
+      "evidence": [
+       "Sure, Theo, I'll take over the hall booking from you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 99,
+      "evidence": [
+       "Omar, the Wednesday one from earlier is done, the setup crew is all sorted."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 103,
+      "evidence": [
+       "Nadia, could you order the food?"
+      ],
+      "debtor": "Nadia",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 106,
+      "evidence": [
+       "Oh, and print the flyers, that'll be done by Thursday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Late uptake of the turn-6 flyer request"
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 106,
+      "evidence": [
+       "Oh, and print the flyers, that'll be done by Thursday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Thursday",
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c8",
+      "turn": 112,
+      "evidence": [
+       "I'm going to have to pass on the catering. I just can't take that one on."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "I read 'catering' as the turn-103 food order"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:48:20"
+}

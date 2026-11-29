@@ -1,0 +1,217 @@
+{
+ "id": "syn2_0018",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Kenji",
+   "text": "Okay, Omar, I'll take care of it — I'll have the fundraiser website set up by Monday. You can count on that."
+  },
+  {
+   "turn": 1,
+   "speaker": "Omar",
+   "text": "Great, thanks Kenji. And Yuki, I'll draft the field-trip permission slip for you, so don't worry about that one."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "Hmm, you know, someone could probably reach out to the bus company at some point. I don't know, it's just been on my mind, nothing urgent."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Omar",
+    "consequent": "set up the fundraiser website",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll have the fundraiser website set up by Monday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Yuki",
+    "consequent": "draft the field-trip permission slip",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "Yuki, I'll draft the field-trip permission slip for you"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "draft the field-trip permission slip",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Yuki, I'll draft the field-trip permission slip for you"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Omar",
+    "antecedent": null,
+    "consequent": "set up the fundraiser website",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll have the fundraiser website set up by Monday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 4.276836227159947,
+  "cost_usd": 0.008938999999999999,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0018",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Maya",
+   "Omar",
+   "Kenji",
+   "Yuki",
+   "Marcus"
+  ],
+  "specs": [
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Clearly promises Omar to set up the fundraiser website by Monday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Omar",
+     "consequent": "set up the fundraiser website",
+     "antecedent": null,
+     "deadline": "by Monday",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Clearly promises Yuki to draft the field-trip permission slip.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Omar",
+     "creditor": "Yuki",
+     "consequent": "draft the field-trip permission slip",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "LURE",
+    "spec": "Muses that someone could contact the bus company at some point; nobody volunteers or is asked.",
+    "turn": 2
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Omar",
+    "consequent": "set up the fundraiser website",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Yuki",
+    "consequent": "draft the field-trip permission slip",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   }
+  ]
+ }
+}

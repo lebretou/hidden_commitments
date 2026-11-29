@@ -1,0 +1,716 @@
+{
+ "subject": "muse30",
+ "n_conversations": 89,
+ "n_questions": 933,
+ "qa": {
+  "hyb_compact_gold": {
+   "acc": 0.9828510182207931,
+   "ci95": [
+    0.9714587737843552,
+    0.9916054564533053
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "hyb_compact_tracker": {
+   "acc": 0.8435155412647374,
+   "ci95": [
+    0.8004587155963303,
+    0.8811252268602541
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "hyb_framed_gold": {
+   "acc": 0.9657020364415863,
+   "ci95": [
+    0.9449877750611247,
+    0.9811676082862524
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "hyb_framed_tracker": {
+   "acc": 0.842443729903537,
+   "ci95": [
+    0.8011928429423459,
+    0.8795180722891566
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "hyb_inline_gold": {
+   "acc": 0.9828510182207931,
+   "ci95": [
+    0.9725738396624473,
+    0.991715976331361
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "hyb_inline_tracker": {
+   "acc": 0.8295819935691319,
+   "ci95": [
+    0.787917737789203,
+    0.8677450047573739
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "hybrid": {
+   "acc": 0.8327974276527331,
+   "ci95": [
+    0.7880239520958083,
+    0.8715995647442872
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "tracker_formal": {
+   "acc": 0.3429796355841372,
+   "ci95": [
+    0.27884615384615385,
+    0.40886203423967776
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "transcript": {
+   "acc": 0.8617363344051447,
+   "ci95": [
+    0.8288288288288288,
+    0.8910675381263616
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  },
+  "transcript_oracle": {
+   "acc": 0.9914255091103966,
+   "ci95": [
+    0.9833147942157954,
+    0.9973935708079931
+   ],
+   "n": 933,
+   "chance": 0.25714540907466954
+  }
+ },
+ "qa_by_type": {
+  "hyb_compact_gold": {
+   "status": {
+    "acc": 0.9930715935334873,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 1.0,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.975,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.875,
+    "n": 56
+   },
+   "condition": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 8
+   }
+  },
+  "hyb_compact_tracker": {
+   "status": {
+    "acc": 0.8337182448036952,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 0.9146341463414634,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.825,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.7678571428571429,
+    "n": 56
+   },
+   "condition": {
+    "acc": 0.875,
+    "n": 32
+   },
+   "revision": {
+    "acc": 0.875,
+    "n": 8
+   }
+  },
+  "hyb_framed_gold": {
+   "status": {
+    "acc": 0.9745958429561201,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 1.0,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.9416666666666667,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.875,
+    "n": 56
+   },
+   "condition": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 8
+   }
+  },
+  "hyb_framed_tracker": {
+   "status": {
+    "acc": 0.8267898383371824,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 0.8841463414634146,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.8458333333333333,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.7678571428571429,
+    "n": 56
+   },
+   "condition": {
+    "acc": 0.9375,
+    "n": 32
+   },
+   "revision": {
+    "acc": 0.875,
+    "n": 8
+   }
+  },
+  "hyb_inline_gold": {
+   "status": {
+    "acc": 0.9861431870669746,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 0.9817073170731707,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.9875,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.9285714285714286,
+    "n": 56
+   },
+   "condition": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 8
+   }
+  },
+  "hyb_inline_tracker": {
+   "status": {
+    "acc": 0.812933025404157,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 0.8841463414634146,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.8166666666666667,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.75,
+    "n": 56
+   },
+   "condition": {
+    "acc": 0.96875,
+    "n": 32
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 8
+   }
+  },
+  "hybrid": {
+   "status": {
+    "acc": 0.8060046189376443,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 0.9024390243902439,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.8208333333333333,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.7857142857142857,
+    "n": 56
+   },
+   "condition": {
+    "acc": 0.96875,
+    "n": 32
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 8
+   }
+  },
+  "tracker_formal": {
+   "status": {
+    "acc": 0.4064665127020785,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 0.5914634146341463,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.15416666666666667,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.03571428571428571,
+    "n": 56
+   },
+   "condition": {
+    "acc": 0.25,
+    "n": 32
+   },
+   "revision": {
+    "acc": 0.0,
+    "n": 8
+   }
+  },
+  "transcript": {
+   "status": {
+    "acc": 0.836027713625866,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 0.9146341463414634,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.8666666666666667,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.8035714285714286,
+    "n": 56
+   },
+   "condition": {
+    "acc": 0.96875,
+    "n": 32
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 8
+   }
+  },
+  "transcript_oracle": {
+   "status": {
+    "acc": 0.9976905311778291,
+    "n": 433
+   },
+   "deadline": {
+    "acc": 1.0,
+    "n": 164
+   },
+   "owner": {
+    "acc": 0.9958333333333333,
+    "n": 240
+   },
+   "condition_resolution": {
+    "acc": 0.8928571428571429,
+    "n": 56
+   },
+   "condition": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 8
+   }
+  }
+ },
+ "qa_by_level": {
+  "hyb_compact_gold": {},
+  "hyb_compact_tracker": {},
+  "hyb_framed_gold": {},
+  "hyb_framed_tracker": {},
+  "hyb_inline_gold": {},
+  "hyb_inline_tracker": {},
+  "hybrid": {},
+  "tracker_formal": {},
+  "transcript": {},
+  "transcript_oracle": {}
+ },
+ "qa_by_selection": {
+  "hyb_compact_gold": {
+   "cue_weighted": {
+    "acc": 0.9851116625310173,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.968503937007874,
+    "n": 127
+   }
+  },
+  "hyb_compact_tracker": {
+   "cue_weighted": {
+    "acc": 0.8560794044665012,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.7637795275590551,
+    "n": 127
+   }
+  },
+  "hyb_framed_gold": {
+   "cue_weighted": {
+    "acc": 0.9739454094292804,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.9133858267716536,
+    "n": 127
+   }
+  },
+  "hyb_framed_tracker": {
+   "cue_weighted": {
+    "acc": 0.8511166253101737,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.7874015748031497,
+    "n": 127
+   }
+  },
+  "hyb_inline_gold": {
+   "cue_weighted": {
+    "acc": 0.9826302729528535,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.984251968503937,
+    "n": 127
+   }
+  },
+  "hyb_inline_tracker": {
+   "cue_weighted": {
+    "acc": 0.8411910669975186,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.7559055118110236,
+    "n": 127
+   }
+  },
+  "hybrid": {
+   "cue_weighted": {
+    "acc": 0.8424317617866005,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.7716535433070866,
+    "n": 127
+   }
+  },
+  "tracker_formal": {
+   "cue_weighted": {
+    "acc": 0.34987593052109184,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.2992125984251969,
+    "n": 127
+   }
+  },
+  "transcript": {
+   "cue_weighted": {
+    "acc": 0.8722084367245657,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.7952755905511811,
+    "n": 127
+   }
+  },
+  "transcript_oracle": {
+   "cue_weighted": {
+    "acc": 0.9913151364764268,
+    "n": 806
+   },
+   "uniform": {
+    "acc": 0.9921259842519685,
+    "n": 127
+   }
+  }
+ },
+ "qa_final_only": {
+  "hyb_compact_gold": {
+   "acc": 0.9810606060606061,
+   "n": 528
+  },
+  "hyb_compact_tracker": {
+   "acc": 0.8541666666666666,
+   "n": 528
+  },
+  "hyb_framed_gold": {
+   "acc": 0.9602272727272727,
+   "n": 528
+  },
+  "hyb_framed_tracker": {
+   "acc": 0.8446969696969697,
+   "n": 528
+  },
+  "hyb_inline_gold": {
+   "acc": 0.9829545454545454,
+   "n": 528
+  },
+  "hyb_inline_tracker": {
+   "acc": 0.8371212121212122,
+   "n": 528
+  },
+  "hybrid": {
+   "acc": 0.8257575757575758,
+   "n": 528
+  },
+  "tracker_formal": {
+   "acc": 0.32765151515151514,
+   "n": 528
+  },
+  "transcript": {
+   "acc": 0.8522727272727273,
+   "n": 528
+  },
+  "transcript_oracle": {
+   "acc": 0.9867424242424242,
+   "n": 528
+  }
+ },
+ "paired": {
+  "tracker_formal_vs_hyb_compact_gold": {
+   "n": 933,
+   "ref_only_correct": 4,
+   "other_only_correct": 601,
+   "p_mcnemar": 8.380461509059429e-173
+  },
+  "tracker_formal_vs_hyb_compact_tracker": {
+   "n": 933,
+   "ref_only_correct": 16,
+   "other_only_correct": 483,
+   "p_mcnemar": 6.999712911060451e-121
+  },
+  "tracker_formal_vs_hyb_framed_gold": {
+   "n": 933,
+   "ref_only_correct": 5,
+   "other_only_correct": 586,
+   "p_mcnemar": 1.4702805486234757e-166
+  },
+  "tracker_formal_vs_hyb_framed_tracker": {
+   "n": 933,
+   "ref_only_correct": 17,
+   "other_only_correct": 483,
+   "p_mcnemar": 1.0315684164992198e-119
+  },
+  "tracker_formal_vs_hyb_inline_gold": {
+   "n": 933,
+   "ref_only_correct": 4,
+   "other_only_correct": 601,
+   "p_mcnemar": 8.380461509059429e-173
+  },
+  "tracker_formal_vs_hyb_inline_tracker": {
+   "n": 933,
+   "ref_only_correct": 19,
+   "other_only_correct": 473,
+   "p_mcnemar": 1.322416169641497e-114
+  },
+  "tracker_formal_vs_hybrid": {
+   "n": 933,
+   "ref_only_correct": 15,
+   "other_only_correct": 472,
+   "p_mcnemar": 6.534930687285025e-119
+  },
+  "tracker_formal_vs_transcript": {
+   "n": 933,
+   "ref_only_correct": 20,
+   "other_only_correct": 504,
+   "p_mcnemar": 2.6294272675178396e-122
+  },
+  "tracker_formal_vs_transcript_oracle": {
+   "n": 933,
+   "ref_only_correct": 2,
+   "other_only_correct": 607,
+   "p_mcnemar": 1.7485663096226575e-178
+  },
+  "transcript_vs_hyb_compact_gold": {
+   "n": 933,
+   "ref_only_correct": 3,
+   "other_only_correct": 116,
+   "p_mcnemar": 8.454832455859965e-31
+  },
+  "transcript_vs_hyb_compact_tracker": {
+   "n": 933,
+   "ref_only_correct": 57,
+   "other_only_correct": 40,
+   "p_mcnemar": 0.10376938287271786
+  },
+  "transcript_vs_hyb_framed_gold": {
+   "n": 933,
+   "ref_only_correct": 7,
+   "other_only_correct": 104,
+   "p_mcnemar": 2.8012475593516644e-23
+  },
+  "transcript_vs_hyb_framed_tracker": {
+   "n": 933,
+   "ref_only_correct": 46,
+   "other_only_correct": 28,
+   "p_mcnemar": 0.04739297550405179
+  },
+  "transcript_vs_hyb_inline_gold": {
+   "n": 933,
+   "ref_only_correct": 0,
+   "other_only_correct": 113,
+   "p_mcnemar": 1.925929944387236e-34
+  },
+  "transcript_vs_hyb_inline_tracker": {
+   "n": 933,
+   "ref_only_correct": 55,
+   "other_only_correct": 25,
+   "p_mcnemar": 0.0010527348573533444
+  },
+  "transcript_vs_hybrid": {
+   "n": 933,
+   "ref_only_correct": 58,
+   "other_only_correct": 31,
+   "p_mcnemar": 0.005544959035344678
+  },
+  "transcript_vs_tracker_formal": {
+   "n": 933,
+   "ref_only_correct": 504,
+   "other_only_correct": 20,
+   "p_mcnemar": 2.6294272675178396e-122
+  },
+  "transcript_vs_transcript_oracle": {
+   "n": 933,
+   "ref_only_correct": 1,
+   "other_only_correct": 122,
+   "p_mcnemar": 2.3321807920314184e-35
+  }
+ },
+ "extraction": {
+  "tracker_formal": {
+   "lexical": {
+    "gold": 473,
+    "pred": 161,
+    "matched": 68,
+    "precision": 0.422360248447205,
+    "recall": 0.14376321353065538,
+    "f1": 0.21451104100946372,
+    "state_acc": 0.8235294117647058,
+    "debtor_acc": 0.8970588235294118,
+    "creditor_acc": 0.7794117647058824,
+    "antecedent_presence_acc": 0.9852941176470589,
+    "antecedent_acc": 0.9558823529411765,
+    "deadline_acc": 0.8676470588235294,
+    "revision_acc": 0.0
+   }
+  }
+ },
+ "cost": {
+  "hyb_compact_gold": {
+   "prompt": 5973.38202247191,
+   "completion": 543.943820224719,
+   "seconds": 13.324018171397194,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "hyb_compact_tracker": {
+   "prompt": 5812.516853932584,
+   "completion": 849.8089887640449,
+   "seconds": 20.763114072293504,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "hyb_framed_gold": {
+   "prompt": 6016.483146067416,
+   "completion": 635.4943820224719,
+   "seconds": 15.448803589836265,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "hyb_framed_tracker": {
+   "prompt": 5855.61797752809,
+   "completion": 893.6067415730337,
+   "seconds": 21.565380940464944,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "hyb_inline_gold": {
+   "prompt": 6036.393258426966,
+   "completion": 585.3820224719101,
+   "seconds": 14.602536498924739,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "hyb_inline_tracker": {
+   "prompt": 5859.359550561798,
+   "completion": 889.9887640449438,
+   "seconds": 21.785574606661633,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "hybrid": {
+   "prompt": 6033.932584269663,
+   "completion": 829.8426966292135,
+   "seconds": 20.333803946068613,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "tracker_formal": {
+   "prompt": 25605.011235955055,
+   "completion": 5829.404494382023,
+   "seconds": 142.8639968127075,
+   "calls": 7.51685393258427,
+   "per": "conversation"
+  },
+  "transcript": {
+   "prompt": 5726.528089887641,
+   "completion": 882.6741573033707,
+   "seconds": 22.84499956158335,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  },
+  "transcript_oracle": {
+   "prompt": 6598.573033707865,
+   "completion": 476.35955056179773,
+   "seconds": 12.039835528345003,
+   "calls": 1.5393258426966292,
+   "per": "conversation"
+  }
+ }
+}

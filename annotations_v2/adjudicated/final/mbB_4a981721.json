@@ -1,0 +1,391 @@
+{
+ "conversation_id": "mbB_4a981721",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S3",
+   "name_or_role": "Mayor",
+   "evidence": "Thank you, Mayor."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Andrews",
+   "evidence": "So item number nine is up first, Councilmember Andrews."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Clerk (Adam), reads items",
+   "evidence": "Let's try and have Adam read it."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilwoman Price",
+   "evidence": "Thank you to Councilmember Andrews for bringing this item forward and for asking us to cosign it"
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilman Richardson",
+   "evidence": "Thank you, Councilman Richardson."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "recommendation to refer to the Housing and Neighborhoods Committee and the Parks and Recreation Commission"
+   ],
+   "debtor": "the Housing and Neighborhoods Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "consider naming the park at 12th Street Jenni Rivera Memorial Park",
+   "deadline": null,
+   "note": "Referral directs a named body to act; motion carried 8-0 at turn 129 but no explicit uptake (rule 1)."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "the Parks and Recreation Commission to consider naming the public right away"
+   ],
+   "debtor": "the Parks and Recreation Commission",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "consider naming the park at 12th Street Jenni Rivera Memorial Park",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 48,
+   "evidence": [
+    "if if it's named after her, they will be there and they like to plant trees and do fundraisers",
+    "We, our whole family will be completely involved to honor her"
+   ],
+   "debtor": "the family",
+   "creditor": "the city of Long Beach",
+   "antecedent": "if the park is named after Jenni Rivera",
+   "consequent": "be involved at the park: attend, plant trees, fundraisers, community day",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Spoken by Jenni Rivera's sister Rosie (diarized S5). Merged children's attendance and family involvement as one undertaking. Specific activities are hedged ('maybe'). No DETACH: the vote only referred the item; naming not yet decided."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 100,
+   "evidence": [
+    "So I'd like to ask that you please pay more attention to that park."
+   ],
+   "debtor": "council",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "pay more attention to Peace Park at Atlantic and 14th",
+   "deadline": null,
+   "note": "Public commenter via interpreter; speaker IDs mixed. Plaque idea at turn 84 omitted as a suggestion, not a direct ask."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 126,
+   "evidence": [
+    "I would recommend if it's possible that you watch the parks better"
+   ],
+   "debtor": "council",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "monitor parks better against alcohol and drug use",
+   "deadline": null,
+   "note": "Public commenter Andres via interpreter; diarization mixed."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the Housing and Neighborhoods Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "consider naming the park at 12th Street Jenni Rivera Memorial Park",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "recommendation to refer to the Housing and Neighborhoods Committee and the Parks and Recreation Commission"
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the Parks and Recreation Commission",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "consider naming the park at 12th Street Jenni Rivera Memorial Park",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "the Parks and Recreation Commission to consider naming the public right away"
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the family",
+   "creditor": "the city of Long Beach",
+   "antecedent": "if the park is named after Jenni Rivera",
+   "consequent": "be involved at the park: attend, plant trees, fundraisers, community day",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 48,
+   "evidence": [
+    "if if it's named after her, they will be there and they like to plant trees and do fundraisers",
+    "We, our whole family will be completely involved to honor her"
+   ],
+   "history": [],
+   "states": [
+    [
+     48,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "council",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "pay more attention to Peace Park at Atlantic and 14th",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 100,
+   "evidence": [
+    "So I'd like to ask that you please pay more attention to that park."
+   ],
+   "history": [],
+   "states": [
+    [
+     100,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "council",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "monitor parks better against alcohol and drug use",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 126,
+   "evidence": [
+    "I would recommend if it's possible that you watch the parks better"
+   ],
+   "history": [],
+   "states": [
+    [
+     126,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 23.13698010193184,
+   "cost_usd": 0.163638,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 14053,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2549,
+    "output_tokens_details": {
+     "thinking_tokens": 754
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 14053,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2549,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 14053,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 14053
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S3",
+      "name_or_role": "Mayor",
+      "evidence": "Thank you, Mayor."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Andrews",
+      "evidence": "So item number nine is up first, Councilmember Andrews."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Clerk (Adam), reads items",
+      "evidence": "Let's try and have Adam read it."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilwoman Price",
+      "evidence": "Thank you to Councilmember Andrews for bringing this item forward and for asking us to cosign it"
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilman Richardson",
+      "evidence": "Thank you, Councilman Richardson."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "recommendation to refer to the Housing and Neighborhoods Committee and the Parks and Recreation Commission"
+      ],
+      "debtor": "the Housing and Neighborhoods Committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "consider naming the park at 12th Street Jenni Rivera Memorial Park",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Referral directs a named body to act; motion carried 8-0 at turn 129 but no explicit uptake (rule 1)."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "the Parks and Recreation Commission to consider naming the public right away"
+      ],
+      "debtor": "the Parks and Recreation Commission",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "consider naming the park at 12th Street Jenni Rivera Memorial Park",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 48,
+      "evidence": [
+       "if if it's named after her, they will be there and they like to plant trees and do fundraisers",
+       "We, our whole family will be completely involved to honor her"
+      ],
+      "debtor": "the family",
+      "creditor": "the city of Long Beach",
+      "antecedent": "if the park is named after Jenni Rivera",
+      "consequent": "be involved at the park: attend, plant trees, fundraisers, community day",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Spoken by Jenni Rivera's sister Rosie (diarized S5). Merged children's attendance and family involvement as one undertaking. Specific activities are hedged ('maybe'). No DETACH: the vote only referred the item; naming not yet decided."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 100,
+      "evidence": [
+       "So I'd like to ask that you please pay more attention to that park."
+      ],
+      "debtor": "council",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "pay more attention to Peace Park at Atlantic and 14th",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public commenter via interpreter; speaker IDs mixed. Plaque idea at turn 84 omitted as a suggestion, not a direct ask."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 126,
+      "evidence": [
+       "I would recommend if it's possible that you watch the parks better"
+      ],
+      "debtor": "council",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "monitor parks better against alcohol and drug use",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public commenter Andres via interpreter; diarization mixed."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:17:51"
+}

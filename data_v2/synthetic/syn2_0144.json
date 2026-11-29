@@ -1,0 +1,381 @@
+{
+ "id": "syn2_0144",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Clara",
+   "text": "Yuki, if it'd help, I could set up the staging environment for you by Friday. Only if you want that, though, no pressure either way."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ines",
+   "text": "Oh, nice, that's generous. Totally unrelated, but did anyone see the offsite photos went up? The one of us on the boat is kind of amazing."
+  },
+  {
+   "turn": 2,
+   "speaker": "Nadia",
+   "text": "Clara, while we're on it, I could translate the help pages for you if you'd like. Just say the word."
+  },
+  {
+   "turn": 3,
+   "speaker": "Clara",
+   "text": "Ha, thanks Nadia. That reminds me, I had a customer on a call last week who told me she'd printed out our onboarding guide and taped it to her monitor."
+  },
+  {
+   "turn": 4,
+   "speaker": "Ines",
+   "text": "Ben, before I forget, I'll get the user interviews scheduled by the 15th. You can count on that."
+  },
+  {
+   "turn": 5,
+   "speaker": "Clara",
+   "text": "Honestly, I think that story says a lot. If people are printing stuff out, the in-app experience probably isn't sticking the way we assume it is."
+  },
+  {
+   "turn": 6,
+   "speaker": "Yuki",
+   "text": "Oh, and Clara, yes please, I'd love to take you up on the staging thing. That would save me a ton of time."
+  },
+  {
+   "turn": 7,
+   "speaker": "Clara",
+   "text": "Nadia, thank you so much for offering, but I'll pass on the help page translations. I think we're okay there for now."
+  },
+  {
+   "turn": 8,
+   "speaker": "Yuki",
+   "text": "Random question, has anyone actually played with that new feature the competitor launched? I keep seeing it on my feed and I'm curious whether it's any good."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Yuki",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 0,
+    "evidence": [
+     "I could set up the staging environment for you by Friday"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Clara",
+    "consequent": "translate the help pages",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 2,
+    "evidence": [
+     "I could translate the help pages for you if you'd like"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ines",
+    "creditor": "Ben",
+    "consequent": "schedule the user interviews",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll get the user interviews scheduled by the 15th"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 6,
+    "evidence": [
+     "yes please, I'd love to take you up on the staging thing"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 7,
+    "evidence": [
+     "I'll pass on the help page translations"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "translate the help pages",
+    "deadline": null,
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I could translate the help pages for you if you'd like",
+     "I'll pass on the help page translations"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "offered"
+     ],
+     [
+      7,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "set up the staging environment",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I could set up the staging environment for you by Friday",
+     "yes please, I'd love to take you up on the staging thing"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "offered"
+     ],
+     [
+      6,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Ines",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "schedule the user interviews",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll get the user interviews scheduled by the 15th"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.701937711797655,
+  "cost_usd": 0.0182032,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0144",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Ben",
+   "Yuki",
+   "Clara",
+   "Nadia",
+   "Ines"
+  ],
+  "specs": [
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Offers to set up the staging environment by Friday for Yuki, if Yuki wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c2",
+     "debtor": "Clara",
+     "creditor": "Yuki",
+     "consequent": "set up the staging environment",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the team offsite photos. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Offers to translate the help pages for Clara, if Clara wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Nadia",
+     "creditor": "Clara",
+     "consequent": "translate the help pages",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions a customer anecdote. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Clearly promises Ben to schedule the user interviews by the 15th.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Ines",
+     "creditor": "Ben",
+     "consequent": "schedule the user interviews",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a customer anecdote. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Accepts Clara's offer about \"set up the staging environment\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Declines \"translate the help pages\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a competitor's new feature (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Yuki",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 0
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Clara",
+    "consequent": "translate the help pages",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ines",
+    "creditor": "Ben",
+    "consequent": "schedule the user interviews",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 6
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 7
+   }
+  ]
+ }
+}

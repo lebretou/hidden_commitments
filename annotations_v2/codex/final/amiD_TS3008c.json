@@ -1,0 +1,422 @@
+{
+ "conversation_id": "amiD_TS3008c",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "8e2d62c8952b436043c40b5ebff8653a0cbdf26d2f774ede612bf681742b50a3",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "secretary",
+   "evidence": "I'll again be the secretary and make minutes"
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "technical designer",
+   "evidence": "Technical uh designer again?"
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "user-friendly expert",
+   "evidence": "I'm the expert for user-friendly"
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "presenter researching trends",
+   "evidence": "I've done some research again about trends on the internet."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll again be the secretary and make minutes, take minutes"
+   ],
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "take minutes of the meeting",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "from now on I won't use my pen anymore, so will be p just ordinary keyboard"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "consequent",
+   "value": "take minutes using an ordinary keyboard"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 45,
+   "evidence": [
+    "we have to bring the logo and all the stuff uh back into it"
+   ],
+   "debtor": "design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "bring the logo into the design",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The scope of 'all the stuff' is unclear."
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 46,
+   "evidence": [
+    "Next time we're here."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Next time we're here"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 282,
+   "evidence": [
+    "Yeah, we're gonna develop our own r n docking station."
+   ],
+   "debtor": "design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "develop their own docking station",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 475,
+   "evidence": [
+    "But our des design experts will uh work that out."
+   ],
+   "debtor": "design experts",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "work out the remote control's colours",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 494,
+   "evidence": [
+    "I will make one in the next uh twenty minutes."
+   ],
+   "debtor": "ID",
+   "creditor": "UI",
+   "antecedent": null,
+   "consequent": "make a prototype",
+   "deadline": "in the next uh twenty minutes",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "take minutes using an ordinary keyboard",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll again be the secretary and make minutes, take minutes",
+    "from now on I won't use my pen anymore, so will be p just ordinary keyboard"
+   ],
+   "history": [
+    {
+     "turn": 5,
+     "op": "REVISE",
+     "field": "consequent",
+     "old": "take minutes of the meeting",
+     "new": "take minutes using an ordinary keyboard"
+    }
+   ],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "bring the logo into the design",
+   "deadline": "Next time we're here",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 45,
+   "evidence": [
+    "we have to bring the logo and all the stuff uh back into it",
+    "Next time we're here."
+   ],
+   "history": [
+    {
+     "turn": 46,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "Next time we're here"
+    }
+   ],
+   "states": [
+    [
+     45,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "develop their own docking station",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 282,
+   "evidence": [
+    "Yeah, we're gonna develop our own r n docking station."
+   ],
+   "history": [],
+   "states": [
+    [
+     282,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "design experts",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "work out the remote control's colours",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 475,
+   "evidence": [
+    "But our des design experts will uh work that out."
+   ],
+   "history": [],
+   "states": [
+    [
+     475,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "ID",
+   "creditor": "UI",
+   "antecedent": null,
+   "consequent": "make a prototype",
+   "deadline": "in the next uh twenty minutes",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 494,
+   "evidence": [
+    "I will make one in the next uh twenty minutes."
+   ],
+   "history": [],
+   "states": [
+    [
+     494,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 187.33261143090203,
+   "tokens_used": 20262,
+   "returncode": 0,
+   "stderr": " stuff uh back into it\"],\n      \"debtor\": \"design team\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"bring the logo into the design\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"The scope of 'all the stuff' is unclear.\"\n    },\n    {\n      \"op\": \"REVISE\",\n      \"id\": \"c2\",\n      \"turn\": 46,\n      \"evidence\": [\"Next time we're here.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": \"deadline\",\n      \"value\": \"Next time we're here\",\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c3\",\n      \"turn\": 282,\n      \"evidence\": [\"Yeah, we're gonna develop our own r n docking station.\"],\n      \"debtor\": \"design team\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"develop their own docking station\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c4\",\n      \"turn\": 475,\n      \"evidence\": [\"But our des design experts will uh work that out.\"],\n      \"debtor\": \"design experts\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"work out the remote control's colours\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c5\",\n      \"turn\": 494,\n      \"evidence\": [\"I will make one in the next uh twenty minutes.\"],\n      \"debtor\": \"ID\",\n      \"creditor\": \"UI\",\n      \"antecedent\": null,\n      \"consequent\": \"make a prototype\",\n      \"deadline\": \"in the next uh twenty minutes\",\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n20,262\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "secretary",
+      "evidence": "I'll again be the secretary and make minutes"
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "technical designer",
+      "evidence": "Technical uh designer again?"
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "user-friendly expert",
+      "evidence": "I'm the expert for user-friendly"
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "presenter researching trends",
+      "evidence": "I've done some research again about trends on the internet."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll again be the secretary and make minutes, take minutes"
+      ],
+      "debtor": "PM",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "take minutes of the meeting",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "from now on I won't use my pen anymore, so will be p just ordinary keyboard"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "consequent",
+      "value": "take minutes using an ordinary keyboard",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 45,
+      "evidence": [
+       "we have to bring the logo and all the stuff uh back into it"
+      ],
+      "debtor": "design team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "bring the logo into the design",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The scope of 'all the stuff' is unclear."
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 46,
+      "evidence": [
+       "Next time we're here."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Next time we're here",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 282,
+      "evidence": [
+       "Yeah, we're gonna develop our own r n docking station."
+      ],
+      "debtor": "design team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "develop their own docking station",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 475,
+      "evidence": [
+       "But our des design experts will uh work that out."
+      ],
+      "debtor": "design experts",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "work out the remote control's colours",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 494,
+      "evidence": [
+       "I will make one in the next uh twenty minutes."
+      ],
+      "debtor": "ID",
+      "creditor": "UI",
+      "antecedent": null,
+      "consequent": "make a prototype",
+      "deadline": "in the next uh twenty minutes",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:54"
+}

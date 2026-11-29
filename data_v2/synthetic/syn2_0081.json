@@ -1,0 +1,294 @@
+{
+ "id": "syn2_0081",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Diego",
+   "text": "Okay, Grace, I'll take the welcome packets. I'll have them ready for you by Monday, no problem."
+  },
+  {
+   "turn": 1,
+   "speaker": "Rosa",
+   "text": "Oh, side note: has anyone met the new third-grade teacher yet? I stopped by her room on Thursday and she's already got the reading corner set up. The kids seem to really like her."
+  },
+  {
+   "turn": 2,
+   "speaker": "Hana",
+   "text": "That's lovely. You know, it'd be nice if the parent newsletter got a refresh at some point. It's looking a bit dated. Anyway, just a thought for someday."
+  },
+  {
+   "turn": 3,
+   "speaker": "Rosa",
+   "text": "Diego, about the fundraiser website: if the grant comes through, I'll get it set up before our next meeting. If it doesn't, we'll have to rethink."
+  },
+  {
+   "turn": 4,
+   "speaker": "Grace",
+   "text": "Honestly, I thought last month's open house went better than I expected. The turnout was good, and the gym actually felt busy for once."
+  },
+  {
+   "turn": 5,
+   "speaker": "Rosa",
+   "text": "Actually, one change on the fundraiser website. It won't be ready before the next meeting after all. I'm looking at early next week now."
+  },
+  {
+   "turn": 6,
+   "speaker": "Ines",
+   "text": "Can I just say, pickup parking is getting ridiculous. Yesterday cars were double-parked all the way down to the corner. Somebody's going to get clipped one of these days."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Grace",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll have them ready for you by Monday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Diego",
+    "consequent": "set up the fundraiser website",
+    "antecedent": "the grant comes through",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "if the grant comes through, I'll get it set up before our next meeting"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 5,
+    "evidence": [
+     "I'm looking at early next week now"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Diego",
+    "antecedent": "the grant comes through",
+    "consequent": "set up the fundraiser website",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "if the grant comes through, I'll get it set up before our next meeting",
+     "I'm looking at early next week now"
+    ],
+    "history": [
+     {
+      "turn": 5,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "before the next meeting",
+      "new": "early next week"
+     }
+    ],
+    "states": [
+     [
+      3,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "prepare the welcome packets",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll have them ready for you by Monday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.362065589055419,
+  "cost_usd": 0.0166794,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0081",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Diego",
+   "Grace",
+   "Ines",
+   "Hana",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Clearly promises Grace to prepare the welcome packets by Monday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Diego",
+     "creditor": "Grace",
+     "consequent": "prepare the welcome packets",
+     "antecedent": null,
+     "deadline": "by Monday",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Talks about the new teacher in third grade. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Hana",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could update the parent newsletter someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Promises Diego to set up the fundraiser website before the next meeting, but only if the grant comes through.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Rosa",
+     "creditor": "Diego",
+     "consequent": "set up the fundraiser website",
+     "antecedent": "the grant comes through",
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last month's open house. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Says \"set up the fundraiser website\" will now be done early next week instead of before the next meeting.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "early next week",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the parking situation at pickup. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Grace",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Diego",
+    "consequent": "set up the fundraiser website",
+    "antecedent": "the grant comes through",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 5
+   }
+  ]
+ }
+}

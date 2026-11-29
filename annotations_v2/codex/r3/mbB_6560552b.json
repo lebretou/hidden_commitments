@@ -1,0 +1,1443 @@
+{
+ "conversation_id": "mbB_6560552b",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "0b37c349afbf16825cfbc6796f6b1efa84b81c61513c0b76345ded70c70e7252",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "agenda reader",
+   "evidence": "Item 24 is a communication from Councilwoman Pries Vice Mayor Andrews."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "mayor",
+   "evidence": "Thank you, Mr. Mayor."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Nelson",
+   "evidence": "Thank you. Councilman Nelson."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "public commenters",
+   "evidence": "My name is Jennifer Miron."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Vice Mayor Andrews; city attorney also diarized as S4",
+   "evidence": "Thank you. Vice Mayor Andrus."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilwoman Price; public commenters also diarized as S5",
+   "evidence": "Councilwoman Price"
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "acting city manager; other speakers also diarized as S6",
+   "evidence": "our acting city manager"
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember Pearce; public commenters also diarized as S7",
+   "evidence": "Thank you. Councilmember Pearce."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Mary Jo British",
+   "evidence": "My name is Mary Jo. British."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Candace Holcomb; other speakers also diarized as S9",
+   "evidence": "My name is Candace Holcomb."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Councilmember Richardson; public commenters also diarized as S10",
+   "evidence": "Thank you, Councilman Richardson."
+  },
+  {
+   "speaker": "S12",
+   "name_or_role": "public commenter Richard",
+   "evidence": "My name is Richard."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "I asked them respectfully to go back to the drawing board and come back with a proposal",
+    "They have assured me throughout the week that they are going to do that."
+   ],
+   "debtor": "the property owners",
+   "creditor": "the residents",
+   "antecedent": null,
+   "consequent": "bring back a revised rent proposal",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Reported commitment by the property owners."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "the city manager some guidance to work with the city attorney to bring back some options for us"
+   ],
+   "debtor": "the city manager",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "work with the city attorney to bring back mobile home policy options",
+   "deadline": "a future time in November"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 36,
+   "evidence": [
+    "Finally, I want to make a promise to you. I will always stop for the red light."
+   ],
+   "debtor": "S6",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "stop whenever the traffic light is red",
+   "deadline": null,
+   "strength": "firm",
+   "note": "A public speaker's explicit standing promise; S6 is reused in the diarization."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 70,
+   "evidence": [
+    "And then committed to meeting with them again."
+   ],
+   "debtor": "S9",
+   "creditor": "the residents",
+   "antecedent": null,
+   "consequent": "meet with the residents again",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The speaker reports a prior explicit commitment."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 76,
+   "evidence": [
+    "They have committed on behalf of ownership to meet with the tenants in the next several days."
+   ],
+   "debtor": "the property owners",
+   "creditor": "the tenants",
+   "antecedent": null,
+   "consequent": "meet with the tenants",
+   "deadline": "the next several days",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 76,
+   "evidence": [
+    "There'll be no rent increases in addition to over that first 90 days. That won't happen per the owners."
+   ],
+   "debtor": "the property owners",
+   "creditor": "the tenants",
+   "antecedent": null,
+   "consequent": "refrain from another rent increase at the first 90-day opportunity",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The wording about the 90-day period is unclear."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 76,
+   "evidence": [
+    "The second speaker referenced that that November 15th date will be extended."
+   ],
+   "debtor": "the property owners",
+   "creditor": "the tenants",
+   "antecedent": null,
+   "consequent": "extend the November 15th deadline for signing the rent credit",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 152,
+   "evidence": [
+    "So November 19th would be the target date for city to city staff to come back with some information for us"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "November 19th"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 152,
+   "evidence": [
+    "including how many mobile home parks are in the city"
+   ],
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report how many mobile home parks are in the city",
+   "deadline": "November 19th"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c9",
+   "turn": 152,
+   "evidence": [
+    "how many residents do we have that are impacted by space rent issues?"
+   ],
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report how many residents are affected by space rent issues",
+   "deadline": "November 19th"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c10",
+   "turn": 152,
+   "evidence": [
+    "how that might align with existing rent stabilization ordinances, both locally and statewide."
+   ],
+   "debtor": "the city attorney",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report how mobile home options align with local and statewide rent stabilization ordinances",
+   "deadline": "November 19th"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c11",
+   "turn": 152,
+   "evidence": [
+    "And what options do we have in terms of timing?"
+   ],
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report timing options for council action",
+   "deadline": "November 19th"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 153,
+   "evidence": [
+    "We would do our very best to come back on the 19th with as much as we know and give you some options."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c8",
+   "turn": 153,
+   "evidence": [
+    "We would do our very best to come back on the 19th with as much as we know"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c9",
+   "turn": 153,
+   "evidence": [
+    "We would do our very best to come back on the 19th with as much as we know"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c11",
+   "turn": 153,
+   "evidence": [
+    "We would do our very best to come back on the 19th with as much as we know and give you some options."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c12",
+   "turn": 161,
+   "evidence": [
+    "I'm going to meet with you, you all your group."
+   ],
+   "debtor": "S10",
+   "creditor": "the 64th Street tenants",
+   "antecedent": null,
+   "consequent": "meet with the tenants' group",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c13",
+   "turn": 161,
+   "evidence": [
+    "So I'm going to engage with those communities to get some input."
+   ],
+   "debtor": "S10",
+   "creditor": "mobile home communities in his district",
+   "antecedent": null,
+   "consequent": "seek input from mobile home communities in his district",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 164,
+   "evidence": [
+    "bringing you all back options to apply a rent stabilization ordinance, which is more protective."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "consequent",
+   "value": "bring back options for mobile home rent stabilization"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c10",
+   "turn": 164,
+   "evidence": [
+    "that's what I think the direction I'm going to take back with staff and we're going to come back with options."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c14",
+   "turn": 167,
+   "evidence": [
+    "understanding the difference in between that and how a relocation policy might effect or be added to a mobile home stabilization policy."
+   ],
+   "debtor": "the city attorney",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "explain how relocation assistance could relate to a mobile home rent stabilization policy",
+   "deadline": "November 19th"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c14",
+   "turn": 168,
+   "evidence": [
+    "We can certainly speak to that when we come back on the 19th."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c15",
+   "turn": 169,
+   "evidence": [
+    "Could you also include in your presentation if it's if it's doable, the vacancy rate of our mobile home parks?"
+   ],
+   "debtor": "city staff",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include mobile home park vacancy rates in the presentation",
+   "deadline": "November 19th"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c15",
+   "turn": 170,
+   "evidence": [
+    "So we will do our best to answer the question."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c16",
+   "turn": 171,
+   "evidence": [
+    "I can have a staff call around each of them and ask how many?"
+   ],
+   "debtor": "S7",
+   "creditor": "city staff",
+   "antecedent": null,
+   "consequent": "have staff call mobile home parks to ask about vacancies",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Tentative undertaking in response to difficulty obtaining vacancy data."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c17",
+   "turn": 174,
+   "evidence": [
+    "I hope that when you're doing the outreach, you also reach out to the other mobile home parks in the city as well."
+   ],
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "include other city mobile home parks in outreach",
+   "deadline": null,
+   "note": "S6 is diarized as a councilmember in this turn."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c18",
+   "turn": 187,
+   "evidence": [
+    "we look at the broader picture of all of our tenants across the city of Long Beach",
+    "that the state is providing that level of protection for everyone and that we fill in gaps when appropriate."
+   ],
+   "debtor": "the city attorney",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "assess statewide tenant protections and identify gaps affecting Long Beach renters",
+   "deadline": "November 19th"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 27,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the property owners",
+   "creditor": "the residents",
+   "antecedent": null,
+   "consequent": "bring back a revised rent proposal",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "I asked them respectfully to go back to the drawing board and come back with a proposal",
+    "They have assured me throughout the week that they are going to do that."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the city manager",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "bring back options for mobile home rent stabilization",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "the city manager some guidance to work with the city attorney to bring back some options for us",
+    "So November 19th would be the target date for city to city staff to come back with some information for us",
+    "We would do our very best to come back on the 19th with as much as we know and give you some options.",
+    "bringing you all back options to apply a rent stabilization ordinance, which is more protective."
+   ],
+   "history": [
+    {
+     "turn": 152,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "a future time in November",
+     "new": "November 19th"
+    },
+    {
+     "turn": 164,
+     "op": "REVISE",
+     "field": "consequent",
+     "old": "work with the city attorney to bring back mobile home policy options",
+     "new": "bring back options for mobile home rent stabilization"
+    }
+   ],
+   "states": [
+    [
+     4,
+     "requested"
+    ],
+    [
+     153,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S6",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "stop whenever the traffic light is red",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 36,
+   "evidence": [
+    "Finally, I want to make a promise to you. I will always stop for the red light."
+   ],
+   "history": [],
+   "states": [
+    [
+     36,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S9",
+   "creditor": "the residents",
+   "antecedent": null,
+   "consequent": "meet with the residents again",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 70,
+   "evidence": [
+    "And then committed to meeting with them again."
+   ],
+   "history": [],
+   "states": [
+    [
+     70,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "the property owners",
+   "creditor": "the tenants",
+   "antecedent": null,
+   "consequent": "meet with the tenants",
+   "deadline": "the next several days",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 76,
+   "evidence": [
+    "They have committed on behalf of ownership to meet with the tenants in the next several days."
+   ],
+   "history": [],
+   "states": [
+    [
+     76,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "the property owners",
+   "creditor": "the tenants",
+   "antecedent": null,
+   "consequent": "refrain from another rent increase at the first 90-day opportunity",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 76,
+   "evidence": [
+    "There'll be no rent increases in addition to over that first 90 days. That won't happen per the owners."
+   ],
+   "history": [],
+   "states": [
+    [
+     76,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "the property owners",
+   "creditor": "the tenants",
+   "antecedent": null,
+   "consequent": "extend the November 15th deadline for signing the rent credit",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 76,
+   "evidence": [
+    "The second speaker referenced that that November 15th date will be extended."
+   ],
+   "history": [],
+   "states": [
+    [
+     76,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report how many mobile home parks are in the city",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 152,
+   "evidence": [
+    "including how many mobile home parks are in the city",
+    "We would do our very best to come back on the 19th with as much as we know"
+   ],
+   "history": [],
+   "states": [
+    [
+     152,
+     "requested"
+    ],
+    [
+     153,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report how many residents are affected by space rent issues",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 152,
+   "evidence": [
+    "how many residents do we have that are impacted by space rent issues?",
+    "We would do our very best to come back on the 19th with as much as we know"
+   ],
+   "history": [],
+   "states": [
+    [
+     152,
+     "requested"
+    ],
+    [
+     153,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "the city attorney",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report how mobile home options align with local and statewide rent stabilization ordinances",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 152,
+   "evidence": [
+    "how that might align with existing rent stabilization ordinances, both locally and statewide.",
+    "that's what I think the direction I'm going to take back with staff and we're going to come back with options."
+   ],
+   "history": [],
+   "states": [
+    [
+     152,
+     "requested"
+    ],
+    [
+     164,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "report timing options for council action",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 152,
+   "evidence": [
+    "And what options do we have in terms of timing?",
+    "We would do our very best to come back on the 19th with as much as we know and give you some options."
+   ],
+   "history": [],
+   "states": [
+    [
+     152,
+     "requested"
+    ],
+    [
+     153,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "debtor": "S10",
+   "creditor": "the 64th Street tenants",
+   "antecedent": null,
+   "consequent": "meet with the tenants' group",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 161,
+   "evidence": [
+    "I'm going to meet with you, you all your group."
+   ],
+   "history": [],
+   "states": [
+    [
+     161,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c13",
+   "debtor": "S10",
+   "creditor": "mobile home communities in his district",
+   "antecedent": null,
+   "consequent": "seek input from mobile home communities in his district",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 161,
+   "evidence": [
+    "So I'm going to engage with those communities to get some input."
+   ],
+   "history": [],
+   "states": [
+    [
+     161,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c14",
+   "debtor": "the city attorney",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "explain how relocation assistance could relate to a mobile home rent stabilization policy",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 167,
+   "evidence": [
+    "understanding the difference in between that and how a relocation policy might effect or be added to a mobile home stabilization policy.",
+    "We can certainly speak to that when we come back on the 19th."
+   ],
+   "history": [],
+   "states": [
+    [
+     167,
+     "requested"
+    ],
+    [
+     168,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c15",
+   "debtor": "city staff",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include mobile home park vacancy rates in the presentation",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 169,
+   "evidence": [
+    "Could you also include in your presentation if it's if it's doable, the vacancy rate of our mobile home parks?",
+    "So we will do our best to answer the question."
+   ],
+   "history": [],
+   "states": [
+    [
+     169,
+     "requested"
+    ],
+    [
+     170,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c16",
+   "debtor": "S7",
+   "creditor": "city staff",
+   "antecedent": null,
+   "consequent": "have staff call mobile home parks to ask about vacancies",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 171,
+   "evidence": [
+    "I can have a staff call around each of them and ask how many?"
+   ],
+   "history": [],
+   "states": [
+    [
+     171,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c17",
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "include other city mobile home parks in outreach",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 174,
+   "evidence": [
+    "I hope that when you're doing the outreach, you also reach out to the other mobile home parks in the city as well."
+   ],
+   "history": [],
+   "states": [
+    [
+     174,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c18",
+   "debtor": "the city attorney",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "assess statewide tenant protections and identify gaps affecting Long Beach renters",
+   "deadline": "November 19th",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 187,
+   "evidence": [
+    "we look at the broader picture of all of our tenants across the city of Long Beach",
+    "that the state is providing that level of protection for everyone and that we fill in gaps when appropriate."
+   ],
+   "history": [],
+   "states": [
+    [
+     187,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 219.88215791014954,
+   "tokens_used": 27071,
+   "returncode": 0,
+   "stderr": "ll},{\"op\":\"REQUEST\",\"id\":\"c15\",\"turn\":169,\"evidence\":[\"Could you also include in your presentation if it's if it's doable, the vacancy rate of our mobile home parks?\"],\"debtor\":\"city staff\",\"creditor\":\"S7\",\"antecedent\":null,\"consequent\":\"include mobile home park vacancy rates in the presentation\",\"deadline\":\"November 19th\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"ACCEPT\",\"id\":\"c15\",\"turn\":170,\"evidence\":[\"So we will do our best to answer the question.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c16\",\"turn\":171,\"evidence\":[\"I can have a staff call around each of them and ask how many?\"],\"debtor\":\"S7\",\"creditor\":\"city staff\",\"antecedent\":null,\"consequent\":\"have staff call mobile home parks to ask about vacancies\",\"deadline\":null,\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"Tentative undertaking in response to difficulty obtaining vacancy data.\"},{\"op\":\"REQUEST\",\"id\":\"c17\",\"turn\":174,\"evidence\":[\"I hope that when you're doing the outreach, you also reach out to the other mobile home parks in the city as well.\"],\"debtor\":\"city staff\",\"creditor\":\"S6\",\"antecedent\":null,\"consequent\":\"include other city mobile home parks in outreach\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S6 is diarized as a councilmember in this turn.\"},{\"op\":\"REQUEST\",\"id\":\"c18\",\"turn\":187,\"evidence\":[\"we look at the broader picture of all of our tenants across the city of Long Beach\",\"that the state is providing that level of protection for everyone and that we fill in gaps when appropriate.\"],\"debtor\":\"the city attorney\",\"creditor\":\"S1\",\"antecedent\":null,\"consequent\":\"assess statewide tenant protections and identify gaps affecting Long Beach renters\",\"deadline\":\"November 19th\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n27,071\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "agenda reader",
+      "evidence": "Item 24 is a communication from Councilwoman Pries Vice Mayor Andrews."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "mayor",
+      "evidence": "Thank you, Mr. Mayor."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Nelson",
+      "evidence": "Thank you. Councilman Nelson."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "public commenters",
+      "evidence": "My name is Jennifer Miron."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Vice Mayor Andrews; city attorney also diarized as S4",
+      "evidence": "Thank you. Vice Mayor Andrus."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilwoman Price; public commenters also diarized as S5",
+      "evidence": "Councilwoman Price"
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "acting city manager; other speakers also diarized as S6",
+      "evidence": "our acting city manager"
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember Pearce; public commenters also diarized as S7",
+      "evidence": "Thank you. Councilmember Pearce."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Mary Jo British",
+      "evidence": "My name is Mary Jo. British."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Candace Holcomb; other speakers also diarized as S9",
+      "evidence": "My name is Candace Holcomb."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Councilmember Richardson; public commenters also diarized as S10",
+      "evidence": "Thank you, Councilman Richardson."
+     },
+     {
+      "speaker": "S12",
+      "name_or_role": "public commenter Richard",
+      "evidence": "My name is Richard."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "I asked them respectfully to go back to the drawing board and come back with a proposal",
+       "They have assured me throughout the week that they are going to do that."
+      ],
+      "debtor": "the property owners",
+      "creditor": "the residents",
+      "antecedent": null,
+      "consequent": "bring back a revised rent proposal",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Reported commitment by the property owners."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "the city manager some guidance to work with the city attorney to bring back some options for us"
+      ],
+      "debtor": "the city manager",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "work with the city attorney to bring back mobile home policy options",
+      "deadline": "a future time in November",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 36,
+      "evidence": [
+       "Finally, I want to make a promise to you. I will always stop for the red light."
+      ],
+      "debtor": "S6",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "stop whenever the traffic light is red",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "A public speaker's explicit standing promise; S6 is reused in the diarization."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 70,
+      "evidence": [
+       "And then committed to meeting with them again."
+      ],
+      "debtor": "S9",
+      "creditor": "the residents",
+      "antecedent": null,
+      "consequent": "meet with the residents again",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker reports a prior explicit commitment."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 76,
+      "evidence": [
+       "They have committed on behalf of ownership to meet with the tenants in the next several days."
+      ],
+      "debtor": "the property owners",
+      "creditor": "the tenants",
+      "antecedent": null,
+      "consequent": "meet with the tenants",
+      "deadline": "the next several days",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 76,
+      "evidence": [
+       "There'll be no rent increases in addition to over that first 90 days. That won't happen per the owners."
+      ],
+      "debtor": "the property owners",
+      "creditor": "the tenants",
+      "antecedent": null,
+      "consequent": "refrain from another rent increase at the first 90-day opportunity",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The wording about the 90-day period is unclear."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 76,
+      "evidence": [
+       "The second speaker referenced that that November 15th date will be extended."
+      ],
+      "debtor": "the property owners",
+      "creditor": "the tenants",
+      "antecedent": null,
+      "consequent": "extend the November 15th deadline for signing the rent credit",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 152,
+      "evidence": [
+       "So November 19th would be the target date for city to city staff to come back with some information for us"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "November 19th",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 152,
+      "evidence": [
+       "including how many mobile home parks are in the city"
+      ],
+      "debtor": "city staff",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "report how many mobile home parks are in the city",
+      "deadline": "November 19th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c9",
+      "turn": 152,
+      "evidence": [
+       "how many residents do we have that are impacted by space rent issues?"
+      ],
+      "debtor": "city staff",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "report how many residents are affected by space rent issues",
+      "deadline": "November 19th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c10",
+      "turn": 152,
+      "evidence": [
+       "how that might align with existing rent stabilization ordinances, both locally and statewide."
+      ],
+      "debtor": "the city attorney",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "report how mobile home options align with local and statewide rent stabilization ordinances",
+      "deadline": "November 19th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c11",
+      "turn": 152,
+      "evidence": [
+       "And what options do we have in terms of timing?"
+      ],
+      "debtor": "city staff",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "report timing options for council action",
+      "deadline": "November 19th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 153,
+      "evidence": [
+       "We would do our very best to come back on the 19th with as much as we know and give you some options."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c8",
+      "turn": 153,
+      "evidence": [
+       "We would do our very best to come back on the 19th with as much as we know"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c9",
+      "turn": 153,
+      "evidence": [
+       "We would do our very best to come back on the 19th with as much as we know"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c11",
+      "turn": 153,
+      "evidence": [
+       "We would do our very best to come back on the 19th with as much as we know and give you some options."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c12",
+      "turn": 161,
+      "evidence": [
+       "I'm going to meet with you, you all your group."
+      ],
+      "debtor": "S10",
+      "creditor": "the 64th Street tenants",
+      "antecedent": null,
+      "consequent": "meet with the tenants' group",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c13",
+      "turn": 161,
+      "evidence": [
+       "So I'm going to engage with those communities to get some input."
+      ],
+      "debtor": "S10",
+      "creditor": "mobile home communities in his district",
+      "antecedent": null,
+      "consequent": "seek input from mobile home communities in his district",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 164,
+      "evidence": [
+       "bringing you all back options to apply a rent stabilization ordinance, which is more protective."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "consequent",
+      "value": "bring back options for mobile home rent stabilization",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c10",
+      "turn": 164,
+      "evidence": [
+       "that's what I think the direction I'm going to take back with staff and we're going to come back with options."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c14",
+      "turn": 167,
+      "evidence": [
+       "understanding the difference in between that and how a relocation policy might effect or be added to a mobile home stabilization policy."
+      ],
+      "debtor": "the city attorney",
+      "creditor": "S7",
+      "antecedent": null,
+      "consequent": "explain how relocation assistance could relate to a mobile home rent stabilization policy",
+      "deadline": "November 19th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c14",
+      "turn": 168,
+      "evidence": [
+       "We can certainly speak to that when we come back on the 19th."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c15",
+      "turn": 169,
+      "evidence": [
+       "Could you also include in your presentation if it's if it's doable, the vacancy rate of our mobile home parks?"
+      ],
+      "debtor": "city staff",
+      "creditor": "S7",
+      "antecedent": null,
+      "consequent": "include mobile home park vacancy rates in the presentation",
+      "deadline": "November 19th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c15",
+      "turn": 170,
+      "evidence": [
+       "So we will do our best to answer the question."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c16",
+      "turn": 171,
+      "evidence": [
+       "I can have a staff call around each of them and ask how many?"
+      ],
+      "debtor": "S7",
+      "creditor": "city staff",
+      "antecedent": null,
+      "consequent": "have staff call mobile home parks to ask about vacancies",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Tentative undertaking in response to difficulty obtaining vacancy data."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c17",
+      "turn": 174,
+      "evidence": [
+       "I hope that when you're doing the outreach, you also reach out to the other mobile home parks in the city as well."
+      ],
+      "debtor": "city staff",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "include other city mobile home parks in outreach",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S6 is diarized as a councilmember in this turn."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c18",
+      "turn": 187,
+      "evidence": [
+       "we look at the broader picture of all of our tenants across the city of Long Beach",
+       "that the state is providing that level of protection for everyone and that we fill in gaps when appropriate."
+      ],
+      "debtor": "the city attorney",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "assess statewide tenant protections and identify gaps affecting Long Beach renters",
+      "deadline": "November 19th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:53:16"
+}

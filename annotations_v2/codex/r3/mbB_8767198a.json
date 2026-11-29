@@ -1,0 +1,165 @@
+{
+ "conversation_id": "mbB_8767198a",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "9ac3bf15374a37e9ee083351d4c9309e70ab0b4c90810f0018bbee73e3c073e3",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mr. President",
+   "evidence": "Mr. President."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Jesse Pearce",
+   "evidence": "My name is Jesse Pearce."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Shannon Stage, preservation coordinator at Historic Denver",
+   "evidence": "My name is Shannon Stage and I am the preservation coordinator at Historic Denver."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Chrissy Minnillo",
+   "evidence": "My name is Chrissy Minnillo"
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Laurie Tetlock",
+   "evidence": "So I'm Laurie."
+  },
+  {
+   "speaker": "S11",
+   "name_or_role": "Laurie Tetlock",
+   "evidence": "Tetlock."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilman Cashman",
+   "evidence": "Councilman Cashman."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, please go to the voting, announce results."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I'll be running again to be your next mayor in 2023."
+   ],
+   "debtor": "S10",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "run for mayor",
+   "deadline": "in 2023",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S10",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "run for mayor",
+   "deadline": "in 2023",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I'll be running again to be your next mayor in 2023."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 48.259731106925756,
+   "tokens_used": 7393,
+   "returncode": 0,
+   "stderr": " it is changing. It's not the same neighborhood that I grew up in, and it's certainly not the same neighborhood that it was when they bought their house. And so to be able to have a few structures in this neighborhood that we know will be preserved and will last as it is rapidly, rapidly being torn down is really special. And so I will add my thanks for your gift to our city and to our community, and I will be happy to support this this evening . Madam Secretary, roll call.\n[22] S3: Black CdeBaca. I Lynn. I. Hinds. High Cashman. Kenny Ortega. Sandoval. I. Sawyer. I. Torres. I. Mr. President.\n[23] S0: I. Madam Secretary, please go to the voting, announce results.\n[24] S11: You see?\n[25] S3: You have a nice.\n[26] S0: 11 are countable. 1119 has passed. All right. That brings us to our next bill. Councilman Hines, will you please be accountable? 1120 on the floor?\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Mr. President\",\"evidence\":\"Mr. President.\"},{\"speaker\":\"S10\",\"name_or_role\":\"Jesse Pearce\",\"evidence\":\"My name is Jesse Pearce.\"},{\"speaker\":\"S7\",\"name_or_role\":\"Shannon Stage, preservation coordinator at Historic Denver\",\"evidence\":\"My name is Shannon Stage and I am the preservation coordinator at Historic Denver.\"},{\"speaker\":\"S5\",\"name_or_role\":\"Chrissy Minnillo\",\"evidence\":\"My name is Chrissy Minnillo\"},{\"speaker\":\"S6\",\"name_or_role\":\"Laurie Tetlock\",\"evidence\":\"So I'm Laurie.\"},{\"speaker\":\"S11\",\"name_or_role\":\"Laurie Tetlock\",\"evidence\":\"Tetlock.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Councilman Cashman\",\"evidence\":\"Councilman Cashman.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Madam Secretary\",\"evidence\":\"Madam Secretary, please go to the voting, announce results.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":1,\"evidence\":[\"I'll be running again to be your next mayor in 2023.\"],\"debtor\":\"S10\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"run for mayor\",\"deadline\":\"in 2023\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n7,393\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mr. President",
+      "evidence": "Mr. President."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Jesse Pearce",
+      "evidence": "My name is Jesse Pearce."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Shannon Stage, preservation coordinator at Historic Denver",
+      "evidence": "My name is Shannon Stage and I am the preservation coordinator at Historic Denver."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Chrissy Minnillo",
+      "evidence": "My name is Chrissy Minnillo"
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Laurie Tetlock",
+      "evidence": "So I'm Laurie."
+     },
+     {
+      "speaker": "S11",
+      "name_or_role": "Laurie Tetlock",
+      "evidence": "Tetlock."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilman Cashman",
+      "evidence": "Councilman Cashman."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, please go to the voting, announce results."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I'll be running again to be your next mayor in 2023."
+      ],
+      "debtor": "S10",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "run for mayor",
+      "deadline": "in 2023",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:50:31"
+}

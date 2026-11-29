@@ -1,0 +1,259 @@
+{
+ "id": "syn2_0141",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Nadia",
+   "text": "Okay, next thing. Jonah, could you order the food by the end of next week? The caterer told us they need a bit of lead time."
+  },
+  {
+   "turn": 1,
+   "speaker": "Tomas",
+   "text": "Oh, and it'd be nice if the sponsors got thank-you emails at some point. Not urgent, just something to keep in the back of our minds, I guess."
+  },
+  {
+   "turn": 2,
+   "speaker": "Omar",
+   "text": "Jonah, so you're not stuck with everything, I'll buy the decorations by Friday. You can count on me for that."
+  },
+  {
+   "turn": 3,
+   "speaker": "Jonah",
+   "text": "Thanks, Omar. And yeah, Nadia, I'll order the food. That's fine."
+  },
+  {
+   "turn": 4,
+   "speaker": "Omar",
+   "text": "By the way, parking by the venue is a mess on weekends. The lot behind the library fills up early, but there's usually street parking a couple of blocks down on Elm."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Nadia",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 0,
+    "evidence": [
+     "Jonah, could you order the food by the end of next week?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll buy the decorations by Friday. You can count on me"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3,
+    "evidence": [
+     "Nadia, I'll order the food. That's fine."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll buy the decorations by Friday. You can count on me"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "order the food",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "Jonah, could you order the food by the end of next week?",
+     "Nadia, I'll order the food. That's fine."
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.36031674593687,
+  "cost_usd": 0.012070799999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0141",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Omar",
+   "Jonah",
+   "Elena",
+   "Nadia",
+   "Tomas"
+  ],
+  "specs": [
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Asks Jonah to order the food by the end of next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Jonah",
+     "creditor": "Nadia",
+     "consequent": "order the food",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could write the thank-you emails to sponsors someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Clearly promises Jonah to buy the decorations by Friday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Omar",
+     "creditor": "Jonah",
+     "consequent": "buy the decorations",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"order the food\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Talks about parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Nadia",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3
+   }
+  ]
+ }
+}

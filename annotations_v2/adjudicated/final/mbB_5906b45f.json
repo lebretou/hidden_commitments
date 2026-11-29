@@ -1,0 +1,383 @@
+{
+ "conversation_id": "mbB_5906b45f",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Vice Mayor (chair)",
+   "evidence": "Thank you, Madam Vice Mayor."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilwoman Price",
+   "evidence": "Okay. Councilwoman Pryce."
+  },
+  {
+   "speaker": "S11",
+   "name_or_role": "Councilman Mongo",
+   "evidence": "Thank you, Councilman Mongo."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Councilmember Austin",
+   "evidence": "Councilmember Austin. You'll see that earlier."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "city management representative",
+   "evidence": "From from the city management. Is this something that you feel that we can actually do?"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Mr. Dunn (member of the public)",
+   "evidence": "Thank you, Mr. Dunn."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "recommendation to request the city manager to report back within 60 days"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report back on procedural changes for training city employees",
+   "deadline": "within 60 days"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 10,
+   "evidence": [
+    "So we would definitely come back.",
+    "then come back on how we're addressing the audits from the auditor"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "S9 speaks for city management; restated at turn 14."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "We reiterate some of the things that may have got lost in the audits of the training that we actually do"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report on employee training already being done",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S2's turn-18 ask to include current efforts in the report says the same thing again, so I did not add a separate REQUEST."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 10,
+   "evidence": [
+    "we certainly bring those to the table on how much this would cost or that would cost"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report cost and general fund impact of items requested in agenda item",
+   "deadline": null,
+   "strength": "firm",
+   "note": "I merged Y's cost and general-fund records into one undertaking. Turn 13-14 ('Absolutely') confirms it."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 10,
+   "evidence": [
+    "We do training and we definitely plan to do some more."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "conduct additional employee training",
+   "deadline": null,
+   "strength": "tentative"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report back on procedural changes for training city employees",
+   "deadline": "within 60 days",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "recommendation to request the city manager to report back within 60 days",
+    "So we would definitely come back.",
+    "then come back on how we're addressing the audits from the auditor"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ],
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report on employee training already being done",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "We reiterate some of the things that may have got lost in the audits of the training that we actually do"
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report cost and general fund impact of items requested in agenda item",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "we certainly bring those to the table on how much this would cost or that would cost"
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "conduct additional employee training",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "We do training and we definitely plan to do some more."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 20.227031766902655,
+   "cost_usd": 0.11891399999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9540,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2118,
+    "output_tokens_details": {
+     "thinking_tokens": 1005
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9540,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2118,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9540,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9540
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Vice Mayor (chair)",
+      "evidence": "Thank you, Madam Vice Mayor."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilwoman Price",
+      "evidence": "Okay. Councilwoman Pryce."
+     },
+     {
+      "speaker": "S11",
+      "name_or_role": "Councilman Mongo",
+      "evidence": "Thank you, Councilman Mongo."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Councilmember Austin",
+      "evidence": "Councilmember Austin. You'll see that earlier."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "city management representative",
+      "evidence": "From from the city management. Is this something that you feel that we can actually do?"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Mr. Dunn (member of the public)",
+      "evidence": "Thank you, Mr. Dunn."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "recommendation to request the city manager to report back within 60 days"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "report back on procedural changes for training city employees",
+      "deadline": "within 60 days",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 10,
+      "evidence": [
+       "So we would definitely come back.",
+       "then come back on how we're addressing the audits from the auditor"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S9 speaks for city management; restated at turn 14."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "We reiterate some of the things that may have got lost in the audits of the training that we actually do"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "report on employee training already being done",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S2's turn-18 ask to include current efforts in the report says the same thing again, so I did not add a separate REQUEST."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 10,
+      "evidence": [
+       "we certainly bring those to the table on how much this would cost or that would cost"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "report cost and general fund impact of items requested in agenda item",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "I merged Y's cost and general-fund records into one undertaking. Turn 13-14 ('Absolutely') confirms it."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 10,
+      "evidence": [
+       "We do training and we definitely plan to do some more."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "conduct additional employee training",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:18:05"
+}

@@ -1,0 +1,173 @@
+{
+ "conversation_id": "mbB_ef38c12a",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S2",
+   "name_or_role": "Council President / President Pro Tem (presiding)",
+   "evidence": "Thank you, Mr. President. Pro Tem."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "questions or comments by members of Council. Councilwoman Ortega."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, please close voting and announce the results."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Espinosa (turn 8 also includes Susan Lee, Office of Economic Development, likely diarization error)",
+   "evidence": "Councilman Espinosa, did you also have a question or comment on these"
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilman New",
+   "evidence": "Councilman New, will you please put 1085 and 1086"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 38,
+   "evidence": [
+    "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold required public hearing on Council Bill 1022 rezoning",
+   "deadline": "Monday, November 13th",
+   "strength": "firm",
+   "note": "Announced future hearing; procedural undertaking beyond the meeting (rule 4), borderline. Abstention (t3) and 'get it offline' (t5) not recorded."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold required public hearing on Council Bill 1022 rezoning",
+   "deadline": "Monday, November 13th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 38,
+   "evidence": [
+    "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+   ],
+   "history": [],
+   "states": [
+    [
+     38,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.663781235925853,
+   "cost_usd": 0.088886,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7929,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1261,
+    "output_tokens_details": {
+     "thinking_tokens": 241
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7929,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1261,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7929,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7929
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S2",
+      "name_or_role": "Council President / President Pro Tem (presiding)",
+      "evidence": "Thank you, Mr. President. Pro Tem."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "questions or comments by members of Council. Councilwoman Ortega."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, please close voting and announce the results."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Espinosa (turn 8 also includes Susan Lee, Office of Economic Development, likely diarization error)",
+      "evidence": "Councilman Espinosa, did you also have a question or comment on these"
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilman New",
+      "evidence": "Councilman New, will you please put 1085 and 1086"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 38,
+      "evidence": [
+       "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "hold required public hearing on Council Bill 1022 rezoning",
+      "deadline": "Monday, November 13th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Announced future hearing; procedural undertaking beyond the meeting (rule 4), borderline. Abstention (t3) and 'get it offline' (t5) not recorded."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:10:06"
+}

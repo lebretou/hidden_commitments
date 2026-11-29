@@ -1,0 +1,2875 @@
+{
+ "summary": {
+  "n_conversations": 55,
+  "claude_codex": {
+   "gold": 173,
+   "pred": 244,
+   "matched": 156,
+   "precision": 0.639344262295082,
+   "recall": 0.9017341040462428,
+   "f1": 0.7482014388489209,
+   "state_acc": 0.8589743589743589,
+   "debtor_acc": 0.9487179487179487,
+   "creditor_acc": 0.8076923076923077,
+   "antecedent_presence_acc": 0.9230769230769231,
+   "antecedent_acc": 0.9294871794871795,
+   "deadline_acc": 0.9230769230769231,
+   "revision_acc": 1.0
+  },
+  "claude_adj": {
+   "gold": 199,
+   "pred": 173,
+   "matched": 169,
+   "precision": 0.976878612716763,
+   "recall": 0.8492462311557789,
+   "f1": 0.9086021505376344,
+   "state_acc": 0.9408284023668639,
+   "debtor_acc": 0.9526627218934911,
+   "creditor_acc": 0.9230769230769231,
+   "antecedent_presence_acc": 0.9822485207100592,
+   "antecedent_acc": 0.9881656804733728,
+   "deadline_acc": 0.9822485207100592,
+   "revision_acc": 0.6666666666666666
+  },
+  "codex_adj": {
+   "gold": 199,
+   "pred": 244,
+   "matched": 188,
+   "precision": 0.7704918032786885,
+   "recall": 0.9447236180904522,
+   "f1": 0.8487584650112868,
+   "state_acc": 0.9042553191489362,
+   "debtor_acc": 0.8829787234042553,
+   "creditor_acc": 0.9042553191489362,
+   "antecedent_presence_acc": 0.9361702127659575,
+   "antecedent_acc": 0.9468085106382979,
+   "deadline_acc": 0.9361702127659575,
+   "revision_acc": 0.6666666666666666
+  },
+  "state_kappa_claude_codex_lexmatched": 0.7462589459986988,
+  "ami_human_action_coverage": {
+   "items": 35,
+   "covered": 21,
+   "rate": 0.6
+  },
+  "ops_total": {
+   "claude": 206,
+   "codex": 304,
+   "adj": 240
+  }
+ },
+ "rows": [
+  {
+   "id": "mbA_2d07e313",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "claude_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 3,
+    "codex": 3,
+    "adj": 3
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_f8b5b86c",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 1,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "conditional",
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_fbbee7f6",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 2,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "claude_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 3,
+    "codex": 3,
+    "adj": 3
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_a9d1e868",
+   "claude_codex": {
+    "gold": 2,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 2,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 2,
+    "codex": 0,
+    "adj": 1
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_78529b5b",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 8,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "claude_adj": {
+    "gold": 7,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 7,
+    "pred": 8,
+    "matched": 7,
+    "state_eq": 7,
+    "debtor_eq": 7,
+    "creditor_eq": 7,
+    "antecedent_presence_eq": 7,
+    "antecedent_eq": 7,
+    "deadline_eq": 7
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 6,
+    "codex": 11,
+    "adj": 9
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_179f459e",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 2,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 0
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 2,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 2,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "conditional",
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_fbef064e",
+   "claude_codex": {
+    "gold": 4,
+    "pred": 5,
+    "matched": 4,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 4
+   },
+   "claude_adj": {
+    "gold": 4,
+    "pred": 4,
+    "matched": 4,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 4
+   },
+   "codex_adj": {
+    "gold": 4,
+    "pred": 5,
+    "matched": 4,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 4
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 4,
+    "codex": 5,
+    "adj": 4
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "conditional",
+     "conditional"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_d245d820",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 1,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_3ac3418d",
+   "claude_codex": {
+    "gold": 17,
+    "pred": 14,
+    "matched": 14,
+    "state_eq": 10,
+    "debtor_eq": 14,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 7,
+    "antecedent_eq": 7,
+    "deadline_eq": 14
+   },
+   "claude_adj": {
+    "gold": 17,
+    "pred": 17,
+    "matched": 17,
+    "state_eq": 16,
+    "debtor_eq": 17,
+    "creditor_eq": 17,
+    "antecedent_presence_eq": 17,
+    "antecedent_eq": 17,
+    "deadline_eq": 17
+   },
+   "codex_adj": {
+    "gold": 17,
+    "pred": 14,
+    "matched": 14,
+    "state_eq": 11,
+    "debtor_eq": 14,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 7,
+    "antecedent_eq": 7,
+    "deadline_eq": 14
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 23,
+    "codex": 14,
+    "adj": 22
+   },
+   "state_pairs": [
+    [
+     "active",
+     "conditional"
+    ],
+    [
+     "active",
+     "conditional"
+    ],
+    [
+     "active",
+     "conditional"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "active",
+     "conditional"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_55a5d14d",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 0
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 1,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_67e0d7fd",
+   "claude_codex": {
+    "gold": 2,
+    "pred": 4,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "claude_adj": {
+    "gold": 2,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "codex_adj": {
+    "gold": 2,
+    "pred": 4,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 2,
+    "codex": 4,
+    "adj": 2
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_47ebf60f",
+   "claude_codex": {
+    "gold": 6,
+    "pred": 9,
+    "matched": 6,
+    "state_eq": 6,
+    "debtor_eq": 5,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 5,
+    "revised_gold": 1,
+    "revised_eq": 1
+   },
+   "claude_adj": {
+    "gold": 8,
+    "pred": 6,
+    "matched": 6,
+    "state_eq": 6,
+    "debtor_eq": 6,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 5,
+    "revised_gold": 2,
+    "revised_eq": 1
+   },
+   "codex_adj": {
+    "gold": 8,
+    "pred": 9,
+    "matched": 8,
+    "state_eq": 8,
+    "debtor_eq": 7,
+    "creditor_eq": 8,
+    "antecedent_presence_eq": 8,
+    "antecedent_eq": 8,
+    "deadline_eq": 7,
+    "revised_gold": 2,
+    "revised_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 8,
+    "codex": 13,
+    "adj": 11
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "conditional",
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_48fe6879",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 2,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 2,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 2,
+    "adj": 1
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_acb8606e",
+   "claude_codex": {
+    "gold": 6,
+    "pred": 7,
+    "matched": 6,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 6
+   },
+   "claude_adj": {
+    "gold": 7,
+    "pred": 6,
+    "matched": 6,
+    "state_eq": 6,
+    "debtor_eq": 6,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 6
+   },
+   "codex_adj": {
+    "gold": 7,
+    "pred": 7,
+    "matched": 7,
+    "state_eq": 6,
+    "debtor_eq": 6,
+    "creditor_eq": 7,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 7
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 6,
+    "codex": 8,
+    "adj": 7
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_4fd3d7b5",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 1,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_90a8e438",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 0,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_a421e569",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 2,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 2,
+    "state_eq": 1,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 2,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 3,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 3,
+    "codex": 3,
+    "adj": 4
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_6214e1d9",
+   "claude_codex": {
+    "gold": 2,
+    "pred": 3,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "claude_adj": {
+    "gold": 3,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 1,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "codex_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 2,
+    "codex": 3,
+    "adj": 3
+   },
+   "state_pairs": [
+    [
+     "conditional",
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_3d8652cf",
+   "claude_codex": {
+    "gold": 4,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "claude_adj": {
+    "gold": 4,
+    "pred": 4,
+    "matched": 4,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 4
+   },
+   "codex_adj": {
+    "gold": 4,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 4,
+    "codex": 3,
+    "adj": 4
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_5e3052ea",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 4,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 5,
+    "codex": 5,
+    "adj": 5
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_3c681ec7",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 6,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "claude_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 3,
+    "pred": 6,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 3,
+    "codex": 6,
+    "adj": 3
+   },
+   "state_pairs": [
+    [
+     "conditional",
+     "conditional"
+    ],
+    [
+     "conditional",
+     "conditional"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_0f4d6b42",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 2,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 2,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 2,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_6cddbbea",
+   "claude_codex": {
+    "gold": 7,
+    "pred": 10,
+    "matched": 6,
+    "state_eq": 6,
+    "debtor_eq": 6,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 9,
+    "pred": 7,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 4
+   },
+   "codex_adj": {
+    "gold": 9,
+    "pred": 10,
+    "matched": 9,
+    "state_eq": 9,
+    "debtor_eq": 9,
+    "creditor_eq": 9,
+    "antecedent_presence_eq": 9,
+    "antecedent_eq": 9,
+    "deadline_eq": 4
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 7,
+    "codex": 10,
+    "adj": 9
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_7bb65d9c",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 8,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 8,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 5,
+    "codex": 8,
+    "adj": 5
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_4f1f9357",
+   "claude_codex": {
+    "gold": 2,
+    "pred": 3,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 2
+   },
+   "claude_adj": {
+    "gold": 2,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "codex_adj": {
+    "gold": 2,
+    "pred": 3,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 2
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 2,
+    "codex": 5,
+    "adj": 2
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_3c05ef79",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 0,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_7cd954b0",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 1,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_d88e2e2e",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 0,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_46d9a1dc",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 0,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_a9aa055a",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 0,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_1e952edc",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 4,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "claude_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 3,
+    "pred": 4,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 4,
+    "codex": 5,
+    "adj": 4
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_4e5f22f3",
+   "claude_codex": {
+    "gold": 7,
+    "pred": 18,
+    "matched": 7,
+    "state_eq": 7,
+    "debtor_eq": 7,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 7,
+    "antecedent_eq": 7,
+    "deadline_eq": 7
+   },
+   "claude_adj": {
+    "gold": 17,
+    "pred": 7,
+    "matched": 7,
+    "state_eq": 7,
+    "debtor_eq": 3,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 7,
+    "antecedent_eq": 7,
+    "deadline_eq": 7
+   },
+   "codex_adj": {
+    "gold": 17,
+    "pred": 18,
+    "matched": 17,
+    "state_eq": 17,
+    "debtor_eq": 3,
+    "creditor_eq": 17,
+    "antecedent_presence_eq": 17,
+    "antecedent_eq": 17,
+    "deadline_eq": 17
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 7,
+    "codex": 18,
+    "adj": 17
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "conditional",
+     "conditional"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_693be76c",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 1,
+    "codex": 1,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_7eeafce0",
+   "claude_codex": {
+    "gold": 2,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 1,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 2,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "codex_adj": {
+    "gold": 2,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 1,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 2,
+    "codex": 2,
+    "adj": 2
+   },
+   "state_pairs": [
+    [
+     "active",
+     "conditional"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_774e1f31",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 0,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_b82b636e",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 0,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_2410b971",
+   "claude_codex": {
+    "gold": 0,
+    "pred": 1,
+    "matched": 0
+   },
+   "claude_adj": {
+    "gold": 0,
+    "pred": 0,
+    "matched": 0
+   },
+   "codex_adj": {
+    "gold": 0,
+    "pred": 1,
+    "matched": 0
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 0,
+    "codex": 2,
+    "adj": 0
+   },
+   "state_pairs": []
+  },
+  {
+   "id": "mbA_a89962e4",
+   "claude_codex": {
+    "gold": 4,
+    "pred": 6,
+    "matched": 4,
+    "state_eq": 3,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 4
+   },
+   "claude_adj": {
+    "gold": 6,
+    "pred": 4,
+    "matched": 4,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 4
+   },
+   "codex_adj": {
+    "gold": 6,
+    "pred": 6,
+    "matched": 6,
+    "state_eq": 3,
+    "debtor_eq": 6,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 6
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 6,
+    "codex": 7,
+    "adj": 12
+   },
+   "state_pairs": [
+    [
+     "discharged",
+     "requested"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_81806a28",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "claude_adj": {
+    "gold": 4,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 4,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 4,
+    "codex": 3,
+    "adj": 5
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "mbA_58324c18",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 2,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 4,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "cover": null,
+   "n_ops": {
+    "claude": 6,
+    "codex": 7,
+    "adj": 6
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "conditional",
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2003a",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 5,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 5,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": {
+    "n": 1,
+    "covered": 0
+   },
+   "n_ops": {
+    "claude": 1,
+    "codex": 5,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2004a",
+   "claude_codex": {
+    "gold": 2,
+    "pred": 3,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 0,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 0
+   },
+   "claude_adj": {
+    "gold": 4,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "codex_adj": {
+    "gold": 4,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": {
+    "n": 1,
+    "covered": 0
+   },
+   "n_ops": {
+    "claude": 2,
+    "codex": 4,
+    "adj": 4
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2005b",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 12,
+    "matched": 5,
+    "state_eq": 1,
+    "debtor_eq": 4,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 4,
+    "deadline_eq": 5
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 4,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 12,
+    "matched": 5,
+    "state_eq": 2,
+    "debtor_eq": 4,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "cover": {
+    "n": 1,
+    "covered": 1
+   },
+   "n_ops": {
+    "claude": 6,
+    "codex": 17,
+    "adj": 7
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "active",
+     "conditional"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2006c",
+   "claude_codex": {
+    "gold": 6,
+    "pred": 6,
+    "matched": 6,
+    "state_eq": 0,
+    "debtor_eq": 6,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 6
+   },
+   "claude_adj": {
+    "gold": 6,
+    "pred": 6,
+    "matched": 6,
+    "state_eq": 3,
+    "debtor_eq": 6,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 6
+   },
+   "codex_adj": {
+    "gold": 6,
+    "pred": 6,
+    "matched": 6,
+    "state_eq": 3,
+    "debtor_eq": 6,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 6
+   },
+   "cover": {
+    "n": 5,
+    "covered": 4
+   },
+   "n_ops": {
+    "claude": 6,
+    "codex": 12,
+    "adj": 9
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "requested",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2007c",
+   "claude_codex": {
+    "gold": 7,
+    "pred": 7,
+    "matched": 6,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 6
+   },
+   "claude_adj": {
+    "gold": 7,
+    "pred": 7,
+    "matched": 7,
+    "state_eq": 6,
+    "debtor_eq": 7,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 7,
+    "antecedent_eq": 7,
+    "deadline_eq": 7
+   },
+   "codex_adj": {
+    "gold": 7,
+    "pred": 7,
+    "matched": 6,
+    "state_eq": 6,
+    "debtor_eq": 5,
+    "creditor_eq": 6,
+    "antecedent_presence_eq": 6,
+    "antecedent_eq": 6,
+    "deadline_eq": 6
+   },
+   "cover": {
+    "n": 4,
+    "covered": 4
+   },
+   "n_ops": {
+    "claude": 11,
+    "codex": 11,
+    "adj": 10
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "requested"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2009b",
+   "claude_codex": {
+    "gold": 2,
+    "pred": 5,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 2,
+    "pred": 2,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "codex_adj": {
+    "gold": 2,
+    "pred": 5,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 0
+   },
+   "cover": {
+    "n": 1,
+    "covered": 1
+   },
+   "n_ops": {
+    "claude": 2,
+    "codex": 10,
+    "adj": 2
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2014a",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 6,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5,
+    "revised_gold": 1,
+    "revised_eq": 1
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5,
+    "revised_gold": 1,
+    "revised_eq": 1
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 6,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5,
+    "revised_gold": 1,
+    "revised_eq": 1
+   },
+   "cover": {
+    "n": 3,
+    "covered": 2
+   },
+   "n_ops": {
+    "claude": 7,
+    "codex": 8,
+    "adj": 7
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_ES2015b",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 7,
+    "matched": 5,
+    "state_eq": 4,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 7,
+    "matched": 5,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "cover": {
+    "n": 1,
+    "covered": 0
+   },
+   "n_ops": {
+    "claude": 6,
+    "codex": 8,
+    "adj": 6
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "requested",
+     "requested"
+    ],
+    [
+     "conditional",
+     "conditional"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_IS1005b",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 4,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "claude_adj": {
+    "gold": 4,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 4,
+    "pred": 4,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 2,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "cover": {
+    "n": 1,
+    "covered": 1
+   },
+   "n_ops": {
+    "claude": 3,
+    "codex": 4,
+    "adj": 4
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "requested",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_IS1008b",
+   "claude_codex": {
+    "gold": 9,
+    "pred": 13,
+    "matched": 9,
+    "state_eq": 8,
+    "debtor_eq": 9,
+    "creditor_eq": 9,
+    "antecedent_presence_eq": 9,
+    "antecedent_eq": 9,
+    "deadline_eq": 9
+   },
+   "claude_adj": {
+    "gold": 10,
+    "pred": 9,
+    "matched": 9,
+    "state_eq": 7,
+    "debtor_eq": 8,
+    "creditor_eq": 8,
+    "antecedent_presence_eq": 8,
+    "antecedent_eq": 8,
+    "deadline_eq": 9
+   },
+   "codex_adj": {
+    "gold": 10,
+    "pred": 13,
+    "matched": 10,
+    "state_eq": 10,
+    "debtor_eq": 10,
+    "creditor_eq": 10,
+    "antecedent_presence_eq": 10,
+    "antecedent_eq": 10,
+    "deadline_eq": 10
+   },
+   "cover": {
+    "n": 4,
+    "covered": 2
+   },
+   "n_ops": {
+    "claude": 14,
+    "codex": 19,
+    "adj": 14
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_IS1009c",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 6,
+    "matched": 5,
+    "state_eq": 4,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 6,
+    "matched": 5,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "cover": {
+    "n": 4,
+    "covered": 3
+   },
+   "n_ops": {
+    "claude": 9,
+    "codex": 12,
+    "adj": 9
+   },
+   "state_pairs": [
+    [
+     "requested",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_TS3004b",
+   "claude_codex": {
+    "gold": 1,
+    "pred": 7,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "claude_adj": {
+    "gold": 1,
+    "pred": 1,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "codex_adj": {
+    "gold": 1,
+    "pred": 7,
+    "matched": 1,
+    "state_eq": 1,
+    "debtor_eq": 1,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 1,
+    "antecedent_eq": 1,
+    "deadline_eq": 1
+   },
+   "cover": {
+    "n": 1,
+    "covered": 0
+   },
+   "n_ops": {
+    "claude": 1,
+    "codex": 8,
+    "adj": 1
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_TS3006a",
+   "claude_codex": {
+    "gold": 5,
+    "pred": 9,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 4
+   },
+   "claude_adj": {
+    "gold": 5,
+    "pred": 5,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 2,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 5
+   },
+   "codex_adj": {
+    "gold": 5,
+    "pred": 9,
+    "matched": 5,
+    "state_eq": 5,
+    "debtor_eq": 5,
+    "creditor_eq": 5,
+    "antecedent_presence_eq": 5,
+    "antecedent_eq": 5,
+    "deadline_eq": 4
+   },
+   "cover": {
+    "n": 4,
+    "covered": 1
+   },
+   "n_ops": {
+    "claude": 6,
+    "codex": 13,
+    "adj": 6
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_TS3008c",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 5,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "claude_adj": {
+    "gold": 3,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 3,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 3,
+    "pred": 5,
+    "matched": 2,
+    "state_eq": 2,
+    "debtor_eq": 2,
+    "creditor_eq": 1,
+    "antecedent_presence_eq": 2,
+    "antecedent_eq": 2,
+    "deadline_eq": 2
+   },
+   "cover": {
+    "n": 2,
+    "covered": 1
+   },
+   "n_ops": {
+    "claude": 3,
+    "codex": 7,
+    "adj": 3
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "amiD_TS3012d",
+   "claude_codex": {
+    "gold": 3,
+    "pred": 5,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 2,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "claude_adj": {
+    "gold": 4,
+    "pred": 3,
+    "matched": 3,
+    "state_eq": 3,
+    "debtor_eq": 2,
+    "creditor_eq": 3,
+    "antecedent_presence_eq": 3,
+    "antecedent_eq": 3,
+    "deadline_eq": 3
+   },
+   "codex_adj": {
+    "gold": 4,
+    "pred": 5,
+    "matched": 4,
+    "state_eq": 4,
+    "debtor_eq": 4,
+    "creditor_eq": 4,
+    "antecedent_presence_eq": 4,
+    "antecedent_eq": 4,
+    "deadline_eq": 4
+   },
+   "cover": {
+    "n": 2,
+    "covered": 1
+   },
+   "n_ops": {
+    "claude": 4,
+    "codex": 6,
+    "adj": 5
+   },
+   "state_pairs": [
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ],
+    [
+     "active",
+     "active"
+    ]
+   ]
+  }
+ ]
+}

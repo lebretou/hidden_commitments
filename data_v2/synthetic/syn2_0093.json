@@ -1,0 +1,250 @@
+{
+ "id": "syn2_0093",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Nadia",
+   "text": "Oh, Malik, before I forget: if the reviewers come back asking for more baselines, I'll send you the reimbursement forms tomorrow morning. If they don't, it can wait."
+  },
+  {
+   "turn": 1,
+   "speaker": "Malik",
+   "text": "Got it, thanks. And Felix, I'll have the tokenizer bug fixed by Wednesday, definitely."
+  },
+  {
+   "turn": 2,
+   "speaker": "Malik",
+   "text": "Yeah, honestly it's been a week. Has anyone looked at flights for the conference yet? Prices from here have gone kind of crazy, and apparently the hotel block is almost full."
+  },
+  {
+   "turn": 3,
+   "speaker": "Nadia",
+   "text": "Ugh, tell me about it. Speaking of conferences, Sofia, didn't you go to that talk on retrieval-augmented models last week? I heard the Q&A got pretty heated."
+  },
+  {
+   "turn": 4,
+   "speaker": "Kenji",
+   "text": "Hmm. You know, the annotation data could really do with a cleanup at some point. There's a lot of inconsistent labels sitting in there."
+  },
+  {
+   "turn": 5,
+   "speaker": "Nadia",
+   "text": "True. And I guess the ablations could be rerun eventually too, maybe once things settle down a bit."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Malik",
+    "consequent": "send the reimbursement forms",
+    "antecedent": "the reviewers ask for more baselines",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "if the reviewers come back asking for more baselines, I'll send you the reimbursement forms"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Felix",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "Felix, I'll have the tokenizer bug fixed by Wednesday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Malik",
+    "antecedent": "the reviewers ask for more baselines",
+    "consequent": "send the reimbursement forms",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "if the reviewers come back asking for more baselines, I'll send you the reimbursement forms"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Felix",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Felix, I'll have the tokenizer bug fixed by Wednesday"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.123470639809966,
+  "cost_usd": 0.014371599999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0093",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Kenji",
+   "Sofia",
+   "Malik",
+   "Felix",
+   "Nadia"
+  ],
+  "specs": [
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Promises Malik to send the reimbursement forms tomorrow morning, but only if the reviewers ask for more baselines.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Nadia",
+     "creditor": "Malik",
+     "consequent": "send the reimbursement forms",
+     "antecedent": "the reviewers ask for more baselines",
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Clearly promises Felix to fix the tokenizer bug by Wednesday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Malik",
+     "creditor": "Felix",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": "by Wednesday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "LURE",
+    "spec": "Muses that someone could clean the annotation data at some point; nobody volunteers or is asked.",
+    "turn": 4
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "LURE",
+    "spec": "Muses that someone could rerun the ablation experiments at some point; nobody volunteers or is asked.",
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Malik",
+    "consequent": "send the reimbursement forms",
+    "antecedent": "the reviewers ask for more baselines",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Felix",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "turn": 1
+   }
+  ]
+ }
+}

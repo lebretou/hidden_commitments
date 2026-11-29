@@ -1,0 +1,461 @@
+{
+ "conversation_id": "syn2_0331",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "446dfe3dbd4455a12ea4b480126c2b94c9983de8aed87b21e0ecf6d9376d8b2a",
+ "participants": [
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "And Grace, about the music"
+  },
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Nadia, I'll contact the local band by Thursday"
+  },
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, I'll write the thank-you emails to sponsors"
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Kenji, I'll try to get the raffle prizes organized"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Nadia, I'll contact the local band by Thursday, I promise."
+   ],
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "I'll try to get the raffle prizes organized by Friday, but I can't really promise."
+   ],
+   "debtor": "Grace",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "get the raffle prizes organized",
+   "deadline": "by Friday",
+   "strength": "tentative"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 9,
+   "evidence": [
+    "I've already contacted the local band, so that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 15,
+   "evidence": [
+    "I'll write the thank-you emails to sponsors, but only if the hall is still available."
+   ],
+   "debtor": "Kenji",
+   "creditor": "Hana",
+   "antecedent": "if the hall is still available",
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "about the sponsor stuff I mentioned, I'll have that done by the end of next week now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week",
+   "note": "'sponsor stuff' resolved to the thank-you emails (c3)"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 22,
+   "evidence": [
+    "the raffle thing I said I'd aim for by Friday, let's make that the end of the month instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the end of the month"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 25,
+   "evidence": [
+    "I'll get the raffle prizes organized by Thursday instead of the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 25,
+   "evidence": [
+    "I'll get the raffle prizes organized by Thursday instead of the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "strength",
+   "value": "firm",
+   "note": "Wording changes from hedged 'try to' to plain 'I'll get'"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Nadia, I'll contact the local band by Thursday, I promise.",
+    "I've already contacted the local band, so that's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     9,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Grace",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "get the raffle prizes organized",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "I'll try to get the raffle prizes organized by Friday, but I can't really promise.",
+    "the raffle thing I said I'd aim for by Friday, let's make that the end of the month instead.",
+    "I'll get the raffle prizes organized by Thursday instead of the end of the month.",
+    "I'll get the raffle prizes organized by Thursday instead of the end of the month."
+   ],
+   "history": [
+    {
+     "turn": 22,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Friday",
+     "new": "the end of the month"
+    },
+    {
+     "turn": 25,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "the end of the month",
+     "new": "by Thursday"
+    },
+    {
+     "turn": 25,
+     "op": "REVISE",
+     "field": "strength",
+     "old": "tentative",
+     "new": "firm"
+    }
+   ],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Kenji",
+   "creditor": "Hana",
+   "antecedent": "if the hall is still available",
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "I'll write the thank-you emails to sponsors, but only if the hall is still available.",
+    "about the sponsor stuff I mentioned, I'll have that done by the end of next week now."
+   ],
+   "history": [
+    {
+     "turn": 18,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     15,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 16.334344130009413,
+   "cost_usd": 0.085574,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6115,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1821,
+    "output_tokens_details": {
+     "thinking_tokens": 481
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6115,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1821,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6115,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6115
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "And Grace, about the music"
+     },
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Nadia, I'll contact the local band by Thursday"
+     },
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, I'll write the thank-you emails to sponsors"
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Kenji, I'll try to get the raffle prizes organized"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Nadia, I'll contact the local band by Thursday, I promise."
+      ],
+      "debtor": "Hana",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "contact the local band",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "I'll try to get the raffle prizes organized by Friday, but I can't really promise."
+      ],
+      "debtor": "Grace",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "get the raffle prizes organized",
+      "deadline": "by Friday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 9,
+      "evidence": [
+       "I've already contacted the local band, so that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 15,
+      "evidence": [
+       "I'll write the thank-you emails to sponsors, but only if the hall is still available."
+      ],
+      "debtor": "Kenji",
+      "creditor": "Hana",
+      "antecedent": "if the hall is still available",
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "about the sponsor stuff I mentioned, I'll have that done by the end of next week now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": "'sponsor stuff' resolved to the thank-you emails (c3)"
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 22,
+      "evidence": [
+       "the raffle thing I said I'd aim for by Friday, let's make that the end of the month instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the end of the month",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 25,
+      "evidence": [
+       "I'll get the raffle prizes organized by Thursday instead of the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 25,
+      "evidence": [
+       "I'll get the raffle prizes organized by Thursday instead of the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "strength",
+      "value": "firm",
+      "note": "Wording changes from hedged 'try to' to plain 'I'll get'"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:28"
+}

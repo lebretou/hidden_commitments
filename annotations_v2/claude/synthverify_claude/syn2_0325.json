@@ -1,0 +1,670 @@
+{
+ "conversation_id": "syn2_0325",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "4b3d63432ca6f27a15df62348001aaeabdda0e8ce77f2e7186881b92e3259165",
+ "participants": [
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, could you prepare the quarterly roadmap slides"
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas, yes, I'll prepare the quarterly roadmap slides."
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Kenji, sure, I'll set up the staging environment."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll try to audit the access permissions if I can find the time"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "'if I can find the time' treated as a hedge, not an antecedent"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "Hana, could you prepare the quarterly roadmap slides before the next meeting?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": "before the next meeting"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 7,
+   "evidence": [
+    "Hana, I'll write the release notes. Consider that mine."
+   ],
+   "debtor": "Tomas",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 10,
+   "evidence": [
+    "I'll triage the open support tickets by the end of next week",
+    "only if QA passes the regression suite"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Kenji",
+   "antecedent": "if QA passes the regression suite",
+   "consequent": "triage the open support tickets",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c1",
+   "turn": 14,
+   "evidence": [
+    "I'm not going to audit the access permissions after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 19,
+   "evidence": [
+    "Tomas, yes, I'll prepare the quarterly roadmap slides."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 23,
+   "evidence": [
+    "they'll be ready by Thursday instead of before the next meeting."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 27,
+   "evidence": [
+    "Hana, could you set up the staging environment by Wednesday?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Wednesday"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 31,
+   "evidence": [
+    "Kenji, sure, I'll set up the staging environment."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c3",
+   "turn": 37,
+   "evidence": [
+    "I won't be writing the release notes anymore. I'm dropping that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c4",
+   "turn": 40,
+   "evidence": [
+    "that support thing I said I'd have done by the end of next week, I'm not doing it anymore"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "'that support thing' resolved to support ticket triage (c4)"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c6",
+   "turn": 42,
+   "evidence": [
+    "Tomas, could you take over setting up the staging environment from me?"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Wednesday",
+   "replaces": "c5"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 46,
+   "evidence": [
+    "Okay Hana, yeah, I'll take over the staging environment setup from you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Tomas",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll try to audit the access permissions if I can find the time",
+    "I'm not going to audit the access permissions after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ],
+    [
+     14,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Hana",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "Hana, could you prepare the quarterly roadmap slides before the next meeting?",
+    "Tomas, yes, I'll prepare the quarterly roadmap slides.",
+    "they'll be ready by Thursday instead of before the next meeting."
+   ],
+   "history": [
+    {
+     "turn": 23,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "before the next meeting",
+     "new": "by Thursday"
+    }
+   ],
+   "states": [
+    [
+     5,
+     "requested"
+    ],
+    [
+     19,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Tomas",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": null,
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "Hana, I'll write the release notes. Consider that mine.",
+    "I won't be writing the release notes anymore. I'm dropping that."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ],
+    [
+     37,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Tomas",
+   "creditor": "Kenji",
+   "antecedent": "if QA passes the regression suite",
+   "consequent": "triage the open support tickets",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "I'll triage the open support tickets by the end of next week",
+    "only if QA passes the regression suite",
+    "that support thing I said I'd have done by the end of next week, I'm not doing it anymore"
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "conditional"
+    ],
+    [
+     40,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 27,
+   "evidence": [
+    "Hana, could you set up the staging environment by Wednesday?",
+    "Kenji, sure, I'll set up the staging environment."
+   ],
+   "history": [],
+   "states": [
+    [
+     27,
+     "requested"
+    ],
+    [
+     31,
+     "active"
+    ],
+    [
+     46,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Tomas",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c5",
+   "created_at": 42,
+   "evidence": [
+    "Tomas, could you take over setting up the staging environment from me?",
+    "Okay Hana, yeah, I'll take over the staging environment setup from you."
+   ],
+   "history": [],
+   "states": [
+    [
+     42,
+     "requested"
+    ],
+    [
+     46,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 19.39090261189267,
+   "cost_usd": 0.10263399999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6800,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2400,
+    "output_tokens_details": {
+     "thinking_tokens": 501
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6800,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2400,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6800,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6800
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, could you prepare the quarterly roadmap slides"
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas, yes, I'll prepare the quarterly roadmap slides."
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Kenji, sure, I'll set up the staging environment."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll try to audit the access permissions if I can find the time"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "audit the access permissions",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'if I can find the time' treated as a hedge, not an antecedent"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "Hana, could you prepare the quarterly roadmap slides before the next meeting?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "prepare the quarterly roadmap slides",
+      "deadline": "before the next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 7,
+      "evidence": [
+       "Hana, I'll write the release notes. Consider that mine."
+      ],
+      "debtor": "Tomas",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 10,
+      "evidence": [
+       "I'll triage the open support tickets by the end of next week",
+       "only if QA passes the regression suite"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Kenji",
+      "antecedent": "if QA passes the regression suite",
+      "consequent": "triage the open support tickets",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c1",
+      "turn": 14,
+      "evidence": [
+       "I'm not going to audit the access permissions after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 19,
+      "evidence": [
+       "Tomas, yes, I'll prepare the quarterly roadmap slides."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 23,
+      "evidence": [
+       "they'll be ready by Thursday instead of before the next meeting."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 27,
+      "evidence": [
+       "Hana, could you set up the staging environment by Wednesday?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "by Wednesday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 31,
+      "evidence": [
+       "Kenji, sure, I'll set up the staging environment."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c3",
+      "turn": 37,
+      "evidence": [
+       "I won't be writing the release notes anymore. I'm dropping that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c4",
+      "turn": 40,
+      "evidence": [
+       "that support thing I said I'd have done by the end of next week, I'm not doing it anymore"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'that support thing' resolved to support ticket triage (c4)"
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c6",
+      "turn": 42,
+      "evidence": [
+       "Tomas, could you take over setting up the staging environment from me?"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "by Wednesday",
+      "strength": null,
+      "replaces": "c5",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 46,
+      "evidence": [
+       "Okay Hana, yeah, I'll take over the staging environment setup from you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:17"
+}

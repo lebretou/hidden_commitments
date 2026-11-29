@@ -1,0 +1,700 @@
+{
+ "conversation_id": "syn2_0182",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "0b78dbb36f21dda1e351cf496d7fc44a1a117f77e1425bc4c908f633bd6b83af",
+ "participants": [
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Yeah, agreed, Grace."
+  },
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "Sorry, Aisha, the hotel thing is rough."
+  },
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "Nice, Theo."
+  },
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "I caught the second half of that talk, Nadia."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "Grace, I'll send you the reimbursement forms tomorrow morning, first thing."
+   ],
+   "debtor": "Theo",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "send Grace the reimbursement forms",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "Nadia, could you clean the annotation data tomorrow morning?"
+   ],
+   "debtor": "Nadia",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "clean the annotation data",
+   "deadline": "tomorrow morning",
+   "note": "No uptake from Nadia."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 15,
+   "evidence": [
+    "if the reviewers ask for more baselines, I'll collect the human ratings by Friday"
+   ],
+   "debtor": "Aisha",
+   "creditor": "Grace",
+   "antecedent": "if the reviewers ask for more baselines",
+   "consequent": "collect the human ratings",
+   "deadline": "Friday",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 25,
+   "evidence": [
+    "the forms are already in your inbox, that's done"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 36,
+   "evidence": [
+    "Nadia, I'll fix the tokenizer bug, as long as the cluster comes back up."
+   ],
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "as long as the cluster comes back up",
+   "consequent": "fix the tokenizer bug",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c5",
+   "turn": 42,
+   "evidence": [
+    "Nadia, if you want, I could review the camera-ready PDF by Wednesday?"
+   ],
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "Wednesday",
+   "strength": "tentative"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 45,
+   "evidence": [
+    "the tokenizer bug fix will now be done by Thursday"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Thursday"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c4",
+   "turn": 48,
+   "evidence": [
+    "Oh, the tokenizer issue is sorted, it's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 54,
+   "evidence": [
+    "Theo, I'll email the dataset authors by Friday, I promise."
+   ],
+   "debtor": "Nadia",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "email the dataset authors",
+   "deadline": "Friday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 58,
+   "evidence": [
+    "the ratings will be the end of the month instead of Friday now"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the end of the month"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c5",
+   "turn": 65,
+   "evidence": [
+    "I won't be able to review the camera-ready PDF after all, I have to back out of that"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Offer was never accepted; withdrawn by Theo."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 75,
+   "evidence": [
+    "Grace, I'll rerun the ablation experiments by Friday noon, you'll have them."
+   ],
+   "debtor": "Theo",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "rerun the ablation experiments",
+   "deadline": "Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c6",
+   "turn": 91,
+   "evidence": [
+    "Theo, the dataset folks have heard from me, that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Theo",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "send Grace the reimbursement forms",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Grace, I'll send you the reimbursement forms tomorrow morning, first thing.",
+    "the forms are already in your inbox, that's done"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ],
+    [
+     25,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Nadia",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "clean the annotation data",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Nadia, could you clean the annotation data tomorrow morning?"
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Aisha",
+   "creditor": "Grace",
+   "antecedent": "if the reviewers ask for more baselines",
+   "consequent": "collect the human ratings",
+   "deadline": "the end of the month",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "if the reviewers ask for more baselines, I'll collect the human ratings by Friday",
+    "the ratings will be the end of the month instead of Friday now"
+   ],
+   "history": [
+    {
+     "turn": 58,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Friday",
+     "new": "the end of the month"
+    }
+   ],
+   "states": [
+    [
+     15,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "as long as the cluster comes back up",
+   "consequent": "fix the tokenizer bug",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 36,
+   "evidence": [
+    "Nadia, I'll fix the tokenizer bug, as long as the cluster comes back up.",
+    "the tokenizer bug fix will now be done by Thursday",
+    "Oh, the tokenizer issue is sorted, it's done."
+   ],
+   "history": [
+    {
+     "turn": 45,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "Thursday"
+    }
+   ],
+   "states": [
+    [
+     36,
+     "conditional"
+    ],
+    [
+     48,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "Wednesday",
+   "strength": "tentative",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 42,
+   "evidence": [
+    "Nadia, if you want, I could review the camera-ready PDF by Wednesday?",
+    "I won't be able to review the camera-ready PDF after all, I have to back out of that"
+   ],
+   "history": [],
+   "states": [
+    [
+     42,
+     "offered"
+    ],
+    [
+     65,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Nadia",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "email the dataset authors",
+   "deadline": "Friday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 54,
+   "evidence": [
+    "Theo, I'll email the dataset authors by Friday, I promise.",
+    "Theo, the dataset folks have heard from me, that's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     54,
+     "active"
+    ],
+    [
+     91,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Theo",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "rerun the ablation experiments",
+   "deadline": "Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 75,
+   "evidence": [
+    "Grace, I'll rerun the ablation experiments by Friday noon, you'll have them."
+   ],
+   "history": [],
+   "states": [
+    [
+     75,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 23.3177461437881,
+   "cost_usd": 0.120974,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8955,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2455,
+    "output_tokens_details": {
+     "thinking_tokens": 494
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8955,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2455,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8955,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8955
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Yeah, agreed, Grace."
+     },
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "Sorry, Aisha, the hotel thing is rough."
+     },
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "Nice, Theo."
+     },
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "I caught the second half of that talk, Nadia."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "Grace, I'll send you the reimbursement forms tomorrow morning, first thing."
+      ],
+      "debtor": "Theo",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "send Grace the reimbursement forms",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "Nadia, could you clean the annotation data tomorrow morning?"
+      ],
+      "debtor": "Nadia",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "clean the annotation data",
+      "deadline": "tomorrow morning",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "No uptake from Nadia."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 15,
+      "evidence": [
+       "if the reviewers ask for more baselines, I'll collect the human ratings by Friday"
+      ],
+      "debtor": "Aisha",
+      "creditor": "Grace",
+      "antecedent": "if the reviewers ask for more baselines",
+      "consequent": "collect the human ratings",
+      "deadline": "Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 25,
+      "evidence": [
+       "the forms are already in your inbox, that's done"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 36,
+      "evidence": [
+       "Nadia, I'll fix the tokenizer bug, as long as the cluster comes back up."
+      ],
+      "debtor": "Theo",
+      "creditor": "Nadia",
+      "antecedent": "as long as the cluster comes back up",
+      "consequent": "fix the tokenizer bug",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c5",
+      "turn": 42,
+      "evidence": [
+       "Nadia, if you want, I could review the camera-ready PDF by Wednesday?"
+      ],
+      "debtor": "Theo",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "review the camera-ready PDF",
+      "deadline": "Wednesday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 45,
+      "evidence": [
+       "the tokenizer bug fix will now be done by Thursday"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Thursday",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c4",
+      "turn": 48,
+      "evidence": [
+       "Oh, the tokenizer issue is sorted, it's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 54,
+      "evidence": [
+       "Theo, I'll email the dataset authors by Friday, I promise."
+      ],
+      "debtor": "Nadia",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "email the dataset authors",
+      "deadline": "Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 58,
+      "evidence": [
+       "the ratings will be the end of the month instead of Friday now"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the end of the month",
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c5",
+      "turn": 65,
+      "evidence": [
+       "I won't be able to review the camera-ready PDF after all, I have to back out of that"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Offer was never accepted; withdrawn by Theo."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 75,
+      "evidence": [
+       "Grace, I'll rerun the ablation experiments by Friday noon, you'll have them."
+      ],
+      "debtor": "Theo",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "rerun the ablation experiments",
+      "deadline": "Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c6",
+      "turn": 91,
+      "evidence": [
+       "Theo, the dataset folks have heard from me, that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:41:03"
+}

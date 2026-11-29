@@ -1,0 +1,861 @@
+{
+ "conversation_id": "syn2_0338",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "8a6f31fb958bce0493ce5acd8b9891fda9cc795518dea25ba0a4c505bc484803",
+ "participants": [
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Omar, I'll migrate the billing database for you"
+  },
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "Theo, I'll have the onboarding flow mockups updated by the 15th"
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas, I'll try to audit the access permissions by the 15th"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Clara, I'll run the load test for you, no problem."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "Tomas, I'll try to audit the access permissions by the 15th, but no guarantees"
+   ],
+   "debtor": "Lena",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "by the 15th",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "I'll migrate the billing database for you, but only if QA passes the regression suite first"
+   ],
+   "debtor": "Theo",
+   "creditor": "Omar",
+   "antecedent": "if QA passes the regression suite first",
+   "consequent": "migrate the billing database",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "Theo, I'll have the onboarding flow mockups updated by the 15th, you can count on it."
+   ],
+   "debtor": "Omar",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 17,
+   "evidence": [
+    "QA passed the regression suite this morning. Everything came back green."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 20,
+   "evidence": [
+    "Theo, I'll set up the staging environment by Thursday. That's a promise."
+   ],
+   "debtor": "Lena",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 28,
+   "evidence": [
+    "Clara, I'll run the load test for you, no problem."
+   ],
+   "debtor": "Omar",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 31,
+   "evidence": [
+    "you'll have them by Friday noon instead of the 15th"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday noon"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 35,
+   "evidence": [
+    "Tomas, could you translate the help pages by the end of next week?"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "by the end of next week"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 45,
+   "evidence": [
+    "Quick update, Tomas: the access permissions audit is finished."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 52,
+   "evidence": [
+    "Clara, I'll prepare the quarterly roadmap slides for you."
+   ],
+   "debtor": "Lena",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c7",
+   "turn": 55,
+   "evidence": [
+    "Oh, and Clara, the roadmap deck is finished."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 67,
+   "evidence": [
+    "Omar, the billing database migration is done. It went through cleanly."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 79,
+   "evidence": [
+    "Clara, heads up, the load run is going to happen tomorrow morning now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "tomorrow morning"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c8",
+   "turn": 86,
+   "evidence": [
+    "Tomas, I'll try to call the enterprise customer by Friday noon, though I can't promise"
+   ],
+   "debtor": "Lena",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": "by Friday noon",
+   "strength": "tentative"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c8",
+   "turn": 89,
+   "evidence": [
+    "I'm not going to call the enterprise customer after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 95,
+   "evidence": [
+    "Clara, on the help pages translation, I'll have it by Monday"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Uptake of the request together with a new deadline"
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 95,
+   "evidence": [
+    "I'll have it by Monday instead of the end of next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Monday"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 17,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Lena",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "by the 15th",
+   "strength": "tentative",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Tomas, I'll try to audit the access permissions by the 15th, but no guarantees",
+    "Quick update, Tomas: the access permissions audit is finished."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ],
+    [
+     45,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Theo",
+   "creditor": "Omar",
+   "antecedent": "if QA passes the regression suite first",
+   "consequent": "migrate the billing database",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "I'll migrate the billing database for you, but only if QA passes the regression suite first",
+    "QA passed the regression suite this morning. Everything came back green.",
+    "Omar, the billing database migration is done. It went through cleanly."
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "conditional"
+    ],
+    [
+     17,
+     "active"
+    ],
+    [
+     67,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Omar",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "Theo, I'll have the onboarding flow mockups updated by the 15th, you can count on it.",
+    "you'll have them by Friday noon instead of the 15th"
+   ],
+   "history": [
+    {
+     "turn": 31,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the 15th",
+     "new": "by Friday noon"
+    }
+   ],
+   "states": [
+    [
+     12,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Lena",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 20,
+   "evidence": [
+    "Theo, I'll set up the staging environment by Thursday. That's a promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     20,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Omar",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 28,
+   "evidence": [
+    "Clara, I'll run the load test for you, no problem.",
+    "Clara, heads up, the load run is going to happen tomorrow morning now."
+   ],
+   "history": [
+    {
+     "turn": 79,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "tomorrow morning"
+    }
+   ],
+   "states": [
+    [
+     28,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Tomas",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 35,
+   "evidence": [
+    "Tomas, could you translate the help pages by the end of next week?",
+    "Clara, on the help pages translation, I'll have it by Monday",
+    "I'll have it by Monday instead of the end of next week."
+   ],
+   "history": [
+    {
+     "turn": 95,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the end of next week",
+     "new": "by Monday"
+    }
+   ],
+   "states": [
+    [
+     35,
+     "requested"
+    ],
+    [
+     95,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Lena",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 52,
+   "evidence": [
+    "Clara, I'll prepare the quarterly roadmap slides for you.",
+    "Oh, and Clara, the roadmap deck is finished."
+   ],
+   "history": [],
+   "states": [
+    [
+     52,
+     "active"
+    ],
+    [
+     55,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "Lena",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": "by Friday noon",
+   "strength": "tentative",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 86,
+   "evidence": [
+    "Tomas, I'll try to call the enterprise customer by Friday noon, though I can't promise",
+    "I'm not going to call the enterprise customer after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     86,
+     "active"
+    ],
+    [
+     89,
+     "cancelled"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 25.356074298731983,
+   "cost_usd": 0.142142,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9521,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3287,
+    "output_tokens_details": {
+     "thinking_tokens": 868
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9521,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3287,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9521,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9521
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Omar, I'll migrate the billing database for you"
+     },
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "Theo, I'll have the onboarding flow mockups updated by the 15th"
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas, I'll try to audit the access permissions by the 15th"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Clara, I'll run the load test for you, no problem."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "Tomas, I'll try to audit the access permissions by the 15th, but no guarantees"
+      ],
+      "debtor": "Lena",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "audit the access permissions",
+      "deadline": "by the 15th",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "I'll migrate the billing database for you, but only if QA passes the regression suite first"
+      ],
+      "debtor": "Theo",
+      "creditor": "Omar",
+      "antecedent": "if QA passes the regression suite first",
+      "consequent": "migrate the billing database",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "Theo, I'll have the onboarding flow mockups updated by the 15th, you can count on it."
+      ],
+      "debtor": "Omar",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "update the onboarding flow mockups",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 17,
+      "evidence": [
+       "QA passed the regression suite this morning. Everything came back green."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 20,
+      "evidence": [
+       "Theo, I'll set up the staging environment by Thursday. That's a promise."
+      ],
+      "debtor": "Lena",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 28,
+      "evidence": [
+       "Clara, I'll run the load test for you, no problem."
+      ],
+      "debtor": "Omar",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "run the load test",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 31,
+      "evidence": [
+       "you'll have them by Friday noon instead of the 15th"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday noon",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 35,
+      "evidence": [
+       "Tomas, could you translate the help pages by the end of next week?"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "translate the help pages",
+      "deadline": "by the end of next week",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 45,
+      "evidence": [
+       "Quick update, Tomas: the access permissions audit is finished."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 52,
+      "evidence": [
+       "Clara, I'll prepare the quarterly roadmap slides for you."
+      ],
+      "debtor": "Lena",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "prepare the quarterly roadmap slides",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c7",
+      "turn": 55,
+      "evidence": [
+       "Oh, and Clara, the roadmap deck is finished."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 67,
+      "evidence": [
+       "Omar, the billing database migration is done. It went through cleanly."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 79,
+      "evidence": [
+       "Clara, heads up, the load run is going to happen tomorrow morning now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "tomorrow morning",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c8",
+      "turn": 86,
+      "evidence": [
+       "Tomas, I'll try to call the enterprise customer by Friday noon, though I can't promise"
+      ],
+      "debtor": "Lena",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "call the enterprise customer",
+      "deadline": "by Friday noon",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c8",
+      "turn": 89,
+      "evidence": [
+       "I'm not going to call the enterprise customer after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 95,
+      "evidence": [
+       "Clara, on the help pages translation, I'll have it by Monday"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Uptake of the request together with a new deadline"
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 95,
+      "evidence": [
+       "I'll have it by Monday instead of the end of next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Monday",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:58"
+}

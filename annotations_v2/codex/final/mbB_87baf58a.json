@@ -1,0 +1,405 @@
+{
+ "conversation_id": "mbB_87baf58a",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "4af87f67f3382b03f5ba5a8a8885b355e1f880a7a6f8b45c4c473bddbd6b08a6",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Mr. President."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Greg Moreau, director of Community Corrections",
+   "evidence": "Members of Council Greg Moreau, director of Community Corrections."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilwoman CdeBaca",
+   "evidence": "And Councilwoman CdeBaca, this is yours as well."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember Ortega",
+   "evidence": "All right, Councilmember Ortega."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Kenny",
+   "evidence": "Councilmember Councilmember Kenny."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Councilmember Hines",
+   "evidence": "Councilmember Councilmember Hines."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 8,
+   "evidence": [
+    "Purchasing and hope to have a procured procurement issued."
+   ],
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "issue a procurement for community corrections providers",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Staff's answer appears under S10 despite S10 also being identified as Councilmember Hines."
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 9,
+   "evidence": [
+    "In early March."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "early March",
+   "note": "This utterance completes the preceding statement; its entire text is fewer than five words."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 21,
+   "evidence": [
+    "Identify a new provider or providers of services for the newly hot site."
+   ],
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "seek a new service provider for the Tully Hall site",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The staff answer is split across S4 and S10 in the diarization."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "In addition, we'll be looking for providers to submit proposals that would say we can."
+   ],
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "seek service proposals from providers",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The staff answer is split across S4 and S10 in the diarization."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 37,
+   "evidence": [
+    "Through the rest of that period, which would end June 2021. Our goal would be to reach zero."
+   ],
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "reduce Core Civic placements to zero",
+   "deadline": "June 2021",
+   "strength": "tentative",
+   "note": "This utterance appears to merge a staff answer and a councilmember's reply under S10."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 39,
+   "evidence": [
+    "Just a request for our team. I don't think that the letter has been uploaded into the public facing system. And so if we could get that in there"
+   ],
+   "debtor": "our team",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "upload the letter into the public facing system",
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "issue a procurement for community corrections providers",
+   "deadline": "early March",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "Purchasing and hope to have a procured procurement issued.",
+    "In early March."
+   ],
+   "history": [
+    {
+     "turn": 9,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "early March"
+    }
+   ],
+   "states": [
+    [
+     8,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "seek a new service provider for the Tully Hall site",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "Identify a new provider or providers of services for the newly hot site."
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "seek service proposals from providers",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "In addition, we'll be looking for providers to submit proposals that would say we can."
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Community Corrections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "reduce Core Civic placements to zero",
+   "deadline": "June 2021",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 37,
+   "evidence": [
+    "Through the rest of that period, which would end June 2021. Our goal would be to reach zero."
+   ],
+   "history": [],
+   "states": [
+    [
+     37,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "our team",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "upload the letter into the public facing system",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 39,
+   "evidence": [
+    "Just a request for our team. I don't think that the letter has been uploaded into the public facing system. And so if we could get that in there"
+   ],
+   "history": [],
+   "states": [
+    [
+     39,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 183.61363707482815,
+   "tokens_used": 7465,
+   "returncode": 0,
+   "stderr": "d\":\"c1\",\"turn\":9,\"evidence\":[\"In early March.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"early March\",\"note\":\"This utterance completes the preceding statement; its entire text is fewer than five words.\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":21,\"evidence\":[\"Identify a new provider or providers of services for the newly hot site.\"],\"debtor\":\"Community Corrections\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"seek a new service provider for the Tully Hall site\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The staff answer is split across S4 and S10 in the diarization.\"},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":21,\"evidence\":[\"In addition, we'll be looking for providers to submit proposals that would say we can.\"],\"debtor\":\"Community Corrections\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"seek service proposals from providers\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The staff answer is split across S4 and S10 in the diarization.\"},{\"op\":\"COMMIT\",\"id\":\"c4\",\"turn\":37,\"evidence\":[\"Through the rest of that period, which would end June 2021. Our goal would be to reach zero.\"],\"debtor\":\"Community Corrections\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"reduce Core Civic placements to zero\",\"deadline\":\"June 2021\",\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"This utterance appears to merge a staff answer and a councilmember's reply under S10.\"},{\"op\":\"REQUEST\",\"id\":\"c5\",\"turn\":39,\"evidence\":[\"Just a request for our team. I don't think that the letter has been uploaded into the public facing system. And so if we could get that in there\"],\"debtor\":\"our team\",\"creditor\":\"S6\",\"antecedent\":null,\"consequent\":\"upload the letter into the public facing system\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n7,465\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Mr. President."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Greg Moreau, director of Community Corrections",
+      "evidence": "Members of Council Greg Moreau, director of Community Corrections."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilwoman CdeBaca",
+      "evidence": "And Councilwoman CdeBaca, this is yours as well."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember Ortega",
+      "evidence": "All right, Councilmember Ortega."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Kenny",
+      "evidence": "Councilmember Councilmember Kenny."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Councilmember Hines",
+      "evidence": "Councilmember Councilmember Hines."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 8,
+      "evidence": [
+       "Purchasing and hope to have a procured procurement issued."
+      ],
+      "debtor": "Community Corrections",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "issue a procurement for community corrections providers",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Staff's answer appears under S10 despite S10 also being identified as Councilmember Hines."
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 9,
+      "evidence": [
+       "In early March."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "early March",
+      "note": "This utterance completes the preceding statement; its entire text is fewer than five words."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 21,
+      "evidence": [
+       "Identify a new provider or providers of services for the newly hot site."
+      ],
+      "debtor": "Community Corrections",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "seek a new service provider for the Tully Hall site",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The staff answer is split across S4 and S10 in the diarization."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "In addition, we'll be looking for providers to submit proposals that would say we can."
+      ],
+      "debtor": "Community Corrections",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "seek service proposals from providers",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The staff answer is split across S4 and S10 in the diarization."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 37,
+      "evidence": [
+       "Through the rest of that period, which would end June 2021. Our goal would be to reach zero."
+      ],
+      "debtor": "Community Corrections",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "reduce Core Civic placements to zero",
+      "deadline": "June 2021",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "This utterance appears to merge a staff answer and a councilmember's reply under S10."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 39,
+      "evidence": [
+       "Just a request for our team. I don't think that the letter has been uploaded into the public facing system. And so if we could get that in there"
+      ],
+      "debtor": "our team",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "upload the letter into the public facing system",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:57:52"
+}

@@ -1,0 +1,192 @@
+{
+ "conversation_id": "mbA_0f4d6b42",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Clerk",
+   "evidence": "Item 25 is a communication from Councilwoman Gonzalez"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilwoman Gonzalez",
+   "evidence": "We'll go to Councilwoman Gonzalez."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Vice Mayor (presiding)",
+   "evidence": "Yes, thank you, Vice Mayor."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilman Pearce",
+   "evidence": "Thank you, Councilman Pearce."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "John Keisler, Economic and Property Development Department",
+   "evidence": "I just have a couple of questions for John Keisler."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Catherine Ashton (councilmember; likely transcription error)",
+   "evidence": "Catherine Ashton."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "public commenter",
+   "evidence": "Is any public comment on this item?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Recommendation to direct city manager to assemble a recruitment team. To develop an incentive package"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "assemble a recruitment team to develop an incentive package to attract a large corporation",
+   "deadline": null,
+   "note": "Motion carries at turn 28, but a vote is not acceptance by the city manager (rule 1). X's turn-12 'we are going to put together a great package' was dropped: it is an optimistic report with an unclear 'we', not an undertaking."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "assemble a recruitment team to develop an incentive package to attract a large corporation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Recommendation to direct city manager to assemble a recruitment team. To develop an incentive package"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 16.03880451899022,
+   "cost_usd": 0.110166,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9539,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1681,
+    "output_tokens_details": {
+     "thinking_tokens": 547
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9539,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1681,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9539,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9539
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Clerk",
+      "evidence": "Item 25 is a communication from Councilwoman Gonzalez"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilwoman Gonzalez",
+      "evidence": "We'll go to Councilwoman Gonzalez."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Vice Mayor (presiding)",
+      "evidence": "Yes, thank you, Vice Mayor."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilman Pearce",
+      "evidence": "Thank you, Councilman Pearce."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "John Keisler, Economic and Property Development Department",
+      "evidence": "I just have a couple of questions for John Keisler."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Catherine Ashton (councilmember; likely transcription error)",
+      "evidence": "Catherine Ashton."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "public commenter",
+      "evidence": "Is any public comment on this item?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Recommendation to direct city manager to assemble a recruitment team. To develop an incentive package"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "assemble a recruitment team to develop an incentive package to attract a large corporation",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Motion carries at turn 28, but a vote is not acceptance by the city manager (rule 1). X's turn-12 'we are going to put together a great package' was dropped: it is an optimistic report with an unclear 'we', not an undertaking."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:44"
+}

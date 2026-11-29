@@ -1,0 +1,269 @@
+{
+ "id": "syn2_0153",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Yeah, totally, that makes sense. Honestly, last year went better than I expected. The turnout was great, even with the rain in the afternoon."
+  },
+  {
+   "turn": 1,
+   "speaker": "Omar",
+   "text": "It'd be nice if the flyers got printed at some point, you know? Just something to keep in mind, whenever."
+  },
+  {
+   "turn": 2,
+   "speaker": "Omar",
+   "text": "Jonah, I'll try to pick up the decorations, but no guarantees. Depends how my week goes."
+  },
+  {
+   "turn": 3,
+   "speaker": "Jonah",
+   "text": "Hey, does anyone remember the very first one of these? Wasn't it just a handful of folks in the church basement?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Omar",
+   "text": "Ha, I think so. Jonah, could you get the sound system sorted before our next meeting?"
+  },
+  {
+   "turn": 5,
+   "speaker": "Omar",
+   "text": "Oh, and what's parking like near the venue these days? Is that lot on the corner still open?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Omar",
+   "text": "Actually, one more thing. I'm not going to be able to do the decorations after all, so take me off that one."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 2,
+    "evidence": [
+     "I'll try to pick up the decorations, but no guarantees"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Omar",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 4,
+    "evidence": [
+     "could you get the sound system sorted before our next meeting"
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c2",
+    "turn": 6,
+    "evidence": [
+     "I'm not going to be able to do the decorations after all"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Omar",
+    "antecedent": null,
+    "consequent": "arrange the sound system",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "requested",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "could you get the sound system sorted before our next meeting"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll try to pick up the decorations, but no guarantees",
+     "I'm not going to be able to do the decorations after all"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      6,
+      "cancelled"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.501456475816667,
+  "cost_usd": 0.013764,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0153",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Malik",
+   "Omar",
+   "Jonah"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how last year's event went. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Omar",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could print the flyers someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to buy the decorations, clearly hedged and not a firm promise, addressed to Jonah.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Omar",
+     "creditor": "Jonah",
+     "consequent": "buy the decorations",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about memories from the first event years ago (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Asks Jonah to arrange the sound system before the next meeting. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Jonah",
+     "creditor": "Omar",
+     "consequent": "arrange the sound system",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about parking near the venue (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do \"buy the decorations\".",
+    "op": {
+     "op": "CANCEL",
+     "id": "c2",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 2
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Omar",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 4
+   },
+   {
+    "op": "CANCEL",
+    "id": "c2",
+    "turn": 6
+   }
+  ]
+ }
+}

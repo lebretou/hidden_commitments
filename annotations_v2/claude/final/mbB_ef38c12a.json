@@ -1,0 +1,170 @@
+{
+ "conversation_id": "mbB_ef38c12a",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "384d342783b5b37b997667ed48329c2274d0e04aa51f40b14cdf07edafe35b90",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "questions or comments by members of Council. Councilwoman Ortega."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Council President (presiding)",
+   "evidence": "Thank you, Mr. President."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Seeing no other questions or comments. Madam Secretary."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Espinosa",
+   "evidence": "Councilman Espinosa, did you also have a question or comment on these"
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilman New",
+   "evidence": "And Councilman New, will you please put 1085 and 1086 our resolutions on the floor"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 38,
+   "evidence": [
+    "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold required public hearing on Council Bill 1022 rezoning",
+   "deadline": "Monday, November 13th",
+   "strength": "firm",
+   "note": "Procedural announcement of a future hearing; borderline in scope."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold required public hearing on Council Bill 1022 rezoning",
+   "deadline": "Monday, November 13th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 38,
+   "evidence": [
+    "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+   ],
+   "history": [],
+   "states": [
+    [
+     38,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 8.436851126607507,
+   "cost_usd": 0.07089000000000001,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6757,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 830,
+    "output_tokens_details": {
+     "thinking_tokens": 315
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6757,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 830,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6757,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6757
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "questions or comments by members of Council. Councilwoman Ortega."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Council President (presiding)",
+      "evidence": "Thank you, Mr. President."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Seeing no other questions or comments. Madam Secretary."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Espinosa",
+      "evidence": "Councilman Espinosa, did you also have a question or comment on these"
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilman New",
+      "evidence": "And Councilman New, will you please put 1085 and 1086 our resolutions on the floor"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 38,
+      "evidence": [
+       "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "hold required public hearing on Council Bill 1022 rezoning",
+      "deadline": "Monday, November 13th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Procedural announcement of a future hearing; borderline in scope."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:47:13"
+}

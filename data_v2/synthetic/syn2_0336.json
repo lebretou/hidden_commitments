@@ -1,0 +1,334 @@
+{
+ "id": "syn2_0336",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Marcus",
+   "text": "Honestly, it'd be nice if the quarterly roadmap slides got put together at some point. They're getting pretty stale. Anyway, not urgent."
+  },
+  {
+   "turn": 1,
+   "speaker": "Theo",
+   "text": "Marcus, could you set up the staging environment by Friday? We really need it before the next round of QA."
+  },
+  {
+   "turn": 2,
+   "speaker": "Theo",
+   "text": "And, I don't know, it would be good if the load test got run eventually too. Just kind of floating that out there."
+  },
+  {
+   "turn": 3,
+   "speaker": "Marcus",
+   "text": "Yeah, sure, I'll set up the staging environment. Friday works."
+  },
+  {
+   "turn": 4,
+   "speaker": "Marcus",
+   "text": "Ha, Theo, you're always floating things out there. Did either of you see that story about the big chip merger falling through? Wild week for that whole sector."
+  },
+  {
+   "turn": 5,
+   "speaker": "Marcus",
+   "text": "Oh, Lena, if you want, I could update the onboarding flow mockups by Thursday for you. Only if that's helpful."
+  },
+  {
+   "turn": 6,
+   "speaker": "Lena",
+   "text": "Yes, please, Marcus, that'd be great. Go for it."
+  },
+  {
+   "turn": 7,
+   "speaker": "Marcus",
+   "text": "Okay, quick update: the onboarding flow mockups are updated now. All done."
+  },
+  {
+   "turn": 8,
+   "speaker": "Marcus",
+   "text": "I swear, half my week goes to fighting tools that are supposed to save time. Everything wants its own login and its own notifications, and somehow none of them talk to each other."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Theo",
+    "name_or_role": "Theo",
+    "evidence": "Theo"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Theo",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 1,
+    "evidence": [
+     "Marcus, could you set up the staging environment by Friday?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3,
+    "evidence": [
+     "Yeah, sure, I'll set up the staging environment."
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Lena",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "turn": 5,
+    "evidence": [
+     "I could update the onboarding flow mockups by Thursday for you"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 6,
+    "evidence": [
+     "Yes, please, Marcus, that'd be great. Go for it."
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 7,
+    "evidence": [
+     "the onboarding flow mockups are updated now. All done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "update the onboarding flow mockups",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "I could update the onboarding flow mockups by Thursday for you",
+     "Yes, please, Marcus, that'd be great. Go for it.",
+     "the onboarding flow mockups are updated now. All done."
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "offered"
+     ],
+     [
+      6,
+      "active"
+     ],
+     [
+      7,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Theo",
+    "antecedent": null,
+    "consequent": "set up the staging environment",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Marcus, could you set up the staging environment by Friday?",
+     "Yeah, sure, I'll set up the staging environment."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.907275930978358,
+  "cost_usd": 0.0251138,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0336",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Lena",
+   "Marcus",
+   "Theo"
+  ],
+  "specs": [
+   {
+    "speaker": "Marcus",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could prepare the quarterly roadmap slides someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Asks Marcus to set up the staging environment by Friday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Marcus",
+     "creditor": "Theo",
+     "consequent": "set up the staging environment",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Theo",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could run the load test someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"set up the staging environment\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an industry news story. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Offers to update the onboarding flow mockups by Thursday for Lena, if Lena wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Marcus",
+     "creditor": "Lena",
+     "consequent": "update the onboarding flow mockups",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Accepts Marcus's offer about \"update the onboarding flow mockups\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Reports that \"update the onboarding flow mockups\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on tooling frustrations in general. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Theo",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Lena",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "turn": 5
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 6
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 7
+   }
+  ]
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "conversation_id": "mbB_6543a302",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "the chair (presiding councilmember); diarization also merges Councilmember Herbold's remarks into S0",
+   "evidence": "The bill passes and the chair will sign it."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Peterson",
+   "evidence": "This is Councilmember Peterson. I've got a question."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 10,
+   "evidence": [
+    "I would be perfectly happy to take a look at this at this policy at the appropriate time."
+   ],
+   "debtor": "S0",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "revisit the amendment's tier-consistency policy",
+   "deadline": "at the appropriate time",
+   "strength": "tentative",
+   "note": "Spoken by Councilmember Herbold but diarized as S0."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 14,
+   "evidence": [
+    "I will I will I will send you the the language that I received from the mayor's office.",
+    "I'll send it to you as well."
+   ],
+   "debtor": "S0",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "send Peterson the mayor's office language on the amendment",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Spoken by Councilmember Herbold but diarized as S0."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 16,
+   "evidence": [
+    "we will again come back to this question about second safely and see what other clean up legislation is needed.",
+    "So we will engage in the robust stakeholder engagement of that process as well"
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "return to paid sick/safe leave cleanup legislation with stakeholder engagement",
+   "deadline": "when times come back to normal",
+   "strength": "firm",
+   "note": "One undertaking (stakeholder engagement is part of the same process); merged X's c3/c4. 'We will' is firm; only the timing is hedged."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 40,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 119754",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "revisit the amendment's tier-consistency policy",
+   "deadline": "at the appropriate time",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "I would be perfectly happy to take a look at this at this policy at the appropriate time."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S0",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "send Peterson the mayor's office language on the amendment",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "I will I will I will send you the the language that I received from the mayor's office.",
+    "I'll send it to you as well."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "return to paid sick/safe leave cleanup legislation with stakeholder engagement",
+   "deadline": "when times come back to normal",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "we will again come back to this question about second safely and see what other clean up legislation is needed.",
+    "So we will engage in the robust stakeholder engagement of that process as well"
+   ],
+   "history": [],
+   "states": [
+    [
+     16,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 119754",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 40,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     40,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 19.892724598757923,
+   "cost_usd": 0.141182,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12161,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2183,
+    "output_tokens_details": {
+     "thinking_tokens": 930
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 12161,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2183,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 12161,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 12161
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "the chair (presiding councilmember); diarization also merges Councilmember Herbold's remarks into S0",
+      "evidence": "The bill passes and the chair will sign it."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Peterson",
+      "evidence": "This is Councilmember Peterson. I've got a question."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 10,
+      "evidence": [
+       "I would be perfectly happy to take a look at this at this policy at the appropriate time."
+      ],
+      "debtor": "S0",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "revisit the amendment's tier-consistency policy",
+      "deadline": "at the appropriate time",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Spoken by Councilmember Herbold but diarized as S0."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 14,
+      "evidence": [
+       "I will I will I will send you the the language that I received from the mayor's office.",
+       "I'll send it to you as well."
+      ],
+      "debtor": "S0",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "send Peterson the mayor's office language on the amendment",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Spoken by Councilmember Herbold but diarized as S0."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 16,
+      "evidence": [
+       "we will again come back to this question about second safely and see what other clean up legislation is needed.",
+       "So we will engage in the robust stakeholder engagement of that process as well"
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "return to paid sick/safe leave cleanup legislation with stakeholder engagement",
+      "deadline": "when times come back to normal",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "One undertaking (stakeholder engagement is part of the same process); merged X's c3/c4. 'We will' is firm; only the timing is hedged."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 40,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Council Bill 119754",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:18:52"
+}

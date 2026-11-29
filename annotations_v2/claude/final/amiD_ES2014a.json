@@ -1,0 +1,643 @@
+{
+ "conversation_id": "amiD_ES2014a",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "9606104f89859bcb69ac1d12888c56e814f73f2aa09fdcfed77fd3db3ab02793",
+ "participants": [
+  {
+   "speaker": "ME",
+   "name_or_role": "Robin, Marketing Manager",
+   "evidence": "I'm Robin. I'm the Marketing Manager."
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "Louisa, User Interface Designer",
+   "evidence": "I'm Louisa. I'm the User Interface Designer."
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "Nick, Industrial Designer",
+   "evidence": "I'm Nick. I am the Industrial Designer."
+  },
+  {
+   "speaker": "PM",
+   "name_or_role": "Alastair, project leader",
+   "evidence": "And I'm Alastair and I'm the project leader."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 67,
+   "evidence": [
+    "Oh I w um basically I'll get back to you on that."
+   ],
+   "debtor": "PM",
+   "creditor": "UI",
+   "antecedent": null,
+   "consequent": "get back on whether remote is TV-only or combined",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 102,
+   "evidence": [
+    "for I_D_. For U_I_D_ the technical functions design."
+   ],
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "prepare the working design",
+   "deadline": "next meeting in thirty minutes",
+   "note": "Assignment read from agenda slide; 'the working design' is in turn 100, continued in turn 102."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 102,
+   "evidence": [
+    "For U_I_D_ the technical functions design."
+   ],
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "prepare the technical functions design",
+   "deadline": "next meeting in thirty minutes"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 102,
+   "evidence": [
+    "Marketing, the user requirement specification."
+   ],
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "prepare the user requirement specification",
+   "deadline": "next meeting in thirty minutes"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 102,
+   "evidence": [
+    "I guess I'll try and write up some minutes of uh this meeting"
+   ],
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "write up minutes of this meeting and give them to the team",
+   "deadline": "for the next meeting",
+   "strength": "tentative",
+   "note": "Creditor is the team (ME, UI, ID)."
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 110,
+   "evidence": [
+    "shall we make it just a T_V_. Okay?"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "PM settles the TV-only question in the meeting; this arguably discharges the get-back-to-you promise."
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 110,
+   "evidence": [
+    "And I'll do minutes and and we'll see you in half and hour."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "strength",
+   "value": "firm",
+   "note": "Restated more firmly."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "PM",
+   "creditor": "UI",
+   "antecedent": null,
+   "consequent": "get back on whether remote is TV-only or combined",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 67,
+   "evidence": [
+    "Oh I w um basically I'll get back to you on that.",
+    "shall we make it just a T_V_. Okay?"
+   ],
+   "history": [],
+   "states": [
+    [
+     67,
+     "active"
+    ],
+    [
+     110,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "prepare the working design",
+   "deadline": "next meeting in thirty minutes",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 102,
+   "evidence": [
+    "for I_D_. For U_I_D_ the technical functions design."
+   ],
+   "history": [],
+   "states": [
+    [
+     102,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "prepare the technical functions design",
+   "deadline": "next meeting in thirty minutes",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 102,
+   "evidence": [
+    "For U_I_D_ the technical functions design."
+   ],
+   "history": [],
+   "states": [
+    [
+     102,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "prepare the user requirement specification",
+   "deadline": "next meeting in thirty minutes",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 102,
+   "evidence": [
+    "Marketing, the user requirement specification."
+   ],
+   "history": [],
+   "states": [
+    [
+     102,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "write up minutes of this meeting and give them to the team",
+   "deadline": "for the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 102,
+   "evidence": [
+    "I guess I'll try and write up some minutes of uh this meeting",
+    "And I'll do minutes and and we'll see you in half and hour."
+   ],
+   "history": [
+    {
+     "turn": 110,
+     "op": "REVISE",
+     "field": "strength",
+     "old": "tentative",
+     "new": "firm"
+    }
+   ],
+   "states": [
+    [
+     102,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.18768353899941,
+   "cost_usd": 0.115854,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9390,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2025,
+    "output_tokens_details": {
+     "thinking_tokens": 773
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9390,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2025,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9390,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9390
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "ME",
+      "name_or_role": "Robin, Marketing Manager",
+      "evidence": "I'm Robin. I'm the Marketing Manager."
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "Louisa, User Interface Designer",
+      "evidence": "I'm Louisa. I'm the User Interface Designer."
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Nick, Industrial Designer",
+      "evidence": "I'm Nick. I am the Industrial Designer."
+     },
+     {
+      "speaker": "PM",
+      "name_or_role": "Alastair, project leader",
+      "evidence": "And I'm Alastair and I'm the project leader."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 67,
+      "evidence": [
+       "Oh I w um basically I'll get back to you on that."
+      ],
+      "debtor": "PM",
+      "creditor": "UI",
+      "antecedent": null,
+      "consequent": "get back on whether remote is TV-only or combined",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 102,
+      "evidence": [
+       "Okay, so we've got um the working design",
+       "for I_D_."
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "prepare the working design",
+      "deadline": "next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Assignment read from agenda slide; evidence spans turns 100 and 102."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 102,
+      "evidence": [
+       "For U_I_D_ the technical functions design."
+      ],
+      "debtor": "UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "prepare the technical functions design",
+      "deadline": "next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 102,
+      "evidence": [
+       "Marketing, the user requirement specification."
+      ],
+      "debtor": "ME",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "prepare the user requirement specification",
+      "deadline": "next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 102,
+      "evidence": [
+       "I guess I'll try and write up some minutes of uh this meeting"
+      ],
+      "debtor": "PM",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "write up minutes of this meeting and give them to the team",
+      "deadline": "for the next meeting",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Creditor is the team (ME, UI, ID)."
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 110,
+      "evidence": [
+       "shall we make it just a T_V_. Okay?"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "PM resolves the TV-only question in the meeting; arguably discharges the get-back-to-you promise."
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 110,
+      "evidence": [
+       "And I'll do minutes and and we'll see you in half and hour."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "strength",
+      "value": "firm",
+      "note": "Restated more firmly."
+     }
+    ]
+   }
+  },
+  {
+   "seconds": 11.898857803083956,
+   "cost_usd": 0.117266,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10799,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1532,
+    "output_tokens_details": {
+     "thinking_tokens": 204
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 10799,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1532,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 10799,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 10799
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "ME",
+      "name_or_role": "Robin, Marketing Manager",
+      "evidence": "I'm Robin. I'm the Marketing Manager."
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "Louisa, User Interface Designer",
+      "evidence": "I'm Louisa. I'm the User Interface Designer."
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Nick, Industrial Designer",
+      "evidence": "I'm Nick. I am the Industrial Designer."
+     },
+     {
+      "speaker": "PM",
+      "name_or_role": "Alastair, project leader",
+      "evidence": "And I'm Alastair and I'm the project leader."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 67,
+      "evidence": [
+       "Oh I w um basically I'll get back to you on that."
+      ],
+      "debtor": "PM",
+      "creditor": "UI",
+      "antecedent": null,
+      "consequent": "get back on whether remote is TV-only or combined",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 102,
+      "evidence": [
+       "for I_D_. For U_I_D_ the technical functions design."
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "prepare the working design",
+      "deadline": "next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Assignment read from agenda slide; 'the working design' is in turn 100, continued in turn 102."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 102,
+      "evidence": [
+       "For U_I_D_ the technical functions design."
+      ],
+      "debtor": "UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "prepare the technical functions design",
+      "deadline": "next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 102,
+      "evidence": [
+       "Marketing, the user requirement specification."
+      ],
+      "debtor": "ME",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "prepare the user requirement specification",
+      "deadline": "next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 102,
+      "evidence": [
+       "I guess I'll try and write up some minutes of uh this meeting"
+      ],
+      "debtor": "PM",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "write up minutes of this meeting and give them to the team",
+      "deadline": "for the next meeting",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Creditor is the team (ME, UI, ID)."
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 110,
+      "evidence": [
+       "shall we make it just a T_V_. Okay?"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "PM settles the TV-only question in the meeting; this arguably discharges the get-back-to-you promise."
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 110,
+      "evidence": [
+       "And I'll do minutes and and we'll see you in half and hour."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "strength",
+      "value": "firm",
+      "note": "Restated more firmly."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:38:39"
+}

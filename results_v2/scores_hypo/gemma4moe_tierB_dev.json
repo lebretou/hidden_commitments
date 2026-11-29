@@ -1,0 +1,375 @@
+{
+ "model": "gemma4moe",
+ "tier": "tierB",
+ "split": "dev",
+ "score_py": {
+  "subject": "gemma4moe",
+  "n_conversations": 2,
+  "n_questions": 2,
+  "qa": {
+   "hybrid": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 2,
+    "chance": 0.25
+   },
+   "q_only": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "chance": 0.25
+   },
+   "tracker_formal": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "chance": 0.25
+   },
+   "transcript": {
+    "acc": 0.5,
+    "ci95": [
+     0.0,
+     1.0
+    ],
+    "n": 2,
+    "chance": 0.25
+   }
+  },
+  "qa_by_type": {
+   "hybrid": {
+    "hypothetical": {
+     "acc": 0.0,
+     "n": 2
+    }
+   },
+   "q_only": {
+    "hypothetical": {
+     "acc": 1.0,
+     "n": 2
+    }
+   },
+   "tracker_formal": {
+    "hypothetical": {
+     "acc": 1.0,
+     "n": 2
+    }
+   },
+   "transcript": {
+    "hypothetical": {
+     "acc": 0.5,
+     "n": 2
+    }
+   }
+  },
+  "qa_by_level": {
+   "hybrid": {},
+   "q_only": {},
+   "tracker_formal": {},
+   "transcript": {}
+  },
+  "qa_by_selection": {
+   "hybrid": {
+    "cue_weighted": {
+     "acc": 0.0,
+     "n": 1
+    },
+    "uniform": {
+     "acc": 0.0,
+     "n": 1
+    }
+   },
+   "q_only": {
+    "cue_weighted": {
+     "acc": 1.0,
+     "n": 1
+    },
+    "uniform": {
+     "acc": 1.0,
+     "n": 1
+    }
+   },
+   "tracker_formal": {
+    "cue_weighted": {
+     "acc": 1.0,
+     "n": 1
+    },
+    "uniform": {
+     "acc": 1.0,
+     "n": 1
+    }
+   },
+   "transcript": {
+    "cue_weighted": {
+     "acc": 0.0,
+     "n": 1
+    },
+    "uniform": {
+     "acc": 1.0,
+     "n": 1
+    }
+   }
+  },
+  "qa_final_only": {
+   "hybrid": {
+    "acc": 0.0,
+    "n": 1
+   },
+   "q_only": {
+    "acc": 1.0,
+    "n": 1
+   },
+   "tracker_formal": {
+    "acc": 1.0,
+    "n": 1
+   },
+   "transcript": {
+    "acc": 1.0,
+    "n": 1
+   }
+  },
+  "paired": {
+   "tracker_formal_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 2,
+    "other_only_correct": 0,
+    "p_mcnemar": 0.5
+   },
+   "tracker_formal_vs_q_only": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "p_mcnemar": 1.0
+   },
+   "tracker_formal_vs_transcript": {
+    "n": 2,
+    "ref_only_correct": 1,
+    "other_only_correct": 0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 1,
+    "other_only_correct": 0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_q_only": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 1,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 1,
+    "p_mcnemar": 1.0
+   }
+  },
+  "extraction": {},
+  "cost": {
+   "hybrid": {
+    "prompt": 3446.0,
+    "completion": 30.5,
+    "seconds": 0.3681525229476392,
+    "calls": 1.0,
+    "per": "conversation"
+   },
+   "q_only": {
+    "prompt": 262.5,
+    "completion": 31.5,
+    "seconds": 0.31009042472578585,
+    "calls": 1.0,
+    "per": "conversation"
+   },
+   "tracker_formal": {
+    "prompt": 913.5,
+    "completion": 30.5,
+    "seconds": 0.2640026689041406,
+    "calls": 1.0,
+    "per": "conversation"
+   },
+   "transcript": {
+    "prompt": 2774.0,
+    "completion": 32.0,
+    "seconds": 0.3375685862265527,
+    "calls": 1.0,
+    "per": "conversation"
+   }
+  }
+ },
+ "qa": {
+  "q_only": {
+   "acc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 2,
+   "n_conv": 2
+  },
+  "transcript": {
+   "acc": 0.5,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "n": 2,
+   "n_conv": 2
+  },
+  "tracker_formal": {
+   "acc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 2,
+   "n_conv": 2
+  },
+  "hybrid": {
+   "acc": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 2,
+   "n_conv": 2
+  }
+ },
+ "by_kind": {
+  "q_only": {
+   "holds": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2
+   }
+  },
+  "transcript": {
+   "holds": {
+    "acc": 0.5,
+    "ci95": [
+     0.0,
+     1.0
+    ],
+    "n": 2
+   }
+  },
+  "tracker_formal": {
+   "holds": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2
+   }
+  },
+  "hybrid": {
+   "holds": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 2
+   }
+  }
+ },
+ "by_gold": {
+  "q_only": {
+   "No one has committed to it": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2
+   }
+  },
+  "transcript": {
+   "No one has committed to it": {
+    "acc": 0.5,
+    "ci95": [
+     0.0,
+     1.0
+    ],
+    "n": 2
+   }
+  },
+  "tracker_formal": {
+   "No one has committed to it": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2
+   }
+  },
+  "hybrid": {
+   "No one has committed to it": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 2
+   }
+  }
+ },
+ "paired": {
+  "transcript_vs_hybrid": {
+   "n": 2,
+   "ref_only_correct": 1,
+   "other_only_correct": 0,
+   "delta": -0.5,
+   "p_mcnemar": 1.0
+  },
+  "transcript_vs_tracker_formal": {
+   "n": 2,
+   "ref_only_correct": 0,
+   "other_only_correct": 1,
+   "delta": 0.5,
+   "p_mcnemar": 1.0
+  },
+  "transcript_vs_q_only": {
+   "n": 2,
+   "ref_only_correct": 0,
+   "other_only_correct": 1,
+   "delta": 0.5,
+   "p_mcnemar": 1.0
+  },
+  "tracker_formal_vs_hybrid": {
+   "n": 2,
+   "ref_only_correct": 2,
+   "other_only_correct": 0,
+   "delta": -1.0,
+   "p_mcnemar": 0.5
+  }
+ },
+ "wording_baseline": {
+  "acc": 1.0,
+  "majority_option": {
+   "holds": "No one has committed to it",
+   "fails": null
+  },
+  "chance_by_position": 0.25,
+  "gold_option_counts": {
+   "No one has committed to it": 2
+  },
+  "kind_counts": {
+   "holds": 2
+  }
+ }
+}

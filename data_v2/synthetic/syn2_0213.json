@@ -1,0 +1,403 @@
+{
+ "id": "syn2_0213",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Omar",
+   "text": "Before we start, how are the new interns settling in? I saw a couple of them wandering around the third floor looking a bit lost on Monday."
+  },
+  {
+   "turn": 1,
+   "speaker": "Omar",
+   "text": "Oh, and Grace, about the human ratings: if the IRB amendment gets approved, I'll collect them for you. If it doesn't come through, though, I can't touch them."
+  },
+  {
+   "turn": 2,
+   "speaker": "Lena",
+   "text": "Can we talk about the coffee machine for a second? It's making that grinding noise again, and honestly I think it's on its last legs."
+  },
+  {
+   "turn": 3,
+   "speaker": "Grace",
+   "text": "Ha, noted, Lena. Okay, Omar, could you rerun the ablation experiments by Wednesday?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Grace",
+   "text": "And at some point it'd be nice if the poster got put together, I guess. No rush on that, it's just kind of floating out there."
+  },
+  {
+   "turn": 5,
+   "speaker": "Omar",
+   "text": "Yeah, sure, I'll rerun the ablation experiments."
+  },
+  {
+   "turn": 6,
+   "speaker": "Omar",
+   "text": "Man, this rain, though. My commute took almost an hour this morning because the bridge was backed up."
+  },
+  {
+   "turn": 7,
+   "speaker": "Grace",
+   "text": "Ugh, sorry. Also, it'd be great if the GPU cluster time got booked eventually. It always fills up faster than we expect."
+  },
+  {
+   "turn": 8,
+   "speaker": "Omar",
+   "text": "Actually, Lena, would you be able to take over the ablation reruns from me? My week just got a lot more crowded."
+  },
+  {
+   "turn": 9,
+   "speaker": "Grace",
+   "text": "Speaking of crowded, conference flights are getting pricey. The hotel block near the venue is apparently almost gone too."
+  },
+  {
+   "turn": 10,
+   "speaker": "Lena",
+   "text": "Sure, Omar, I can take the ablation reruns off your hands."
+  },
+  {
+   "turn": 11,
+   "speaker": "Omar",
+   "text": "Thanks, Lena, really appreciate it. Did anyone else think last week's reading group paper oversold its results? The baselines seemed kind of weak to me."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Grace",
+    "consequent": "collect the human ratings",
+    "antecedent": "the IRB amendment is approved",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "if the IRB amendment gets approved, I'll collect them for you"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Grace",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 3,
+    "evidence": [
+     "Omar, could you rerun the ablation experiments by Wednesday?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "Yeah, sure, I'll rerun the ablation experiments."
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Lena",
+    "turn": 8,
+    "evidence": [
+     "Lena, would you be able to take over the ablation reruns from me?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 10,
+    "evidence": [
+     "I can take the ablation reruns off your hands"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Grace",
+    "antecedent": "the IRB amendment is approved",
+    "consequent": "collect the human ratings",
+    "deadline": null,
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "if the IRB amendment gets approved, I'll collect them for you"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "rerun the ablation experiments",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "Omar, could you rerun the ablation experiments by Wednesday?",
+     "Yeah, sure, I'll rerun the ablation experiments."
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ],
+     [
+      10,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Lena",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "rerun the ablation experiments",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c2",
+    "created_at": 8,
+    "evidence": [
+     "Lena, would you be able to take over the ablation reruns from me?",
+     "I can take the ablation reruns off your hands"
+    ],
+    "history": [],
+    "states": [
+     [
+      8,
+      "requested"
+     ],
+     [
+      10,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.708094427827746,
+  "cost_usd": 0.030573799999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0213",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Kenji",
+   "Grace",
+   "Omar",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the new interns are settling in (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Promises Grace to collect the human ratings, but only if the IRB amendment is approved.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Omar",
+     "creditor": "Grace",
+     "consequent": "collect the human ratings",
+     "antecedent": "the IRB amendment is approved",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Talks about the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Grace",
+    "kind": "EVENT",
+    "spec": "Asks Omar to rerun the ablation experiments by Wednesday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Omar",
+     "creditor": "Grace",
+     "consequent": "rerun the ablation experiments",
+     "antecedent": null,
+     "deadline": "by Wednesday",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Grace",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could prepare the poster someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 4
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"rerun the ablation experiments\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the weather and the commute. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Grace",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could book the GPU cluster time someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 7
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Asks Lena to take over \"rerun the ablation experiments\" from Omar. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c2",
+     "debtor": "Lena",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Talks about conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 9
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"rerun the ablation experiments\" from Omar.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 10
+    },
+    "turn": 10
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions last week's reading group paper. No new tasks, promises, offers, or requests.",
+    "turn": 11
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Grace",
+    "consequent": "collect the human ratings",
+    "antecedent": "the IRB amendment is approved",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Grace",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Lena",
+    "turn": 8
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 10
+   }
+  ]
+ }
+}

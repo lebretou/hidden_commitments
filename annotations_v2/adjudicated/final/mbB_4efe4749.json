@@ -1,0 +1,401 @@
+{
+ "conversation_id": "mbB_4efe4749",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Mr. President. Bill, could you address"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Council Secretary",
+   "evidence": "Secretary Roll Call."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Bill Savoy, RTD representative (diarization also merges Dan Cohen of D4 Urban and Councilman Flynn)",
+   "evidence": "My name is Bill Savoy. I am representative of RTD"
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Councilwoman Ortega I'd like to make a few comments."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilman Espinosa (diarization also merges Councilman Brooks)",
+   "evidence": "Thank you, Councilman Espinosa."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Ryan Winterberg, Community Planning and Development",
+   "evidence": "ryan winterberg with Community Planning and development"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 30,
+   "evidence": [
+    "I think our overall goal is that we retain essentially the parking that we currently control"
+   ],
+   "debtor": "RTD",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "retain roughly the thousand parking spaces RTD currently controls",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Stated as a goal by the RTD representative in answer to a councilmember's question; S5 attribution is mixed."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 49,
+   "evidence": [
+    "now it tells me that I got to go look at this to help us sort of guide other things"
+   ],
+   "debtor": "S9",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "review GDP open space approach to guide other station areas",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Personal intention, not a firm undertaking."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 51,
+   "evidence": [
+    "we will have some recommendations in July"
+   ],
+   "debtor": "the committee Chief Tate is spearheading",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "deliver recommendations on development near rail corridors and public safety",
+   "deadline": "July",
+   "strength": "firm",
+   "note": "S7 speaks as a committee member with Councilman Clarke."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 63,
+   "evidence": [
+    "Monday, April 4th. Council will hold a courtesy one one hour courtesy of Public Hearing Council Bill 173"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold one-hour courtesy public hearing on Council Bill 173",
+   "deadline": "Monday, April 4th",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 63,
+   "evidence": [
+    "on Monday, April 25th, Council will hold a required public hearing on Council Bill 183"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold required public hearing on Council Bill 183",
+   "deadline": "Monday, April 25th",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "RTD",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "retain roughly the thousand parking spaces RTD currently controls",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "I think our overall goal is that we retain essentially the parking that we currently control"
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S9",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "review GDP open space approach to guide other station areas",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 49,
+   "evidence": [
+    "now it tells me that I got to go look at this to help us sort of guide other things"
+   ],
+   "history": [],
+   "states": [
+    [
+     49,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the committee Chief Tate is spearheading",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "deliver recommendations on development near rail corridors and public safety",
+   "deadline": "July",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 51,
+   "evidence": [
+    "we will have some recommendations in July"
+   ],
+   "history": [],
+   "states": [
+    [
+     51,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold one-hour courtesy public hearing on Council Bill 173",
+   "deadline": "Monday, April 4th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 63,
+   "evidence": [
+    "Monday, April 4th. Council will hold a courtesy one one hour courtesy of Public Hearing Council Bill 173"
+   ],
+   "history": [],
+   "states": [
+    [
+     63,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold required public hearing on Council Bill 183",
+   "deadline": "Monday, April 25th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 63,
+   "evidence": [
+    "on Monday, April 25th, Council will hold a required public hearing on Council Bill 183"
+   ],
+   "history": [],
+   "states": [
+    [
+     63,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 20.015985418111086,
+   "cost_usd": 0.19257400000000002,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 18290,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2301,
+    "output_tokens_details": {
+     "thinking_tokens": 510
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 18290,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2301,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 18290,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 18290
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Mr. President. Bill, could you address"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Council Secretary",
+      "evidence": "Secretary Roll Call."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Bill Savoy, RTD representative (diarization also merges Dan Cohen of D4 Urban and Councilman Flynn)",
+      "evidence": "My name is Bill Savoy. I am representative of RTD"
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Councilwoman Ortega I'd like to make a few comments."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilman Espinosa (diarization also merges Councilman Brooks)",
+      "evidence": "Thank you, Councilman Espinosa."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Ryan Winterberg, Community Planning and Development",
+      "evidence": "ryan winterberg with Community Planning and development"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 30,
+      "evidence": [
+       "I think our overall goal is that we retain essentially the parking that we currently control"
+      ],
+      "debtor": "RTD",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "retain roughly the thousand parking spaces RTD currently controls",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Stated as a goal by the RTD representative in answer to a councilmember's question; S5 attribution is mixed."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 49,
+      "evidence": [
+       "now it tells me that I got to go look at this to help us sort of guide other things"
+      ],
+      "debtor": "S9",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "review GDP open space approach to guide other station areas",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Personal intention, not a firm undertaking."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 51,
+      "evidence": [
+       "we will have some recommendations in July"
+      ],
+      "debtor": "the committee Chief Tate is spearheading",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "deliver recommendations on development near rail corridors and public safety",
+      "deadline": "July",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S7 speaks as a committee member with Councilman Clarke."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 63,
+      "evidence": [
+       "Monday, April 4th. Council will hold a courtesy one one hour courtesy of Public Hearing Council Bill 173"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "hold one-hour courtesy public hearing on Council Bill 173",
+      "deadline": "Monday, April 4th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 63,
+      "evidence": [
+       "on Monday, April 25th, Council will hold a required public hearing on Council Bill 183"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "hold required public hearing on Council Bill 183",
+      "deadline": "Monday, April 25th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:41:07"
+}

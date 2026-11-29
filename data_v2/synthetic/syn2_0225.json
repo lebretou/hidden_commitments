@@ -1,0 +1,385 @@
+{
+ "id": "syn2_0225",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Felix",
+   "text": "Okay, Kenji, I'll take care of it — I'll prepare the poster. You don't need to worry about that one."
+  },
+  {
+   "turn": 1,
+   "speaker": "Kenji",
+   "text": "Thanks, Felix. You know, it'd probably be nice if the camera-ready PDF got another look at some point. Just a thought, nothing urgent."
+  },
+  {
+   "turn": 2,
+   "speaker": "Kenji",
+   "text": "Rosa, on the eval side — I'll update the evaluation scripts for you by Thursday, assuming the advisor approves the budget. If that doesn't go through, it'll have to wait."
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Actually, scratch Thursday — I can get the evaluation scripts updated by Wednesday instead."
+  },
+  {
+   "turn": 4,
+   "speaker": "Kenji",
+   "text": "Unrelated, but is it just me, or is Figure 3 in the draft kind of confusing? Why are there two y-axes on that one?"
+  },
+  {
+   "turn": 5,
+   "speaker": "Rosa",
+   "text": "Ha, I wondered that too. Anyway, Kenji — if the new dataset arrives, I'll email the dataset authors by Friday noon. Promise."
+  },
+  {
+   "turn": 6,
+   "speaker": "Felix",
+   "text": "Speaking of which, that keynote last week was honestly better than I expected. The speaker was a bit rushed at the end, but the framing was really sharp."
+  },
+  {
+   "turn": 7,
+   "speaker": "Rosa",
+   "text": "Oh, quick update — the dataset came in, so I've already emailed the dataset authors. That's done."
+  },
+  {
+   "turn": 8,
+   "speaker": "Rosa",
+   "text": "And Felix, I agree about the keynote, mostly. I thought the Q&A was the best part, actually — way more candid than the talk itself."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Felix",
+    "creditor": "Kenji",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll take care of it — I'll prepare the poster"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Rosa",
+    "consequent": "update the evaluation scripts",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll update the evaluation scripts for you by Thursday, assuming the advisor approves"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 3,
+    "evidence": [
+     "I can get the evaluation scripts updated by Wednesday instead"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Kenji",
+    "consequent": "email the dataset authors",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 5,
+    "evidence": [
+     "if the new dataset arrives, I'll email the dataset authors by Friday noon"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 7,
+    "evidence": [
+     "I've already emailed the dataset authors. That's done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Kenji",
+    "antecedent": "the new dataset arrives",
+    "consequent": "email the dataset authors",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "if the new dataset arrives, I'll email the dataset authors by Friday noon",
+     "I've already emailed the dataset authors. That's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "conditional"
+     ],
+     [
+      7,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Rosa",
+    "antecedent": "the advisor approves the budget",
+    "consequent": "update the evaluation scripts",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll update the evaluation scripts for you by Thursday, assuming the advisor approves",
+     "I can get the evaluation scripts updated by Wednesday instead"
+    ],
+    "history": [
+     {
+      "turn": 3,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Thursday",
+      "new": "by Wednesday"
+     }
+    ],
+    "states": [
+     [
+      2,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Felix",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "prepare the poster",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll take care of it — I'll prepare the poster"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.32001578900963,
+  "cost_usd": 0.0266938,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0225",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Kenji",
+   "Rosa",
+   "Felix"
+  ],
+  "specs": [
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Clearly promises Kenji to prepare the poster.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Felix",
+     "creditor": "Kenji",
+     "consequent": "prepare the poster",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could review the camera-ready PDF someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Promises Rosa to update the evaluation scripts by Thursday, but only if the advisor approves the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Rosa",
+     "consequent": "update the evaluation scripts",
+     "antecedent": "the advisor approves the budget",
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Says \"update the evaluation scripts\" will now be done by Wednesday instead of by Thursday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Wednesday",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a confusing plot in the draft (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Promises Kenji to email the dataset authors by Friday noon, but only if the new dataset arrives.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Rosa",
+     "creditor": "Kenji",
+     "consequent": "email the dataset authors",
+     "antecedent": "the new dataset arrives",
+     "deadline": "by Friday noon",
+     "strength": "firm",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Reports that \"email the dataset authors\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Felix",
+    "creditor": "Kenji",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Rosa",
+    "consequent": "update the evaluation scripts",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Kenji",
+    "consequent": "email the dataset authors",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 5
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 7
+   }
+  ]
+ }
+}

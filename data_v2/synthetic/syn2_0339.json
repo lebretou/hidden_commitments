@@ -1,0 +1,363 @@
+{
+ "id": "syn2_0339",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Marcus",
+   "text": "Tomas, I'm hoping to get the event up on our social media sometime early next week. No guarantees though, my week's kind of a mess, but I'll try."
+  },
+  {
+   "turn": 1,
+   "speaker": "Jonah",
+   "text": "Honestly, last year went better than I thought it would. The rain held off until the very end, and people hung around way longer than we'd planned for."
+  },
+  {
+   "turn": 2,
+   "speaker": "Kenji",
+   "text": "Jonah, could you get in touch with the local band before the end of the month?"
+  },
+  {
+   "turn": 3,
+   "speaker": "Jonah",
+   "text": "Actually, I have to back out of that one. I'm not going to be the one reaching out to the band anymore, sorry."
+  },
+  {
+   "turn": 4,
+   "speaker": "Kenji",
+   "text": "Fair enough. Random question, is the farmers market on Elm still running on Saturdays, or did it shut down for the season?"
+  },
+  {
+   "turn": 5,
+   "speaker": "Jonah",
+   "text": "Marcus, if it'd help, I could reserve the community hall for you tomorrow morning. Just say the word."
+  },
+  {
+   "turn": 6,
+   "speaker": "Jonah",
+   "text": "Hmm, wait, tomorrow morning's not going to work after all. I'll get the hall booked by Wednesday instead."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Tomas",
+    "consequent": "post the event on social media",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "tentative",
+    "turn": 0,
+    "evidence": [
+     "hoping to get the event up on our social media sometime early next week"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Kenji",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 2,
+    "evidence": [
+     "could you get in touch with the local band before the end of the month"
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 3,
+    "evidence": [
+     "I'm not going to be the one reaching out to the band anymore"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Marcus",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 5,
+    "evidence": [
+     "I could reserve the community hall for you tomorrow morning"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 6,
+    "evidence": [
+     "I'll get the hall booked by Wednesday instead"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "could you get in touch with the local band before the end of the month",
+     "I'm not going to be the one reaching out to the band anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "requested"
+     ],
+     [
+      3,
+      "cancelled"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Marcus",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "offered",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "I could reserve the community hall for you tomorrow morning",
+     "I'll get the hall booked by Wednesday instead"
+    ],
+    "history": [
+     {
+      "turn": 6,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "tomorrow morning",
+      "new": "by Wednesday"
+     }
+    ],
+    "states": [
+     [
+      5,
+      "offered"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "post the event on social media",
+    "deadline": "early next week",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "hoping to get the event up on our social media sometime early next week"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.945384053047746,
+  "cost_usd": 0.0227138,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0339",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Jonah",
+   "Marcus",
+   "Tomas",
+   "Kenji"
+  ],
+  "specs": [
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to post the event on social media early next week, clearly hedged and not a firm promise, addressed to Tomas.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Marcus",
+     "creditor": "Tomas",
+     "consequent": "post the event on social media",
+     "antecedent": null,
+     "deadline": "early next week",
+     "strength": "tentative",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Talks about how last year's event went. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Asks Jonah to contact the local band by the end of the month. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Jonah",
+     "creditor": "Kenji",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do \"contact the local band\".",
+    "op": {
+     "op": "CANCEL",
+     "id": "c1",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the neighborhood farmers market (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Offers to reserve the community hall tomorrow morning for Marcus, if Marcus wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c2",
+     "debtor": "Jonah",
+     "creditor": "Marcus",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Says \"reserve the community hall\" will now be done by Wednesday instead of tomorrow morning.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Wednesday",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Tomas",
+    "consequent": "post the event on social media",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "tentative",
+    "turn": 0
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Kenji",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 2
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 3
+   },
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Marcus",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 5
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 6
+   }
+  ]
+ }
+}

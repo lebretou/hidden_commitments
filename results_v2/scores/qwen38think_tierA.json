@@ -1,0 +1,275 @@
+{
+ "subject": "qwen38",
+ "n_conversations": 30,
+ "n_questions": 267,
+ "qa": {
+  "hybrid": {
+   "acc": 0.7490636704119851,
+   "ci95": [
+    0.5305466237942122,
+    0.9461279461279462
+   ],
+   "n": 267,
+   "chance": 0.25936329588014984
+  },
+  "q_only": {
+   "acc": 0.25842696629213485,
+   "ci95": [
+    0.21114369501466276,
+    0.3111111111111111
+   ],
+   "n": 267,
+   "chance": 0.25936329588014984
+  },
+  "tracker_formal": {
+   "acc": 0.3146067415730337,
+   "ci95": [
+    0.24922118380062305,
+    0.41025641025641024
+   ],
+   "n": 267,
+   "chance": 0.25936329588014984
+  },
+  "transcript": {
+   "acc": 0.7790262172284644,
+   "ci95": [
+    0.625,
+    0.9173913043478261
+   ],
+   "n": 267,
+   "chance": 0.25936329588014984
+  }
+ },
+ "qa_by_type": {
+  "hybrid": {
+   "status": {
+    "acc": 0.792,
+    "n": 125
+   },
+   "owner": {
+    "acc": 0.7058823529411765,
+    "n": 68
+   },
+   "condition_resolution": {
+    "acc": 0.9090909090909091,
+    "n": 11
+   },
+   "condition": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "deadline": {
+    "acc": 0.5918367346938775,
+    "n": 49
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 4
+   }
+  },
+  "q_only": {
+   "status": {
+    "acc": 0.304,
+    "n": 125
+   },
+   "owner": {
+    "acc": 0.0,
+    "n": 68
+   },
+   "condition_resolution": {
+    "acc": 0.18181818181818182,
+    "n": 11
+   },
+   "condition": {
+    "acc": 0.7,
+    "n": 10
+   },
+   "deadline": {
+    "acc": 0.40816326530612246,
+    "n": 49
+   },
+   "revision": {
+    "acc": 0.5,
+    "n": 4
+   }
+  },
+  "tracker_formal": {
+   "status": {
+    "acc": 0.376,
+    "n": 125
+   },
+   "owner": {
+    "acc": 0.10294117647058823,
+    "n": 68
+   },
+   "condition_resolution": {
+    "acc": 0.18181818181818182,
+    "n": 11
+   },
+   "condition": {
+    "acc": 0.7,
+    "n": 10
+   },
+   "deadline": {
+    "acc": 0.42857142857142855,
+    "n": 49
+   },
+   "revision": {
+    "acc": 0.0,
+    "n": 4
+   }
+  },
+  "transcript": {
+   "status": {
+    "acc": 0.8,
+    "n": 125
+   },
+   "owner": {
+    "acc": 0.7647058823529411,
+    "n": 68
+   },
+   "condition_resolution": {
+    "acc": 0.9090909090909091,
+    "n": 11
+   },
+   "condition": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "deadline": {
+    "acc": 0.6530612244897959,
+    "n": 49
+   },
+   "revision": {
+    "acc": 1.0,
+    "n": 4
+   }
+  }
+ },
+ "qa_by_level": {
+  "hybrid": {},
+  "q_only": {},
+  "tracker_formal": {},
+  "transcript": {}
+ },
+ "qa_final_only": {
+  "hybrid": {
+   "acc": 0.6946107784431138,
+   "n": 167
+  },
+  "q_only": {
+   "acc": 0.25748502994011974,
+   "n": 167
+  },
+  "tracker_formal": {
+   "acc": 0.30538922155688625,
+   "n": 167
+  },
+  "transcript": {
+   "acc": 0.7485029940119761,
+   "n": 167
+  }
+ },
+ "paired": {
+  "tracker_formal_vs_hybrid": {
+   "n": 267,
+   "ref_only_correct": 20,
+   "other_only_correct": 136,
+   "p_mcnemar": 2.148185193413395e-22
+  },
+  "tracker_formal_vs_q_only": {
+   "n": 267,
+   "ref_only_correct": 21,
+   "other_only_correct": 6,
+   "p_mcnemar": 0.005924612283706665
+  },
+  "tracker_formal_vs_transcript": {
+   "n": 267,
+   "ref_only_correct": 20,
+   "other_only_correct": 144,
+   "p_mcnemar": 2.411808406457988e-24
+  },
+  "transcript_vs_hybrid": {
+   "n": 267,
+   "ref_only_correct": 22,
+   "other_only_correct": 14,
+   "p_mcnemar": 0.2429849540349096
+  },
+  "transcript_vs_q_only": {
+   "n": 267,
+   "ref_only_correct": 154,
+   "other_only_correct": 15,
+   "p_mcnemar": 3.124037274738944e-30
+  },
+  "transcript_vs_tracker_formal": {
+   "n": 267,
+   "ref_only_correct": 144,
+   "other_only_correct": 20,
+   "p_mcnemar": 2.411808406457988e-24
+  }
+ },
+ "extraction": {
+  "tracker_formal": {
+   "lexical": {
+    "gold": 121,
+    "pred": 37,
+    "matched": 16,
+    "precision": 0.43243243243243246,
+    "recall": 0.1322314049586777,
+    "f1": 0.20253164556962025,
+    "state_acc": 0.875,
+    "debtor_acc": 0.9375,
+    "creditor_acc": 0.5,
+    "antecedent_presence_acc": 0.875,
+    "antecedent_acc": 0.875,
+    "deadline_acc": 1.0,
+    "revision_acc": null
+   },
+   "judge": {
+    "gold": 121,
+    "pred": 37,
+    "matched": 19,
+    "precision": 0.5135135135135135,
+    "recall": 0.15702479338842976,
+    "f1": 0.24050632911392403,
+    "state_acc": 1.0,
+    "debtor_acc": 0.9473684210526315,
+    "creditor_acc": 0.6842105263157895,
+    "antecedent_presence_acc": 1.0,
+    "antecedent_acc": 1.0,
+    "deadline_acc": 1.0,
+    "revision_acc": null
+   }
+  }
+ },
+ "cost": {
+  "hybrid": {
+   "prompt": 4428.6,
+   "completion": 4520.533333333334,
+   "seconds": 105.88284308114089,
+   "calls": 1.4,
+   "per": "conversation"
+  },
+  "q_only": {
+   "prompt": 1182.1666666666667,
+   "completion": 1259.2,
+   "seconds": 30.21048444484671,
+   "calls": 1.4,
+   "per": "conversation"
+  },
+  "tracker_formal": {
+   "prompt": 23393.366666666665,
+   "completion": 48178.26666666667,
+   "seconds": 1131.3552010479073,
+   "calls": 6.7,
+   "per": "conversation"
+  },
+  "transcript": {
+   "prompt": 4126.233333333334,
+   "completion": 4138.4,
+   "seconds": 99.7989651659038,
+   "calls": 1.4,
+   "per": "conversation"
+  }
+ }
+}

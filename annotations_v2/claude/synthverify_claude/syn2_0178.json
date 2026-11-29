@@ -1,0 +1,729 @@
+{
+ "conversation_id": "syn2_0178",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "4ad66a89a040fd1a4a7f323f393eba3290cd0f805c938710a91a9cc6d81f62ec",
+ "participants": [
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Omar, I'll migrate the billing database before our next meeting"
+  },
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "Malik, could you call the enterprise customer?"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "I'm with Clara, the new standup format really does feel lighter."
+  },
+  {
+   "speaker": "Jonah",
+   "name_or_role": "Jonah",
+   "evidence": "Jonah, could you pick up the mockups from Malik?"
+  },
+  {
+   "speaker": "Elena",
+   "name_or_role": "Elena",
+   "evidence": "Elena, I'll ship the login fix by Monday"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "Malik, could you call the enterprise customer?"
+   ],
+   "debtor": "Malik",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "Omar, I'll migrate the billing database before our next meeting"
+   ],
+   "debtor": "Clara",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "migrate the billing database",
+   "deadline": "before our next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "the billing database migration is going to land by the end of the month"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of the month"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 11,
+   "evidence": [
+    "Omar, I'll update the onboarding flow mockups by Wednesday, assuming the design review goes well."
+   ],
+   "debtor": "Malik",
+   "creditor": "Omar",
+   "antecedent": "if the design review goes well",
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 13,
+   "evidence": [
+    "about the enterprise thing you asked earlier, yes, I'm on it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "the onboarding flow mockups will now be ready by Tuesday instead of Wednesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Tuesday"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c1",
+   "turn": 22,
+   "evidence": [
+    "I have to back out, I'm not going to call the enterprise customer after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "OFFER",
+   "id": "c4",
+   "turn": 29,
+   "evidence": [
+    "I could schedule the user interviews for you by Wednesday. Only if you want me to."
+   ],
+   "debtor": "Elena",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "schedule the user interviews for Jonah",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 32,
+   "evidence": [
+    "Elena, I'll ship the login fix by Monday, as long as QA passes the regression suite."
+   ],
+   "debtor": "Malik",
+   "creditor": "Elena",
+   "antecedent": "as long as QA passes the regression suite",
+   "consequent": "ship the login fix",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c5",
+   "turn": 34,
+   "evidence": [
+    "quick update, the login fix is shipped. It's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "QA condition not explicitly reported, but shipping implies it held."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 38,
+   "evidence": [
+    "Elena, yes please, I'd love your help with the interviews by Wednesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c6",
+   "turn": 41,
+   "evidence": [
+    "Jonah, could you pick up the mockups from Malik? The Tuesday deadline stays the same."
+   ],
+   "debtor": "Jonah",
+   "creditor": "Omar",
+   "antecedent": "if the design review goes well",
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "replaces": "c3",
+   "note": "c3 is still conditional on the design review; it was never reported as passing."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 45,
+   "evidence": [
+    "Sure, Omar, I'll take the mockups over from Malik."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "RELEASE",
+   "id": "c4",
+   "turn": 48,
+   "evidence": [
+    "Elena, actually, you don't need to do the interviews anymore. Go ahead and drop it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 14,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Malik",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": null,
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Malik, could you call the enterprise customer?",
+    "about the enterprise thing you asked earlier, yes, I'm on it.",
+    "I have to back out, I'm not going to call the enterprise customer after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "requested"
+    ],
+    [
+     13,
+     "active"
+    ],
+    [
+     22,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Clara",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "migrate the billing database",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Omar, I'll migrate the billing database before our next meeting",
+    "the billing database migration is going to land by the end of the month"
+   ],
+   "history": [
+    {
+     "turn": 9,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "before our next meeting",
+     "new": "by the end of the month"
+    }
+   ],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Malik",
+   "creditor": "Omar",
+   "antecedent": "if the design review goes well",
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Omar, I'll update the onboarding flow mockups by Wednesday, assuming the design review goes well.",
+    "the onboarding flow mockups will now be ready by Tuesday instead of Wednesday."
+   ],
+   "history": [
+    {
+     "turn": 18,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Wednesday",
+     "new": "by Tuesday"
+    }
+   ],
+   "states": [
+    [
+     11,
+     "conditional"
+    ],
+    [
+     45,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Elena",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "schedule the user interviews for Jonah",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "I could schedule the user interviews for you by Wednesday. Only if you want me to.",
+    "Elena, yes please, I'd love your help with the interviews by Wednesday.",
+    "Elena, actually, you don't need to do the interviews anymore. Go ahead and drop it."
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "offered"
+    ],
+    [
+     38,
+     "active"
+    ],
+    [
+     48,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Malik",
+   "creditor": "Elena",
+   "antecedent": "as long as QA passes the regression suite",
+   "consequent": "ship the login fix",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 32,
+   "evidence": [
+    "Elena, I'll ship the login fix by Monday, as long as QA passes the regression suite.",
+    "quick update, the login fix is shipped. It's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     32,
+     "conditional"
+    ],
+    [
+     34,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Jonah",
+   "creditor": "Omar",
+   "antecedent": "if the design review goes well",
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": "c3",
+   "created_at": 41,
+   "evidence": [
+    "Jonah, could you pick up the mockups from Malik? The Tuesday deadline stays the same.",
+    "Sure, Omar, I'll take the mockups over from Malik."
+   ],
+   "history": [],
+   "states": [
+    [
+     41,
+     "requested"
+    ],
+    [
+     45,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 21.309373524039984,
+   "cost_usd": 0.113238,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6928,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2879,
+    "output_tokens_details": {
+     "thinking_tokens": 721
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6928,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2879,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6928,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6928
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Omar, I'll migrate the billing database before our next meeting"
+     },
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "Malik, could you call the enterprise customer?"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "I'm with Clara, the new standup format really does feel lighter."
+     },
+     {
+      "speaker": "Jonah",
+      "name_or_role": "Jonah",
+      "evidence": "Jonah, could you pick up the mockups from Malik?"
+     },
+     {
+      "speaker": "Elena",
+      "name_or_role": "Elena",
+      "evidence": "Elena, I'll ship the login fix by Monday"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "Malik, could you call the enterprise customer?"
+      ],
+      "debtor": "Malik",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "call the enterprise customer",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "Omar, I'll migrate the billing database before our next meeting"
+      ],
+      "debtor": "Clara",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "migrate the billing database",
+      "deadline": "before our next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "the billing database migration is going to land by the end of the month"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of the month",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 11,
+      "evidence": [
+       "Omar, I'll update the onboarding flow mockups by Wednesday, assuming the design review goes well."
+      ],
+      "debtor": "Malik",
+      "creditor": "Omar",
+      "antecedent": "if the design review goes well",
+      "consequent": "update the onboarding flow mockups",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 13,
+      "evidence": [
+       "about the enterprise thing you asked earlier, yes, I'm on it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "the onboarding flow mockups will now be ready by Tuesday instead of Wednesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Tuesday",
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c1",
+      "turn": 22,
+      "evidence": [
+       "I have to back out, I'm not going to call the enterprise customer after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c4",
+      "turn": 29,
+      "evidence": [
+       "I could schedule the user interviews for you by Wednesday. Only if you want me to."
+      ],
+      "debtor": "Elena",
+      "creditor": "Jonah",
+      "antecedent": null,
+      "consequent": "schedule the user interviews for Jonah",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 32,
+      "evidence": [
+       "Elena, I'll ship the login fix by Monday, as long as QA passes the regression suite."
+      ],
+      "debtor": "Malik",
+      "creditor": "Elena",
+      "antecedent": "as long as QA passes the regression suite",
+      "consequent": "ship the login fix",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c5",
+      "turn": 34,
+      "evidence": [
+       "quick update, the login fix is shipped. It's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "QA condition not explicitly reported, but shipping implies it held."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 38,
+      "evidence": [
+       "Elena, yes please, I'd love your help with the interviews by Wednesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c6",
+      "turn": 41,
+      "evidence": [
+       "Jonah, could you pick up the mockups from Malik? The Tuesday deadline stays the same."
+      ],
+      "debtor": "Jonah",
+      "creditor": "Omar",
+      "antecedent": "if the design review goes well",
+      "consequent": "update the onboarding flow mockups",
+      "deadline": "by Tuesday",
+      "strength": "firm",
+      "replaces": "c3",
+      "field": null,
+      "value": null,
+      "note": "c3 is still conditional on the design review; it was never reported as passing."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 45,
+      "evidence": [
+       "Sure, Omar, I'll take the mockups over from Malik."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c4",
+      "turn": 48,
+      "evidence": [
+       "Elena, actually, you don't need to do the interviews anymore. Go ahead and drop it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:52"
+}

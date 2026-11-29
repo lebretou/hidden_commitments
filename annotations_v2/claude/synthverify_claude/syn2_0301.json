@@ -1,0 +1,539 @@
+{
+ "conversation_id": "syn2_0301",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "fe93f37392409c639005486c07739ac53d2bd2ad55c87fb3fd690c3fc7a8a661",
+ "participants": [
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Grace, if it helps, I could call the enterprise customer for you."
+  },
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Rosa, could you ship the login fix by Thursday?"
+  },
+  {
+   "speaker": "Ines",
+   "name_or_role": "Ines",
+   "evidence": "Oh, and Ines, yes please, I'll take you up on that."
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "I'm with Kenji, the ramen place is the best of a weak bunch."
+  }
+ ],
+ "ops": [
+  {
+   "op": "OFFER",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I could call the enterprise customer for you",
+    "Only if you want that, no pressure either way."
+   ],
+   "debtor": "Ines",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "I'll try to get the open support tickets triaged by Friday noon."
+   ],
+   "debtor": "Rosa",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": "by Friday noon",
+   "strength": "tentative"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 8,
+   "evidence": [
+    "Rosa, could you ship the login fix by Thursday?"
+   ],
+   "debtor": "Rosa",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "by Thursday"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 10,
+   "evidence": [
+    "Oh, and Ines, yes please, I'll take you up on that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DECLINE",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "Actually, I need to back out of the login fix, sorry."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Rosa never explicitly accepted; 'back out' treated as declining the request."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 16,
+   "evidence": [
+    "Grace, would you be able to set up the staging environment by Monday?"
+   ],
+   "debtor": "Grace",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Monday"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 19,
+   "evidence": [
+    "the triage is moving to the 15th, not Friday noon anymore."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the 15th"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 22,
+   "evidence": [
+    "And Rosa, yes, I'll do the staging environment setup."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 27,
+   "evidence": [
+    "the enterprise account is done, I spoke with them this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 29,
+   "evidence": [
+    "I'm moving that up to Friday noon instead of Monday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Friday noon"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Ines",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I could call the enterprise customer for you",
+    "Only if you want that, no pressure either way.",
+    "Oh, and Ines, yes please, I'll take you up on that.",
+    "the enterprise account is done, I spoke with them this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "offered"
+    ],
+    [
+     10,
+     "active"
+    ],
+    [
+     27,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Rosa",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": "the 15th",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "I'll try to get the open support tickets triaged by Friday noon.",
+    "the triage is moving to the 15th, not Friday noon anymore."
+   ],
+   "history": [
+    {
+     "turn": 19,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Friday noon",
+     "new": "the 15th"
+    }
+   ],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Rosa",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "Rosa, could you ship the login fix by Thursday?",
+    "Actually, I need to back out of the login fix, sorry."
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "requested"
+    ],
+    [
+     12,
+     "declined"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Grace",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "Grace, would you be able to set up the staging environment by Monday?",
+    "And Rosa, yes, I'll do the staging environment setup.",
+    "I'm moving that up to Friday noon instead of Monday."
+   ],
+   "history": [
+    {
+     "turn": 29,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Monday",
+     "new": "Friday noon"
+    }
+   ],
+   "states": [
+    [
+     16,
+     "requested"
+    ],
+    [
+     22,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 15.316559168044478,
+   "cost_usd": 0.087178,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6268,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1840,
+    "output_tokens_details": {
+     "thinking_tokens": 317
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6268,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1840,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6268,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6268
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Grace, if it helps, I could call the enterprise customer for you."
+     },
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Rosa, could you ship the login fix by Thursday?"
+     },
+     {
+      "speaker": "Ines",
+      "name_or_role": "Ines",
+      "evidence": "Oh, and Ines, yes please, I'll take you up on that."
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "I'm with Kenji, the ramen place is the best of a weak bunch."
+     }
+    ],
+    "ops": [
+     {
+      "op": "OFFER",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I could call the enterprise customer for you",
+       "Only if you want that, no pressure either way."
+      ],
+      "debtor": "Ines",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "call the enterprise customer",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "I'll try to get the open support tickets triaged by Friday noon."
+      ],
+      "debtor": "Rosa",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "triage the open support tickets",
+      "deadline": "by Friday noon",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 8,
+      "evidence": [
+       "Rosa, could you ship the login fix by Thursday?"
+      ],
+      "debtor": "Rosa",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "ship the login fix",
+      "deadline": "by Thursday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 10,
+      "evidence": [
+       "Oh, and Ines, yes please, I'll take you up on that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "Actually, I need to back out of the login fix, sorry."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Rosa never explicitly accepted; 'back out' treated as declining the request."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 16,
+      "evidence": [
+       "Grace, would you be able to set up the staging environment by Monday?"
+      ],
+      "debtor": "Grace",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "by Monday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 19,
+      "evidence": [
+       "the triage is moving to the 15th, not Friday noon anymore."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the 15th",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 22,
+      "evidence": [
+       "And Rosa, yes, I'll do the staging environment setup."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 27,
+      "evidence": [
+       "the enterprise account is done, I spoke with them this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 29,
+      "evidence": [
+       "I'm moving that up to Friday noon instead of Monday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Friday noon",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:46:11"
+}

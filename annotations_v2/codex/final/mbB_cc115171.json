@@ -1,0 +1,432 @@
+{
+ "conversation_id": "mbB_cc115171",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "51037fdeb49e1a5e16ad96de15248c276a98e5444497c796ff7d92f9793257b0",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Council President."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Katherine Skeeter",
+   "evidence": "Thank you. Katherine Skeeter."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Gonzales",
+   "evidence": "Thank you, Councilman Gonzales."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Sean",
+   "evidence": "Thanks very much, Councilman Sean."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "the resolution requests that our Office of Immigrant Refugee Affairs continue to work on identifying additional opportunities and resources"
+   ],
+   "debtor": "Office of Immigrant Refugee Affairs",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "identify additional opportunities and resources for immigrant community organizing and resiliency building",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "we will continue to seek the ongoing collaboration partnership of King County to build a regional resilience strategy"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "seek King County collaboration to build a regional resilience strategy",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The speaker's 'we' is not explicitly identified."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 4,
+   "evidence": [
+    "we will be working really hard in our office to continue to push out accurate information and accurate stories"
+   ],
+   "debtor": "Councilmember Gonzales's office",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "publish accurate information and stories about events at the US-Mexico border",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 4,
+   "evidence": [
+    "the City of Seattle will be working with the Office of Intergovernmental Relations to send a joint letter"
+   ],
+   "debtor": "City of Seattle",
+   "creditor": "the public",
+   "antecedent": "if the resolution is adopted",
+   "consequent": "send a joint letter supporting the Keep Families Together Act to Washington's congressional delegation",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 10,
+   "evidence": [
+    "a lot of the organizing and momentum building",
+    "will continue to be a part of regardless of what my title is in the world"
+   ],
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "continue participating in immigrant-rights organizing and momentum building",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DETACH",
+   "id": "c4",
+   "turn": 13,
+   "evidence": [
+    "The motion carries and the resolution is adopted."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 13,
+   "evidence": [
+    "The chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the adopted resolution",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Office of Immigrant Refugee Affairs",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "identify additional opportunities and resources for immigrant community organizing and resiliency building",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "the resolution requests that our Office of Immigrant Refugee Affairs continue to work on identifying additional opportunities and resources"
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "seek King County collaboration to build a regional resilience strategy",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "we will continue to seek the ongoing collaboration partnership of King County to build a regional resilience strategy"
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Councilmember Gonzales's office",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "publish accurate information and stories about events at the US-Mexico border",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "we will be working really hard in our office to continue to push out accurate information and accurate stories"
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "City of Seattle",
+   "creditor": "the public",
+   "antecedent": "if the resolution is adopted",
+   "consequent": "send a joint letter supporting the Keep Families Together Act to Washington's congressional delegation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "the City of Seattle will be working with the Office of Intergovernmental Relations to send a joint letter",
+    "The motion carries and the resolution is adopted."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "conditional"
+    ],
+    [
+     13,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "continue participating in immigrant-rights organizing and momentum building",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "a lot of the organizing and momentum building",
+    "will continue to be a part of regardless of what my title is in the world"
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the adopted resolution",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "The chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 105.08650639187545,
+   "tokens_used": 9908,
+   "returncode": 0,
+   "stderr": " to build a regional resilience strategy\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The speaker's 'we' is not explicitly identified.\"},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":4,\"evidence\":[\"we will be working really hard in our office to continue to push out accurate information and accurate stories\"],\"debtor\":\"Councilmember Gonzales's office\",\"creditor\":\"the public\",\"antecedent\":null,\"consequent\":\"publish accurate information and stories about events at the US-Mexico border\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c4\",\"turn\":4,\"evidence\":[\"the City of Seattle will be working with the Office of Intergovernmental Relations to send a joint letter\"],\"debtor\":\"City of Seattle\",\"creditor\":\"the public\",\"antecedent\":\"if the resolution is adopted\",\"consequent\":\"send a joint letter supporting the Keep Families Together Act to Washington's congressional delegation\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c5\",\"turn\":10,\"evidence\":[\"a lot of the organizing and momentum building\",\"will continue to be a part of regardless of what my title is in the world\"],\"debtor\":\"S3\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"continue participating in immigrant-rights organizing and momentum building\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c4\",\"turn\":13,\"evidence\":[\"The motion carries and the resolution is adopted.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c6\",\"turn\":13,\"evidence\":[\"The chair will sign it.\"],\"debtor\":\"the chair\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign the adopted resolution\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n9,908\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Council President."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Katherine Skeeter",
+      "evidence": "Thank you. Katherine Skeeter."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Gonzales",
+      "evidence": "Thank you, Councilman Gonzales."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Sean",
+      "evidence": "Thanks very much, Councilman Sean."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "the resolution requests that our Office of Immigrant Refugee Affairs continue to work on identifying additional opportunities and resources"
+      ],
+      "debtor": "Office of Immigrant Refugee Affairs",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "identify additional opportunities and resources for immigrant community organizing and resiliency building",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "we will continue to seek the ongoing collaboration partnership of King County to build a regional resilience strategy"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "seek King County collaboration to build a regional resilience strategy",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker's 'we' is not explicitly identified."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 4,
+      "evidence": [
+       "we will be working really hard in our office to continue to push out accurate information and accurate stories"
+      ],
+      "debtor": "Councilmember Gonzales's office",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "publish accurate information and stories about events at the US-Mexico border",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 4,
+      "evidence": [
+       "the City of Seattle will be working with the Office of Intergovernmental Relations to send a joint letter"
+      ],
+      "debtor": "City of Seattle",
+      "creditor": "the public",
+      "antecedent": "if the resolution is adopted",
+      "consequent": "send a joint letter supporting the Keep Families Together Act to Washington's congressional delegation",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 10,
+      "evidence": [
+       "a lot of the organizing and momentum building",
+       "will continue to be a part of regardless of what my title is in the world"
+      ],
+      "debtor": "S3",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "continue participating in immigrant-rights organizing and momentum building",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c4",
+      "turn": 13,
+      "evidence": [
+       "The motion carries and the resolution is adopted."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 13,
+      "evidence": [
+       "The chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the adopted resolution",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:48:10"
+}

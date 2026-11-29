@@ -1,0 +1,250 @@
+{
+ "id": "syn2_0231",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Grace",
+   "text": "You know, it'd be nice if the quarterly roadmap slides got put together at some point. Not urgent, just... someday, maybe."
+  },
+  {
+   "turn": 1,
+   "speaker": "Lena",
+   "text": "Kenji, I'll run the load test by Tuesday, but only if QA passes the regression suite. If that doesn't clear, it's not happening."
+  },
+  {
+   "turn": 2,
+   "speaker": "Grace",
+   "text": "Honestly, the metrics from last sprint looked better than I expected. Velocity was steadier, even if the burndown was a bit lumpy toward the end."
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Grace, I'll try to update the onboarding flow mockups, but no promises. I'm hoping I can get to them if things calm down."
+  },
+  {
+   "turn": 4,
+   "speaker": "Grace",
+   "text": "Oh, and heads up, QA passed the regression suite this morning. All green."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Kenji",
+    "consequent": "run the load test",
+    "antecedent": "QA passes the regression suite",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll run the load test by Tuesday, but only if QA passes"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Grace",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 3,
+    "evidence": [
+     "I'll try to update the onboarding flow mockups, but no promises"
+    ]
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 4,
+    "evidence": [
+     "QA passed the regression suite this morning"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "update the onboarding flow mockups",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll try to update the onboarding flow mockups, but no promises"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Kenji",
+    "antecedent": "QA passes the regression suite",
+    "consequent": "run the load test",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll run the load test by Tuesday, but only if QA passes",
+     "QA passed the regression suite this morning"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ],
+     [
+      4,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 5.457227144856006,
+  "cost_usd": 0.018021799999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0231",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Lena",
+   "Grace",
+   "Kenji"
+  ],
+  "specs": [
+   {
+    "speaker": "Grace",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could prepare the quarterly roadmap slides someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Promises Kenji to run the load test by Tuesday, but only if QA passes the regression suite.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Lena",
+     "creditor": "Kenji",
+     "consequent": "run the load test",
+     "antecedent": "QA passes the regression suite",
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on metrics from the last sprint. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to update the onboarding flow mockups, clearly hedged and not a firm promise, addressed to Grace.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Kenji",
+     "creditor": "Grace",
+     "consequent": "update the onboarding flow mockups",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Grace",
+    "kind": "EVENT",
+    "spec": "Reports that QA passes the regression suite has now happened (state it as a fact; do not mention the task).",
+    "op": {
+     "op": "DETACH",
+     "id": "c2",
+     "turn": 4
+    },
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Kenji",
+    "consequent": "run the load test",
+    "antecedent": "QA passes the regression suite",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Grace",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 3
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 4
+   }
+  ]
+ }
+}

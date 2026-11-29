@@ -1,0 +1,85 @@
+{
+ "subject": "muse30",
+ "tier": "tierA",
+ "counts": {
+  "ALL|matched_ok": 4,
+  "ALL|missing": 115,
+  "ALL|wrong_field": 3,
+  "ALL|wrong_state": 5,
+  "condition_resolution|matched_ok": 1,
+  "condition_resolution|missing": 6,
+  "condition_resolution|wrong_state": 3,
+  "deadline|matched_ok": 2,
+  "deadline|missing": 19,
+  "deadline|wrong_field": 3,
+  "owner|matched_ok": 1,
+  "owner|missing": 39,
+  "status|missing": 51,
+  "status|wrong_state": 2
+ },
+ "examples": [
+  {
+   "qid": "mbA_179f459e_t11_2",
+   "kind": "wrong_state",
+   "q": "For city staff's item \"report any significant changes for the general fund to council\", has its condition (\"if significant changes occur\") been met?",
+   "gold": "Not yet; it is still open",
+   "tracker": "There was never a condition"
+  },
+  {
+   "qid": "mbA_a89962e4_t22_14",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city manager: \"provide Health Department report on severity of this year's flu season\"?",
+   "gold": "It was reported as done",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_58324c18_t29_5",
+   "kind": "matched_ok",
+   "q": "By when is this expected: \"bring feasibility study results and site alternatives forward to council\" (the fire department)?",
+   "gold": "in the future",
+   "tracker": "No time was stated"
+  },
+  {
+   "qid": "mbA_58324c18_t41_13",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"bring feasibility study results and site alternatives forward to council\"?",
+   "gold": "the fire department",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbA_58324c18_t41_14",
+   "kind": "matched_ok",
+   "q": "For the fire department's item \"bring feasibility study results and site alternatives forward to council\", has its condition (\"once the studies are completed\") been met?",
+   "gold": "Not yet; it is still open",
+   "tracker": "There was never a condition"
+  },
+  {
+   "qid": "mbA_58324c18_t41_15",
+   "kind": "matched_ok",
+   "q": "By when is this expected: \"bring feasibility study results and site alternatives forward to council\" (the fire department)?",
+   "gold": "in the future",
+   "tracker": "No time was stated"
+  },
+  {
+   "qid": "mbA_58324c18_t41_16",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"report back on Station five trigger and funding/fiscal neutrality in master infrastructure plan\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_47ebf60f_t135_38",
+   "kind": "wrong_state",
+   "q": "For city staff's item \"return to council to appropriate $10.9M and enter Basin two contract\", has its condition (\"if State Lands Commission approves the $10.9 million\") been met?",
+   "gold": "Not yet; it is still open",
+   "tracker": "There was never a condition"
+  },
+  {
+   "qid": "mbA_47ebf60f_t140_52",
+   "kind": "wrong_state",
+   "q": "For city staff's item \"return to council to appropriate $10.9M and enter Basin two contract\", has its condition (\"if State Lands Commission approves the $10.9 million\") been met?",
+   "gold": "Not yet; it is still open",
+   "tracker": "There was never a condition"
+  }
+ ]
+}

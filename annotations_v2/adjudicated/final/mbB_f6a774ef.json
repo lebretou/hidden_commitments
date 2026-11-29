@@ -1,0 +1,481 @@
+{
+ "conversation_id": "mbB_f6a774ef",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "meeting chair",
+   "evidence": "let's start with Council Bill 601"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilman Espinosa",
+   "evidence": "New Councilman Espinosa."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilman New (as transcribed)",
+   "evidence": "Thank you, Councilman. New Councilman Espinosa."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Susan (OED)",
+   "evidence": "Thank you, Susan."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Ortega",
+   "evidence": "Espinosa knew, but Ortega had a question."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 17,
+   "evidence": [
+    "Could you just forward to my office the last 12 years of these federal block grants"
+   ],
+   "debtor": "S10",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "forward last 12 years of federal block grant funding data to S3's office",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 18,
+   "evidence": [
+    "Yes, I can.",
+    "That's not at my fingertips, but we'll work on it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 19,
+   "evidence": [
+    "Before we get into the meat of the which. So it's two weeks of the affordable housing discussion"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "ideally before the affordable housing discussion in two weeks",
+   "note": "Requester states preferred timing after uptake."
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 24,
+   "evidence": [
+    "maybe it would be helpful in the information we're gathering for you to include some of those parameters"
+   ],
+   "debtor": "S10",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "include each fund's usage parameters in the information gathered for S3",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Debtor kept as S10 for consistency with c1, which S10 personally accepted; could be OED."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 25,
+   "evidence": [
+    "Yeah, that would be great."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 25,
+   "evidence": [
+    "Be curious to see how these funds have been used in those allocations for the last 12"
+   ],
+   "debtor": "S10",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "show how funds were used across affordable housing allocations over 12 years",
+   "deadline": null,
+   "note": "Indirect ask to add a distinct item to the requested information (rule 17)."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 26,
+   "evidence": [
+    "Can you say that same information?"
+   ],
+   "debtor": "S10",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "send S4 the same block grant information",
+   "deadline": null,
+   "note": "Garbled; likely 'send'. Addressed to Susan, who is preparing the information."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 27,
+   "evidence": [
+    "Of course."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Attributed to S1 by diarization; most plausibly S10's reply merged into the chair's turn."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S10",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "forward last 12 years of federal block grant funding data to S3's office",
+   "deadline": "ideally before the affordable housing discussion in two weeks",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "Could you just forward to my office the last 12 years of these federal block grants",
+    "Yes, I can.",
+    "That's not at my fingertips, but we'll work on it.",
+    "Before we get into the meat of the which. So it's two weeks of the affordable housing discussion"
+   ],
+   "history": [
+    {
+     "turn": 19,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "ideally before the affordable housing discussion in two weeks"
+    }
+   ],
+   "states": [
+    [
+     17,
+     "requested"
+    ],
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S10",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "include each fund's usage parameters in the information gathered for S3",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "maybe it would be helpful in the information we're gathering for you to include some of those parameters",
+    "Yeah, that would be great."
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "offered"
+    ],
+    [
+     25,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S10",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "show how funds were used across affordable housing allocations over 12 years",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "Be curious to see how these funds have been used in those allocations for the last 12"
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S10",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "send S4 the same block grant information",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 26,
+   "evidence": [
+    "Can you say that same information?",
+    "Of course."
+   ],
+   "history": [],
+   "states": [
+    [
+     26,
+     "requested"
+    ],
+    [
+     27,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 19.66133163915947,
+   "cost_usd": 0.116146,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8599,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2356,
+    "output_tokens_details": {
+     "thinking_tokens": 850
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8599,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2356,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8599,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8599
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "meeting chair",
+      "evidence": "let's start with Council Bill 601"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilman Espinosa",
+      "evidence": "New Councilman Espinosa."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilman New (as transcribed)",
+      "evidence": "Thank you, Councilman. New Councilman Espinosa."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Susan (OED)",
+      "evidence": "Thank you, Susan."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Ortega",
+      "evidence": "Espinosa knew, but Ortega had a question."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 17,
+      "evidence": [
+       "Could you just forward to my office the last 12 years of these federal block grants"
+      ],
+      "debtor": "S10",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "forward last 12 years of federal block grant funding data to S3's office",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 18,
+      "evidence": [
+       "Yes, I can.",
+       "That's not at my fingertips, but we'll work on it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 19,
+      "evidence": [
+       "Before we get into the meat of the which. So it's two weeks of the affordable housing discussion"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "ideally before the affordable housing discussion in two weeks",
+      "note": "Requester states preferred timing after uptake."
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 24,
+      "evidence": [
+       "maybe it would be helpful in the information we're gathering for you to include some of those parameters"
+      ],
+      "debtor": "S10",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "include each fund's usage parameters in the information gathered for S3",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Debtor kept as S10 for consistency with c1, which S10 personally accepted; could be OED."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 25,
+      "evidence": [
+       "Yeah, that would be great."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 25,
+      "evidence": [
+       "Be curious to see how these funds have been used in those allocations for the last 12"
+      ],
+      "debtor": "S10",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "show how funds were used across affordable housing allocations over 12 years",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Indirect ask to add a distinct item to the requested information (rule 17)."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 26,
+      "evidence": [
+       "Can you say that same information?"
+      ],
+      "debtor": "S10",
+      "creditor": "S4",
+      "antecedent": null,
+      "consequent": "send S4 the same block grant information",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Garbled; likely 'send'. Addressed to Susan, who is preparing the information."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 27,
+      "evidence": [
+       "Of course."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Attributed to S1 by diarization; most plausibly S10's reply merged into the chair's turn."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:09:38"
+}

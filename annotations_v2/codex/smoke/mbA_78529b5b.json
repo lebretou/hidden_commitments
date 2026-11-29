@@ -1,0 +1,720 @@
+{
+ "conversation_id": "mbA_78529b5b",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "smoke",
+ "guide_sha256": "64fab4f32b51162c53e0a99344d2cfc8d85353a5589a738ff5d535e57c8eacae",
+ "prompt_sha256": "9fe7003177f5dea0e40d12cb8b2365780964a12257c123ef369f5b6f4b10167d",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "Sure. Mayor."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Chief Rodriguez",
+   "evidence": "Chief Rodriguez, do you want to present?"
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember",
+   "evidence": "when I was on my last go around on city council"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Odie",
+   "evidence": "Councilmember Odie."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "Manager to negotiate and execute a Third Amendment to the agreement with the County of Alameda"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "negotiate and execute the Third Amendment with Alameda County",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 0,
+   "evidence": [
+    "extending the term of the community, paramedics and pilot program by ten months and adoption of related resolution"
+   ],
+   "debtor": "council",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "adopt the related resolution",
+   "deadline": null,
+   "note": "Agenda wording is fragmentary."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 4,
+   "evidence": [
+    "Can you give us a brief overview of what item five is about?"
+   ],
+   "debtor": "S4",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "give a brief overview of item five",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "Sure. Item five is the third extension of our community paramedic pilot program"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "Item five is the third extension of our community paramedic pilot program that was approved by council some number of years ago."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 9,
+   "evidence": [
+    "Tonight, we are asking for the same general fund commitment that we've expended for the last three years moving forward."
+   ],
+   "debtor": "council",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "continue general fund funding for the community paramedic program",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 9,
+   "evidence": [
+    "But I'm confident we'll be coming back to you shortly with an agreement from the hospital system"
+   ],
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring a hospital system agreement to council",
+   "deadline": "shortly",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 9,
+   "evidence": [
+    "But we're going to go out and start providing direct care to the homeless",
+    "make sure that we can get them to the services that they need"
+   ],
+   "debtor": "S4",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide homeless residents direct care and connect them with needed services",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 9,
+   "evidence": [
+    "we're confident that we're going to come back to you in probably October",
+    "a request for us to contract with our hospitals such as Kaiser Alameda"
+   ],
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring council a request to contract with hospitals",
+   "deadline": "probably October",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c8",
+   "turn": 9,
+   "evidence": [
+    "We'll be back with you with some permanent funding sources outside the general fund."
+   ],
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring council permanent funding sources outside the general fund",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c9",
+   "turn": 11,
+   "evidence": [
+    "I did ask that sometime in the not too distant future, we receive a summary",
+    "what kinds of calls have you going on, how many and what period of time"
+   ],
+   "debtor": "S4",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "provide a summary of call types, counts, and time periods",
+   "deadline": "sometime in the not too distant future",
+   "note": "S0 reports a request made earlier by phone."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c9",
+   "turn": 11,
+   "evidence": [
+    "And then the chief assured me that he's able to do to provide that his department."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "S0 reports the chief's assurance from the earlier call."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c10",
+   "turn": 14,
+   "evidence": [
+    "I think it's an amazing service and I'm going to move approval of the."
+   ],
+   "debtor": "council",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "approve item five",
+   "deadline": null,
+   "note": "The motion wording is cut off; S0 identifies the item in turn 17."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "negotiate and execute the Third Amendment with Alameda County",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "Manager to negotiate and execute a Third Amendment to the agreement with the County of Alameda"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "council",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "adopt the related resolution",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "extending the term of the community, paramedics and pilot program by ten months and adoption of related resolution"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S4",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "give a brief overview of item five",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "Can you give us a brief overview of what item five is about?",
+    "Sure. Item five is the third extension of our community paramedic pilot program",
+    "Item five is the third extension of our community paramedic pilot program that was approved by council some number of years ago."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "requested"
+    ],
+    [
+     5,
+     "active"
+    ],
+    [
+     5,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "council",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "continue general fund funding for the community paramedic program",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Tonight, we are asking for the same general fund commitment that we've expended for the last three years moving forward."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring a hospital system agreement to council",
+   "deadline": "shortly",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "But I'm confident we'll be coming back to you shortly with an agreement from the hospital system"
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "S4",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide homeless residents direct care and connect them with needed services",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "But we're going to go out and start providing direct care to the homeless",
+    "make sure that we can get them to the services that they need"
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring council a request to contract with hospitals",
+   "deadline": "probably October",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "we're confident that we're going to come back to you in probably October",
+    "a request for us to contract with our hospitals such as Kaiser Alameda"
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring council permanent funding sources outside the general fund",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "We'll be back with you with some permanent funding sources outside the general fund."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "S4",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "provide a summary of call types, counts, and time periods",
+   "deadline": "sometime in the not too distant future",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "I did ask that sometime in the not too distant future, we receive a summary",
+    "what kinds of calls have you going on, how many and what period of time",
+    "And then the chief assured me that he's able to do to provide that his department."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ],
+    [
+     11,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "council",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "approve item five",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "I think it's an amazing service and I'm going to move approval of the."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 120.26953207701445,
+   "tokens_used": null,
+   "returncode": 0,
+   "stderr": "permanent funding sources outside the general fund.\"\n      ],\n      \"debtor\": \"S4\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"bring council permanent funding sources outside the general fund\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c9\",\n      \"turn\": 11,\n      \"evidence\": [\n        \"I did ask that sometime in the not too distant future, we receive a summary\",\n        \"what kinds of calls have you going on, how many and what period of time\"\n      ],\n      \"debtor\": \"S4\",\n      \"creditor\": \"S0\",\n      \"antecedent\": null,\n      \"consequent\": \"provide a summary of call types, counts, and time periods\",\n      \"deadline\": \"sometime in the not too distant future\",\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"S0 reports a request made earlier by phone.\"\n    },\n    {\n      \"op\": \"ACCEPT\",\n      \"id\": \"c9\",\n      \"turn\": 11,\n      \"evidence\": [\n        \"And then the chief assured me that he's able to do to provide that his department.\"\n      ],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"S0 reports the chief's assurance from the earlier call.\"\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c10\",\n      \"turn\": 14,\n      \"evidence\": [\n        \"I think it's an amazing service and I'm going to move approval of the.\"\n      ],\n      \"debtor\": \"council\",\n      \"creditor\": \"S8\",\n      \"antecedent\": null,\n      \"consequent\": \"approve item five\",\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"The motion wording is cut off; S0 identifies the item in turn 17.\"\n    }\n  ]\n}\ntokens used\n24,529\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "Sure. Mayor."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Chief Rodriguez",
+      "evidence": "Chief Rodriguez, do you want to present?"
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember",
+      "evidence": "when I was on my last go around on city council"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Odie",
+      "evidence": "Councilmember Odie."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "Manager to negotiate and execute a Third Amendment to the agreement with the County of Alameda"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "negotiate and execute the Third Amendment with Alameda County",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 0,
+      "evidence": [
+       "extending the term of the community, paramedics and pilot program by ten months and adoption of related resolution"
+      ],
+      "debtor": "council",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "adopt the related resolution",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Agenda wording is fragmentary."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 4,
+      "evidence": [
+       "Can you give us a brief overview of what item five is about?"
+      ],
+      "debtor": "S4",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "give a brief overview of item five",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "Sure. Item five is the third extension of our community paramedic pilot program"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "Item five is the third extension of our community paramedic pilot program that was approved by council some number of years ago."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 9,
+      "evidence": [
+       "Tonight, we are asking for the same general fund commitment that we've expended for the last three years moving forward."
+      ],
+      "debtor": "council",
+      "creditor": "S4",
+      "antecedent": null,
+      "consequent": "continue general fund funding for the community paramedic program",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 9,
+      "evidence": [
+       "But I'm confident we'll be coming back to you shortly with an agreement from the hospital system"
+      ],
+      "debtor": "S4",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring a hospital system agreement to council",
+      "deadline": "shortly",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 9,
+      "evidence": [
+       "But we're going to go out and start providing direct care to the homeless",
+       "make sure that we can get them to the services that they need"
+      ],
+      "debtor": "S4",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "provide homeless residents direct care and connect them with needed services",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 9,
+      "evidence": [
+       "we're confident that we're going to come back to you in probably October",
+       "a request for us to contract with our hospitals such as Kaiser Alameda"
+      ],
+      "debtor": "S4",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring council a request to contract with hospitals",
+      "deadline": "probably October",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c8",
+      "turn": 9,
+      "evidence": [
+       "We'll be back with you with some permanent funding sources outside the general fund."
+      ],
+      "debtor": "S4",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring council permanent funding sources outside the general fund",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c9",
+      "turn": 11,
+      "evidence": [
+       "I did ask that sometime in the not too distant future, we receive a summary",
+       "what kinds of calls have you going on, how many and what period of time"
+      ],
+      "debtor": "S4",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "provide a summary of call types, counts, and time periods",
+      "deadline": "sometime in the not too distant future",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S0 reports a request made earlier by phone."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c9",
+      "turn": 11,
+      "evidence": [
+       "And then the chief assured me that he's able to do to provide that his department."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S0 reports the chief's assurance from the earlier call."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c10",
+      "turn": 14,
+      "evidence": [
+       "I think it's an amazing service and I'm going to move approval of the."
+      ],
+      "debtor": "council",
+      "creditor": "S8",
+      "antecedent": null,
+      "consequent": "approve item five",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The motion wording is cut off; S0 identifies the item in turn 17."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:14:42"
+}

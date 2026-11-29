@@ -1,0 +1,456 @@
+{
+ "conversation_id": "mbB_b1f8ed9d",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Sawant (transcribed as Swan)",
+   "evidence": "Councilmember Swan, you have the floor."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thanks. Appreciate that. Council president."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember O'Brien",
+   "evidence": "Thank you, guys, from Councilmember O'Brien."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember Juarez (transcribed as 'Whereas')",
+   "evidence": "Thank you, Councilman. Whereas."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Herbold",
+   "evidence": "Herbold Thank you. Just really quickly"
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember Johnson",
+   "evidence": "So, Councilmember Johnson, you'd like to describe your amendment."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 8,
+   "evidence": [
+    "a set of recommendations will be developed by the Office of Planning and Community Development and the Department of Construction and Inspections"
+   ],
+   "debtor": "the Office of Planning and Community Development and the Department of Construction and Inspections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop recommendations for long-term proposals beyond the moratorium",
+   "deadline": null,
+   "note": "Directive in Johnson's amendment (rule 1). At turn 13 Johnson says the preliminary list is due by April. REVISE is not a legal transition on a REQUEST, so that deadline is noted here instead of revised."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "that legislation will be transmitted to the committee that has jurisdiction over it"
+   ],
+   "debtor": "the Office of Planning and Community Development and the Department of Construction and Inspections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "transmit the legislation to the planning land use and zoning committee",
+   "deadline": null,
+   "note": "Second concept in the amendment. The debtor is implied from the same section."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 13,
+   "evidence": [
+    "with the goal of adopting something before the end of our sort of policy calendar year"
+   ],
+   "debtor": "the planning land use and zoning committee",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "take up and adopt long-term mobile home park protections",
+   "deadline": "September or so",
+   "strength": "tentative",
+   "note": "Johnson speaks for 'me and my committee'. This merges X's 'discuss' record and Y's 'adopt' record into one undertaking."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 17,
+   "evidence": [
+    "working with Councilmember Johnson to find the options that will really protect you long."
+   ],
+   "debtor": "S0",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "work with Councilmember Johnson to find long-term protection options",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Turn 19 thanks Bagshaw, so this speaker is probably Bagshaw. Diarization splits the remarks between S0 and S3."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 23,
+   "evidence": [
+    "during our budget deliberations, we'll also look at not just fighting for status quo, but what we can do to be a better partner"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "look at how to better support mobile home park residents",
+   "deadline": "during budget deliberations",
+   "strength": "tentative",
+   "note": "Framed as 'I'm going to anticipate', so it is tentative."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 26,
+   "evidence": [
+    "I'm going to be introducing legislation in the next few months that will be the tenant opportunity to purchase act"
+   ],
+   "debtor": "S4",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "introduce tenant opportunity to purchase act legislation",
+   "deadline": "in the next few months",
+   "strength": "firm",
+   "note": "S4 is also the clerk/reader elsewhere. Here S4 is a councilmember (diarization issue)."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the Office of Planning and Community Development and the Department of Construction and Inspections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop recommendations for long-term proposals beyond the moratorium",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "a set of recommendations will be developed by the Office of Planning and Community Development and the Department of Construction and Inspections"
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the Office of Planning and Community Development and the Department of Construction and Inspections",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "transmit the legislation to the planning land use and zoning committee",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "that legislation will be transmitted to the committee that has jurisdiction over it"
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the planning land use and zoning committee",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "take up and adopt long-term mobile home park protections",
+   "deadline": "September or so",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "with the goal of adopting something before the end of our sort of policy calendar year"
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S0",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "work with Councilmember Johnson to find long-term protection options",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "working with Councilmember Johnson to find the options that will really protect you long."
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "look at how to better support mobile home park residents",
+   "deadline": "during budget deliberations",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "during our budget deliberations, we'll also look at not just fighting for status quo, but what we can do to be a better partner"
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "S4",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "introduce tenant opportunity to purchase act legislation",
+   "deadline": "in the next few months",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 26,
+   "evidence": [
+    "I'm going to be introducing legislation in the next few months that will be the tenant opportunity to purchase act"
+   ],
+   "history": [],
+   "states": [
+    [
+     26,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 23.425923083908856,
+   "cost_usd": 0.17297,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 14937,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2662,
+    "output_tokens_details": {
+     "thinking_tokens": 1019
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 14937,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2662,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 14937,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 14937
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Sawant (transcribed as Swan)",
+      "evidence": "Councilmember Swan, you have the floor."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thanks. Appreciate that. Council president."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember O'Brien",
+      "evidence": "Thank you, guys, from Councilmember O'Brien."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember Juarez (transcribed as 'Whereas')",
+      "evidence": "Thank you, Councilman. Whereas."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Herbold",
+      "evidence": "Herbold Thank you. Just really quickly"
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember Johnson",
+      "evidence": "So, Councilmember Johnson, you'd like to describe your amendment."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 8,
+      "evidence": [
+       "a set of recommendations will be developed by the Office of Planning and Community Development and the Department of Construction and Inspections"
+      ],
+      "debtor": "the Office of Planning and Community Development and the Department of Construction and Inspections",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "develop recommendations for long-term proposals beyond the moratorium",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Directive in Johnson's amendment (rule 1). At turn 13 Johnson says the preliminary list is due by April. REVISE is not a legal transition on a REQUEST, so that deadline is noted here instead of revised."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "that legislation will be transmitted to the committee that has jurisdiction over it"
+      ],
+      "debtor": "the Office of Planning and Community Development and the Department of Construction and Inspections",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "transmit the legislation to the planning land use and zoning committee",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Second concept in the amendment. The debtor is implied from the same section."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 13,
+      "evidence": [
+       "with the goal of adopting something before the end of our sort of policy calendar year"
+      ],
+      "debtor": "the planning land use and zoning committee",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "take up and adopt long-term mobile home park protections",
+      "deadline": "September or so",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Johnson speaks for 'me and my committee'. This merges X's 'discuss' record and Y's 'adopt' record into one undertaking."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 17,
+      "evidence": [
+       "working with Councilmember Johnson to find the options that will really protect you long."
+      ],
+      "debtor": "S0",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "work with Councilmember Johnson to find long-term protection options",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Turn 19 thanks Bagshaw, so this speaker is probably Bagshaw. Diarization splits the remarks between S0 and S3."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 23,
+      "evidence": [
+       "during our budget deliberations, we'll also look at not just fighting for status quo, but what we can do to be a better partner"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "look at how to better support mobile home park residents",
+      "deadline": "during budget deliberations",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Framed as 'I'm going to anticipate', so it is tentative."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 26,
+      "evidence": [
+       "I'm going to be introducing legislation in the next few months that will be the tenant opportunity to purchase act"
+      ],
+      "debtor": "S4",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "introduce tenant opportunity to purchase act legislation",
+      "deadline": "in the next few months",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S4 is also the clerk/reader elsewhere. Here S4 is a councilmember (diarization issue)."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:54:47"
+}

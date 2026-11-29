@@ -1,0 +1,116 @@
+{
+ "conversation_id": "mbB_2f954029",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "62010d45fbaaab373f89bfefd5c5ffb399b8f508f18174325a437286f2333c52",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Council President."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Scott Robinson; Steven Julia; Councilmember Hines (shared speaker ID)",
+   "evidence": "Sorry about that. So my name's Steven Julia."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, roll call on Council Bill 406, please."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "If not, we'll find some more elsewhere."
+   ],
+   "debtor": "S2",
+   "creditor": "council",
+   "antecedent": "if the parking agreement with Campbell Chapel is not renewed",
+   "consequent": "find additional parking elsewhere",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S2 is shared by several speakers; this undertaking is by Steven Julia."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S2",
+   "creditor": "council",
+   "antecedent": "if the parking agreement with Campbell Chapel is not renewed",
+   "consequent": "find additional parking elsewhere",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "If not, we'll find some more elsewhere."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 118.95387838827446,
+   "tokens_used": 7122,
+   "returncode": 0,
+   "stderr": "ot Mr. Ferris, but Jerry's no house to accommodate a hardware store. And I think that the neighbors would love it as well. Again, we're considering the rezoning, not the not the use side, but but I'm really excited for for this opportunity. Thank you, council president, for letting me pinch hit for District nine.\n[10] S0: All right. Well, thank you, Councilmember Hines. And not seeing anybody else with their hands raised as far as comments. I do agree that this does meet all of the rezoning criteria and I'm happy to support it this evening. Madam Secretary, roll call on Council Bill 406, please.\n[11] S4: Black I.\n[12] S3: Claire.\n[13] S2: All right.\n[14] S3: Flynn. I earned it.\n[15] S1: I.\n[16] S3: Hines.\n[17] S2: I.\n[18] S3: Cashman.\n[19] S1: I.\n[20] S4: Can I?\n[21] S3: Ortega. I. Sandoval.\n[22] S4: I. Sawyer, I.\n[23] S3: Torres. I. Madam President.\n[24] S0: I. Madam Secretary, please close the Iranian announce the results.\n[25] S3: 12 Eyes.\n[26] S0: 12 Eyes. Counsel Bill 20 1-0406 has passed. We are now on the homestretch. Our final public hearing tonight. Councilmember Flynn, would you please put Council Bill 424 on the floor for final passage?\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Council President\",\"evidence\":\"Thank you, Council President.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Scott Robinson; Steven Julia; Councilmember Hines (shared speaker ID)\",\"evidence\":\"Sorry about that. So my name's Steven Julia.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Madam Secretary\",\"evidence\":\"Madam Secretary, roll call on Council Bill 406, please.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":7,\"evidence\":[\"If not, we'll find some more elsewhere.\"],\"debtor\":\"S2\",\"creditor\":\"council\",\"antecedent\":\"if the parking agreement with Campbell Chapel is not renewed\",\"consequent\":\"find additional parking elsewhere\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S2 is shared by several speakers; this undertaking is by Steven Julia.\"}]}\ntokens used\n7,122\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Council President."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Scott Robinson; Steven Julia; Councilmember Hines (shared speaker ID)",
+      "evidence": "Sorry about that. So my name's Steven Julia."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, roll call on Council Bill 406, please."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "If not, we'll find some more elsewhere."
+      ],
+      "debtor": "S2",
+      "creditor": "council",
+      "antecedent": "if the parking agreement with Campbell Chapel is not renewed",
+      "consequent": "find additional parking elsewhere",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S2 is shared by several speakers; this undertaking is by Steven Julia."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:10:37"
+}

@@ -1,0 +1,589 @@
+{
+ "conversation_id": "syn2_0289",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "2b3e753d17c6b36d8d1df9b4e9915fd0ebabf701624649e71d67f4430b5f7a97",
+ "participants": [
+  {
+   "speaker": "Felix",
+   "name_or_role": "Felix",
+   "evidence": "Felix, could you apply for the street-closure permit by Friday?"
+  },
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Rosa, would you be able to buy the decorations"
+  },
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Okay, Grace, I'll set up the ticketing page, sure."
+  },
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "And yes, Sofia, I'll buy the decorations, no problem."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Felix, I'll organize the raffle prizes by Tuesday for you, as long as the hall is still available."
+   ],
+   "debtor": "Grace",
+   "creditor": "Felix",
+   "antecedent": "as long as the hall is still available",
+   "consequent": "organize the raffle prizes",
+   "deadline": "Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "Felix, could you apply for the street-closure permit by Friday?"
+   ],
+   "debtor": "Felix",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "Friday"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 9,
+   "evidence": [
+    "Rosa, would you be able to buy the decorations by the end of the month?"
+   ],
+   "debtor": "Rosa",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "by the end of the month"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 11,
+   "evidence": [
+    "Rosa, can you set up the ticketing page by the 15th?"
+   ],
+   "debtor": "Rosa",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "by the 15th"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 15,
+   "evidence": [
+    "And yes, Sofia, I'll buy the decorations, no problem."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 22,
+   "evidence": [
+    "the raffle prizes are going to be Wednesday now, not Tuesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Wednesday"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 25,
+   "evidence": [
+    "Okay, Grace, I'll set up the ticketing page, sure."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c4",
+   "turn": 27,
+   "evidence": [
+    "the ticketing page is set up now, it's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 29,
+   "evidence": [
+    "Rosa, I'll contact the local band by Tuesday, but only if enough volunteers sign up."
+   ],
+   "debtor": "Felix",
+   "creditor": "Rosa",
+   "antecedent": "if enough volunteers sign up",
+   "consequent": "contact the local band",
+   "deadline": "Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 32,
+   "evidence": [
+    "scratch Tuesday for the band, I'll have that done by the end of next week instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week"
+  },
+  {
+   "op": "DECLINE",
+   "id": "c2",
+   "turn": 35,
+   "evidence": [
+    "I have to back out of the street-closure permit, I'm not going to be doing that one."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Felix never accepted the request, so backing out is recorded as DECLINE rather than CANCEL."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 11,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Grace",
+   "creditor": "Felix",
+   "antecedent": "as long as the hall is still available",
+   "consequent": "organize the raffle prizes",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Felix, I'll organize the raffle prizes by Tuesday for you, as long as the hall is still available.",
+    "the raffle prizes are going to be Wednesday now, not Tuesday."
+   ],
+   "history": [
+    {
+     "turn": 22,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Tuesday",
+     "new": "Wednesday"
+    }
+   ],
+   "states": [
+    [
+     2,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Felix",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "Friday",
+   "strength": "firm",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "Felix, could you apply for the street-closure permit by Friday?",
+    "I have to back out of the street-closure permit, I'm not going to be doing that one."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "requested"
+    ],
+    [
+     35,
+     "declined"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Rosa",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Rosa, would you be able to buy the decorations by the end of the month?",
+    "And yes, Sofia, I'll buy the decorations, no problem."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "requested"
+    ],
+    [
+     15,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Rosa",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Rosa, can you set up the ticketing page by the 15th?",
+    "Okay, Grace, I'll set up the ticketing page, sure.",
+    "the ticketing page is set up now, it's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ],
+    [
+     25,
+     "active"
+    ],
+    [
+     27,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Felix",
+   "creditor": "Rosa",
+   "antecedent": "if enough volunteers sign up",
+   "consequent": "contact the local band",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "Rosa, I'll contact the local band by Tuesday, but only if enough volunteers sign up.",
+    "scratch Tuesday for the band, I'll have that done by the end of next week instead."
+   ],
+   "history": [
+    {
+     "turn": 32,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Tuesday",
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     29,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 15.887295686174184,
+   "cost_usd": 0.09589,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6437,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2208,
+    "output_tokens_details": {
+     "thinking_tokens": 489
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6437,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2208,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6437,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6437
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Felix",
+      "name_or_role": "Felix",
+      "evidence": "Felix, could you apply for the street-closure permit by Friday?"
+     },
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Rosa, would you be able to buy the decorations"
+     },
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Okay, Grace, I'll set up the ticketing page, sure."
+     },
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "And yes, Sofia, I'll buy the decorations, no problem."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Felix, I'll organize the raffle prizes by Tuesday for you, as long as the hall is still available."
+      ],
+      "debtor": "Grace",
+      "creditor": "Felix",
+      "antecedent": "as long as the hall is still available",
+      "consequent": "organize the raffle prizes",
+      "deadline": "Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "Felix, could you apply for the street-closure permit by Friday?"
+      ],
+      "debtor": "Felix",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": "Friday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 9,
+      "evidence": [
+       "Rosa, would you be able to buy the decorations by the end of the month?"
+      ],
+      "debtor": "Rosa",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": "by the end of the month",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 11,
+      "evidence": [
+       "Rosa, can you set up the ticketing page by the 15th?"
+      ],
+      "debtor": "Rosa",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "by the 15th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 15,
+      "evidence": [
+       "And yes, Sofia, I'll buy the decorations, no problem."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 22,
+      "evidence": [
+       "the raffle prizes are going to be Wednesday now, not Tuesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Wednesday",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 25,
+      "evidence": [
+       "Okay, Grace, I'll set up the ticketing page, sure."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c4",
+      "turn": 27,
+      "evidence": [
+       "the ticketing page is set up now, it's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 29,
+      "evidence": [
+       "Rosa, I'll contact the local band by Tuesday, but only if enough volunteers sign up."
+      ],
+      "debtor": "Felix",
+      "creditor": "Rosa",
+      "antecedent": "if enough volunteers sign up",
+      "consequent": "contact the local band",
+      "deadline": "Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 32,
+      "evidence": [
+       "scratch Tuesday for the band, I'll have that done by the end of next week instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c2",
+      "turn": 35,
+      "evidence": [
+       "I have to back out of the street-closure permit, I'm not going to be doing that one."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Felix never accepted the request, so backing out is recorded as DECLINE rather than CANCEL."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:45:42"
+}

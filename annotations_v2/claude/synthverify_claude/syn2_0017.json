@@ -1,0 +1,563 @@
+{
+ "conversation_id": "syn2_0017",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "e63ad656d0559386c9ade794584f5a5cd33981e975a1b4883fd66ec3d3b194d5",
+ "participants": [
+  {
+   "speaker": "Jonah",
+   "name_or_role": "Jonah",
+   "evidence": "Jonah, I'll reserve the community hall"
+  },
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "Malik, I'll arrange the sound system for you"
+  },
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Maya, could you take over reserving the community hall"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "Jonah, I'll reserve the community hall, you can count on me for that."
+   ],
+   "debtor": "Malik",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "Malik, I'll arrange the sound system for you, but only if the city approves the permit."
+   ],
+   "debtor": "Jonah",
+   "creditor": "Malik",
+   "antecedent": "if the city approves the permit",
+   "consequent": "arrange the sound system",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 13,
+   "evidence": [
+    "I'll write the thank-you emails to sponsors early next week",
+    "only if the treasurer releases the deposit"
+   ],
+   "debtor": "Maya",
+   "creditor": "Jonah",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "EXPIRE",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "the treasurer is definitely not releasing the deposit. That's final."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "RELEASE",
+   "id": "c2",
+   "turn": 22,
+   "evidence": [
+    "about the speakers and audio gear — you don't need to do that anymore"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c4",
+   "turn": 29,
+   "evidence": [
+    "Maya, could you take over reserving the community hall from me?"
+   ],
+   "debtor": "Maya",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm",
+   "replaces": "c1"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 33,
+   "evidence": [
+    "Sure, Malik, I'll take the hall off your hands. Consider it mine now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 41,
+   "evidence": [
+    "Maya, I promise I'll have the raffle prizes organized by the end of the month."
+   ],
+   "debtor": "Malik",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "by the end of the month",
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c6",
+   "turn": 48,
+   "evidence": [
+    "Malik, if you want, I could buy the decorations for you."
+   ],
+   "debtor": "Maya",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "DECLINE",
+   "id": "c6",
+   "turn": 56,
+   "evidence": [
+    "thanks so much, but I'll pass on the decor offer."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Malik",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "Jonah, I'll reserve the community hall, you can count on me for that."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "active"
+    ],
+    [
+     33,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Jonah",
+   "creditor": "Malik",
+   "antecedent": "if the city approves the permit",
+   "consequent": "arrange the sound system",
+   "deadline": null,
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "Malik, I'll arrange the sound system for you, but only if the city approves the permit.",
+    "about the speakers and audio gear — you don't need to do that anymore"
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "conditional"
+    ],
+    [
+     22,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Maya",
+   "creditor": "Jonah",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "expired",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "I'll write the thank-you emails to sponsors early next week",
+    "only if the treasurer releases the deposit",
+    "the treasurer is definitely not releasing the deposit. That's final."
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "conditional"
+    ],
+    [
+     18,
+     "expired"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Maya",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c1",
+   "created_at": 29,
+   "evidence": [
+    "Maya, could you take over reserving the community hall from me?",
+    "Sure, Malik, I'll take the hall off your hands. Consider it mine now."
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "requested"
+    ],
+    [
+     33,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Malik",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 41,
+   "evidence": [
+    "Maya, I promise I'll have the raffle prizes organized by the end of the month."
+   ],
+   "history": [],
+   "states": [
+    [
+     41,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Maya",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 48,
+   "evidence": [
+    "Malik, if you want, I could buy the decorations for you.",
+    "thanks so much, but I'll pass on the decor offer."
+   ],
+   "history": [],
+   "states": [
+    [
+     48,
+     "offered"
+    ],
+    [
+     56,
+     "declined"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 19.731855252292007,
+   "cost_usd": 0.098206,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7504,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1897,
+    "output_tokens_details": {
+     "thinking_tokens": 407
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7504,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1897,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7504,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7504
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Jonah",
+      "name_or_role": "Jonah",
+      "evidence": "Jonah, I'll reserve the community hall"
+     },
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "Malik, I'll arrange the sound system for you"
+     },
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Maya, could you take over reserving the community hall"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "Jonah, I'll reserve the community hall, you can count on me for that."
+      ],
+      "debtor": "Malik",
+      "creditor": "Jonah",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "Malik, I'll arrange the sound system for you, but only if the city approves the permit."
+      ],
+      "debtor": "Jonah",
+      "creditor": "Malik",
+      "antecedent": "if the city approves the permit",
+      "consequent": "arrange the sound system",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 13,
+      "evidence": [
+       "I'll write the thank-you emails to sponsors early next week",
+       "only if the treasurer releases the deposit"
+      ],
+      "debtor": "Maya",
+      "creditor": "Jonah",
+      "antecedent": "if the treasurer releases the deposit",
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "EXPIRE",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "the treasurer is definitely not releasing the deposit. That's final."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c2",
+      "turn": 22,
+      "evidence": [
+       "about the speakers and audio gear — you don't need to do that anymore"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c4",
+      "turn": 29,
+      "evidence": [
+       "Maya, could you take over reserving the community hall from me?"
+      ],
+      "debtor": "Maya",
+      "creditor": "Jonah",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": "c1",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 33,
+      "evidence": [
+       "Sure, Malik, I'll take the hall off your hands. Consider it mine now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 41,
+      "evidence": [
+       "Maya, I promise I'll have the raffle prizes organized by the end of the month."
+      ],
+      "debtor": "Malik",
+      "creditor": "Maya",
+      "antecedent": null,
+      "consequent": "organize the raffle prizes",
+      "deadline": "by the end of the month",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c6",
+      "turn": 48,
+      "evidence": [
+       "Malik, if you want, I could buy the decorations for you."
+      ],
+      "debtor": "Maya",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c6",
+      "turn": 56,
+      "evidence": [
+       "thanks so much, but I'll pass on the decor offer."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:34:03"
+}

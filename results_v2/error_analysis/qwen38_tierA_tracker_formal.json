@@ -1,0 +1,110 @@
+{
+ "subject": "qwen38",
+ "tier": "tierA",
+ "counts": {
+  "ALL|matched_ok": 10,
+  "ALL|missing": 68,
+  "ALL|probe": 3,
+  "ALL|wrong_field": 4,
+  "ALL|wrong_state": 8,
+  "condition|missing": 2,
+  "condition_resolution|missing": 3,
+  "condition_resolution|wrong_state": 1,
+  "deadline|matched_ok": 1,
+  "deadline|missing": 13,
+  "deadline|wrong_field": 3,
+  "owner|matched_ok": 7,
+  "owner|missing": 23,
+  "owner|wrong_field": 1,
+  "status|matched_ok": 2,
+  "status|missing": 27,
+  "status|probe": 3,
+  "status|wrong_state": 7
+ },
+ "examples": [
+  {
+   "qid": "mbA_179f459e_t11_2",
+   "kind": "wrong_state",
+   "q": "For city staff's item \"report any significant changes for the general fund to council\", has its condition (\"if significant changes occur\") been met?",
+   "gold": "Not yet; it is still open",
+   "tracker": "There was never a condition"
+  },
+  {
+   "qid": "mbA_55a5d14d_t38_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for S0 (Mayor (presiding)): \"treat the chief and captain to coffee at Coffee Cultures\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbA_55a5d14d_t38_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"treat the chief and captain to coffee at Coffee Cultures\"?",
+   "gold": "S0 (Mayor (presiding))",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbA_6214e1d9_t21_4",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for S4 (Councilmember Amanda Sandoval): \"do proactive zoning work in District one to avoid individual rezonings\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbA_6214e1d9_t21_5",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"do proactive zoning work in District one to avoid individual rezonings\"?",
+   "gold": "S4 (Councilmember Amanda Sandoval)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbA_fbbee7f6_t27_7",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for S0 (Mayor (presiding)): \"come back to council to give additional local control\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was reported as done"
+  },
+  {
+   "qid": "mbA_4f1f9357_t34_6",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"include importance of getting vaccinated in the report\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_1e952edc_t27_7",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"deploy some new refuse trucks in the West Miami community\"?",
+   "gold": "It was asked of them, but they have not accepted it",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "mbA_5e3052ea_t5_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for S5 (President Gonzalez (council president, chair)): \"sign the bill\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_5e3052ea_t5_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"sign the bill\"?",
+   "gold": "S5 (President Gonzalez (council president, chair))",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbA_4e5f22f3_t4_3",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for Alameda Point: \"create a container village with cafe and beer garden near Naval Air Museum\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbA_4e5f22f3_t4_4",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"create a container village with cafe and beer garden near Naval Air Museum\"?",
+   "gold": "Alameda Point",
+   "tracker": "No one has accepted responsibility for it yet"
+  }
+ ]
+}

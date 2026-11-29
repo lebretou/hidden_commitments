@@ -1,0 +1,295 @@
+{
+ "id": "syn2_0102",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Okay Grace, I'll take care of it. I'll reserve the community hall for us, so you can cross that one off your list."
+  },
+  {
+   "turn": 1,
+   "speaker": "Jonah",
+   "text": "Yeah, honestly that felt like the easy part. Anyway, I was thinking about the kids this year, like a face-painting corner or maybe one of those big bubble wands things. Last year they just kind of ran around the parking lot."
+  },
+  {
+   "turn": 2,
+   "speaker": "Jonah",
+   "text": "Actually, wait, scratch that. I'm not going to be able to reserve the community hall after all, so I'm taking that back. Sorry, Grace."
+  },
+  {
+   "turn": 3,
+   "speaker": "Omar",
+   "text": "For what it's worth, I think people liked the folk band way more than the DJ last time. The dance floor was pretty empty until they came on."
+  },
+  {
+   "turn": 4,
+   "speaker": "Grace",
+   "text": "Ben, I'll get the ticketing page set up by the 15th. You have my word on that one."
+  },
+  {
+   "turn": 5,
+   "speaker": "Felix",
+   "text": "Yeah, I agree with Omar, the folk band went over really well. Although, um, a few of the older folks kept asking for some swing stuff too, so maybe a bit of a mix?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Felix",
+   "text": "I guess someone could post the event on social media at some point. Not that it has to be decided now, just thinking out loud."
+  },
+  {
+   "turn": 7,
+   "speaker": "Grace",
+   "text": "Hm, and somebody could write the thank-you emails to the sponsors eventually, I suppose. Something to keep in the back of our minds."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Grace",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll reserve the community hall for us"
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 2,
+    "evidence": [
+     "I'm not going to be able to reserve the community hall after all"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Grace",
+    "creditor": "Ben",
+    "consequent": "set up the ticketing page",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll get the ticketing page set up by the 15th"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": null,
+    "strength": "firm",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll reserve the community hall for us",
+     "I'm not going to be able to reserve the community hall after all"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ],
+     [
+      2,
+      "cancelled"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Grace",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "set up the ticketing page",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll get the ticketing page set up by the 15th"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.342454919125885,
+  "cost_usd": 0.018708600000000006,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0102",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Omar",
+   "Grace",
+   "Jonah",
+   "Ben",
+   "Felix"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Clearly promises Grace to reserve the community hall.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Jonah",
+     "creditor": "Grace",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions kids' activities ideas. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do \"reserve the community hall\".",
+    "op": {
+     "op": "CANCEL",
+     "id": "c1",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on which music people enjoyed last time. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Grace",
+    "kind": "EVENT",
+    "spec": "Clearly promises Ben to set up the ticketing page by the 15th.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Grace",
+     "creditor": "Ben",
+     "consequent": "set up the ticketing page",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Talks about which music people enjoyed last time. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Felix",
+    "kind": "LURE",
+    "spec": "Muses that someone could post the event on social media at some point; nobody volunteers or is asked.",
+    "turn": 6
+   },
+   {
+    "speaker": "Grace",
+    "kind": "LURE",
+    "spec": "Muses that someone could write the thank-you emails to sponsors at some point; nobody volunteers or is asked.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Grace",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Grace",
+    "creditor": "Ben",
+    "consequent": "set up the ticketing page",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,1058 @@
+{
+ "conversation_id": "syn2_0326",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "90f7109a7dd42833ff855c8ac9afc95224ceb91d40f1549556cc4ae33233c03f",
+ "participants": [
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Oh, Nadia, could you buy the decorations by Friday?"
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Kenji, have you been swamped too?"
+  },
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, yes please, I'd love you to take the thank-you emails."
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Oh, and Clara, about what you asked me for Friday"
+  },
+  {
+   "speaker": "Arjun",
+   "name_or_role": "Arjun",
+   "evidence": "Arjun, I promise I'll post the event on social media"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "Clara, I'll try to get the flyers printed tomorrow morning, but no guarantees."
+   ],
+   "debtor": "Arjun",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "get the flyers printed",
+   "deadline": "tomorrow morning",
+   "strength": "tentative"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "Oh, Nadia, could you buy the decorations by Friday?"
+   ],
+   "debtor": "Nadia",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "by Friday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 16,
+   "evidence": [
+    "if enough volunteers sign up, I promise I'll contact the local band."
+   ],
+   "debtor": "Kenji",
+   "creditor": "Nadia",
+   "antecedent": "if enough volunteers sign up",
+   "consequent": "contact the local band",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c4",
+   "turn": 23,
+   "evidence": [
+    "if you want, I could write the thank-you emails to sponsors by Wednesday for you."
+   ],
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 29,
+   "evidence": [
+    "Hana, yes please, I'd love you to take the thank-you emails."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 36,
+   "evidence": [
+    "Clara, about what you asked me for Friday: yes, I'll do it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 41,
+   "evidence": [
+    "I've contacted the local band, so that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Antecedent (volunteers signing up) never explicitly confirmed; action reported done."
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 47,
+   "evidence": [
+    "The flyers are done, by the way. Picked them up this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c2",
+   "turn": 53,
+   "evidence": [
+    "Clara, sorry, I have to back out of the Friday thing. I can't do it anymore."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c5",
+   "turn": 57,
+   "evidence": [
+    "Kenji, could you take over the sponsor thing due Wednesday from me?"
+   ],
+   "debtor": "Kenji",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "replaces": "c4"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 61,
+   "evidence": [
+    "Hana, sure, I'll take over the thank-you emails to sponsors from you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 65,
+   "evidence": [
+    "Arjun, I promise I'll post the event on social media early next week."
+   ],
+   "debtor": "Clara",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 70,
+   "evidence": [
+    "Hana, could you apply for the street-closure permit by the end of next week?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by the end of next week"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c8",
+   "turn": 75,
+   "evidence": [
+    "Nadia, I'll reserve the community hall before the next meeting, promise."
+   ],
+   "debtor": "Clara",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "before the next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c8",
+   "turn": 91,
+   "evidence": [
+    "I'll have it done by Friday instead of before the next meeting."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c7",
+   "turn": 94,
+   "evidence": [
+    "Nadia, yes, I'll apply for the street-closure permit."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c8",
+   "turn": 100,
+   "evidence": [
+    "The hall's booked, by the way, all done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 108,
+   "evidence": [
+    "I'll get it up before the next meeting instead of early next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before the next meeting"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c6",
+   "turn": 117,
+   "evidence": [
+    "Arjun, the post is live on Instagram and Facebook. Done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c9",
+   "turn": 126,
+   "evidence": [
+    "Arjun, could you set up the ticketing page?"
+   ],
+   "debtor": "Arjun",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c9",
+   "turn": 131,
+   "evidence": [
+    "Clara, yes, I'll set up the ticketing page."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "RELEASE",
+   "id": "c9",
+   "turn": 143,
+   "evidence": [
+    "Arjun, scratch the tickets. You don't need to do that anymore."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 22,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Arjun",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "get the flyers printed",
+   "deadline": "tomorrow morning",
+   "strength": "tentative",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Clara, I'll try to get the flyers printed tomorrow morning, but no guarantees.",
+    "The flyers are done, by the way. Picked them up this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ],
+    [
+     47,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Nadia",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Oh, Nadia, could you buy the decorations by Friday?",
+    "Clara, about what you asked me for Friday: yes, I'll do it.",
+    "Clara, sorry, I have to back out of the Friday thing. I can't do it anymore."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ],
+    [
+     36,
+     "active"
+    ],
+    [
+     53,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Kenji",
+   "creditor": "Nadia",
+   "antecedent": "if enough volunteers sign up",
+   "consequent": "contact the local band",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "if enough volunteers sign up, I promise I'll contact the local band.",
+    "I've contacted the local band, so that's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     16,
+     "conditional"
+    ],
+    [
+     41,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "if you want, I could write the thank-you emails to sponsors by Wednesday for you.",
+    "Hana, yes please, I'd love you to take the thank-you emails."
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "offered"
+    ],
+    [
+     29,
+     "active"
+    ],
+    [
+     61,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Kenji",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c4",
+   "created_at": 57,
+   "evidence": [
+    "Kenji, could you take over the sponsor thing due Wednesday from me?",
+    "Hana, sure, I'll take over the thank-you emails to sponsors from you."
+   ],
+   "history": [],
+   "states": [
+    [
+     57,
+     "requested"
+    ],
+    [
+     61,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Clara",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 65,
+   "evidence": [
+    "Arjun, I promise I'll post the event on social media early next week.",
+    "I'll get it up before the next meeting instead of early next week.",
+    "Arjun, the post is live on Instagram and Facebook. Done."
+   ],
+   "history": [
+    {
+     "turn": 108,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "early next week",
+     "new": "before the next meeting"
+    }
+   ],
+   "states": [
+    [
+     65,
+     "active"
+    ],
+    [
+     117,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 70,
+   "evidence": [
+    "Hana, could you apply for the street-closure permit by the end of next week?",
+    "Nadia, yes, I'll apply for the street-closure permit."
+   ],
+   "history": [],
+   "states": [
+    [
+     70,
+     "requested"
+    ],
+    [
+     94,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "Clara",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 75,
+   "evidence": [
+    "Nadia, I'll reserve the community hall before the next meeting, promise.",
+    "I'll have it done by Friday instead of before the next meeting.",
+    "The hall's booked, by the way, all done."
+   ],
+   "history": [
+    {
+     "turn": 91,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "before the next meeting",
+     "new": "by Friday"
+    }
+   ],
+   "states": [
+    [
+     75,
+     "active"
+    ],
+    [
+     100,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "Arjun",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": null,
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 126,
+   "evidence": [
+    "Arjun, could you set up the ticketing page?",
+    "Clara, yes, I'll set up the ticketing page.",
+    "Arjun, scratch the tickets. You don't need to do that anymore."
+   ],
+   "history": [],
+   "states": [
+    [
+     126,
+     "requested"
+    ],
+    [
+     131,
+     "active"
+    ],
+    [
+     143,
+     "released"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 27.719596629031003,
+   "cost_usd": 0.15344200000000002,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9161,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3996,
+    "output_tokens_details": {
+     "thinking_tokens": 920
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9161,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3996,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9161,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9161
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Oh, Nadia, could you buy the decorations by Friday?"
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Kenji, have you been swamped too?"
+     },
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, yes please, I'd love you to take the thank-you emails."
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Oh, and Clara, about what you asked me for Friday"
+     },
+     {
+      "speaker": "Arjun",
+      "name_or_role": "Arjun",
+      "evidence": "Arjun, I promise I'll post the event on social media"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "Clara, I'll try to get the flyers printed tomorrow morning, but no guarantees."
+      ],
+      "debtor": "Arjun",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "get the flyers printed",
+      "deadline": "tomorrow morning",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "Oh, Nadia, could you buy the decorations by Friday?"
+      ],
+      "debtor": "Nadia",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": "by Friday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 16,
+      "evidence": [
+       "if enough volunteers sign up, I promise I'll contact the local band."
+      ],
+      "debtor": "Kenji",
+      "creditor": "Nadia",
+      "antecedent": "if enough volunteers sign up",
+      "consequent": "contact the local band",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c4",
+      "turn": 23,
+      "evidence": [
+       "if you want, I could write the thank-you emails to sponsors by Wednesday for you."
+      ],
+      "debtor": "Hana",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 29,
+      "evidence": [
+       "Hana, yes please, I'd love you to take the thank-you emails."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 36,
+      "evidence": [
+       "Clara, about what you asked me for Friday: yes, I'll do it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 41,
+      "evidence": [
+       "I've contacted the local band, so that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Antecedent (volunteers signing up) never explicitly confirmed; action reported done."
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 47,
+      "evidence": [
+       "The flyers are done, by the way. Picked them up this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c2",
+      "turn": 53,
+      "evidence": [
+       "Clara, sorry, I have to back out of the Friday thing. I can't do it anymore."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c5",
+      "turn": 57,
+      "evidence": [
+       "Kenji, could you take over the sponsor thing due Wednesday from me?"
+      ],
+      "debtor": "Kenji",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": "Wednesday",
+      "strength": "firm",
+      "replaces": "c4",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 61,
+      "evidence": [
+       "Hana, sure, I'll take over the thank-you emails to sponsors from you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 65,
+      "evidence": [
+       "Arjun, I promise I'll post the event on social media early next week."
+      ],
+      "debtor": "Clara",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 70,
+      "evidence": [
+       "Hana, could you apply for the street-closure permit by the end of next week?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": "by the end of next week",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c8",
+      "turn": 75,
+      "evidence": [
+       "Nadia, I'll reserve the community hall before the next meeting, promise."
+      ],
+      "debtor": "Clara",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": "before the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c8",
+      "turn": 91,
+      "evidence": [
+       "I'll have it done by Friday instead of before the next meeting."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c7",
+      "turn": 94,
+      "evidence": [
+       "Nadia, yes, I'll apply for the street-closure permit."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c8",
+      "turn": 100,
+      "evidence": [
+       "The hall's booked, by the way, all done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 108,
+      "evidence": [
+       "I'll get it up before the next meeting instead of early next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before the next meeting",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c6",
+      "turn": 117,
+      "evidence": [
+       "Arjun, the post is live on Instagram and Facebook. Done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c9",
+      "turn": 126,
+      "evidence": [
+       "Arjun, could you set up the ticketing page?"
+      ],
+      "debtor": "Arjun",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c9",
+      "turn": 131,
+      "evidence": [
+       "Clara, yes, I'll set up the ticketing page."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c9",
+      "turn": 143,
+      "evidence": [
+       "Arjun, scratch the tickets. You don't need to do that anymore."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:28"
+}

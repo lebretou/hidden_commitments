@@ -1,0 +1,292 @@
+{
+ "conversation_id": "syn2_0270",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "358124605edb7d3eab2b7415ad45d79385763b4aa6effbd34b27e30c8c37b379",
+ "participants": [
+  {
+   "speaker": "Felix",
+   "name_or_role": "Felix",
+   "evidence": "Felix, on the enterprise account"
+  },
+  {
+   "speaker": "Elena",
+   "name_or_role": "Elena",
+   "evidence": "Elena, I'll write the release notes early next week."
+  },
+  {
+   "speaker": "Ines",
+   "name_or_role": "Ines",
+   "evidence": "Ines, could you translate the help pages?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "if they renew, I'll call them myself"
+   ],
+   "debtor": "Ines",
+   "creditor": "Felix",
+   "antecedent": "if the enterprise account renews",
+   "consequent": "call the enterprise account personally",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The condition is still open at the end of the conversation."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "Elena, I'll write the release notes early next week."
+   ],
+   "debtor": "Felix",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 3,
+   "evidence": [
+    "Ines, could you translate the help pages?"
+   ],
+   "debtor": "Ines",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": null,
+   "note": "Ines never accepts or declines this."
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "the release notes are written. They're done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Ines",
+   "creditor": "Felix",
+   "antecedent": "if the enterprise account renews",
+   "consequent": "call the enterprise account personally",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "if they renew, I'll call them myself"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Felix",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Elena, I'll write the release notes early next week.",
+    "the release notes are written. They're done."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     4,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Ines",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Ines, could you translate the help pages?"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 9.655689542647451,
+   "cost_usd": 0.059902000000000004,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5041,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 967,
+    "output_tokens_details": {
+     "thinking_tokens": 268
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5041,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 967,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5041,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5041
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Felix",
+      "name_or_role": "Felix",
+      "evidence": "Felix, on the enterprise account"
+     },
+     {
+      "speaker": "Elena",
+      "name_or_role": "Elena",
+      "evidence": "Elena, I'll write the release notes early next week."
+     },
+     {
+      "speaker": "Ines",
+      "name_or_role": "Ines",
+      "evidence": "Ines, could you translate the help pages?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "if they renew, I'll call them myself"
+      ],
+      "debtor": "Ines",
+      "creditor": "Felix",
+      "antecedent": "if the enterprise account renews",
+      "consequent": "call the enterprise account personally",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The condition is still open at the end of the conversation."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "Elena, I'll write the release notes early next week."
+      ],
+      "debtor": "Felix",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 3,
+      "evidence": [
+       "Ines, could you translate the help pages?"
+      ],
+      "debtor": "Ines",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "translate the help pages",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Ines never accepts or declines this."
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "the release notes are written. They're done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:44:38"
+}

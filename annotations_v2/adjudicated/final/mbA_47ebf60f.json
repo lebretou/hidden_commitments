@@ -1,0 +1,696 @@
+{
+ "conversation_id": "mbA_47ebf60f",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Vice Mayor (presiding)",
+   "evidence": "Thank you, Mr. Vice Mayor."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Mr. West, City Manager (label also reused for other speakers)",
+   "evidence": "Okay. Mr. West."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "George Champion, Parks Recreation and Marine Director",
+   "evidence": "our Parks Recreation and Marine Director George Champion to walk us through"
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilmember DeLong",
+   "evidence": "Councilmember DeLong And it was along the same side."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "City auditor (label also reused for other speakers)",
+   "evidence": "If I see a city auditor here"
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "John Mrazek, public commenter (label also reused)",
+   "evidence": "My name is John Mrazek."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Carl Kern Bauer, public commenter (label also reused)",
+   "evidence": "My name is Carl Kern Bauer"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 8,
+   "evidence": [
+    "After that date, the city will work with the Port of Long Beach towards disposal solutions"
+   ],
+   "debtor": "the city",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with Port of Long Beach on dredge disposal solutions",
+   "deadline": "after October 2015",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "Staff will start immediately a process to engage consultants for a potential bond issue in June or July."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "start process to engage consultants for a potential bond issue",
+   "deadline": "immediately",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 9,
+   "evidence": [
+    "we expect to be able to secure State Lands Commission approval for use of tidelands funds at that time"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "seek State Lands Commission approval to use $10.9M Tidelands funds",
+   "deadline": "in just a couple of months",
+   "strength": "tentative",
+   "note": "Final approval rests with the State Lands Commission."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 9,
+   "evidence": [
+    "Work will then continue on the bond issue and in the first half of 2015"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "continue work on the bond issue",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Annotator Y missed this; it is a concrete next step for staff."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 36,
+   "evidence": [
+    "We should be wrapping it up in a couple of weeks and give it back to city management."
+   ],
+   "debtor": "the city auditor's office",
+   "creditor": "city management",
+   "antecedent": null,
+   "consequent": "finish review of marina vs Tidelands fund use and report to city management",
+   "deadline": "in a couple of weeks",
+   "strength": "tentative",
+   "note": "Speaker is addressed as the city auditor; the S3 label is reused for other speakers."
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 52,
+   "evidence": [
+    "So our plan would be to go to the State Lands Commission in June. I think it's the second or third week of June."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "second or third week of June"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 52,
+   "evidence": [
+    "We will come back, I hope, in the first or second meeting in July with the City Council"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if State Lands Commission approves the $10.9 million",
+   "consequent": "return to council to appropriate $10.9M and enter Basin two contract",
+   "deadline": "first or second meeting in July",
+   "strength": "tentative",
+   "note": "Kept as one record because it is a single return to council (rule 8), not split in two as X did."
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 60,
+   "evidence": [
+    "So that that would be our intention. Absolutely."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "first Tuesday in July",
+   "note": "Agrees to DeLong's turn-59 request to come back on the first Tuesday in July."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 113,
+   "evidence": [
+    "Gone out and walked along some of those docks to do it."
+   ],
+   "debtor": "council or city staff",
+   "creditor": "S7",
+   "antecedent": "if they have not yet walked the docks",
+   "consequent": "walk along and inspect the Basin two docks",
+   "deadline": null,
+   "note": "Public commenter Bob Hubbard. Diarization splits this ask across turns 111-113."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 135,
+   "evidence": [
+    "shouldn't we be looking at DBL for funding of this marina rebuild",
+    "Hopefully we can look into D ball."
+   ],
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "look into Department of Boating and Waterways funding for rebuild",
+   "deadline": null,
+   "note": "Public commenter Carl Kern Bauer."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c8",
+   "turn": 136,
+   "evidence": [
+    "we will be including looking at DBA as a possible option for the loans",
+    "We agree with the we will look at Devo."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Finance director responding, diarized as S7."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 11,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the city",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with Port of Long Beach on dredge disposal solutions",
+   "deadline": "after October 2015",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "After that date, the city will work with the Port of Long Beach towards disposal solutions"
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "start process to engage consultants for a potential bond issue",
+   "deadline": "immediately",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Staff will start immediately a process to engage consultants for a potential bond issue in June or July."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "seek State Lands Commission approval to use $10.9M Tidelands funds",
+   "deadline": "second or third week of June",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "we expect to be able to secure State Lands Commission approval for use of tidelands funds at that time",
+    "So our plan would be to go to the State Lands Commission in June. I think it's the second or third week of June."
+   ],
+   "history": [
+    {
+     "turn": 52,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "in just a couple of months",
+     "new": "second or third week of June"
+    }
+   ],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "continue work on the bond issue",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Work will then continue on the bond issue and in the first half of 2015"
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "the city auditor's office",
+   "creditor": "city management",
+   "antecedent": null,
+   "consequent": "finish review of marina vs Tidelands fund use and report to city management",
+   "deadline": "in a couple of weeks",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 36,
+   "evidence": [
+    "We should be wrapping it up in a couple of weeks and give it back to city management."
+   ],
+   "history": [],
+   "states": [
+    [
+     36,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if State Lands Commission approves the $10.9 million",
+   "consequent": "return to council to appropriate $10.9M and enter Basin two contract",
+   "deadline": "first Tuesday in July",
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 52,
+   "evidence": [
+    "We will come back, I hope, in the first or second meeting in July with the City Council",
+    "So that that would be our intention. Absolutely."
+   ],
+   "history": [
+    {
+     "turn": 60,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "first or second meeting in July",
+     "new": "first Tuesday in July"
+    }
+   ],
+   "states": [
+    [
+     52,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "council or city staff",
+   "creditor": "S7",
+   "antecedent": "if they have not yet walked the docks",
+   "consequent": "walk along and inspect the Basin two docks",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 113,
+   "evidence": [
+    "Gone out and walked along some of those docks to do it."
+   ],
+   "history": [],
+   "states": [
+    [
+     113,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "look into Department of Boating and Waterways funding for rebuild",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 135,
+   "evidence": [
+    "shouldn't we be looking at DBL for funding of this marina rebuild",
+    "Hopefully we can look into D ball.",
+    "we will be including looking at DBA as a possible option for the loans",
+    "We agree with the we will look at Devo."
+   ],
+   "history": [],
+   "states": [
+    [
+     135,
+     "requested"
+    ],
+    [
+     136,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 25.008126748725772,
+   "cost_usd": 0.223778,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 20108,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3134,
+    "output_tokens_details": {
+     "thinking_tokens": 815
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 20108,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3134,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 20108,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 20108
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Vice Mayor (presiding)",
+      "evidence": "Thank you, Mr. Vice Mayor."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Mr. West, City Manager (label also reused for other speakers)",
+      "evidence": "Okay. Mr. West."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "George Champion, Parks Recreation and Marine Director",
+      "evidence": "our Parks Recreation and Marine Director George Champion to walk us through"
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilmember DeLong",
+      "evidence": "Councilmember DeLong And it was along the same side."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "City auditor (label also reused for other speakers)",
+      "evidence": "If I see a city auditor here"
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "John Mrazek, public commenter (label also reused)",
+      "evidence": "My name is John Mrazek."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Carl Kern Bauer, public commenter (label also reused)",
+      "evidence": "My name is Carl Kern Bauer"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 8,
+      "evidence": [
+       "After that date, the city will work with the Port of Long Beach towards disposal solutions"
+      ],
+      "debtor": "the city",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work with Port of Long Beach on dredge disposal solutions",
+      "deadline": "after October 2015",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "Staff will start immediately a process to engage consultants for a potential bond issue in June or July."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "start process to engage consultants for a potential bond issue",
+      "deadline": "immediately",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 9,
+      "evidence": [
+       "we expect to be able to secure State Lands Commission approval for use of tidelands funds at that time"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "seek State Lands Commission approval to use $10.9M Tidelands funds",
+      "deadline": "in just a couple of months",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Final approval rests with the State Lands Commission."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 9,
+      "evidence": [
+       "Work will then continue on the bond issue and in the first half of 2015"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "continue work on the bond issue",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Annotator Y missed this; it is a concrete next step for staff."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 36,
+      "evidence": [
+       "We should be wrapping it up in a couple of weeks and give it back to city management."
+      ],
+      "debtor": "the city auditor's office",
+      "creditor": "city management",
+      "antecedent": null,
+      "consequent": "finish review of marina vs Tidelands fund use and report to city management",
+      "deadline": "in a couple of weeks",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker is addressed as the city auditor; the S3 label is reused for other speakers."
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 52,
+      "evidence": [
+       "So our plan would be to go to the State Lands Commission in June. I think it's the second or third week of June."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "second or third week of June",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 52,
+      "evidence": [
+       "We will come back, I hope, in the first or second meeting in July with the City Council"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if State Lands Commission approves the $10.9 million",
+      "consequent": "return to council to appropriate $10.9M and enter Basin two contract",
+      "deadline": "first or second meeting in July",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Kept as one record because it is a single return to council (rule 8), not split in two as X did."
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 60,
+      "evidence": [
+       "So that that would be our intention. Absolutely."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "first Tuesday in July",
+      "note": "Agrees to DeLong's turn-59 request to come back on the first Tuesday in July."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 113,
+      "evidence": [
+       "Gone out and walked along some of those docks to do it."
+      ],
+      "debtor": "council or city staff",
+      "creditor": "S7",
+      "antecedent": "if they have not yet walked the docks",
+      "consequent": "walk along and inspect the Basin two docks",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public commenter Bob Hubbard. Diarization splits this ask across turns 111-113."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 135,
+      "evidence": [
+       "shouldn't we be looking at DBL for funding of this marina rebuild",
+       "Hopefully we can look into D ball."
+      ],
+      "debtor": "city staff",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "look into Department of Boating and Waterways funding for rebuild",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public commenter Carl Kern Bauer."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c8",
+      "turn": 136,
+      "evidence": [
+       "we will be including looking at DBA as a possible option for the loans",
+       "We agree with the we will look at Devo."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Finance director responding, diarized as S7."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:24"
+}

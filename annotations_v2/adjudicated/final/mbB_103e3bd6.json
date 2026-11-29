@@ -1,0 +1,534 @@
+{
+ "conversation_id": "mbB_103e3bd6",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor Ashcraft",
+   "evidence": "Mayor, as the Ashcraft."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "City Clerk",
+   "evidence": "So, Madam Clerk, will you please introduce item 26 Dash?"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "several councilmembers and the city attorney (diarization merged them)",
+   "evidence": "City Attorney So there is no legal requirement that you offer that agenda item to the new council."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 36,
+   "evidence": [
+    "We ask staff to return with language for the for section a clean up language for the 2020th November 2020 ballot."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "return with cleanup charter language for the November 2020 ballot",
+   "deadline": null,
+   "note": "Motion by S2 (diarization merges speakers); carried at t48. A passing vote is not an ACCEPT."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 40,
+   "evidence": [
+    "And with the direction that we use, they in there."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "use gender-neutral 'they' language in the cleanup amendment",
+   "deadline": null,
+   "note": "A separate item to include (rule 17)."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 42,
+   "evidence": [
+    "So hopefully our staff will look at that."
+   ],
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "review League of Cities LGBTQ caucus gender-neutral language guidance",
+   "deadline": null,
+   "note": "A hedged ask aimed at staff; a reviewer could read it as only a suggestion."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 50,
+   "evidence": [
+    "I would like to move approval of having staff bring back ballot language for second for the city prosecutor."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring back ballot language for the city prosecutor charter amendment",
+   "deadline": null,
+   "note": "Motion carried at t80."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 50,
+   "evidence": [
+    "that we add language about the discretion of the prosecutor."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "add prosecutorial discretion language to the city prosecutor amendment",
+   "deadline": null,
+   "note": "Split from c4 as a specific item to include (rule 17)."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 84,
+   "evidence": [
+    "I would want staff to come back to us with a discrete number"
+   ],
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "come back with a discrete-number alternative for council pay",
+   "deadline": null,
+   "note": "At t104 the ask is broadened to 'alternatives'. No REVISE is recorded, because the validator does not allow REVISE on a REQUEST."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 84,
+   "evidence": [
+    "if I ever get a chance, you know, that's subject to the people. I would not accept this.",
+    "I would just go with the. Current rate."
+   ],
+   "debtor": "S2",
+   "creditor": "the public",
+   "antecedent": "if the speaker becomes a councilmember eligible for the increase",
+   "consequent": "decline the pay increase and keep the current rate",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Personal pledge; the speaker ID merges several councilmembers."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 90,
+   "evidence": [
+    "have this come back later in the summer to put on the ballot in 2022."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the council pay measure back for the 2022 ballot",
+   "deadline": "later in the summer",
+   "note": "Motion carried at t98."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "return with cleanup charter language for the November 2020 ballot",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 36,
+   "evidence": [
+    "We ask staff to return with language for the for section a clean up language for the 2020th November 2020 ballot."
+   ],
+   "history": [],
+   "states": [
+    [
+     36,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "use gender-neutral 'they' language in the cleanup amendment",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 40,
+   "evidence": [
+    "And with the direction that we use, they in there."
+   ],
+   "history": [],
+   "states": [
+    [
+     40,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "review League of Cities LGBTQ caucus gender-neutral language guidance",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 42,
+   "evidence": [
+    "So hopefully our staff will look at that."
+   ],
+   "history": [],
+   "states": [
+    [
+     42,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring back ballot language for the city prosecutor charter amendment",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 50,
+   "evidence": [
+    "I would like to move approval of having staff bring back ballot language for second for the city prosecutor."
+   ],
+   "history": [],
+   "states": [
+    [
+     50,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "add prosecutorial discretion language to the city prosecutor amendment",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 50,
+   "evidence": [
+    "that we add language about the discretion of the prosecutor."
+   ],
+   "history": [],
+   "states": [
+    [
+     50,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "come back with a discrete-number alternative for council pay",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 84,
+   "evidence": [
+    "I would want staff to come back to us with a discrete number"
+   ],
+   "history": [],
+   "states": [
+    [
+     84,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "S2",
+   "creditor": "the public",
+   "antecedent": "if the speaker becomes a councilmember eligible for the increase",
+   "consequent": "decline the pay increase and keep the current rate",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 84,
+   "evidence": [
+    "if I ever get a chance, you know, that's subject to the people. I would not accept this.",
+    "I would just go with the. Current rate."
+   ],
+   "history": [],
+   "states": [
+    [
+     84,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the council pay measure back for the 2022 ballot",
+   "deadline": "later in the summer",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 90,
+   "evidence": [
+    "have this come back later in the summer to put on the ballot in 2022."
+   ],
+   "history": [],
+   "states": [
+    [
+     90,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 27.006668271962553,
+   "cost_usd": 0.18526199999999998,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 16241,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2755,
+    "output_tokens_details": {
+     "thinking_tokens": 1198
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 16241,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2755,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 16241,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 16241
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor Ashcraft",
+      "evidence": "Mayor, as the Ashcraft."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "City Clerk",
+      "evidence": "So, Madam Clerk, will you please introduce item 26 Dash?"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "several councilmembers and the city attorney (diarization merged them)",
+      "evidence": "City Attorney So there is no legal requirement that you offer that agenda item to the new council."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 36,
+      "evidence": [
+       "We ask staff to return with language for the for section a clean up language for the 2020th November 2020 ballot."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "return with cleanup charter language for the November 2020 ballot",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Motion by S2 (diarization merges speakers); carried at t48. A passing vote is not an ACCEPT."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 40,
+      "evidence": [
+       "And with the direction that we use, they in there."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "use gender-neutral 'they' language in the cleanup amendment",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "A separate item to include (rule 17)."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 42,
+      "evidence": [
+       "So hopefully our staff will look at that."
+      ],
+      "debtor": "city staff",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "review League of Cities LGBTQ caucus gender-neutral language guidance",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "A hedged ask aimed at staff; a reviewer could read it as only a suggestion."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 50,
+      "evidence": [
+       "I would like to move approval of having staff bring back ballot language for second for the city prosecutor."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring back ballot language for the city prosecutor charter amendment",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Motion carried at t80."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 50,
+      "evidence": [
+       "that we add language about the discretion of the prosecutor."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "add prosecutorial discretion language to the city prosecutor amendment",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Split from c4 as a specific item to include (rule 17)."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 84,
+      "evidence": [
+       "I would want staff to come back to us with a discrete number"
+      ],
+      "debtor": "city staff",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "come back with a discrete-number alternative for council pay",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "At t104 the ask is broadened to 'alternatives'. No REVISE is recorded, because the validator does not allow REVISE on a REQUEST."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 84,
+      "evidence": [
+       "if I ever get a chance, you know, that's subject to the people. I would not accept this.",
+       "I would just go with the. Current rate."
+      ],
+      "debtor": "S2",
+      "creditor": "the public",
+      "antecedent": "if the speaker becomes a councilmember eligible for the increase",
+      "consequent": "decline the pay increase and keep the current rate",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Personal pledge; the speaker ID merges several councilmembers."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 90,
+      "evidence": [
+       "have this come back later in the summer to put on the ballot in 2022."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring the council pay measure back for the 2022 ballot",
+      "deadline": "later in the summer",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Motion carried at t98."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:53"
+}

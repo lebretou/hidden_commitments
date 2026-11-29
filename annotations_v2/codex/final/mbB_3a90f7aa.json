@@ -1,0 +1,135 @@
+{
+ "conversation_id": "mbB_3a90f7aa",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "7fe22e669ff7e49d1d94518f032f85d507ed7dca1f1e80393408ce3f6b9fd0f7",
+ "participants": [
+  {
+   "speaker": "S2",
+   "name_or_role": "agenda reader",
+   "evidence": "Agenda Item 1516. Appointment 20 and 247."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "President Burgess",
+   "evidence": "Thank you, President Burgess."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Harrell",
+   "evidence": "Thank you, Councilmember Harrell, for bringing this forward in your committee."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Licata",
+   "evidence": "Councilmember Licata."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Swan",
+   "evidence": "Councilmember Swan."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 9,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 246.96099119400606,
+   "tokens_used": 6759,
+   "returncode": 0,
+   "stderr": "of fact, the effectiveness of a law like this of a legislation like this is enhanced by increased unionization, like the bill that we just passed for our bass drivers. I wanted to thank the labor movement for participating in the task force that reviewed the various proposals and fighting to make sure that it had meaningful, meaningful remedies and penalties. I'm positive that without those efforts, we would not have had the quality ordinance that we have in front of us today. And also, thank you to potentially and the Office of Labor Standards. And I will be voting yes on this.\n[7] S1: Thank you. Other comments? Please call the role on the passage of the bill.\n[8] S2: Godden High Gonzalez I Harrell Lakota O'Brian High Rasmussen so on president purchased eight in favor nine oppose.\n[9] S1: The bill passes and the chair will sign it. Please read items 15 and 16.\n[10] S2: Agenda Item 1516. Appointment 20 and 247. Re-appointment of Tara Henriksen as member of Seattle Fire Advisory Board for Term of Confirmation August 31st, 2018 and reappointment of James B Moran as members of Fire Code Advisory Board four Term Confirmation to October 31st, 2018.\n\ncodex\n{\"participants\":[{\"speaker\":\"S2\",\"name_or_role\":\"agenda reader\",\"evidence\":\"Agenda Item 1516. Appointment 20 and 247.\"},{\"speaker\":\"S1\",\"name_or_role\":\"President Burgess\",\"evidence\":\"Thank you, President Burgess.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Councilmember Harrell\",\"evidence\":\"Thank you, Councilmember Harrell, for bringing this forward in your committee.\"},{\"speaker\":\"S8\",\"name_or_role\":\"Councilmember Licata\",\"evidence\":\"Councilmember Licata.\"},{\"speaker\":\"S6\",\"name_or_role\":\"Councilmember Swan\",\"evidence\":\"Councilmember Swan.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":9,\"evidence\":[\"The bill passes and the chair will sign it.\"],\"debtor\":\"S1\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign the bill\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n6,759\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S2",
+      "name_or_role": "agenda reader",
+      "evidence": "Agenda Item 1516. Appointment 20 and 247."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "President Burgess",
+      "evidence": "Thank you, President Burgess."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Harrell",
+      "evidence": "Thank you, Councilmember Harrell, for bringing this forward in your committee."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Licata",
+      "evidence": "Councilmember Licata."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Swan",
+      "evidence": "Councilmember Swan."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 9,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "S1",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:16:10"
+}

@@ -1,0 +1,594 @@
+{
+ "conversation_id": "amiD_ES2006c",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "753a509711e31cefeb21c7f015ea387f035ff1b25f68e936a3cd9cbbc66734cc",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "Project Manager",
+   "evidence": "I sent you the agenda"
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "Industrial Designer",
+   "evidence": "the Industrial Designer over here"
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "User Interface Designer",
+   "evidence": "the User Interface Designer"
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "Marketing Expert",
+   "evidence": "the Marketing Expert"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 127,
+   "evidence": [
+    "If you two could both do that as well, in case we need to refer to it."
+   ],
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "put the presentation in the project documents",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 127,
+   "evidence": [
+    "If you two could both do that as well, in case we need to refer to it."
+   ],
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "put the presentation in the project documents",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 128,
+   "evidence": [
+    "Mm-hmm."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 384,
+   "evidence": [
+    "the Industrial Designer over here is gonna work on the look and feel design"
+   ],
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on the look and feel design",
+   "deadline": "before our next meeting"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 384,
+   "evidence": [
+    "the User Interface Designer will work on the user interface design"
+   ],
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on the user interface design",
+   "deadline": "before our next meeting"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 384,
+   "evidence": [
+    "the Marketing Expert is going to work on product evaluation"
+   ],
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on product evaluation",
+   "deadline": "before our next meeting"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 384,
+   "evidence": [
+    "the two designers are going to work together on our prototype following those instructions that we've just come up with using modelling clay"
+   ],
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work together on the prototype using modelling clay",
+   "deadline": "before our next meeting"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 385,
+   "evidence": [
+    "Mm yeah."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 385,
+   "evidence": [
+    "Mm yeah."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 386,
+   "evidence": [
+    "Mm-hmm."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 386,
+   "evidence": [
+    "Mm-hmm."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Both designers assent in turns 385–386."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 392,
+   "evidence": [
+    "Cool, I'm gonna go and sit on my own."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 12,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "put the presentation in the project documents",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 127,
+   "evidence": [
+    "If you two could both do that as well, in case we need to refer to it.",
+    "Mm-hmm."
+   ],
+   "history": [],
+   "states": [
+    [
+     127,
+     "requested"
+    ],
+    [
+     128,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "put the presentation in the project documents",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 127,
+   "evidence": [
+    "If you two could both do that as well, in case we need to refer to it.",
+    "Mm yeah."
+   ],
+   "history": [],
+   "states": [
+    [
+     127,
+     "requested"
+    ],
+    [
+     385,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on the look and feel design",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 384,
+   "evidence": [
+    "the Industrial Designer over here is gonna work on the look and feel design",
+    "Mm-hmm."
+   ],
+   "history": [],
+   "states": [
+    [
+     384,
+     "requested"
+    ],
+    [
+     386,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on the user interface design",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 384,
+   "evidence": [
+    "the User Interface Designer will work on the user interface design",
+    "Mm yeah."
+   ],
+   "history": [],
+   "states": [
+    [
+     384,
+     "requested"
+    ],
+    [
+     385,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on product evaluation",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 384,
+   "evidence": [
+    "the Marketing Expert is going to work on product evaluation",
+    "Cool, I'm gonna go and sit on my own."
+   ],
+   "history": [],
+   "states": [
+    [
+     384,
+     "requested"
+    ],
+    [
+     392,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work together on the prototype using modelling clay",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 384,
+   "evidence": [
+    "the two designers are going to work together on our prototype following those instructions that we've just come up with using modelling clay",
+    "Mm-hmm."
+   ],
+   "history": [],
+   "states": [
+    [
+     384,
+     "requested"
+    ],
+    [
+     386,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 86.87828885717317,
+   "tokens_used": 16963,
+   "returncode": 0,
+   "stderr": "evaluation\"], \"debtor\": \"ME\", \"creditor\": \"PM\", \"antecedent\": null, \"consequent\": \"work on product evaluation\", \"deadline\": \"before our next meeting\", \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"REQUEST\", \"id\": \"c6\", \"turn\": 384, \"evidence\": [\"the two designers are going to work together on our prototype following those instructions that we've just come up with using modelling clay\"], \"debtor\": \"ID and UI\", \"creditor\": \"PM\", \"antecedent\": null, \"consequent\": \"work together on the prototype using modelling clay\", \"deadline\": \"before our next meeting\", \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c2\", \"turn\": 385, \"evidence\": [\"Mm yeah.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c4\", \"turn\": 385, \"evidence\": [\"Mm yeah.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c3\", \"turn\": 386, \"evidence\": [\"Mm-hmm.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c6\", \"turn\": 386, \"evidence\": [\"Mm-hmm.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": \"Both designers assent in turns 385–386.\"},\n    {\"op\": \"ACCEPT\", \"id\": \"c5\", \"turn\": 392, \"evidence\": [\"Cool, I'm gonna go and sit on my own.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null}\n  ]\n}\ntokens used\n16,963\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "Project Manager",
+      "evidence": "I sent you the agenda"
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Industrial Designer",
+      "evidence": "the Industrial Designer over here"
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "User Interface Designer",
+      "evidence": "the User Interface Designer"
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "Marketing Expert",
+      "evidence": "the Marketing Expert"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 127,
+      "evidence": [
+       "If you two could both do that as well, in case we need to refer to it."
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "put the presentation in the project documents",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 127,
+      "evidence": [
+       "If you two could both do that as well, in case we need to refer to it."
+      ],
+      "debtor": "UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "put the presentation in the project documents",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 128,
+      "evidence": [
+       "Mm-hmm."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 384,
+      "evidence": [
+       "the Industrial Designer over here is gonna work on the look and feel design"
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work on the look and feel design",
+      "deadline": "before our next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 384,
+      "evidence": [
+       "the User Interface Designer will work on the user interface design"
+      ],
+      "debtor": "UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work on the user interface design",
+      "deadline": "before our next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 384,
+      "evidence": [
+       "the Marketing Expert is going to work on product evaluation"
+      ],
+      "debtor": "ME",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work on product evaluation",
+      "deadline": "before our next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 384,
+      "evidence": [
+       "the two designers are going to work together on our prototype following those instructions that we've just come up with using modelling clay"
+      ],
+      "debtor": "ID and UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work together on the prototype using modelling clay",
+      "deadline": "before our next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 385,
+      "evidence": [
+       "Mm yeah."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 385,
+      "evidence": [
+       "Mm yeah."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 386,
+      "evidence": [
+       "Mm-hmm."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 386,
+      "evidence": [
+       "Mm-hmm."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Both designers assent in turns 385–386."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 392,
+      "evidence": [
+       "Cool, I'm gonna go and sit on my own."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:47:21"
+}

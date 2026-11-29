@@ -1,0 +1,204 @@
+{
+ "conversation_id": "syn2_0297",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "19f6b72fce4075e988701b9fcdaf7d69996cbbc72126cb78fb9fc02016089180",
+ "participants": [
+  {
+   "speaker": "Priya",
+   "name_or_role": "Priya",
+   "evidence": "Okay Priya, I'll get the staging environment set up for you"
+  },
+  {
+   "speaker": "Ben",
+   "name_or_role": "Ben",
+   "evidence": "I'll get the staging environment set up for you by Friday noon"
+  },
+  {
+   "speaker": "Jonah",
+   "name_or_role": "Jonah",
+   "evidence": "I could audit the access permissions by Wednesday"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "I'll get the staging environment set up for you by Friday noon"
+   ],
+   "debtor": "Ben",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "if you want, I could audit the access permissions by Wednesday"
+   ],
+   "debtor": "Jonah",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "note": "Offer not yet accepted by Priya within the transcript."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Ben",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "I'll get the staging environment set up for you by Friday noon"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Jonah",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "if you want, I could audit the access permissions by Wednesday"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "offered"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.507297080941498,
+   "cost_usd": 0.059986000000000005,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4949,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1008,
+    "output_tokens_details": {
+     "thinking_tokens": 513
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 4949,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1008,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 4949,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4949
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Priya",
+      "name_or_role": "Priya",
+      "evidence": "Okay Priya, I'll get the staging environment set up for you"
+     },
+     {
+      "speaker": "Ben",
+      "name_or_role": "Ben",
+      "evidence": "I'll get the staging environment set up for you by Friday noon"
+     },
+     {
+      "speaker": "Jonah",
+      "name_or_role": "Jonah",
+      "evidence": "I could audit the access permissions by Wednesday"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "I'll get the staging environment set up for you by Friday noon"
+      ],
+      "debtor": "Ben",
+      "creditor": "Priya",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "if you want, I could audit the access permissions by Wednesday"
+      ],
+      "debtor": "Jonah",
+      "creditor": "Priya",
+      "antecedent": null,
+      "consequent": "audit the access permissions",
+      "deadline": "Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Offer not yet accepted by Priya within the transcript."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:45:56"
+}

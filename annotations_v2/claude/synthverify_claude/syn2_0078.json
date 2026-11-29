@@ -1,0 +1,295 @@
+{
+ "conversation_id": "syn2_0078",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "bb1f88abcb821e9881225c1f6907b1235faaaa9b0c0eb882d5fc5d39edeb9ec9",
+ "participants": [
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, before I forget, could you call the enterprise customer by Friday?"
+  },
+  {
+   "speaker": "Jonah",
+   "name_or_role": "Jonah",
+   "evidence": "And Jonah, sure, I'll call the enterprise customer."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "could you call the enterprise customer by Friday?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": "Friday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "I'm hoping I can get the user interviews scheduled early next week"
+   ],
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "get the user interviews scheduled",
+   "deadline": "early next week",
+   "strength": "tentative",
+   "note": "Hedged: 'can't promise that yet'; depends on responses."
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "the user interviews are scheduled now. Everyone confirmed this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "And Jonah, sure, I'll call the enterprise customer."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "I called the enterprise customer, so that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Hana",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": "Friday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "could you call the enterprise customer by Friday?",
+    "And Jonah, sure, I'll call the enterprise customer.",
+    "I called the enterprise customer, so that's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ],
+    [
+     4,
+     "active"
+    ],
+    [
+     5,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "get the user interviews scheduled",
+   "deadline": "early next week",
+   "strength": "tentative",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I'm hoping I can get the user interviews scheduled early next week",
+    "the user interviews are scheduled now. Everyone confirmed this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     3,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.280697277747095,
+   "cost_usd": 0.06764200000000001,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5121,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1322,
+    "output_tokens_details": {
+     "thinking_tokens": 519
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5121,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1322,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5121,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5121
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, before I forget, could you call the enterprise customer by Friday?"
+     },
+     {
+      "speaker": "Jonah",
+      "name_or_role": "Jonah",
+      "evidence": "And Jonah, sure, I'll call the enterprise customer."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "could you call the enterprise customer by Friday?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Jonah",
+      "antecedent": null,
+      "consequent": "call the enterprise customer",
+      "deadline": "Friday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "I'm hoping I can get the user interviews scheduled early next week"
+      ],
+      "debtor": "Hana",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "get the user interviews scheduled",
+      "deadline": "early next week",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Hedged: 'can't promise that yet'; depends on responses."
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "the user interviews are scheduled now. Everyone confirmed this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "And Jonah, sure, I'll call the enterprise customer."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "I called the enterprise customer, so that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:36:31"
+}

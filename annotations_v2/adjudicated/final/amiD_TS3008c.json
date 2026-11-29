@@ -1,0 +1,272 @@
+{
+ "conversation_id": "amiD_TS3008c",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "secretary / minute-taker",
+   "evidence": "I'll again be the secretary and make minutes"
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "technical designer",
+   "evidence": "Technical uh designer again?"
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "user-friendliness expert",
+   "evidence": "I'm the expert for user-friendly, but not for trendiness"
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "trend researcher",
+   "evidence": "I've done some research again about trends on the internet."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll again be the secretary and make minutes, take minutes"
+   ],
+   "debtor": "PM",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "take the minutes of this meeting and make them available",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Turn 5 pen-to-keyboard change is a change of method, not a revision; turn 485 restates the commitment."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 475,
+   "evidence": [
+    "But our des design experts will uh work that out."
+   ],
+   "debtor": "design experts",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work out the colour scheme balancing flashiness and subtlety",
+   "deadline": null,
+   "note": "PM assigns task to others (not self), so REQUEST rather than COMMIT; no explicit uptake."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 494,
+   "evidence": [
+    "I will make one in the next uh twenty minutes."
+   ],
+   "debtor": "ID",
+   "creditor": "UI",
+   "antecedent": null,
+   "consequent": "make a prototype of the remote control",
+   "deadline": "in the next uh twenty minutes",
+   "strength": "firm",
+   "note": "Responds to UI's wish for a prototype; possibly jocular."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "PM",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "take the minutes of this meeting and make them available",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll again be the secretary and make minutes, take minutes"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "design experts",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work out the colour scheme balancing flashiness and subtlety",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 475,
+   "evidence": [
+    "But our des design experts will uh work that out."
+   ],
+   "history": [],
+   "states": [
+    [
+     475,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "ID",
+   "creditor": "UI",
+   "antecedent": null,
+   "consequent": "make a prototype of the remote control",
+   "deadline": "in the next uh twenty minutes",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 494,
+   "evidence": [
+    "I will make one in the next uh twenty minutes."
+   ],
+   "history": [],
+   "states": [
+    [
+     494,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.95064120972529,
+   "cost_usd": 0.21881399999999998,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 22795,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1811,
+    "output_tokens_details": {
+     "thinking_tokens": 604
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 22795,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1811,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 22795,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 22795
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "secretary / minute-taker",
+      "evidence": "I'll again be the secretary and make minutes"
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "technical designer",
+      "evidence": "Technical uh designer again?"
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "user-friendliness expert",
+      "evidence": "I'm the expert for user-friendly, but not for trendiness"
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "trend researcher",
+      "evidence": "I've done some research again about trends on the internet."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll again be the secretary and make minutes, take minutes"
+      ],
+      "debtor": "PM",
+      "creditor": "the team",
+      "antecedent": null,
+      "consequent": "take the minutes of this meeting and make them available",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Turn 5 pen-to-keyboard change is a change of method, not a revision; turn 485 restates the commitment."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 475,
+      "evidence": [
+       "But our des design experts will uh work that out."
+      ],
+      "debtor": "design experts",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work out the colour scheme balancing flashiness and subtlety",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "PM assigns task to others (not self), so REQUEST rather than COMMIT; no explicit uptake."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 494,
+      "evidence": [
+       "I will make one in the next uh twenty minutes."
+      ],
+      "debtor": "ID",
+      "creditor": "UI",
+      "antecedent": null,
+      "consequent": "make a prototype of the remote control",
+      "deadline": "in the next uh twenty minutes",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Responds to UI's wish for a prototype; possibly jocular."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:55:28"
+}

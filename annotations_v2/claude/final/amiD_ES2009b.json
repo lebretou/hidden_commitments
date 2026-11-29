@@ -1,0 +1,215 @@
+{
+ "conversation_id": "amiD_ES2009b",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "56fa76e0e1c8341ef02ca05221b8109c093a11e770b3b52b9cf73de1d23f6c4c",
+ "participants": [
+  {
+   "speaker": "ID",
+   "name_or_role": "Nathan, the Industrial Designer",
+   "evidence": "Thank you very much Nathan."
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "Ron, the User Interface Developer",
+   "evidence": "Thanks for that Ron."
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "Sarah",
+   "evidence": "Thank you Sarah."
+  },
+  {
+   "speaker": "PM",
+   "name_or_role": "Project manager (runs the meeting)",
+   "evidence": "I'm gonna turn over to the Industrial Designer uh to go ahead and make a presentation"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 120,
+   "evidence": [
+    "we can we can discuss that one further when we think about um whether th when we do costs"
+   ],
+   "debtor": "the team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "discuss including face plates further when doing costs",
+   "deadline": "when we do costs",
+   "strength": "tentative",
+   "note": "Vague plan to revisit later; kept as a tentative team commitment."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 181,
+   "evidence": [
+    "I'm gonna save a copy of this and the minutes that I'll do it in a second and put them in the shared folder"
+   ],
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "save a copy of the slides and minutes to the shared folder",
+   "deadline": "in a second",
+   "strength": "firm",
+   "note": "Creditor is the team in general (ID, UI, ME)."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "discuss including face plates further when doing costs",
+   "deadline": "when we do costs",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 120,
+   "evidence": [
+    "we can we can discuss that one further when we think about um whether th when we do costs"
+   ],
+   "history": [],
+   "states": [
+    [
+     120,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "save a copy of the slides and minutes to the shared folder",
+   "deadline": "in a second",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 181,
+   "evidence": [
+    "I'm gonna save a copy of this and the minutes that I'll do it in a second and put them in the shared folder"
+   ],
+   "history": [],
+   "states": [
+    [
+     181,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 10.424487395212054,
+   "cost_usd": 0.128134,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13145,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1137,
+    "output_tokens_details": {
+     "thinking_tokens": 532
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 13145,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1137,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 13145,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 13145
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "ID",
+      "name_or_role": "Nathan, the Industrial Designer",
+      "evidence": "Thank you very much Nathan."
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "Ron, the User Interface Developer",
+      "evidence": "Thanks for that Ron."
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "Sarah",
+      "evidence": "Thank you Sarah."
+     },
+     {
+      "speaker": "PM",
+      "name_or_role": "Project manager (runs the meeting)",
+      "evidence": "I'm gonna turn over to the Industrial Designer uh to go ahead and make a presentation"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 120,
+      "evidence": [
+       "we can we can discuss that one further when we think about um whether th when we do costs"
+      ],
+      "debtor": "the team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "discuss including face plates further when doing costs",
+      "deadline": "when we do costs",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Vague plan to revisit later; kept as a tentative team commitment."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 181,
+      "evidence": [
+       "I'm gonna save a copy of this and the minutes that I'll do it in a second and put them in the shared folder"
+      ],
+      "debtor": "PM",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "save a copy of the slides and minutes to the shared folder",
+      "deadline": "in a second",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Creditor is the team in general (ID, UI, ME)."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:38:18"
+}

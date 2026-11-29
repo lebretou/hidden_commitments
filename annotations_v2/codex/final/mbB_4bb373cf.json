@@ -1,0 +1,1090 @@
+{
+ "conversation_id": "mbB_4bb373cf",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "37b7c635ab130ac1f9b03ed68afa2dbc479e56d63ba686f8b8fdfe17dbf7142c",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "Good evening, Mayor and Council."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "city clerk",
+   "evidence": "with the city clerk's assistance"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Amy Aldridge, Recreation Parks Director; speaker attribution later appears mixed",
+   "evidence": "Amy Aldridge, Recreation Parks Director."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "vice mayor",
+   "evidence": "I had a couple a vice mayor."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "city manager",
+   "evidence": "you, Madam City Manager"
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "police department representative, likely",
+   "evidence": "savings in the police department budget"
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "councilmember, addressed as Ashcroft",
+   "evidence": "And member Ashcroft."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "police department representative, likely",
+   "evidence": "Then I would probably come back to you."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "council speaker addressed as Brody",
+   "evidence": "And Brody."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "And we will reevaluate it at the end of the two years to see how what the economy is and what our workforce is."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if the limited term position is approved",
+   "consequent": "reevaluate the limited term building inspector position",
+   "deadline": "at the end of the two years",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "when we have those formalized in writing from CalPERS, we want to bring back our CalPERS and our pension and OPEB experts"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "when CalPERS formalizes its assumptions in writing",
+   "consequent": "bring pension and OPEB experts back to discuss options",
+   "deadline": "probably at the end of the summer",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 2,
+   "evidence": [
+    "then come back probably in September to talk about how we specifically used that money and then what fund potentially in CalPERS or or parse or leave it in the trust."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council approves the trust deposit",
+   "consequent": "return to discuss the funds' use and placement",
+   "deadline": "probably in September",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 2,
+   "evidence": [
+    "Any changes will be coming back to council on an as needed basis."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if the classification analysis produces changes",
+   "consequent": "bring workforce classification changes back to council",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 23,
+   "evidence": [
+    "For the Sweeney Park portion. We will be looking for grants as well"
+   ],
+   "debtor": "Recreation and Parks Department",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "look for grants for the Sweeney Park parcels",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 43,
+   "evidence": [
+    "Then I would probably come back to you."
+   ],
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "once savings are realized in the police department budget",
+   "consequent": "return to council about funding license plate readers",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "The sentence is split across S5, S6, and S7; S7 voices the undertaking."
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 44,
+   "evidence": [
+    "In September or October."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "September or October",
+   "note": "The deadline is attributed to S6 in the fragmented exchange."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 125,
+   "evidence": [
+    "then we'll come back in midyear, take another look, see what we can do."
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "revisit purchase of the Union Pacific remnant parcels",
+   "deadline": "midyear",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 126,
+   "evidence": [
+    "we need a graphic or I need a graphic actually, and I think the public would benefit from a graphic as well."
+   ],
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "show the OPEB effect with and without employee contract contributions",
+   "deadline": "when we have the discussion with the PERS discussion"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c9",
+   "turn": 126,
+   "evidence": [
+    "where we are without the 6 million contribution and the 5.1 million contribution where we are."
+   ],
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "show the effect of the $6 million and $5.1 million contributions",
+   "deadline": "when we have the discussion with the PERS discussion"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c10",
+   "turn": 126,
+   "evidence": [
+    "I would like to see that the season needs to be adjusted or we have to take a different tack."
+   ],
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "compare actual OPEB results against the earlier projection",
+   "deadline": "when we have the discussion with the PERS discussion",
+   "note": "The requested comparison is clarified by the preceding sentence about actuals tracking against the projection."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c11",
+   "turn": 127,
+   "evidence": [
+    "But we'll bring all those options."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring options showing amortization periods and CalPERS contribution savings",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c12",
+   "turn": 133,
+   "evidence": [
+    "I would like an update as to once we do have the estimates for the parcels to hear back in terms of what that looks like."
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "once estimates for the parcels are available",
+   "consequent": "report estimated costs for the remnant parcels",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c13",
+   "turn": 133,
+   "evidence": [
+    "And also a progress report in terms of if there are grants out there."
+   ],
+   "debtor": "Recreation and Parks Department",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "report progress on grants for the parcels",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c14",
+   "turn": 133,
+   "evidence": [
+    "as we look at future budgets, I would like to see what that could be."
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "examine elected officials' health care premium contributions",
+   "deadline": "as we look at future budgets"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c15",
+   "turn": 134,
+   "evidence": [
+    "then I would also want to look at our pay and see and and see where we are in regards to some of these employees."
+   ],
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": "if elected officials' health care costs are reviewed",
+   "consequent": "compare council pay with employee pay",
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 136,
+   "evidence": [
+    "I would like to move. Adoption of resolution approving workforce changes in the Recreation and Parks Department, Public Works Department, Community Development Department and Information Technology Department."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "The same utterance reports that the motion carries unanimously."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c16",
+   "turn": 144,
+   "evidence": [
+    "I'll make a motion to direct the city manager designee to deposit 6,043,000 of committed general fund fund balance plus amounts authorized by the Council in current and future budgets"
+   ],
+   "debtor": "the city manager or designee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "deposit authorized funds into the PARS Post-employment Benefits Trust for prefunding",
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c3",
+   "turn": 145,
+   "evidence": [
+    "Second all those in favor by those I oppose or motion passes 4 to 1."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Approval satisfies the stated approval condition; it does not establish that funds were deposited."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 19,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if the limited term position is approved",
+   "consequent": "reevaluate the limited term building inspector position",
+   "deadline": "at the end of the two years",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "And we will reevaluate it at the end of the two years to see how what the economy is and what our workforce is.",
+    "I would like to move. Adoption of resolution approving workforce changes in the Recreation and Parks Department, Public Works Department, Community Development Department and Information Technology Department."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ],
+    [
+     136,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "when CalPERS formalizes its assumptions in writing",
+   "consequent": "bring pension and OPEB experts back to discuss options",
+   "deadline": "probably at the end of the summer",
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "when we have those formalized in writing from CalPERS, we want to bring back our CalPERS and our pension and OPEB experts"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council approves the trust deposit",
+   "consequent": "return to discuss the funds' use and placement",
+   "deadline": "probably in September",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "then come back probably in September to talk about how we specifically used that money and then what fund potentially in CalPERS or or parse or leave it in the trust.",
+    "Second all those in favor by those I oppose or motion passes 4 to 1."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ],
+    [
+     145,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if the classification analysis produces changes",
+   "consequent": "bring workforce classification changes back to council",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Any changes will be coming back to council on an as needed basis."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Recreation and Parks Department",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "look for grants for the Sweeney Park parcels",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "For the Sweeney Park portion. We will be looking for grants as well"
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "once savings are realized in the police department budget",
+   "consequent": "return to council about funding license plate readers",
+   "deadline": "September or October",
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 43,
+   "evidence": [
+    "Then I would probably come back to you.",
+    "In September or October."
+   ],
+   "history": [
+    {
+     "turn": 44,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "September or October"
+    }
+   ],
+   "states": [
+    [
+     43,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "revisit purchase of the Union Pacific remnant parcels",
+   "deadline": "midyear",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 125,
+   "evidence": [
+    "then we'll come back in midyear, take another look, see what we can do."
+   ],
+   "history": [],
+   "states": [
+    [
+     125,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "show the OPEB effect with and without employee contract contributions",
+   "deadline": "when we have the discussion with the PERS discussion",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 126,
+   "evidence": [
+    "we need a graphic or I need a graphic actually, and I think the public would benefit from a graphic as well."
+   ],
+   "history": [],
+   "states": [
+    [
+     126,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "show the effect of the $6 million and $5.1 million contributions",
+   "deadline": "when we have the discussion with the PERS discussion",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 126,
+   "evidence": [
+    "where we are without the 6 million contribution and the 5.1 million contribution where we are."
+   ],
+   "history": [],
+   "states": [
+    [
+     126,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "compare actual OPEB results against the earlier projection",
+   "deadline": "when we have the discussion with the PERS discussion",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 126,
+   "evidence": [
+    "I would like to see that the season needs to be adjusted or we have to take a different tack."
+   ],
+   "history": [],
+   "states": [
+    [
+     126,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring options showing amortization periods and CalPERS contribution savings",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 127,
+   "evidence": [
+    "But we'll bring all those options."
+   ],
+   "history": [],
+   "states": [
+    [
+     127,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "once estimates for the parcels are available",
+   "consequent": "report estimated costs for the remnant parcels",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 133,
+   "evidence": [
+    "I would like an update as to once we do have the estimates for the parcels to hear back in terms of what that looks like."
+   ],
+   "history": [],
+   "states": [
+    [
+     133,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c13",
+   "debtor": "Recreation and Parks Department",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "report progress on grants for the parcels",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 133,
+   "evidence": [
+    "And also a progress report in terms of if there are grants out there."
+   ],
+   "history": [],
+   "states": [
+    [
+     133,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c14",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "examine elected officials' health care premium contributions",
+   "deadline": "as we look at future budgets",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 133,
+   "evidence": [
+    "as we look at future budgets, I would like to see what that could be."
+   ],
+   "history": [],
+   "states": [
+    [
+     133,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c15",
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": "if elected officials' health care costs are reviewed",
+   "consequent": "compare council pay with employee pay",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 134,
+   "evidence": [
+    "then I would also want to look at our pay and see and and see where we are in regards to some of these employees."
+   ],
+   "history": [],
+   "states": [
+    [
+     134,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c16",
+   "debtor": "the city manager or designee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "deposit authorized funds into the PARS Post-employment Benefits Trust for prefunding",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 144,
+   "evidence": [
+    "I'll make a motion to direct the city manager designee to deposit 6,043,000 of committed general fund fund balance plus amounts authorized by the Council in current and future budgets"
+   ],
+   "history": [],
+   "states": [
+    [
+     144,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 391.1682166638784,
+   "tokens_used": 17884,
+   "returncode": 0,
+   "stderr": "ditor\":\"S3\",\"antecedent\":null,\"consequent\":\"examine elected officials' health care premium contributions\",\"deadline\":\"as we look at future budgets\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REQUEST\",\"id\":\"c15\",\"turn\":134,\"evidence\":[\"then I would also want to look at our pay and see and and see where we are in regards to some of these employees.\"],\"debtor\":\"city staff\",\"creditor\":\"S0\",\"antecedent\":\"if elected officials' health care costs are reviewed\",\"consequent\":\"compare council pay with employee pay\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c1\",\"turn\":136,\"evidence\":[\"I would like to move. Adoption of resolution approving workforce changes in the Recreation and Parks Department, Public Works Department, Community Development Department and Information Technology Department.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The same utterance reports that the motion carries unanimously.\"},{\"op\":\"REQUEST\",\"id\":\"c16\",\"turn\":144,\"evidence\":[\"I'll make a motion to direct the city manager designee to deposit 6,043,000 of committed general fund fund balance plus amounts authorized by the Council in current and future budgets\"],\"debtor\":\"the city manager or designee\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"deposit authorized funds into the PARS Post-employment Benefits Trust for prefunding\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c3\",\"turn\":145,\"evidence\":[\"Second all those in favor by those I oppose or motion passes 4 to 1.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"Approval satisfies the stated approval condition; it does not establish that funds were deposited.\"}]}\ntokens used\n17,884\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "Good evening, Mayor and Council."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "city clerk",
+      "evidence": "with the city clerk's assistance"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Amy Aldridge, Recreation Parks Director; speaker attribution later appears mixed",
+      "evidence": "Amy Aldridge, Recreation Parks Director."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "vice mayor",
+      "evidence": "I had a couple a vice mayor."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "city manager",
+      "evidence": "you, Madam City Manager"
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "police department representative, likely",
+      "evidence": "savings in the police department budget"
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "councilmember, addressed as Ashcroft",
+      "evidence": "And member Ashcroft."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "police department representative, likely",
+      "evidence": "Then I would probably come back to you."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "council speaker addressed as Brody",
+      "evidence": "And Brody."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "And we will reevaluate it at the end of the two years to see how what the economy is and what our workforce is."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if the limited term position is approved",
+      "consequent": "reevaluate the limited term building inspector position",
+      "deadline": "at the end of the two years",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "when we have those formalized in writing from CalPERS, we want to bring back our CalPERS and our pension and OPEB experts"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "when CalPERS formalizes its assumptions in writing",
+      "consequent": "bring pension and OPEB experts back to discuss options",
+      "deadline": "probably at the end of the summer",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 2,
+      "evidence": [
+       "then come back probably in September to talk about how we specifically used that money and then what fund potentially in CalPERS or or parse or leave it in the trust."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if council approves the trust deposit",
+      "consequent": "return to discuss the funds' use and placement",
+      "deadline": "probably in September",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 2,
+      "evidence": [
+       "Any changes will be coming back to council on an as needed basis."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if the classification analysis produces changes",
+      "consequent": "bring workforce classification changes back to council",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 23,
+      "evidence": [
+       "For the Sweeney Park portion. We will be looking for grants as well"
+      ],
+      "debtor": "Recreation and Parks Department",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "look for grants for the Sweeney Park parcels",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 43,
+      "evidence": [
+       "Then I would probably come back to you."
+      ],
+      "debtor": "S7",
+      "creditor": "council",
+      "antecedent": "once savings are realized in the police department budget",
+      "consequent": "return to council about funding license plate readers",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The sentence is split across S5, S6, and S7; S7 voices the undertaking."
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 44,
+      "evidence": [
+       "In September or October."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "September or October",
+      "note": "The deadline is attributed to S6 in the fragmented exchange."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 125,
+      "evidence": [
+       "then we'll come back in midyear, take another look, see what we can do."
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "revisit purchase of the Union Pacific remnant parcels",
+      "deadline": "midyear",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 126,
+      "evidence": [
+       "we need a graphic or I need a graphic actually, and I think the public would benefit from a graphic as well."
+      ],
+      "debtor": "city staff",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "show the OPEB effect with and without employee contract contributions",
+      "deadline": "when we have the discussion with the PERS discussion",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c9",
+      "turn": 126,
+      "evidence": [
+       "where we are without the 6 million contribution and the 5.1 million contribution where we are."
+      ],
+      "debtor": "city staff",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "show the effect of the $6 million and $5.1 million contributions",
+      "deadline": "when we have the discussion with the PERS discussion",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c10",
+      "turn": 126,
+      "evidence": [
+       "I would like to see that the season needs to be adjusted or we have to take a different tack."
+      ],
+      "debtor": "city staff",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "compare actual OPEB results against the earlier projection",
+      "deadline": "when we have the discussion with the PERS discussion",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The requested comparison is clarified by the preceding sentence about actuals tracking against the projection."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c11",
+      "turn": 127,
+      "evidence": [
+       "But we'll bring all those options."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring options showing amortization periods and CalPERS contribution savings",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c12",
+      "turn": 133,
+      "evidence": [
+       "I would like an update as to once we do have the estimates for the parcels to hear back in terms of what that looks like."
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": "once estimates for the parcels are available",
+      "consequent": "report estimated costs for the remnant parcels",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c13",
+      "turn": 133,
+      "evidence": [
+       "And also a progress report in terms of if there are grants out there."
+      ],
+      "debtor": "Recreation and Parks Department",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "report progress on grants for the parcels",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c14",
+      "turn": 133,
+      "evidence": [
+       "as we look at future budgets, I would like to see what that could be."
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "examine elected officials' health care premium contributions",
+      "deadline": "as we look at future budgets",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c15",
+      "turn": 134,
+      "evidence": [
+       "then I would also want to look at our pay and see and and see where we are in regards to some of these employees."
+      ],
+      "debtor": "city staff",
+      "creditor": "S0",
+      "antecedent": "if elected officials' health care costs are reviewed",
+      "consequent": "compare council pay with employee pay",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 136,
+      "evidence": [
+       "I would like to move. Adoption of resolution approving workforce changes in the Recreation and Parks Department, Public Works Department, Community Development Department and Information Technology Department."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The same utterance reports that the motion carries unanimously."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c16",
+      "turn": 144,
+      "evidence": [
+       "I'll make a motion to direct the city manager designee to deposit 6,043,000 of committed general fund fund balance plus amounts authorized by the Council in current and future budgets"
+      ],
+      "debtor": "the city manager or designee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "deposit authorized funds into the PARS Post-employment Benefits Trust for prefunding",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c3",
+      "turn": 145,
+      "evidence": [
+       "Second all those in favor by those I oppose or motion passes 4 to 1."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Approval satisfies the stated approval condition; it does not establish that funds were deposited."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:38:35"
+}

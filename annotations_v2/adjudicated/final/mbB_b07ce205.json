@@ -1,0 +1,377 @@
+{
+ "conversation_id": "mbB_b07ce205",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor (chair)",
+   "evidence": "Good evening, Madam Mayor."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "City Clerk",
+   "evidence": "Are you ready, Madam Clerk?"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember de Saag",
+   "evidence": "Thank you, Councilmember de SOG, for"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Celina Chen, City Attorney's Office (ID also used for Parks Director Amy Wooldridge)",
+   "evidence": "If I could add something, this is Celina Chen."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Andrew Thomas, planning director (ID also used for Healey, Biggs, Vice Mayor)",
+   "evidence": "Thank you, Mr. Thomas."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Oddie",
+   "evidence": "Councilmember Odie, would that be your hand up?"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilmember Vella",
+   "evidence": "Councilmember Vela, did I see your handout?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 70,
+   "evidence": [
+    "identify the specific municipal code where the 30% trigger is described",
+    "if you can just tell us within it before the night is out"
+   ],
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "identify the municipal code section describing the 30% trigger",
+   "deadline": "before the night is out",
+   "note": "Addressed to legal staff; mayor broadens to any staff at 71."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 76,
+   "evidence": [
+    "I'll try to look up the citation right now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Planning director takes it on (hedged)."
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 133,
+   "evidence": [
+    "But the definition of demolished is in 13 days. 21.2 demolition shall."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "City attorney's office cites 13-21.2, where the 30% demolition threshold is defined; this is the earliest turn that names the section."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 188,
+   "evidence": [
+    "direct the city manager to remove the park sign."
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "remove the Jackson Park sign",
+   "deadline": null,
+   "note": "The renaming itself is the council's decision (rule 11) and is not recorded."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 190,
+   "evidence": [
+    "to recommend a new name for the park to the Commission and subsequently the Council before December 31st, 2020",
+    "The naming committee will bring name recommendations to the Rec and Parks Commission"
+   ],
+   "debtor": "the naming committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring new park name recommendations to the Commission and Council",
+   "deadline": "before December 31st, 2020",
+   "strength": "firm",
+   "note": "Stated by the Parks Director (diarized as S3). Turn 196 restates the same undertaking with a hedge ('I hope to bring it to you sooner'), so no separate record. Y's c5 (committee composition) is dropped: Oddie's remark is a suggestion, and the reply describes ongoing outreach."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "identify the municipal code section describing the 30% trigger",
+   "deadline": "before the night is out",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 70,
+   "evidence": [
+    "identify the specific municipal code where the 30% trigger is described",
+    "if you can just tell us within it before the night is out",
+    "I'll try to look up the citation right now.",
+    "But the definition of demolished is in 13 days. 21.2 demolition shall."
+   ],
+   "history": [],
+   "states": [
+    [
+     70,
+     "requested"
+    ],
+    [
+     76,
+     "active"
+    ],
+    [
+     133,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "remove the Jackson Park sign",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 188,
+   "evidence": [
+    "direct the city manager to remove the park sign."
+   ],
+   "history": [],
+   "states": [
+    [
+     188,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the naming committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring new park name recommendations to the Commission and Council",
+   "deadline": "before December 31st, 2020",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 190,
+   "evidence": [
+    "to recommend a new name for the park to the Commission and subsequently the Council before December 31st, 2020",
+    "The naming committee will bring name recommendations to the Rec and Parks Commission"
+   ],
+   "history": [],
+   "states": [
+    [
+     190,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 20.79535421775654,
+   "cost_usd": 0.24231,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 24287,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2389,
+    "output_tokens_details": {
+     "thinking_tokens": 1035
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 24287,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2389,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 24287,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 24287
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor (chair)",
+      "evidence": "Good evening, Madam Mayor."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "City Clerk",
+      "evidence": "Are you ready, Madam Clerk?"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember de Saag",
+      "evidence": "Thank you, Councilmember de SOG, for"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Celina Chen, City Attorney's Office (ID also used for Parks Director Amy Wooldridge)",
+      "evidence": "If I could add something, this is Celina Chen."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Andrew Thomas, planning director (ID also used for Healey, Biggs, Vice Mayor)",
+      "evidence": "Thank you, Mr. Thomas."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Oddie",
+      "evidence": "Councilmember Odie, would that be your hand up?"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilmember Vella",
+      "evidence": "Councilmember Vela, did I see your handout?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 70,
+      "evidence": [
+       "identify the specific municipal code where the 30% trigger is described",
+       "if you can just tell us within it before the night is out"
+      ],
+      "debtor": "city staff",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "identify the municipal code section describing the 30% trigger",
+      "deadline": "before the night is out",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Addressed to legal staff; mayor broadens to any staff at 71."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 76,
+      "evidence": [
+       "I'll try to look up the citation right now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Planning director takes it on (hedged)."
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 133,
+      "evidence": [
+       "But the definition of demolished is in 13 days. 21.2 demolition shall."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "City attorney's office cites 13-21.2, where the 30% demolition threshold is defined; this is the earliest turn that names the section."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 188,
+      "evidence": [
+       "direct the city manager to remove the park sign."
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "remove the Jackson Park sign",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The renaming itself is the council's decision (rule 11) and is not recorded."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 190,
+      "evidence": [
+       "to recommend a new name for the park to the Commission and subsequently the Council before December 31st, 2020",
+       "The naming committee will bring name recommendations to the Rec and Parks Commission"
+      ],
+      "debtor": "the naming committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring new park name recommendations to the Commission and Council",
+      "deadline": "before December 31st, 2020",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Stated by the Parks Director (diarized as S3). Turn 196 restates the same undertaking with a hedge ('I hope to bring it to you sooner'), so no separate record. Y's c5 (committee composition) is dropped: Oddie's remark is a suggestion, and the reply describes ongoing outreach."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:17:28"
+}

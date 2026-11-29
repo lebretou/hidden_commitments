@@ -1,0 +1,267 @@
+{
+ "conversation_id": "syn2_0096",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "c4f3f369007d111d1302860b5ac10fa64022c9a79c50e4d722c13df7d9c7e66f",
+ "participants": [
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Yuki, I'll try to get the raffle prizes organized by Monday."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I'll try to get the raffle prizes organized by Monday",
+    "it depends on whether the shops get back to me in time"
+   ],
+   "debtor": "Kenji",
+   "creditor": "Yuki",
+   "antecedent": "if the shops get back to him in time",
+   "consequent": "get the raffle prizes organized",
+   "deadline": "Monday",
+   "strength": "tentative",
+   "note": "Hedged ('I'll try', 'No guarantees'); the condition might just be part of the hedge."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "I'm hoping to have the ticketing page set up by Monday too"
+   ],
+   "debtor": "Theo",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "Monday",
+   "strength": "tentative"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "the ticketing page will be done by the 15th instead of Monday"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the 15th"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "Let's say the ticketing page will be done by the 15th"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "strength",
+   "value": "firm",
+   "note": "The new wording 'will be done' is firmer than the earlier 'hoping'."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Kenji",
+   "creditor": "Yuki",
+   "antecedent": "if the shops get back to him in time",
+   "consequent": "get the raffle prizes organized",
+   "deadline": "Monday",
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I'll try to get the raffle prizes organized by Monday",
+    "it depends on whether the shops get back to me in time"
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Theo",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "the 15th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'm hoping to have the ticketing page set up by Monday too",
+    "the ticketing page will be done by the 15th instead of Monday",
+    "Let's say the ticketing page will be done by the 15th"
+   ],
+   "history": [
+    {
+     "turn": 4,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Monday",
+     "new": "the 15th"
+    },
+    {
+     "turn": 4,
+     "op": "REVISE",
+     "field": "strength",
+     "old": "tentative",
+     "new": "firm"
+    }
+   ],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 10.624544016085565,
+   "cost_usd": 0.065858,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5123,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1232,
+    "output_tokens_details": {
+     "thinking_tokens": 522
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5123,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1232,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5123,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5123
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Yuki, I'll try to get the raffle prizes organized by Monday."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I'll try to get the raffle prizes organized by Monday",
+       "it depends on whether the shops get back to me in time"
+      ],
+      "debtor": "Kenji",
+      "creditor": "Yuki",
+      "antecedent": "if the shops get back to him in time",
+      "consequent": "get the raffle prizes organized",
+      "deadline": "Monday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Hedged ('I'll try', 'No guarantees'); the condition might just be part of the hedge."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "I'm hoping to have the ticketing page set up by Monday too"
+      ],
+      "debtor": "Theo",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "Monday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "the ticketing page will be done by the 15th instead of Monday"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the 15th",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "Let's say the ticketing page will be done by the 15th"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "strength",
+      "value": "firm",
+      "note": "The new wording 'will be done' is firmer than the earlier 'hoping'."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:37:20"
+}

@@ -1,0 +1,140 @@
+{
+ "conversation_id": "mbB_3ee4f1e0",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "3fc6da8fdd63b59bfe625d931263f99b3cbb0adb7850ff8918d0d511b8f53983",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Peterson",
+   "evidence": "Councilmember Peterson, please."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President (chair)",
+   "evidence": "Thank you, council president and thank you."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 15,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 119945",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S0's turns appear to mix the chair and Councilmember Herbold because of diarization."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 119945",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     15,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 7.328026149887592,
+   "cost_usd": 0.061386,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6014,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 652,
+    "output_tokens_details": {
+     "thinking_tokens": 339
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6014,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 652,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6014,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6014
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Peterson",
+      "evidence": "Councilmember Peterson, please."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President (chair)",
+      "evidence": "Thank you, council president and thank you."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 15,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Council Bill 119945",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S0's turns appear to mix the chair and Councilmember Herbold because of diarization."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:40:02"
+}

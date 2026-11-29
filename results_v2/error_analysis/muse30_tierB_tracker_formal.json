@@ -1,0 +1,116 @@
+{
+ "subject": "muse30",
+ "tier": "tierB",
+ "counts": {
+  "ALL|matched_ok": 95,
+  "ALL|missing": 1620,
+  "ALL|probe": 1,
+  "ALL|wrong_field": 29,
+  "ALL|wrong_state": 30,
+  "condition|matched_ok": 2,
+  "condition|missing": 49,
+  "condition|wrong_field": 2,
+  "condition_resolution|matched_ok": 8,
+  "condition_resolution|missing": 185,
+  "condition_resolution|wrong_state": 7,
+  "deadline|matched_ok": 7,
+  "deadline|missing": 167,
+  "deadline|wrong_field": 11,
+  "owner|matched_ok": 33,
+  "owner|missing": 535,
+  "owner|wrong_field": 15,
+  "revision|matched_ok": 3,
+  "revision|missing": 4,
+  "revision|wrong_field": 1,
+  "status|matched_ok": 42,
+  "status|missing": 680,
+  "status|probe": 1,
+  "status|wrong_state": 23
+ },
+ "examples": [
+  {
+   "qid": "mbB_12f8f13d_t27_1",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for Lisa Lumley, division of Real Estate: \"amend sale agreement to reduce initial deposit from 500,000 to 50,000\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "They committed, but only if a stated condition is met (not met yet)"
+  },
+  {
+   "qid": "mbB_3ee4f1e0_t15_0",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for the chair: \"sign Council Bill 119945\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbB_3ee4f1e0_t15_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"sign Council Bill 119945\"?",
+   "gold": "the chair",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbB_c9882168_t29_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for S1 (Council President pro tem (chair)): \"sign the bill that just passed\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It no longer applies because its condition failed"
+  },
+  {
+   "qid": "mbB_3f23a712_t48_5",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for S6 (Tim Watkins, CPD case manager; also David Amin, developer (diarization merged)): \"keep all hotel guests' cars off the street\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbB_3f23a712_t48_6",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"keep all hotel guests' cars off the street\"?",
+   "gold": "S6 (Tim Watkins, CPD case manager; also David Amin, developer (diarization merged))",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbB_48177590_t149_0",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for the committee: \"expedite motion 2021-0336 to Tuesday's full County Council meeting\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbB_5b7c529a_t53_14",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city manager and the Department of Health and Human Services: \"report back on feasibility, strategy, benefits of public health detailing campaign\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbB_25e856df_t20_4",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"report back on when the emergency loan system can be put in place\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbB_25e856df_t20_5",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"report back on when the emergency loan system can be put in place\"?",
+   "gold": "city staff",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbB_25e856df_t20_6",
+   "kind": "matched_ok",
+   "q": "By when is this expected: \"report back on when the emergency loan system can be put in place\" (city staff)?",
+   "gold": "probably in two or three weeks",
+   "tracker": "No time was stated"
+  },
+  {
+   "qid": "mbB_5906b45f_t27_3",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city manager: \"report back on procedural changes for training city employees\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  }
+ ]
+}

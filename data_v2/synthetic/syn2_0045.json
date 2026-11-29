@@ -1,0 +1,347 @@
+{
+ "id": "syn2_0045",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Ines",
+   "text": "Before we dive in, does anyone else feel like the homework load has crept up this term? My niece is up past nine most nights, and I keep wondering if that's normal now."
+  },
+  {
+   "turn": 1,
+   "speaker": "Sofia",
+   "text": "Okay, let's get going. Lena, could you meet with the principal about the budget early next week? I think it'd carry more weight coming from you."
+  },
+  {
+   "turn": 2,
+   "speaker": "Ines",
+   "text": "Oh, while it's on my mind, it'd be nice if the playground safety report got a proper look someday. It's been sitting there a while. Not urgent, just something to keep in mind."
+  },
+  {
+   "turn": 3,
+   "speaker": "Lena",
+   "text": "Sofia, I'm sorry, but I really can't take the principal meeting. My schedule next week is already packed, so I'll have to say no to that one."
+  },
+  {
+   "turn": 4,
+   "speaker": "Ben",
+   "text": "Fair enough. Lena, would you be able to contact the bus company before our next meeting, though? We still don't know about the route changes."
+  },
+  {
+   "turn": 5,
+   "speaker": "Lena",
+   "text": "Yes, that one I can do. I'll contact the bus company."
+  },
+  {
+   "turn": 6,
+   "speaker": "Ben",
+   "text": "Actually, hang on, Elena, could you take the bus company call over from Lena? You've dealt with their dispatcher before, right?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Sofia",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 1,
+    "evidence": [
+     "Lena, could you meet with the principal about the budget early next week?"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 3,
+    "evidence": [
+     "I really can't take the principal meeting"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Ben",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 4,
+    "evidence": [
+     "would you be able to contact the bus company before our next meeting"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "Yes, that one I can do. I'll contact the bus company."
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Elena",
+    "turn": 6,
+    "evidence": [
+     "Elena, could you take the bus company call over from Lena?"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Sofia",
+    "antecedent": null,
+    "consequent": "meet with the principal about the budget",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Lena, could you meet with the principal about the budget early next week?",
+     "I really can't take the principal meeting"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      3,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "contact the bus company",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "would you be able to contact the bus company before our next meeting",
+     "Yes, that one I can do. I'll contact the bus company."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "contact the bus company",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "requested",
+    "replaces": "c2",
+    "created_at": 6,
+    "evidence": [
+     "Elena, could you take the bus company call over from Lena?"
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "requested"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.549165532924235,
+  "cost_usd": 0.0156776,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0045",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Sofia",
+   "Elena",
+   "Ben",
+   "Ines",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about homework load in general (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Asks Lena to meet with the principal about the budget early next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Lena",
+     "creditor": "Sofia",
+     "consequent": "meet with the principal about the budget",
+     "antecedent": null,
+     "deadline": "early next week",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Ines",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could review the playground safety report someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Declines \"meet with the principal about the budget\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Asks Lena to contact the bus company before the next meeting. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Lena",
+     "creditor": "Ben",
+     "consequent": "contact the bus company",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"contact the bus company\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Asks Elena to take over \"contact the bus company\" from Lena. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c2",
+     "debtor": "Elena",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Sofia",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 1
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 3
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Ben",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Elena",
+    "turn": 6
+   }
+  ]
+ }
+}

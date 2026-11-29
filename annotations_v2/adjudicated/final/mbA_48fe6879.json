@@ -1,0 +1,192 @@
+{
+ "conversation_id": "mbA_48fe6879",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor (presiding)",
+   "evidence": "Thank you, Mr. Mayor."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Clerk (announces vote results)",
+   "evidence": "Motion carries."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilman Andrews",
+   "evidence": "Thank you, Councilman Andrews."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Public Works staff (deputy director Shaun Crumby); diarization also includes Adam, Harbor Freight representative",
+   "evidence": "The staff report will be given by Shaun Crumby, our deputy director of Public Works."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Linda Tatum (planning staff)",
+   "evidence": "Linda Tatum We answer that question."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Public commenters (mixed diarization; Janet West at turn 7)",
+   "evidence": "And as Janet pointed out, with SB 35, things have changed."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Presiding officer",
+   "evidence": "So we're going to close the public comment"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "And I would also ask that a new planning commission approval be and be"
+   ],
+   "debtor": "council",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "require a new Planning Commission approval of the project",
+   "deadline": null,
+   "note": "Public commenter asks for a future step; wording is cut off. Request that the city attorney answer is in-meeting turn-taking and is not recorded. Harbor Freight's 'plans' (turn 13) describe a project and are not a commitment."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "require a new Planning Commission approval of the project",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "And I would also ask that a new planning commission approval be and be"
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 19.43902792688459,
+   "cost_usd": 0.110314,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8890,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1948,
+    "output_tokens_details": {
+     "thinking_tokens": 844
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8890,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1948,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8890,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8890
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor (presiding)",
+      "evidence": "Thank you, Mr. Mayor."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Clerk (announces vote results)",
+      "evidence": "Motion carries."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilman Andrews",
+      "evidence": "Thank you, Councilman Andrews."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Public Works staff (deputy director Shaun Crumby); diarization also includes Adam, Harbor Freight representative",
+      "evidence": "The staff report will be given by Shaun Crumby, our deputy director of Public Works."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Linda Tatum (planning staff)",
+      "evidence": "Linda Tatum We answer that question."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Public commenters (mixed diarization; Janet West at turn 7)",
+      "evidence": "And as Janet pointed out, with SB 35, things have changed."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Presiding officer",
+      "evidence": "So we're going to close the public comment"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "And I would also ask that a new planning commission approval be and be"
+      ],
+      "debtor": "council",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "require a new Planning Commission approval of the project",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public commenter asks for a future step; wording is cut off. Request that the city attorney answer is in-meeting turn-taking and is not recorded. Harbor Freight's 'plans' (turn 13) describe a project and are not a commitment."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:20"
+}

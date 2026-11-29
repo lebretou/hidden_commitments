@@ -1,0 +1,284 @@
+{
+ "id": "syn2_0108",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Nadia",
+   "text": "Hana, I'll take care of it. I'll prepare the welcome packets for the new families, you can count on me."
+  },
+  {
+   "turn": 1,
+   "speaker": "Hana",
+   "text": "Oh, actually, Nadia, you don't need to worry about the welcome packets anymore. We can drop that one."
+  },
+  {
+   "turn": 2,
+   "speaker": "Hana",
+   "text": "Anyway, I walked past the library yesterday and the renovation looks like it's really coming along. They've pulled out all the old carpet, and the windows on the east side are finally open again."
+  },
+  {
+   "turn": 3,
+   "speaker": "Nadia",
+   "text": "Good to hear. Hana, before I forget, I'll meet with the principal about the budget by Friday noon. I promise I'll get it done."
+  },
+  {
+   "turn": 4,
+   "speaker": "Aisha",
+   "text": "Honestly, I think the library renovation is the best thing the school's done in years. That space felt so cramped before, and the kids are going to love having more light in there."
+  },
+  {
+   "turn": 5,
+   "speaker": "Nadia",
+   "text": "Oh, and quick update, I already had that sit-down with the principal about the budget. So that's done."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll prepare the welcome packets for the new families"
+    ]
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 1,
+    "evidence": [
+     "you don't need to worry about the welcome packets anymore"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll meet with the principal about the budget by Friday noon"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "I already had that sit-down with the principal about the budget"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "antecedent": null,
+    "consequent": "meet with the principal about the budget",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll meet with the principal about the budget by Friday noon",
+     "I already had that sit-down with the principal about the budget"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ],
+     [
+      5,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "antecedent": null,
+    "consequent": "prepare the welcome packets",
+    "deadline": null,
+    "strength": "firm",
+    "state": "released",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll prepare the welcome packets for the new families",
+     "you don't need to worry about the welcome packets anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ],
+     [
+      1,
+      "released"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.91573535092175,
+  "cost_usd": 0.0137762,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0108",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Hana",
+   "Aisha",
+   "Nadia"
+  ],
+  "specs": [
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Clearly promises Hana to prepare the welcome packets.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Nadia",
+     "creditor": "Hana",
+     "consequent": "prepare the welcome packets",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Tells Nadia they no longer need to do \"prepare the welcome packets\".",
+    "op": {
+     "op": "RELEASE",
+     "id": "c2",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Talks about the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Clearly promises Hana to meet with the principal about the budget by Friday noon.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Nadia",
+     "creditor": "Hana",
+     "consequent": "meet with the principal about the budget",
+     "antecedent": null,
+     "deadline": "by Friday noon",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Reports that \"meet with the principal about the budget\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5
+   }
+  ]
+ }
+}

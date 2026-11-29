@@ -1,0 +1,395 @@
+{
+ "conversation_id": "syn2_0094",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "5ec36edb7d77ad259bad17584fd2431abc305cf44ddeda90f015a1cd39dc057d",
+ "participants": [
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Clara, I'll buy the decorations, I promise."
+  },
+  {
+   "speaker": "Felix",
+   "name_or_role": "Felix",
+   "evidence": "Oh nice, Felix."
+  },
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Marcus, could you order the food by Tuesday?"
+  },
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "And Aisha, yes, I'll order the food."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Clara, I'll buy the decorations, I promise."
+   ],
+   "debtor": "Felix",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "Marcus, could you order the food by Tuesday?"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "by Tuesday"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c3",
+   "turn": 7,
+   "evidence": [
+    "the decorations thing I just told Clara I'd handle, could you take that over from me?"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "replaces": "c1",
+   "note": "Marcus never explicitly accepts the delegation; c1 stays with Felix."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "And Aisha, yes, I'll order the food. That one's mine."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 13,
+   "evidence": [
+    "scratch Tuesday, the food order will be done by the 15th instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the 15th"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 17,
+   "evidence": [
+    "Clara, I'll arrange the sound system before our next meeting, I promise."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "before our next meeting",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Felix",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Clara, I'll buy the decorations, I promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Marcus",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "Marcus, could you order the food by Tuesday?",
+    "And Aisha, yes, I'll order the food. That one's mine.",
+    "scratch Tuesday, the food order will be done by the 15th instead."
+   ],
+   "history": [
+    {
+     "turn": 13,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Tuesday",
+     "new": "by the 15th"
+    }
+   ],
+   "states": [
+    [
+     5,
+     "requested"
+    ],
+    [
+     11,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Marcus",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c1",
+   "created_at": 7,
+   "evidence": [
+    "the decorations thing I just told Clara I'd handle, could you take that over from me?"
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Aisha",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "Clara, I'll arrange the sound system before our next meeting, I promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.713039197959006,
+   "cost_usd": 0.076834,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5790,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1514,
+    "output_tokens_details": {
+     "thinking_tokens": 483
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5790,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1514,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5790,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5790
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Clara, I'll buy the decorations, I promise."
+     },
+     {
+      "speaker": "Felix",
+      "name_or_role": "Felix",
+      "evidence": "Oh nice, Felix."
+     },
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Marcus, could you order the food by Tuesday?"
+     },
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "And Aisha, yes, I'll order the food."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Clara, I'll buy the decorations, I promise."
+      ],
+      "debtor": "Felix",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "Marcus, could you order the food by Tuesday?"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": "by Tuesday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c3",
+      "turn": 7,
+      "evidence": [
+       "the decorations thing I just told Clara I'd handle, could you take that over from me?"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": null,
+      "strength": null,
+      "replaces": "c1",
+      "field": null,
+      "value": null,
+      "note": "Marcus never explicitly accepts the delegation; c1 stays with Felix."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "And Aisha, yes, I'll order the food. That one's mine."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 13,
+      "evidence": [
+       "scratch Tuesday, the food order will be done by the 15th instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the 15th",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 17,
+      "evidence": [
+       "Clara, I'll arrange the sound system before our next meeting, I promise."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": "before our next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:37:11"
+}

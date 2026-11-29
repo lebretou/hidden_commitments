@@ -1,0 +1,351 @@
+{
+ "conversation_id": "syn2_0174",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "6af5cc0eb5a9c81c45263b223b4c8e7629aac455fa5904b4cb590b5f3c0927b8",
+ "participants": [
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Kenji, here's where I am on it."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "If the fundraiser hits its goal, I'll schedule the teacher appreciation lunch before the next meeting."
+   ],
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": "if the fundraiser hits its goal",
+   "consequent": "schedule the teacher appreciation lunch",
+   "deadline": "before the next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 1,
+   "evidence": [
+    "As long as the principal approves the trip, I'll organize the parent volunteer list by the end of next week."
+   ],
+   "debtor": "Yuki",
+   "creditor": "Kenji",
+   "antecedent": "as long as the principal approves the trip",
+   "consequent": "organize the parent volunteer list",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "The parent volunteer list is going to be the 15th, not the end of next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the 15th"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "Okay, Kenji, I'll collect the book-fair money by Tuesday."
+   ],
+   "debtor": "Tomas",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": "by Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 6,
+   "evidence": [
+    "Let's say I'll have the book-fair money collected before the next meeting instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before the next meeting"
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "The fundraiser hit its goal."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": "if the fundraiser hits its goal",
+   "consequent": "schedule the teacher appreciation lunch",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "If the fundraiser hits its goal, I'll schedule the teacher appreciation lunch before the next meeting.",
+    "The fundraiser hit its goal."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "conditional"
+    ],
+    [
+     7,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Yuki",
+   "creditor": "Kenji",
+   "antecedent": "as long as the principal approves the trip",
+   "consequent": "organize the parent volunteer list",
+   "deadline": "the 15th",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "As long as the principal approves the trip, I'll organize the parent volunteer list by the end of next week.",
+    "The parent volunteer list is going to be the 15th, not the end of next week."
+   ],
+   "history": [
+    {
+     "turn": 3,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the end of next week",
+     "new": "the 15th"
+    }
+   ],
+   "states": [
+    [
+     1,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Tomas",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "Okay, Kenji, I'll collect the book-fair money by Tuesday.",
+    "Let's say I'll have the book-fair money collected before the next meeting instead."
+   ],
+   "history": [
+    {
+     "turn": 6,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Tuesday",
+     "new": "before the next meeting"
+    }
+   ],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 15.762441039085388,
+   "cost_usd": 0.077526,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5219,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1777,
+    "output_tokens_details": {
+     "thinking_tokens": 449
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5219,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1777,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5219,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5219
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Kenji, here's where I am on it."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "If the fundraiser hits its goal, I'll schedule the teacher appreciation lunch before the next meeting."
+      ],
+      "debtor": "Hana",
+      "creditor": "Kenji",
+      "antecedent": "if the fundraiser hits its goal",
+      "consequent": "schedule the teacher appreciation lunch",
+      "deadline": "before the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 1,
+      "evidence": [
+       "As long as the principal approves the trip, I'll organize the parent volunteer list by the end of next week."
+      ],
+      "debtor": "Yuki",
+      "creditor": "Kenji",
+      "antecedent": "as long as the principal approves the trip",
+      "consequent": "organize the parent volunteer list",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "The parent volunteer list is going to be the 15th, not the end of next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the 15th",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "Okay, Kenji, I'll collect the book-fair money by Tuesday."
+      ],
+      "debtor": "Tomas",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "collect the book-fair money",
+      "deadline": "by Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 6,
+      "evidence": [
+       "Let's say I'll have the book-fair money collected before the next meeting instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before the next meeting",
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "The fundraiser hit its goal."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:35"
+}

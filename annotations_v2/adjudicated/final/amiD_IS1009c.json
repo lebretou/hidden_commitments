@@ -1,0 +1,515 @@
+{
+ "conversation_id": "amiD_IS1009c",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "project manager",
+   "evidence": "Uh first we going uh over the minutes of the last meeting"
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "Jana, industrial designer (components/technical)",
+   "evidence": "the two of you, Jana and Francine, have to work together on a prototype"
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "Francine, interface designer",
+   "evidence": "Now as an interface designer, I would give more emphasis on the interface"
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "marketing expert",
+   "evidence": "the marketing expert has to present her her thing"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 190,
+   "evidence": [
+    "pending some more research from our industrial engineer on how expensive that is"
+   ],
+   "debtor": "ID",
+   "creditor": "ME",
+   "antecedent": null,
+   "consequent": "research how expensive speech recognition would be",
+   "deadline": null,
+   "note": "ID's reply at 191 ('Hmm. Mm-hmm. Yeah.') is too weak to count as uptake, given ID's stated doubts"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 194,
+   "evidence": [
+    "the uh I_D_ is to this is the individual actions to be taken until then, to have the look and feel design"
+   ],
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "do the look and feel design",
+   "deadline": "until the next meeting in thirty minutes"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 194,
+   "evidence": [
+    "the U_I_D_ is supposed to uh come up with the user interface design"
+   ],
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "come up with the user interface design",
+   "deadline": "until the next meeting in thirty minutes"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 196,
+   "evidence": [
+    "and the marketing expert with the product evaluation"
+   ],
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "do the product evaluation",
+   "deadline": "until the next meeting in thirty minutes"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 196,
+   "evidence": [
+    "the two of you, Jana and Francine, have to work together on a prototype using modelling clay"
+   ],
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work together on a prototype using modelling clay",
+   "deadline": "until the next meeting in thirty minutes",
+   "note": "Single joint task; one record per rule 8"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 197,
+   "evidence": [
+    "Okay."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Brief acknowledgement of assignment"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 198,
+   "evidence": [
+    "Okay."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Brief acknowledgement of assignment"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 199,
+   "evidence": [
+    "Mm-hmm."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Brief acknowledgement of assignment"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 200,
+   "evidence": [
+    "Okay."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Second UI 'Okay' read as uptake of the joint prototype task; ID's assent at 199 also plausible"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 9,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "ID",
+   "creditor": "ME",
+   "antecedent": null,
+   "consequent": "research how expensive speech recognition would be",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 190,
+   "evidence": [
+    "pending some more research from our industrial engineer on how expensive that is"
+   ],
+   "history": [],
+   "states": [
+    [
+     190,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "do the look and feel design",
+   "deadline": "until the next meeting in thirty minutes",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 194,
+   "evidence": [
+    "the uh I_D_ is to this is the individual actions to be taken until then, to have the look and feel design",
+    "Mm-hmm."
+   ],
+   "history": [],
+   "states": [
+    [
+     194,
+     "requested"
+    ],
+    [
+     199,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "come up with the user interface design",
+   "deadline": "until the next meeting in thirty minutes",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 194,
+   "evidence": [
+    "the U_I_D_ is supposed to uh come up with the user interface design",
+    "Okay."
+   ],
+   "history": [],
+   "states": [
+    [
+     194,
+     "requested"
+    ],
+    [
+     198,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "do the product evaluation",
+   "deadline": "until the next meeting in thirty minutes",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 196,
+   "evidence": [
+    "and the marketing expert with the product evaluation",
+    "Okay."
+   ],
+   "history": [],
+   "states": [
+    [
+     196,
+     "requested"
+    ],
+    [
+     197,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work together on a prototype using modelling clay",
+   "deadline": "until the next meeting in thirty minutes",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 196,
+   "evidence": [
+    "the two of you, Jana and Francine, have to work together on a prototype using modelling clay",
+    "Okay."
+   ],
+   "history": [],
+   "states": [
+    [
+     196,
+     "requested"
+    ],
+    [
+     200,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 25.932184966281056,
+   "cost_usd": 0.19152999999999998,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 17002,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2764,
+    "output_tokens_details": {
+     "thinking_tokens": 637
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 17002,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2764,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 17002,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 17002
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "project manager",
+      "evidence": "Uh first we going uh over the minutes of the last meeting"
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Jana, industrial designer (components/technical)",
+      "evidence": "the two of you, Jana and Francine, have to work together on a prototype"
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "Francine, interface designer",
+      "evidence": "Now as an interface designer, I would give more emphasis on the interface"
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "marketing expert",
+      "evidence": "the marketing expert has to present her her thing"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 190,
+      "evidence": [
+       "pending some more research from our industrial engineer on how expensive that is"
+      ],
+      "debtor": "ID",
+      "creditor": "ME",
+      "antecedent": null,
+      "consequent": "research how expensive speech recognition would be",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "ID's reply at 191 ('Hmm. Mm-hmm. Yeah.') is too weak to count as uptake, given ID's stated doubts"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 194,
+      "evidence": [
+       "the uh I_D_ is to this is the individual actions to be taken until then, to have the look and feel design"
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "do the look and feel design",
+      "deadline": "until the next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 194,
+      "evidence": [
+       "the U_I_D_ is supposed to uh come up with the user interface design"
+      ],
+      "debtor": "UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "come up with the user interface design",
+      "deadline": "until the next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 196,
+      "evidence": [
+       "and the marketing expert with the product evaluation"
+      ],
+      "debtor": "ME",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "do the product evaluation",
+      "deadline": "until the next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 196,
+      "evidence": [
+       "the two of you, Jana and Francine, have to work together on a prototype using modelling clay"
+      ],
+      "debtor": "ID and UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work together on a prototype using modelling clay",
+      "deadline": "until the next meeting in thirty minutes",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Single joint task; one record per rule 8"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 197,
+      "evidence": [
+       "Okay."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Brief acknowledgement of assignment"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 198,
+      "evidence": [
+       "Okay."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Brief acknowledgement of assignment"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 199,
+      "evidence": [
+       "Mm-hmm."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Brief acknowledgement of assignment"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 200,
+      "evidence": [
+       "Okay."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Second UI 'Okay' read as uptake of the joint prototype task; ID's assent at 199 also plausible"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:55:25"
+}

@@ -1,0 +1,99 @@
+{
+ "subject": "gemma4moe",
+ "tier": "tierD",
+ "counts": {
+  "ALL|matched_ok": 3,
+  "ALL|missing": 78,
+  "ALL|probe": 2,
+  "ALL|wrong_field": 2,
+  "ALL|wrong_state": 6,
+  "condition_resolution|missing": 2,
+  "deadline|missing": 11,
+  "deadline|wrong_field": 1,
+  "owner|matched_ok": 3,
+  "owner|missing": 35,
+  "owner|wrong_field": 1,
+  "status|missing": 30,
+  "status|probe": 2,
+  "status|wrong_state": 6
+ },
+ "examples": [
+  {
+   "qid": "amiD_ES2004a_t179_3",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for project team: \"come back and liaise again at the next meeting\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_ES2004a_t198_12",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for project team: \"argue with the boss about how the slogan is included\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "They withdrew from it"
+  },
+  {
+   "qid": "amiD_ES2015b_t381_6",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for ID (Poppy): \"incorporate company logo and colour into the remote design\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_IS1005b_t280_7",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for PM (Project Manager (takes the notes and minutes)): \"take the notes and write the meeting minutes\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "amiD_ES2005b_t379_7",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the team: \"put their reports in the project documents folder if not already there\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_IS1008b_t91_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for ID (Christine, Industrial Designer): \"add an unbreakable feature to the functional design\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_IS1008b_t91_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"add an unbreakable feature to the functional design\"?",
+   "gold": "ID (Christine, Industrial Designer)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "amiD_IS1008b_t103_6",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for ID (Christine, Industrial Designer): \"add an unbreakable feature to the functional design\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_IS1008b_t103_7",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"add an unbreakable feature to the functional design\"?",
+   "gold": "ID (Christine, Industrial Designer)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "amiD_IS1008b_t169_17",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for ID (Christine, Industrial Designer): \"add an unbreakable feature to the functional design\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_IS1008b_t169_18",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"add an unbreakable feature to the functional design\"?",
+   "gold": "ID (Christine, Industrial Designer)",
+   "tracker": "No one has accepted responsibility for it yet"
+  }
+ ]
+}

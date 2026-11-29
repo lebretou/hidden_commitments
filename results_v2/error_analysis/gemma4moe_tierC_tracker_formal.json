@@ -1,0 +1,114 @@
+{
+ "subject": "gemma4moe",
+ "tier": "tierC",
+ "counts": {
+  "ALL|matched_ok": 139,
+  "ALL|missing": 71,
+  "ALL|wrong_field": 21,
+  "ALL|wrong_state": 174,
+  "condition|matched_ok": 1,
+  "condition|missing": 5,
+  "condition|wrong_field": 2,
+  "condition_resolution|matched_ok": 57,
+  "condition_resolution|missing": 10,
+  "condition_resolution|wrong_state": 15,
+  "deadline|matched_ok": 8,
+  "deadline|missing": 11,
+  "deadline|wrong_field": 12,
+  "owner|matched_ok": 56,
+  "owner|missing": 24,
+  "owner|wrong_field": 2,
+  "revision|matched_ok": 10,
+  "revision|missing": 2,
+  "revision|wrong_field": 5,
+  "status|matched_ok": 7,
+  "status|missing": 19,
+  "status|wrong_state": 159
+ },
+ "examples": [
+  {
+   "qid": "syn2_0006_t5_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for Sofia (Sofia): \"contact the bus company\"?",
+   "gold": "They committed, but only if a stated condition is met (not met yet)",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "syn2_0009_t6_4",
+   "kind": "matched_ok",
+   "q": "For Diego (Diego)'s item \"prepare the poster\", has its condition (\"the advisor approves the budget\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0036_t4_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"write the thank-you emails to sponsors\"?",
+   "gold": "Arjun (Arjun)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "syn2_0036_t4_6",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"organize the raffle prizes\"?",
+   "gold": "Arjun (Arjun)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "syn2_0028_t23_27",
+   "kind": "matched_ok",
+   "q": "For Tomas (Tomas)'s item \"order the food\", has its condition (\"the city approves the permit\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0028_t30_45",
+   "kind": "matched_ok",
+   "q": "For Tomas (Tomas)'s item \"order the food\", has its condition (\"the city approves the permit\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0010_t23_18",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for Sofia (Sofia): \"migrate the billing database\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "syn2_0010_t23_25",
+   "kind": "matched_ok",
+   "q": "For Sofia (Sofia)'s item \"schedule the user interviews\", has its condition (\"the design review goes well\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0010_t28_32",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for Sofia (Sofia): \"migrate the billing database\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "syn2_0010_t28_40",
+   "kind": "matched_ok",
+   "q": "For Sofia (Sofia)'s item \"schedule the user interviews\", has its condition (\"the design review goes well\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0043_t23_11",
+   "kind": "wrong_state",
+   "q": "For Malik (Malik)'s item \"fix the tokenizer bug\", has its condition (\"the advisor approves the budget\") been met?",
+   "gold": "Not yet; it is still open",
+   "tracker": "No; it failed"
+  },
+  {
+   "qid": "syn2_0048_t7_7",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for Kenji (Kenji): \"post the event on social media\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "They offered it, but the offer has not been accepted"
+  }
+ ]
+}

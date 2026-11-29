@@ -1,0 +1,307 @@
+{
+ "conversation_id": "mbB_61a54d84",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "58448e2b93d3dc3ce54fe3a747d984e80483088e384b87f7b7b1892af77802a4",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor Garcia",
+   "evidence": "Thank you, Mayor Garcia."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilwoman Price",
+   "evidence": "Councilwoman Price."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilwoman Mango",
+   "evidence": "Thank you, Councilwoman Mango."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Dan Knapp, executive director of the Conservation Corps, Long Beach",
+   "evidence": "My name is Dan Knapp. I'm with I'm the executive director of the Conservation Corps, Long Beach."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember Pearce",
+   "evidence": "So Councilmember Pearce."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilman Austin",
+   "evidence": "Thank you, Councilman Austin."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 10,
+   "evidence": [
+    "We're going to be collecting data and that data will then help the lot."
+   ],
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "collect recycling data",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "We're going to have our fleet in the Street Program Education Campaign with our young folks."
+   ],
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "run the fleet in the Street Program Education Campaign with young people",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 10,
+   "evidence": [
+    "We're going to target communities."
+   ],
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "target communities for recycling outreach",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 10,
+   "evidence": [
+    "our first lead on the Street program is to train our young folks to be environmental stewards"
+   ],
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "train young people to be environmental stewards and community activators",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "collect recycling data",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "We're going to be collecting data and that data will then help the lot."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "run the fleet in the Street Program Education Campaign with young people",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "We're going to have our fleet in the Street Program Education Campaign with our young folks."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "target communities for recycling outreach",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "We're going to target communities."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Conservation Corps Long Beach",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "train young people to be environmental stewards and community activators",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "our first lead on the Street program is to train our young folks to be environmental stewards"
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 131.0836977190338,
+   "tokens_used": 7774,
+   "returncode": 0,
+   "stderr": "  \"evidence\": \"Thank you, Councilman Austin.\"\n    }\n  ],\n  \"ops\": [\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c1\",\n      \"turn\": 10,\n      \"evidence\": [\"We're going to be collecting data and that data will then help the lot.\"],\n      \"debtor\": \"Conservation Corps Long Beach\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"collect recycling data\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c2\",\n      \"turn\": 10,\n      \"evidence\": [\"We're going to have our fleet in the Street Program Education Campaign with our young folks.\"],\n      \"debtor\": \"Conservation Corps Long Beach\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"run the fleet in the Street Program Education Campaign with young people\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c3\",\n      \"turn\": 10,\n      \"evidence\": [\"We're going to target communities.\"],\n      \"debtor\": \"Conservation Corps Long Beach\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"target communities for recycling outreach\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c4\",\n      \"turn\": 10,\n      \"evidence\": [\"our first lead on the Street program is to train our young folks to be environmental stewards\"],\n      \"debtor\": \"Conservation Corps Long Beach\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"train young people to be environmental stewards and community activators\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n7,774\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor Garcia",
+      "evidence": "Thank you, Mayor Garcia."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilwoman Price",
+      "evidence": "Councilwoman Price."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilwoman Mango",
+      "evidence": "Thank you, Councilwoman Mango."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Dan Knapp, executive director of the Conservation Corps, Long Beach",
+      "evidence": "My name is Dan Knapp. I'm with I'm the executive director of the Conservation Corps, Long Beach."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember Pearce",
+      "evidence": "So Councilmember Pearce."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilman Austin",
+      "evidence": "Thank you, Councilman Austin."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 10,
+      "evidence": [
+       "We're going to be collecting data and that data will then help the lot."
+      ],
+      "debtor": "Conservation Corps Long Beach",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "collect recycling data",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "We're going to have our fleet in the Street Program Education Campaign with our young folks."
+      ],
+      "debtor": "Conservation Corps Long Beach",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "run the fleet in the Street Program Education Campaign with young people",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 10,
+      "evidence": [
+       "We're going to target communities."
+      ],
+      "debtor": "Conservation Corps Long Beach",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "target communities for recycling outreach",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 10,
+      "evidence": [
+       "our first lead on the Street program is to train our young folks to be environmental stewards"
+      ],
+      "debtor": "Conservation Corps Long Beach",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "train young people to be environmental stewards and community activators",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:42"
+}

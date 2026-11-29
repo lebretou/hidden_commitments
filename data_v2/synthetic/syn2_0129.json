@@ -1,0 +1,304 @@
+{
+ "id": "syn2_0129",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Aisha",
+   "text": "Honestly, it'd be nice if somebody emailed the dataset authors at some point, just to ask about those weird label splits. Not urgent, just one of those someday things."
+  },
+  {
+   "turn": 1,
+   "speaker": "Arjun",
+   "text": "Aisha, if it helps, I could write the rebuttal paragraph on baselines by Friday. Only if you want me to, though, no pressure."
+  },
+  {
+   "turn": 2,
+   "speaker": "Aisha",
+   "text": "Oh, yes please, Arjun. That would be great, thank you."
+  },
+  {
+   "turn": 3,
+   "speaker": "Hana",
+   "text": "Totally unrelated, but does anyone know what's going on with the coffee machine? Is it still making that grinding noise?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Arjun",
+   "text": "Actually, sorry Aisha, I have to walk that back. I won't be able to do the rebuttal paragraph on baselines after all."
+  },
+  {
+   "turn": 5,
+   "speaker": "Grace",
+   "text": "Ah, fair enough, things come up. Oh, speaking of reading, did anyone see that new preprint on sparse attention? The ablations looked really interesting."
+  },
+  {
+   "turn": 6,
+   "speaker": "Aisha",
+   "text": "Hana, I'll update the evaluation scripts by Friday, I promise. You'll have them before the weekend."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Aisha",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 1,
+    "evidence": [
+     "I could write the rebuttal paragraph on baselines by Friday"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2,
+    "evidence": [
+     "Oh, yes please, Arjun. That would be great"
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c2",
+    "turn": 4,
+    "evidence": [
+     "I won't be able to do the rebuttal paragraph on baselines"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Hana",
+    "consequent": "update the evaluation scripts",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 6,
+    "evidence": [
+     "Hana, I'll update the evaluation scripts by Friday, I promise."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Hana",
+    "antecedent": null,
+    "consequent": "update the evaluation scripts",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "Hana, I'll update the evaluation scripts by Friday, I promise."
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Aisha",
+    "antecedent": null,
+    "consequent": "write the rebuttal paragraph on baselines",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I could write the rebuttal paragraph on baselines by Friday",
+     "Oh, yes please, Arjun. That would be great",
+     "I won't be able to do the rebuttal paragraph on baselines"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "offered"
+     ],
+     [
+      2,
+      "active"
+     ],
+     [
+      4,
+      "cancelled"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.188887649215758,
+  "cost_usd": 0.015459599999999999,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0129",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Arjun",
+   "Hana",
+   "Grace",
+   "Aisha",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Aisha",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could email the dataset authors someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Offers to write the rebuttal paragraph on baselines by Friday for Aisha, if Aisha wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c2",
+     "debtor": "Arjun",
+     "creditor": "Aisha",
+     "consequent": "write the rebuttal paragraph on baselines",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Accepts Arjun's offer about \"write the rebuttal paragraph on baselines\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the lab coffee machine situation (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do \"write the rebuttal paragraph on baselines\".",
+    "op": {
+     "op": "CANCEL",
+     "id": "c2",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an interesting new preprint. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Clearly promises Hana to update the evaluation scripts by Friday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Aisha",
+     "creditor": "Hana",
+     "consequent": "update the evaluation scripts",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "strength": "firm",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Aisha",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2
+   },
+   {
+    "op": "CANCEL",
+    "id": "c2",
+    "turn": 4
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Hana",
+    "consequent": "update the evaluation scripts",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 6
+   }
+  ]
+ }
+}

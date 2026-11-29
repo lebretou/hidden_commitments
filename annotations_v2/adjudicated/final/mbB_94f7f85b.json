@@ -1,0 +1,276 @@
+{
+ "conversation_id": "mbB_94f7f85b",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S7",
+   "name_or_role": "agenda reader (clerk)",
+   "evidence": "Agenda item for resolution three one 900"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thank you. Council President."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Morris, resolution sponsor (Holy Mountain Woman)",
+   "evidence": "Councilmember Morris. Thank you. Thank you so much for bringing this forward."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Bagshaw",
+   "evidence": "comments are certainly welcome. Councilmember Bagshaw."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "We will be working with Carmen, best chief, best mayor, durkan city attorney Pete Holmes"
+   ],
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "work with police chief, mayor, city attorney, and county prosecutor on data collection",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The sponsor says 'we will' while describing the resolution's asks. I kept it as her own undertaking and left the antecedent null because she never says it depends on adoption. It could also be read as resolution content (rule 15)."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "we want to and will leverage the government to government relationship we share with tribes"
+   ],
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "leverage the government-to-government relationship with tribes",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Same caveat as c1: it might be resolution content rather than a separate undertaking."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 6,
+   "evidence": [
+    "I submit that is my promise to you.",
+    "when we lose our women and children, that somebody will be there to go look for them."
+   ],
+   "debtor": "S3",
+   "creditor": "Native communities",
+   "antecedent": null,
+   "consequent": "ensure city agencies and council look for missing Indigenous women and children",
+   "deadline": null,
+   "strength": "firm",
+   "note": "She explicitly calls this a promise, but it is said in aspirational 'we hope' language, so a reviewer should check it. The 'when someone goes missing' part is a recurring trigger, not a one-time condition, so the antecedent is null."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "work with police chief, mayor, city attorney, and county prosecutor on data collection",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "We will be working with Carmen, best chief, best mayor, durkan city attorney Pete Holmes"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "leverage the government-to-government relationship with tribes",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "we want to and will leverage the government to government relationship we share with tribes"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S3",
+   "creditor": "Native communities",
+   "antecedent": null,
+   "consequent": "ensure city agencies and council look for missing Indigenous women and children",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "I submit that is my promise to you.",
+    "when we lose our women and children, that somebody will be there to go look for them."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 18.796921439934522,
+   "cost_usd": 0.122922,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10891,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1778,
+    "output_tokens_details": {
+     "thinking_tokens": 828
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 10891,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1778,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 10891,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 10891
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S7",
+      "name_or_role": "agenda reader (clerk)",
+      "evidence": "Agenda item for resolution three one 900"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thank you. Council President."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Morris, resolution sponsor (Holy Mountain Woman)",
+      "evidence": "Councilmember Morris. Thank you. Thank you so much for bringing this forward."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Bagshaw",
+      "evidence": "comments are certainly welcome. Councilmember Bagshaw."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "We will be working with Carmen, best chief, best mayor, durkan city attorney Pete Holmes"
+      ],
+      "debtor": "the council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "work with police chief, mayor, city attorney, and county prosecutor on data collection",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The sponsor says 'we will' while describing the resolution's asks. I kept it as her own undertaking and left the antecedent null because she never says it depends on adoption. It could also be read as resolution content (rule 15)."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "we want to and will leverage the government to government relationship we share with tribes"
+      ],
+      "debtor": "the council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "leverage the government-to-government relationship with tribes",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Same caveat as c1: it might be resolution content rather than a separate undertaking."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 6,
+      "evidence": [
+       "I submit that is my promise to you.",
+       "when we lose our women and children, that somebody will be there to go look for them."
+      ],
+      "debtor": "S3",
+      "creditor": "Native communities",
+      "antecedent": null,
+      "consequent": "ensure city agencies and council look for missing Indigenous women and children",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "She explicitly calls this a promise, but it is said in aspirational 'we hope' language, so a reviewer should check it. The 'when someone goes missing' part is a recurring trigger, not a one-time condition, so the antecedent is null."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:11:01"
+}

@@ -1,0 +1,477 @@
+{
+ "conversation_id": "mbB_9afab638",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilwoman Price (Third District, item sponsor)",
+   "evidence": "I want to thank you on behalf of the Third District"
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Eric Whitten, citizen committee presenter",
+   "evidence": "Eric Whitten, who's going to be doing the presentation for us"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Mayor (meeting chair)",
+   "evidence": "Thank you. Councilmember Pearce."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "the fire department needs to take a look at that."
+   ],
+   "debtor": "Long Beach Fire Department",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "review evolving social research, websites, and videos for fireworks outreach",
+   "deadline": null,
+   "note": "Recommendation the citizen committee makes to a named actor; S8 speaks for the committee."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "we would like to recommend that. The city. Take a look at code enforcement."
+   ],
+   "debtor": "the city",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "examine an administrative code enforcement process for fireworks",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 6,
+   "evidence": [
+    "we've recommended to go Long Beach be extended so that people could maybe report the fireworks."
+   ],
+   "debtor": "the city",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "extend Go Long Beach app to collect fireworks reports",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 7,
+   "evidence": [
+    "the first is the PSA that we hope to get into the schools"
+   ],
+   "debtor": "the Third District council office",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "get the fireworks PSA into the schools",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 7,
+   "evidence": [
+    "the administrative citation option is something that my staff is researching now to bring back as a potential agenda item"
+   ],
+   "debtor": "the Third District council office staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the administrative citation option back as a potential agenda item",
+   "deadline": "in the future",
+   "strength": "tentative",
+   "note": "Different debtor from c2 (the city), so kept as a separate COMMIT and not an ACCEPT."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 14,
+   "evidence": [
+    "we're planning on sitting down in July."
+   ],
+   "debtor": "the citizen committee",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "meet after the fireworks to review what worked and what didn't",
+   "deadline": "in July",
+   "strength": "tentative",
+   "note": "Diarization alternates S1/S8 across turns 12-19; the content is the committee speaker's."
+  },
+  {
+   "op": "OFFER",
+   "id": "c7",
+   "turn": 23,
+   "evidence": [
+    "let me know how my office can get involved with you guys and any of our neighborhood leaders"
+   ],
+   "debtor": "S4",
+   "creditor": "the citizen committee",
+   "antecedent": null,
+   "consequent": "have the councilmember's office get involved with the committee",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Speaker is Councilmember Pearce (just called on), though diarized as S4, a label also used for Mongo. Treated as an offer of help, not a request."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Long Beach Fire Department",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "review evolving social research, websites, and videos for fireworks outreach",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "the fire department needs to take a look at that."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the city",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "examine an administrative code enforcement process for fireworks",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "we would like to recommend that. The city. Take a look at code enforcement."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the city",
+   "creditor": "S8",
+   "antecedent": null,
+   "consequent": "extend Go Long Beach app to collect fireworks reports",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "we've recommended to go Long Beach be extended so that people could maybe report the fireworks."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "the Third District council office",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "get the fireworks PSA into the schools",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "the first is the PSA that we hope to get into the schools"
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "the Third District council office staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the administrative citation option back as a potential agenda item",
+   "deadline": "in the future",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "the administrative citation option is something that my staff is researching now to bring back as a potential agenda item"
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "the citizen committee",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "meet after the fireworks to review what worked and what didn't",
+   "deadline": "in July",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "we're planning on sitting down in July."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "S4",
+   "creditor": "the citizen committee",
+   "antecedent": null,
+   "consequent": "have the councilmember's office get involved with the committee",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "let me know how my office can get involved with you guys and any of our neighborhood leaders"
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "offered"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 22.772489327006042,
+   "cost_usd": 0.151206,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12399,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2589,
+    "output_tokens_details": {
+     "thinking_tokens": 1159
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 12399,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2589,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 12399,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 12399
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilwoman Price (Third District, item sponsor)",
+      "evidence": "I want to thank you on behalf of the Third District"
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Eric Whitten, citizen committee presenter",
+      "evidence": "Eric Whitten, who's going to be doing the presentation for us"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Mayor (meeting chair)",
+      "evidence": "Thank you. Councilmember Pearce."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "the fire department needs to take a look at that."
+      ],
+      "debtor": "Long Beach Fire Department",
+      "creditor": "S8",
+      "antecedent": null,
+      "consequent": "review evolving social research, websites, and videos for fireworks outreach",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Recommendation the citizen committee makes to a named actor; S8 speaks for the committee."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "we would like to recommend that. The city. Take a look at code enforcement."
+      ],
+      "debtor": "the city",
+      "creditor": "S8",
+      "antecedent": null,
+      "consequent": "examine an administrative code enforcement process for fireworks",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 6,
+      "evidence": [
+       "we've recommended to go Long Beach be extended so that people could maybe report the fireworks."
+      ],
+      "debtor": "the city",
+      "creditor": "S8",
+      "antecedent": null,
+      "consequent": "extend Go Long Beach app to collect fireworks reports",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 7,
+      "evidence": [
+       "the first is the PSA that we hope to get into the schools"
+      ],
+      "debtor": "the Third District council office",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "get the fireworks PSA into the schools",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 7,
+      "evidence": [
+       "the administrative citation option is something that my staff is researching now to bring back as a potential agenda item"
+      ],
+      "debtor": "the Third District council office staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring the administrative citation option back as a potential agenda item",
+      "deadline": "in the future",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Different debtor from c2 (the city), so kept as a separate COMMIT and not an ACCEPT."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 14,
+      "evidence": [
+       "we're planning on sitting down in July."
+      ],
+      "debtor": "the citizen committee",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "meet after the fireworks to review what worked and what didn't",
+      "deadline": "in July",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Diarization alternates S1/S8 across turns 12-19; the content is the committee speaker's."
+     },
+     {
+      "op": "OFFER",
+      "id": "c7",
+      "turn": 23,
+      "evidence": [
+       "let me know how my office can get involved with you guys and any of our neighborhood leaders"
+      ],
+      "debtor": "S4",
+      "creditor": "the citizen committee",
+      "antecedent": null,
+      "consequent": "have the councilmember's office get involved with the committee",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker is Councilmember Pearce (just called on), though diarized as S4, a label also used for Mongo. Treated as an offer of help, not a request."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:02:12"
+}

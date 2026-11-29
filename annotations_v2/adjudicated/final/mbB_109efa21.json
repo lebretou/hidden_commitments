@@ -1,0 +1,183 @@
+{
+ "conversation_id": "mbB_109efa21",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Flynn",
+   "evidence": "Thank you. Council President Flynn."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Clerk (Mr. Clarke)",
+   "evidence": "Mr. CLARKE, please read the first override into the record."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilor Fernandes Anderson, Chair of Committee on Ways and Means",
+   "evidence": "The Chair recognizes Councilor Fernandes Sanderson, Chair of Committee on Ways and Means"
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilor World",
+   "evidence": "Thank you, counsel world."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilor Bok",
+   "evidence": "The chair recognizes Counselor Bach. Counsel Bach, you have the file."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilor Murphy",
+   "evidence": "The chair recognizes Councilor Murphy. Councilor Murphy, you have the floor."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 96,
+   "evidence": [
+    "get a commitment from the administration that if there were any equipment needs in 2022, 2023, they'll be met then"
+   ],
+   "debtor": "the administration",
+   "creditor": "council",
+   "antecedent": "if there are BFD equipment needs in 2022-2023",
+   "consequent": "meet BFD equipment needs, if necessary through a supplemental process, working with the chair",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Read as a reported commitment that the administration made, probably outside the meeting (not a REQUEST). S1 likely Councilor Flaherty here; diarization imperfect."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the administration",
+   "creditor": "council",
+   "antecedent": "if there are BFD equipment needs in 2022-2023",
+   "consequent": "meet BFD equipment needs, if necessary through a supplemental process, working with the chair",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 96,
+   "evidence": [
+    "get a commitment from the administration that if there were any equipment needs in 2022, 2023, they'll be met then"
+   ],
+   "history": [],
+   "states": [
+    [
+     96,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 20.643289312254637,
+   "cost_usd": 0.23498599999999997,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 24494,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1940,
+    "output_tokens_details": {
+     "thinking_tokens": 764
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 24494,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1940,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 24494,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 24494
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Flynn",
+      "evidence": "Thank you. Council President Flynn."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Clerk (Mr. Clarke)",
+      "evidence": "Mr. CLARKE, please read the first override into the record."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilor Fernandes Anderson, Chair of Committee on Ways and Means",
+      "evidence": "The Chair recognizes Councilor Fernandes Sanderson, Chair of Committee on Ways and Means"
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilor World",
+      "evidence": "Thank you, counsel world."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilor Bok",
+      "evidence": "The chair recognizes Counselor Bach. Counsel Bach, you have the file."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilor Murphy",
+      "evidence": "The chair recognizes Councilor Murphy. Councilor Murphy, you have the floor."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 96,
+      "evidence": [
+       "get a commitment from the administration that if there were any equipment needs in 2022, 2023, they'll be met then"
+      ],
+      "debtor": "the administration",
+      "creditor": "council",
+      "antecedent": "if there are BFD equipment needs in 2022-2023",
+      "consequent": "meet BFD equipment needs, if necessary through a supplemental process, working with the chair",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Read as a reported commitment that the administration made, probably outside the meeting (not a REQUEST). S1 likely Councilor Flaherty here; diarization imperfect."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:56:06"
+}

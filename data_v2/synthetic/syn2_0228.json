@@ -1,0 +1,379 @@
+{
+ "id": "syn2_0228",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Grace",
+   "text": "Honestly, that keynote on retrieval-augmented models last week was better than I expected. The speaker oversold the benchmarks a bit, but the error analysis section was really thoughtful."
+  },
+  {
+   "turn": 1,
+   "speaker": "Grace",
+   "text": "Oh, and Marcus, about the tokenizer bug you flagged: I'll have it fixed by the end of next week, I promise."
+  },
+  {
+   "turn": 2,
+   "speaker": "Kenji",
+   "text": "Elena, I'll try to get the annotation data cleaned up, but no guarantees. It depends on how messy the second batch is. Hopefully I can get to it."
+  },
+  {
+   "turn": 3,
+   "speaker": "Lena",
+   "text": "Random question, does anyone know if the department seminar moved to Thursdays this term? I keep seeing different times."
+  },
+  {
+   "turn": 4,
+   "speaker": "Grace",
+   "text": "Actually, Kenji, could you take the tokenizer bug off my plate? My grant deadline just got pulled forward and I don't think I can get to it."
+  },
+  {
+   "turn": 5,
+   "speaker": "Kenji",
+   "text": "Yeah, sure, I'll take that over from you, Grace. I've been in that part of the code recently anyway."
+  },
+  {
+   "turn": 6,
+   "speaker": "Marcus",
+   "text": "Can we just admit the coffee machine is beyond saving? It makes this burnt sludge now, and the grinder sounds like it's dying."
+  },
+  {
+   "turn": 7,
+   "speaker": "Elena",
+   "text": "Oh, Kenji, forget about the annotation cleanup, you don't need to do it anymore. Turns out we're not using that dataset after all."
+  },
+  {
+   "turn": 8,
+   "speaker": "Grace",
+   "text": "Wait, Marcus, is the coffee machine actually broken, or is it just the beans someone bought?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Grace",
+    "creditor": "Marcus",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll have it fixed by the end of next week, I promise"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Elena",
+    "consequent": "clean the annotation data",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 2,
+    "evidence": [
+     "I'll try to get the annotation data cleaned up, but no guarantees"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Kenji",
+    "turn": 4,
+    "evidence": [
+     "Kenji, could you take the tokenizer bug off my plate?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 5,
+    "evidence": [
+     "Yeah, sure, I'll take that over from you, Grace."
+    ]
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 7,
+    "evidence": [
+     "forget about the annotation cleanup, you don't need to do it anymore"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Grace",
+    "creditor": "Marcus",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll have it fixed by the end of next week, I promise"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ],
+     [
+      5,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Elena",
+    "antecedent": null,
+    "consequent": "clean the annotation data",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "released",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll try to get the annotation data cleaned up, but no guarantees",
+     "forget about the annotation cleanup, you don't need to do it anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      7,
+      "released"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Kenji",
+    "creditor": "Marcus",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c1",
+    "created_at": 4,
+    "evidence": [
+     "Kenji, could you take the tokenizer bug off my plate?",
+     "Yeah, sure, I'll take that over from you, Grace."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.84207595558837,
+  "cost_usd": 0.0263338,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0228",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Grace",
+   "Kenji",
+   "Marcus",
+   "Elena",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Grace",
+    "kind": "EVENT",
+    "spec": "Clearly promises Marcus to fix the tokenizer bug by the end of next week.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Grace",
+     "creditor": "Marcus",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to clean the annotation data, clearly hedged and not a firm promise, addressed to Elena.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Elena",
+     "consequent": "clean the annotation data",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the department seminar schedule (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Grace",
+    "kind": "EVENT",
+    "spec": "Asks Kenji to take over \"fix the tokenizer bug\" from Grace. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c1",
+     "debtor": "Kenji",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"fix the tokenizer bug\" from Grace.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Tells Kenji they no longer need to do \"clean the annotation data\".",
+    "op": {
+     "op": "RELEASE",
+     "id": "c2",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the lab coffee machine situation (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Grace",
+    "creditor": "Marcus",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Elena",
+    "consequent": "clean the annotation data",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 2
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Kenji",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 5
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 7
+   }
+  ]
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "id": "syn2_0243",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Ines",
+   "text": "Honestly, it'd be nice if the related-work section got drafted at some point. It's been an empty heading for weeks now. Anyway, not urgent."
+  },
+  {
+   "turn": 1,
+   "speaker": "Aisha",
+   "text": "Ines, if you want, I could rerun the ablation experiments before we meet next time. Only if that's useful for you, though."
+  },
+  {
+   "turn": 2,
+   "speaker": "Ines",
+   "text": "Oh, yes please, Aisha. That would really help, let's do that."
+  },
+  {
+   "turn": 3,
+   "speaker": "Aisha",
+   "text": "Also, I keep thinking this paper fits better at an ACL-type venue than at NeurIPS. The framing is pretty language-heavy, at least to me."
+  },
+  {
+   "turn": 4,
+   "speaker": "Arjun",
+   "text": "Aisha, I'll get the human ratings collected before the next meeting, as long as the cluster's back up. If it's still down, that can't happen."
+  },
+  {
+   "turn": 5,
+   "speaker": "Arjun",
+   "text": "Oh, and Ines, could you fix the tokenizer bug tomorrow morning?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Ines",
+   "text": "Hang on, did anyone actually finish last week's reading group paper? The one on sparse attention? I lost the thread around section four."
+  },
+  {
+   "turn": 7,
+   "speaker": "Ines",
+   "text": "But yeah, sorry, Arjun, sure. I'll fix the tokenizer bug."
+  },
+  {
+   "turn": 8,
+   "speaker": "Arjun",
+   "text": "Nice, thanks. God, the training runs are taking forever these days. The last one took almost three days."
+  },
+  {
+   "turn": 9,
+   "speaker": "Ines",
+   "text": "Actually, wait, I need to change that. The tokenizer fix is going to be end of next week, not tomorrow morning."
+  },
+  {
+   "turn": 10,
+   "speaker": "Aisha",
+   "text": "Ines, sorry, I have to take back what I said. I won't be doing the ablation reruns after all."
+  },
+  {
+   "turn": 11,
+   "speaker": "Arjun",
+   "text": "About the venue, I'm not so sure about ACL. The method part is general enough that NeurIPS might actually suit it, I think."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Ines",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 1,
+    "evidence": [
+     "I could rerun the ablation experiments before we meet next time"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 2,
+    "evidence": [
+     "Oh, yes please, Aisha. That would really help"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Aisha",
+    "consequent": "collect the human ratings",
+    "antecedent": "the cluster is back up",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll get the human ratings collected before the next meeting, as long as the cluster's back up"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Ines",
+    "creditor": "Arjun",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 5,
+    "evidence": [
+     "Ines, could you fix the tokenizer bug tomorrow morning?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7,
+    "evidence": [
+     "sure. I'll fix the tokenizer bug"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 9,
+    "evidence": [
+     "tokenizer fix is going to be end of next week, not tomorrow morning"
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 10,
+    "evidence": [
+     "I won't be doing the ablation reruns after all"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Ines",
+    "antecedent": null,
+    "consequent": "rerun the ablation experiments",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I could rerun the ablation experiments before we meet next time",
+     "Oh, yes please, Aisha. That would really help",
+     "I won't be doing the ablation reruns after all"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "offered"
+     ],
+     [
+      2,
+      "active"
+     ],
+     [
+      10,
+      "cancelled"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Aisha",
+    "antecedent": "the cluster is back up",
+    "consequent": "collect the human ratings",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll get the human ratings collected before the next meeting, as long as the cluster's back up"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Ines",
+    "creditor": "Arjun",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "Ines, could you fix the tokenizer bug tomorrow morning?",
+     "sure. I'll fix the tokenizer bug",
+     "tokenizer fix is going to be end of next week, not tomorrow morning"
+    ],
+    "history": [
+     {
+      "turn": 9,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "tomorrow morning",
+      "new": "by the end of next week"
+     }
+    ],
+    "states": [
+     [
+      5,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 13.259681083727628,
+  "cost_usd": 0.0312698,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0243",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Aisha",
+   "Ines",
+   "Arjun"
+  ],
+  "specs": [
+   {
+    "speaker": "Ines",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could draft the related-work section someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Offers to rerun the ablation experiments before the next meeting for Ines, if Ines wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Aisha",
+     "creditor": "Ines",
+     "consequent": "rerun the ablation experiments",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Accepts Aisha's offer about \"rerun the ablation experiments\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on which venue fits the paper best. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Promises Aisha to collect the human ratings before the next meeting, but only if the cluster is back up.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Arjun",
+     "creditor": "Aisha",
+     "consequent": "collect the human ratings",
+     "antecedent": "the cluster is back up",
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Asks Ines to fix the tokenizer bug tomorrow morning. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Ines",
+     "creditor": "Arjun",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about last week's reading group paper (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"fix the tokenizer bug\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how long training runs are taking these days. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Says \"fix the tokenizer bug\" will now be done by the end of next week instead of tomorrow morning.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by the end of next week",
+     "turn": 9
+    },
+    "turn": 9
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do \"rerun the ablation experiments\".",
+    "op": {
+     "op": "CANCEL",
+     "id": "c1",
+     "turn": 10
+    },
+    "turn": 10
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Talks about which venue fits the paper best. No new tasks, promises, offers, or requests.",
+    "turn": 11
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Ines",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Aisha",
+    "consequent": "collect the human ratings",
+    "antecedent": "the cluster is back up",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Ines",
+    "creditor": "Arjun",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 5
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 9
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 10
+   }
+  ]
+ }
+}

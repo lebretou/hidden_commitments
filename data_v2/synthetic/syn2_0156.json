@@ -1,0 +1,291 @@
+{
+ "id": "syn2_0156",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Felix",
+   "text": "Nadia, on the billing side, I'm going to try to get the billing database migrated by Monday. No guarantees though, it really depends on how the schema changes behave once I'm in there."
+  },
+  {
+   "turn": 1,
+   "speaker": "Nadia",
+   "text": "Okay, noted. And Hana, I'll call the enterprise customer, but only if the vendor API is fixed. If it's still broken I'd have nothing good to tell them."
+  },
+  {
+   "turn": 2,
+   "speaker": "Nadia",
+   "text": "Totally unrelated, but did anyone see that new collaboration thing the competitor shipped? Honestly it looks slick in the demo, but I think it's going to be a nightmare for bigger teams."
+  },
+  {
+   "turn": 3,
+   "speaker": "Hana",
+   "text": "Ha, yeah, I saw it. Um, Ines, I'm hoping to have the quarterly roadmap slides prepared by Wednesday, but I'm not promising anything. My week's kind of a mess."
+  },
+  {
+   "turn": 4,
+   "speaker": "Ines",
+   "text": "That's fine. You know, at some point someone could probably translate the help pages. We get a lot of traffic from outside English-speaking markets. Just a thought, really."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Nadia",
+    "consequent": "migrate the billing database",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "tentative",
+    "turn": 0,
+    "evidence": [
+     "I'm going to try to get the billing database migrated by Monday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "consequent": "call the enterprise customer",
+    "antecedent": "the vendor API is fixed",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll call the enterprise customer, but only if the vendor API is fixed"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Ines",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "strength": "tentative",
+    "turn": 3,
+    "evidence": [
+     "I'm hoping to have the quarterly roadmap slides prepared by Wednesday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "migrate the billing database",
+    "deadline": "by Monday",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'm going to try to get the billing database migrated by Monday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "antecedent": "the vendor API is fixed",
+    "consequent": "call the enterprise customer",
+    "deadline": null,
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll call the enterprise customer, but only if the vendor API is fixed"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Ines",
+    "antecedent": null,
+    "consequent": "prepare the quarterly roadmap slides",
+    "deadline": "by Wednesday",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'm hoping to have the quarterly roadmap slides prepared by Wednesday"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.43927716370672,
+  "cost_usd": 0.0141332,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0156",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Nadia",
+   "Felix",
+   "Ines",
+   "Hana"
+  ],
+  "specs": [
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to migrate the billing database by Monday, clearly hedged and not a firm promise, addressed to Nadia.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Felix",
+     "creditor": "Nadia",
+     "consequent": "migrate the billing database",
+     "antecedent": null,
+     "deadline": "by Monday",
+     "strength": "tentative",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Promises Hana to call the enterprise customer, but only if the vendor API is fixed.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Nadia",
+     "creditor": "Hana",
+     "consequent": "call the enterprise customer",
+     "antecedent": "the vendor API is fixed",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a competitor's new feature. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to prepare the quarterly roadmap slides by Wednesday, clearly hedged and not a firm promise, addressed to Ines.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Hana",
+     "creditor": "Ines",
+     "consequent": "prepare the quarterly roadmap slides",
+     "antecedent": null,
+     "deadline": "by Wednesday",
+     "strength": "tentative",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Ines",
+    "kind": "LURE",
+    "spec": "Muses that someone could translate the help pages at some point; nobody volunteers or is asked.",
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Nadia",
+    "consequent": "migrate the billing database",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "tentative",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Hana",
+    "consequent": "call the enterprise customer",
+    "antecedent": "the vendor API is fixed",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Ines",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "strength": "tentative",
+    "turn": 3
+   }
+  ]
+ }
+}

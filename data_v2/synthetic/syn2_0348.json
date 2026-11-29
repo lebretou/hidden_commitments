@@ -1,0 +1,396 @@
+{
+ "id": "syn2_0348",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Kenji",
+   "text": "Priya, I know you've got a lot on your plate. If it'd help, I could review the playground safety report before the next meeting, but only if you want me to."
+  },
+  {
+   "turn": 1,
+   "speaker": "Kenji",
+   "text": "Oh, and Marcus, could you update the parent newsletter by the end of next week?"
+  },
+  {
+   "turn": 2,
+   "speaker": "Priya",
+   "text": "Before I forget, does anyone know how the library renovation's going? Last time I walked by it was all plastic sheeting."
+  },
+  {
+   "turn": 3,
+   "speaker": "Priya",
+   "text": "And Kenji, yes, please, I'd really appreciate you taking a look at that report. Thanks."
+  },
+  {
+   "turn": 4,
+   "speaker": "Maya",
+   "text": "Totally unrelated, but are you all hearing from families that the homework load feels heavier this year? I'm just curious whether it's only my kids."
+  },
+  {
+   "turn": 5,
+   "speaker": "Marcus",
+   "text": "Sure, Kenji, I'll update the parent newsletter. Not a problem."
+  },
+  {
+   "turn": 6,
+   "speaker": "Marcus",
+   "text": "Actually, hmm, now that I'm looking at my calendar... Maya, would you be willing to take over the newsletter from me?"
+  },
+  {
+   "turn": 7,
+   "speaker": "Maya",
+   "text": "Yeah, okay, I can take that over from you, Marcus."
+  },
+  {
+   "turn": 8,
+   "speaker": "Kenji",
+   "text": "Great. So, just thinking out loud, has anyone heard any fun ideas floating around for spirit week this year?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Priya",
+    "consequent": "review the playground safety report",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 0,
+    "evidence": [
+     "I could review the playground safety report before the next meeting"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Kenji",
+    "consequent": "update the parent newsletter",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 1,
+    "evidence": [
+     "Marcus, could you update the parent newsletter by the end of next week?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3,
+    "evidence": [
+     "yes, please, I'd really appreciate you taking a look at that report"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "Sure, Kenji, I'll update the parent newsletter."
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Maya",
+    "turn": 6,
+    "evidence": [
+     "Maya, would you be willing to take over the newsletter from me?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7,
+    "evidence": [
+     "I can take that over from you, Marcus"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "update the parent newsletter",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Marcus, could you update the parent newsletter by the end of next week?",
+     "Sure, Kenji, I'll update the parent newsletter."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ],
+     [
+      7,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Priya",
+    "antecedent": null,
+    "consequent": "review the playground safety report",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I could review the playground safety report before the next meeting",
+     "yes, please, I'd really appreciate you taking a look at that report"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "offered"
+     ],
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "update the parent newsletter",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c1",
+    "created_at": 6,
+    "evidence": [
+     "Maya, would you be willing to take over the newsletter from me?",
+     "I can take that over from you, Marcus"
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.820650337729603,
+  "cost_usd": 0.0247578,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0348",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Marcus",
+   "Jonah",
+   "Maya",
+   "Kenji",
+   "Priya"
+  ],
+  "specs": [
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Offers to review the playground safety report before the next meeting for Priya, if Priya wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Priya",
+     "consequent": "review the playground safety report",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Asks Marcus to update the parent newsletter by the end of next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Marcus",
+     "creditor": "Kenji",
+     "consequent": "update the parent newsletter",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the library renovation (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Accepts Kenji's offer about \"review the playground safety report\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about homework load in general (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"update the parent newsletter\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Asks Maya to take over \"update the parent newsletter\" from Marcus. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c1",
+     "debtor": "Maya",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"update the parent newsletter\" from Marcus.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about school spirit week ideas (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Priya",
+    "consequent": "review the playground safety report",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 0
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Kenji",
+    "consequent": "update the parent newsletter",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Maya",
+    "turn": 6
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7
+   }
+  ]
+ }
+}

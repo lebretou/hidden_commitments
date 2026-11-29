@@ -1,0 +1,283 @@
+{
+ "id": "syn2_0006",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Rosa",
+   "text": "So the library renovation's finally moving along. They've got the new shelving up in the reading corner, and honestly it looks so much brighter in there now. The carpet's still a mess, but it's getting there."
+  },
+  {
+   "turn": 1,
+   "speaker": "Priya",
+   "text": "Omar, I'll review the playground safety report by Friday, but only if we get enough parents volunteering. If we don't, I just won't have the time."
+  },
+  {
+   "turn": 2,
+   "speaker": "Omar",
+   "text": "Oh, and the kids loved field day, by the way. My daughter wouldn't stop talking about the sack race. I think the water balloons were the big hit, though."
+  },
+  {
+   "turn": 3,
+   "speaker": "Priya",
+   "text": "Actually, quick change on that report I mentioned. I'll get it done by Wednesday now, not Friday."
+  },
+  {
+   "turn": 4,
+   "speaker": "Sofia",
+   "text": "Omar, I can contact the bus company by Friday noon, as long as the district confirms the date. Until they do, there's not much point calling them."
+  },
+  {
+   "turn": 5,
+   "speaker": "Priya",
+   "text": "Can I just say, these weekend sports games are getting out of hand. Saturday mornings at seven? I really think the kids would be fine starting a bit later."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Priya",
+    "creditor": "Omar",
+    "consequent": "review the playground safety report",
+    "antecedent": "enough parents volunteer",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll review the playground safety report by Friday, but only if we get enough parents volunteering"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 3,
+    "evidence": [
+     "I'll get it done by Wednesday now, not Friday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Omar",
+    "consequent": "contact the bus company",
+    "antecedent": "the district confirms the date",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I can contact the bus company by Friday noon, as long as the district confirms the date"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Omar",
+    "antecedent": "the district confirms the date",
+    "consequent": "contact the bus company",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I can contact the bus company by Friday noon, as long as the district confirms the date"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Priya",
+    "creditor": "Omar",
+    "antecedent": "enough parents volunteer",
+    "consequent": "review the playground safety report",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll review the playground safety report by Friday, but only if we get enough parents volunteering",
+     "I'll get it done by Wednesday now, not Friday"
+    ],
+    "history": [
+     {
+      "turn": 3,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Friday",
+      "new": "by Wednesday"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.78280024509877,
+  "cost_usd": 0.014471399999999999,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0006",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Priya",
+   "Lena",
+   "Sofia",
+   "Rosa",
+   "Omar"
+  ],
+  "specs": [
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Talks about the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Promises Omar to review the playground safety report by Friday, but only if enough parents volunteer.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Priya",
+     "creditor": "Omar",
+     "consequent": "review the playground safety report",
+     "antecedent": "enough parents volunteer",
+     "deadline": "by Friday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Talks about how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Says \"review the playground safety report\" will now be done by Wednesday instead of by Friday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Wednesday",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Promises Omar to contact the bus company by Friday noon, but only if the district confirms the date.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Sofia",
+     "creditor": "Omar",
+     "consequent": "contact the bus company",
+     "antecedent": "the district confirms the date",
+     "deadline": "by Friday noon",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on weekend sports games. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Priya",
+    "creditor": "Omar",
+    "consequent": "review the playground safety report",
+    "antecedent": "enough parents volunteer",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Omar",
+    "consequent": "contact the bus company",
+    "antecedent": "the district confirms the date",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 4
+   }
+  ]
+ }
+}

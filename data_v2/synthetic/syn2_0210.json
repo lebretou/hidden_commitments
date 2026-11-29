@@ -1,0 +1,424 @@
+{
+ "id": "syn2_0210",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Clara",
+   "text": "Yeah, that's fair. Honestly, I keep hearing from parents that the homework load this year feels heavier than usual, especially in the upper grades."
+  },
+  {
+   "turn": 1,
+   "speaker": "Sofia",
+   "text": "Lena, if it'd help, I could look over the playground safety report for you. Only if you want a second pair of eyes, no pressure."
+  },
+  {
+   "turn": 2,
+   "speaker": "Clara",
+   "text": "Can I just say, I thought last month's open house went really well? The turnout was way better than I expected."
+  },
+  {
+   "turn": 3,
+   "speaker": "Sofia",
+   "text": "Clara, I'm going to try to get the welcome packets prepared by the 15th. I can't promise, but that's what I'm hoping for."
+  },
+  {
+   "turn": 4,
+   "speaker": "Clara",
+   "text": "Okay, sounds good. Ugh, and the weekend sports games have been packed lately, my Saturdays are basically gone."
+  },
+  {
+   "turn": 5,
+   "speaker": "Lena",
+   "text": "Sofia, could you schedule the teacher appreciation lunch by Monday?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Sofia",
+   "text": "Oh, quick update first, the welcome packets are actually done now. I finished preparing them last night."
+  },
+  {
+   "turn": 7,
+   "speaker": "Clara",
+   "text": "Random question, but has anyone else noticed how bad parking's gotten at pickup? Is it just me?"
+  },
+  {
+   "turn": 8,
+   "speaker": "Sofia",
+   "text": "And Lena, yes, I'll schedule the teacher appreciation lunch."
+  },
+  {
+   "turn": 9,
+   "speaker": "Clara",
+   "text": "You know, I still think last year's holiday concert was one of the best we've had. The kids were so into it."
+  },
+  {
+   "turn": 10,
+   "speaker": "Sofia",
+   "text": "Actually, small change on the teacher appreciation lunch, I'll have it scheduled by the 15th rather than Monday."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "consequent": "review the playground safety report",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1,
+    "evidence": [
+     "I could look over the playground safety report for you"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Clara",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 3,
+    "evidence": [
+     "I'm going to try to get the welcome packets prepared by the 15th"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "consequent": "schedule the teacher appreciation lunch",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "turn": 5,
+    "evidence": [
+     "could you schedule the teacher appreciation lunch by Monday?"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c3",
+    "turn": 6,
+    "evidence": [
+     "the welcome packets are actually done now"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 8,
+    "evidence": [
+     "yes, I'll schedule the teacher appreciation lunch"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the 15th",
+    "turn": 10,
+    "evidence": [
+     "I'll have it scheduled by the 15th rather than Monday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "review the playground safety report",
+    "deadline": null,
+    "strength": "firm",
+    "state": "offered",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I could look over the playground safety report for you"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "offered"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "schedule the teacher appreciation lunch",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "could you schedule the teacher appreciation lunch by Monday?",
+     "yes, I'll schedule the teacher appreciation lunch",
+     "I'll have it scheduled by the 15th rather than Monday"
+    ],
+    "history": [
+     {
+      "turn": 10,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Monday",
+      "new": "by the 15th"
+     }
+    ],
+    "states": [
+     [
+      5,
+      "requested"
+     ],
+     [
+      8,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "prepare the welcome packets",
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'm going to try to get the welcome packets prepared by the 15th",
+     "the welcome packets are actually done now"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ],
+     [
+      6,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.429884595796466,
+  "cost_usd": 0.0282738,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0210",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Clara",
+   "Sofia",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions homework load in general. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Offers to review the playground safety report for Lena, if Lena wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Sofia",
+     "creditor": "Lena",
+     "consequent": "review the playground safety report",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last month's open house. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to prepare the welcome packets by the 15th, clearly hedged and not a firm promise, addressed to Clara.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Sofia",
+     "creditor": "Clara",
+     "consequent": "prepare the welcome packets",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "strength": "tentative",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions weekend sports games. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Asks Sofia to schedule the teacher appreciation lunch by Monday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Sofia",
+     "creditor": "Lena",
+     "consequent": "schedule the teacher appreciation lunch",
+     "antecedent": null,
+     "deadline": "by Monday",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Reports that \"prepare the welcome packets\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c3",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the parking situation at pickup (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"schedule the teacher appreciation lunch\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the holiday concert last year. No new tasks, promises, offers, or requests.",
+    "turn": 9
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Says \"schedule the teacher appreciation lunch\" will now be done by the 15th instead of by Monday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by the 15th",
+     "turn": 10
+    },
+    "turn": 10
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "consequent": "review the playground safety report",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Clara",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 3
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "consequent": "schedule the teacher appreciation lunch",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "turn": 5
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c3",
+    "turn": 6
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 8
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the 15th",
+    "turn": 10
+   }
+  ]
+ }
+}

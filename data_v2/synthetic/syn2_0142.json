@@ -1,0 +1,616 @@
+{
+ "id": "syn2_0142",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "medium",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Kenji",
+   "text": "So the conference hotel block is apparently already full, which is fun. I've been looking at places across the river, but the shuttle schedule is kind of a mess."
+  },
+  {
+   "turn": 1,
+   "speaker": "Yuki",
+   "text": "Marcus, could you email the dataset authors early next week? We really need to know about the licensing before we go further."
+  },
+  {
+   "turn": 2,
+   "speaker": "Yuki",
+   "text": "Sorry, that's been bugging me. Anyway, has anyone else noticed how slow training runs are lately? Mine are taking almost two days now."
+  },
+  {
+   "turn": 3,
+   "speaker": "Rosa",
+   "text": "Honestly, it'd be nice if the reimbursement forms got sent off at some point. Not saying it's urgent, it's just one of those things that keeps hanging around."
+  },
+  {
+   "turn": 4,
+   "speaker": "Jonah",
+   "text": "Marcus, I'll update the evaluation scripts tomorrow morning, first thing. You'll have them before lunch."
+  },
+  {
+   "turn": 5,
+   "speaker": "Yuki",
+   "text": "On the travel thing, I found a cheaper flight if you're okay with a layover in Frankfurt. It's like four hours, though, so, mixed feelings."
+  },
+  {
+   "turn": 6,
+   "speaker": "Jonah",
+   "text": "Can I just say the coffee machine on our floor is a crime. Whatever it's producing, it's not coffee."
+  },
+  {
+   "turn": 7,
+   "speaker": "Jonah",
+   "text": "Also, that tokenizer bug... it'd be great if it got fixed eventually. It's not blocking anything right now, just annoying."
+  },
+  {
+   "turn": 8,
+   "speaker": "Marcus",
+   "text": "Yuki, yeah, I'll reach out to the authors. Early next week works for me."
+  },
+  {
+   "turn": 9,
+   "speaker": "Kenji",
+   "text": "Nice. Oh, and heads up, the conference registration fee goes up after the fifteenth, so book soon if you haven't."
+  },
+  {
+   "turn": 10,
+   "speaker": "Rosa",
+   "text": "The coffee machine downstairs is somehow worse, by the way. I think it's been descaled maybe once since I started here."
+  },
+  {
+   "turn": 11,
+   "speaker": "Jonah",
+   "text": "Actually, Marcus, I have to back out of the evaluation scripts update. I won't be doing that after all, sorry."
+  },
+  {
+   "turn": 12,
+   "speaker": "Yuki",
+   "text": "Random question, is the department seminar still on Thursdays this term, or did they move it?"
+  },
+  {
+   "turn": 13,
+   "speaker": "Marcus",
+   "text": "I thought last week's reading group paper was kind of overhyped. The idea's neat, but the ablations were really thin."
+  },
+  {
+   "turn": 14,
+   "speaker": "Yuki",
+   "text": "Yeah, I agree with you on the ablations. Though honestly, with runs taking this long, I sort of get why people skimp on them."
+  },
+  {
+   "turn": 15,
+   "speaker": "Jonah",
+   "text": "It'd be nice if the annotation data got cleaned up someday, too. There are a lot of weird duplicates in there."
+  },
+  {
+   "turn": 16,
+   "speaker": "Marcus",
+   "text": "Quick update on the dataset authors: I'll email them by Friday noon instead of early next week."
+  },
+  {
+   "turn": 17,
+   "speaker": "Yuki",
+   "text": "Okay, good to know. And I think the seminar is in the big lecture hall this term, not the usual room."
+  },
+  {
+   "turn": 18,
+   "speaker": "Yuki",
+   "text": "Oh, Kenji, how was that talk you went to last week? The one on retrieval?"
+  },
+  {
+   "turn": 19,
+   "speaker": "Rosa",
+   "text": "Kenji, I'll collect the human ratings by Monday, but only if the new dataset actually arrives. If it doesn't show up, I can't promise that."
+  },
+  {
+   "turn": 20,
+   "speaker": "Jonah",
+   "text": "Someone put a sign on the coffee machine saying 'out of order' and I honestly couldn't tell what was different."
+  },
+  {
+   "turn": 21,
+   "speaker": "Kenji",
+   "text": "Wait, is there even a seminar next week, or is it off because of the holiday?"
+  },
+  {
+   "turn": 22,
+   "speaker": "Rosa",
+   "text": "Personally, I think we should've just gone with the French press years ago. Way less drama."
+  },
+  {
+   "turn": 23,
+   "speaker": "Rosa",
+   "text": "Oh, and Kenji, the human ratings are done. All collected."
+  },
+  {
+   "turn": 24,
+   "speaker": "Yuki",
+   "text": "Out of curiosity, where do you all think the paper fits best? It feels kind of in between a main conference and a workshop."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Yuki",
+    "consequent": "email the dataset authors",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 1,
+    "evidence": [
+     "Marcus, could you email the dataset authors early next week?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Marcus",
+    "consequent": "update the evaluation scripts",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "Marcus, I'll update the evaluation scripts tomorrow morning, first thing."
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 8,
+    "evidence": [
+     "Yuki, yeah, I'll reach out to the authors."
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 11,
+    "evidence": [
+     "I have to back out of the evaluation scripts update."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 16,
+    "evidence": [
+     "I'll email them by Friday noon instead of early next week."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Kenji",
+    "consequent": "collect the human ratings",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 19,
+    "evidence": [
+     "Kenji, I'll collect the human ratings by Monday, but only if the new dataset actually arrives."
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 23,
+    "evidence": [
+     "the human ratings are done. All collected."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Marcus",
+    "antecedent": null,
+    "consequent": "update the evaluation scripts",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "Marcus, I'll update the evaluation scripts tomorrow morning, first thing.",
+     "I have to back out of the evaluation scripts update."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ],
+     [
+      11,
+      "cancelled"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Kenji",
+    "antecedent": "the new dataset arrives",
+    "consequent": "collect the human ratings",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 19,
+    "evidence": [
+     "Kenji, I'll collect the human ratings by Monday, but only if the new dataset actually arrives.",
+     "the human ratings are done. All collected."
+    ],
+    "history": [],
+    "states": [
+     [
+      19,
+      "conditional"
+     ],
+     [
+      23,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "email the dataset authors",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Marcus, could you email the dataset authors early next week?",
+     "Yuki, yeah, I'll reach out to the authors.",
+     "I'll email them by Friday noon instead of early next week."
+    ],
+    "history": [
+     {
+      "turn": 16,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "early next week",
+      "new": "by Friday noon"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      8,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 21.66130240308121,
+  "cost_usd": 0.0622418,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0142",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "medium",
+  "people": [
+   "Marcus",
+   "Yuki",
+   "Kenji",
+   "Jonah",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Talks about conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Asks Marcus to email the dataset authors early next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Marcus",
+     "creditor": "Yuki",
+     "consequent": "email the dataset authors",
+     "antecedent": null,
+     "deadline": "early next week",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how long training runs are taking these days. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could send the reimbursement forms someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 3
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Clearly promises Marcus to update the evaluation scripts tomorrow morning.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Jonah",
+     "creditor": "Marcus",
+     "consequent": "update the evaluation scripts",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Talks about conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could fix the tokenizer bug someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 7
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do the task \"email the dataset authors\" (current deadline: early next week) [IN THE UTTERANCE refer to this task indirectly, without restating its wording, but unambiguously for listeners, e.g. by one distinctive object word or its current deadline; never mention a different deadline].",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 9
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Talks about the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 10
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do \"update the evaluation scripts\".",
+    "op": {
+     "op": "CANCEL",
+     "id": "c1",
+     "turn": 11
+    },
+    "turn": 11
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the department seminar schedule (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 12
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last week's reading group paper. No new tasks, promises, offers, or requests.",
+    "turn": 13
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how long training runs are taking these days. No new tasks, promises, offers, or requests.",
+    "turn": 14
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could clean the annotation data someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 15
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Says \"email the dataset authors\" will now be done by Friday noon instead of early next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by Friday noon",
+     "turn": 16
+    },
+    "turn": 16
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the department seminar schedule. No new tasks, promises, offers, or requests.",
+    "turn": 17
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a talk someone attended last week (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 18
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Promises Kenji to collect the human ratings by Monday, but only if the new dataset arrives.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Rosa",
+     "creditor": "Kenji",
+     "consequent": "collect the human ratings",
+     "antecedent": "the new dataset arrives",
+     "deadline": "by Monday",
+     "strength": "firm",
+     "turn": 19
+    },
+    "turn": 19
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Talks about the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 20
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the department seminar schedule (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 21
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 22
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Reports that \"collect the human ratings\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 23
+    },
+    "turn": 23
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about which venue fits the paper best (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 24
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Yuki",
+    "consequent": "email the dataset authors",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Jonah",
+    "creditor": "Marcus",
+    "consequent": "update the evaluation scripts",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 8
+   },
+   {
+    "op": "CANCEL",
+    "id": "c1",
+    "turn": 11
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 16
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Kenji",
+    "consequent": "collect the human ratings",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 19
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 23
+   }
+  ]
+ }
+}

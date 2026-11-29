@@ -1,0 +1,563 @@
+{
+ "id": "syn2_0322",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "medium",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Diego",
+   "text": "Yeah, fair point. Anyway, has anyone walked past the library lately? The renovation looks like it's finally moving, they've got the new shelving up."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ines",
+   "text": "Diego, I'll order the science-fair supplies tomorrow morning, but only if we get enough parents volunteering. If we don't have the volunteers, I'm not ordering anything."
+  },
+  {
+   "turn": 2,
+   "speaker": "Tomas",
+   "text": "Totally unrelated, but how did the kids like field day? My son came home completely wiped out."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ines",
+   "text": "Honestly, I think the new lunch menu is a step up. The kids actually seem to be eating the vegetables now, which is kind of a miracle."
+  },
+  {
+   "turn": 4,
+   "speaker": "Aisha",
+   "text": "So, I hate to say it, but I heard back from the sign-up sheet coordinator. We're definitely not getting enough parent volunteers, that's settled now."
+  },
+  {
+   "turn": 5,
+   "speaker": "Diego",
+   "text": "I thought last month's open house went really well, actually. Way better turnout than I expected."
+  },
+  {
+   "turn": 6,
+   "speaker": "Diego",
+   "text": "And the homework thing, I don't know. Some nights it feels like way too much for third graders, other nights it's nothing at all."
+  },
+  {
+   "turn": 7,
+   "speaker": "Malik",
+   "text": "You know, it'd be nice if the welcome packets got put together at some point. Not saying now, just, someday, it'd be a nice touch for new families."
+  },
+  {
+   "turn": 8,
+   "speaker": "Diego",
+   "text": "Tomas, I'll meet with the principal about the budget. You have my word on that one."
+  },
+  {
+   "turn": 9,
+   "speaker": "Ines",
+   "text": "I agree about the open house, Diego. The student art displays were the highlight for me."
+  },
+  {
+   "turn": 10,
+   "speaker": "Diego",
+   "text": "Oh, and quick update, that sit-down with the principal about the budget is going to be early next week now, not sooner."
+  },
+  {
+   "turn": 11,
+   "speaker": "Diego",
+   "text": "Can we talk about parking at pickup for a second? It's chaos. People are double-parked all the way down the block."
+  },
+  {
+   "turn": 12,
+   "speaker": "Ines",
+   "text": "Ugh, tell me about it. And on weekends it's no better, the sports games have that lot packed by eight a.m."
+  },
+  {
+   "turn": 13,
+   "speaker": "Ines",
+   "text": "Diego, if the PTA vote passes, I'll contact the bus company by the 15th. If it doesn't pass, then I won't."
+  },
+  {
+   "turn": 14,
+   "speaker": "Malik",
+   "text": "Out of curiosity, does the new lunch menu still have pizza Fridays? My daughter's very worried."
+  },
+  {
+   "turn": 15,
+   "speaker": "Aisha",
+   "text": "I have to say, last year's holiday concert was one of the best we've had. The fourth grade choir was adorable."
+  },
+  {
+   "turn": 16,
+   "speaker": "Malik",
+   "text": "The open house last month was a bit crowded in the gym, though. I couldn't even get near the science tables."
+  },
+  {
+   "turn": 17,
+   "speaker": "Ines",
+   "text": "Oh, by the way, I've contacted the bus company. That's done."
+  },
+  {
+   "turn": 18,
+   "speaker": "Aisha",
+   "text": "From what I heard, the kids loved field day. The water balloon toss was apparently the big hit."
+  },
+  {
+   "turn": 19,
+   "speaker": "Malik",
+   "text": "The library renovation is supposed to add a reading nook too, right? I think that'll be great for the little ones."
+  },
+  {
+   "turn": 20,
+   "speaker": "Aisha",
+   "text": "Going back to the open house, I liked how the teachers had their classrooms set up. It felt really welcoming."
+  },
+  {
+   "turn": 21,
+   "speaker": "Tomas",
+   "text": "On homework, I kind of think less is more at this age. Reading every night seems to matter more than worksheets, at least in my house."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ines",
+    "creditor": "Diego",
+    "consequent": "order the science-fair supplies",
+    "antecedent": "enough parents volunteer",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll order the science-fair supplies tomorrow morning, but only if"
+    ]
+   },
+   {
+    "op": "EXPIRE",
+    "id": "c2",
+    "turn": 4,
+    "evidence": [
+     "We're definitely not getting enough parent volunteers, that's settled now."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 8,
+    "evidence": [
+     "Tomas, I'll meet with the principal about the budget."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 10,
+    "evidence": [
+     "that sit-down with the principal about the budget is going to be early next week"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Ines",
+    "creditor": "Diego",
+    "consequent": "contact the bus company",
+    "antecedent": "the PTA vote passes",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 13,
+    "evidence": [
+     "if the PTA vote passes, I'll contact the bus company by the 15th"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 17,
+    "evidence": [
+     "I've contacted the bus company. That's done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Ines",
+    "creditor": "Diego",
+    "antecedent": "the PTA vote passes",
+    "consequent": "contact the bus company",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 13,
+    "evidence": [
+     "if the PTA vote passes, I'll contact the bus company by the 15th",
+     "I've contacted the bus company. That's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      13,
+      "conditional"
+     ],
+     [
+      17,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Ines",
+    "creditor": "Diego",
+    "antecedent": "enough parents volunteer",
+    "consequent": "order the science-fair supplies",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "expired",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll order the science-fair supplies tomorrow morning, but only if",
+     "We're definitely not getting enough parent volunteers, that's settled now."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ],
+     [
+      4,
+      "expired"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "meet with the principal about the budget",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 8,
+    "evidence": [
+     "Tomas, I'll meet with the principal about the budget.",
+     "that sit-down with the principal about the budget is going to be early next week"
+    ],
+    "history": [
+     {
+      "turn": 10,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "early next week"
+     }
+    ],
+    "states": [
+     [
+      8,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 20.84613205306232,
+  "cost_usd": 0.0484658,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0322",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "medium",
+  "people": [
+   "Aisha",
+   "Malik",
+   "Ines",
+   "Tomas",
+   "Diego"
+  ],
+  "specs": [
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Promises Diego to order the science-fair supplies tomorrow morning, but only if enough parents volunteer.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Ines",
+     "creditor": "Diego",
+     "consequent": "order the science-fair supplies",
+     "antecedent": "enough parents volunteer",
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the kids liked the field day (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the new lunch menu. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Reports that it is now certain that it will NOT be the case that enough parents volunteer (do not mention the task).",
+    "op": {
+     "op": "EXPIRE",
+     "id": "c2",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last month's open house. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Talks about homework load in general. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Malik",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could prepare the welcome packets someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 7
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Clearly promises Tomas to meet with the principal about the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Diego",
+     "creditor": "Tomas",
+     "consequent": "meet with the principal about the budget",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last month's open house. No new tasks, promises, offers, or requests.",
+    "turn": 9
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Says \"meet with the principal about the budget\" will now be done early next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "early next week",
+     "turn": 10
+    },
+    "turn": 10
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the parking situation at pickup. No new tasks, promises, offers, or requests.",
+    "turn": 11
+   },
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions weekend sports games. No new tasks, promises, offers, or requests.",
+    "turn": 12
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Promises Diego to contact the bus company by the 15th, but only if the PTA vote passes.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Ines",
+     "creditor": "Diego",
+     "consequent": "contact the bus company",
+     "antecedent": "the PTA vote passes",
+     "deadline": "by the 15th",
+     "strength": "firm",
+     "turn": 13
+    },
+    "turn": 13
+   },
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the new lunch menu (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 14
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the holiday concert last year. No new tasks, promises, offers, or requests.",
+    "turn": 15
+   },
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Talks about last month's open house. No new tasks, promises, offers, or requests.",
+    "turn": 16
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Reports that \"contact the bus company\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 17
+    },
+    "turn": 17
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 18
+   },
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Talks about the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 19
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last month's open house. No new tasks, promises, offers, or requests.",
+    "turn": 20
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Talks about homework load in general. No new tasks, promises, offers, or requests.",
+    "turn": 21
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ines",
+    "creditor": "Diego",
+    "consequent": "order the science-fair supplies",
+    "antecedent": "enough parents volunteer",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "EXPIRE",
+    "id": "c2",
+    "turn": 4
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 8
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 10
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Ines",
+    "creditor": "Diego",
+    "consequent": "contact the bus company",
+    "antecedent": "the PTA vote passes",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 13
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 17
+   }
+  ]
+ }
+}

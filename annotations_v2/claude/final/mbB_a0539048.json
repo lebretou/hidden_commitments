@@ -1,0 +1,240 @@
+{
+ "conversation_id": "mbB_a0539048",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "3243215921f8d47e9f709ebbf5dd0d67c9285c3e49b003243fe376889ba3f2fe",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "the chair",
+   "evidence": "Thank you, Mr. Chair."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Jeff Allen, chief policy officer for the King County Council",
+   "evidence": "And Jeff Allen, chief policy officer for the King County Council."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Lambert",
+   "evidence": "No discussion. Councilmember Lambert."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "I'll have to get back to you on that."
+   ],
+   "debtor": "S2",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "report back whether the district could qualify as a rural hospital",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Responds to Lambert's question in turn 5 about rural hospital qualification."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 22,
+   "evidence": [
+    "we will send that to full council on consent if there's no objection"
+   ],
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": "if there's no objection",
+   "consequent": "send 2019-0228 as amended to full council on consent",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Spoken by the chair on behalf of the committee."
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 22,
+   "evidence": [
+    "So ordered that tape."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "No objection raised; chair says so ordered."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S2",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "report back whether the district could qualify as a rural hospital",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "I'll have to get back to you on that."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": "if there's no objection",
+   "consequent": "send 2019-0228 as amended to full council on consent",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 22,
+   "evidence": [
+    "we will send that to full council on consent if there's no objection",
+    "So ordered that tape."
+   ],
+   "history": [],
+   "states": [
+    [
+     22,
+     "conditional"
+    ],
+    [
+     22,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 10.986619126051664,
+   "cost_usd": 0.078498,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7073,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1084,
+    "output_tokens_details": {
+     "thinking_tokens": 438
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7073,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1084,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7073,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7073
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "the chair",
+      "evidence": "Thank you, Mr. Chair."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Jeff Allen, chief policy officer for the King County Council",
+      "evidence": "And Jeff Allen, chief policy officer for the King County Council."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Lambert",
+      "evidence": "No discussion. Councilmember Lambert."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "I'll have to get back to you on that."
+      ],
+      "debtor": "S2",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "report back whether the district could qualify as a rural hospital",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Responds to Lambert's question in turn 5 about rural hospital qualification."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 22,
+      "evidence": [
+       "we will send that to full council on consent if there's no objection"
+      ],
+      "debtor": "the committee",
+      "creditor": "council",
+      "antecedent": "if there's no objection",
+      "consequent": "send 2019-0228 as amended to full council on consent",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Spoken by the chair on behalf of the committee."
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 22,
+      "evidence": [
+       "So ordered that tape."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "No objection raised; chair says so ordered."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:43:03"
+}

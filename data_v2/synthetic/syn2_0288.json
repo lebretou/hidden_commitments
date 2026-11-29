@@ -1,0 +1,324 @@
+{
+ "id": "syn2_0288",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Kenji",
+   "text": "Tomas, I'll review the playground safety report by the end of the month, but only if the fundraiser hits its goal. If we fall short, there's honestly not much point yet."
+  },
+  {
+   "turn": 1,
+   "speaker": "Kenji",
+   "text": "Anyway, I keep hearing from parents that homework's been piling up this term. Some nights the kids are at it for two, three hours, and I'm not sure that's helping anybody."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "Nadia, I'll order the science-fair supplies by Wednesday, assuming the grant comes through. If it doesn't, I'll have to hold off."
+  },
+  {
+   "turn": 3,
+   "speaker": "Nadia",
+   "text": "Okay. And Kenji, I'll draft the field-trip permission slip before our next meeting, but only if the district confirms the date. No sense writing it up until they do."
+  },
+  {
+   "turn": 4,
+   "speaker": "Kenji",
+   "text": "Oh, one change, Tomas. The review of the playground safety report is now going to be done by the 15th, not the end of the month."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Tomas",
+    "consequent": "review the playground safety report",
+    "antecedent": "the fundraiser hits its goal",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll review the playground safety report by the end of the month"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "consequent": "order the science-fair supplies",
+    "antecedent": "the grant comes through",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll order the science-fair supplies by Wednesday, assuming the grant comes through"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Kenji",
+    "consequent": "draft the field-trip permission slip",
+    "antecedent": "the district confirms the date",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll draft the field-trip permission slip before our next meeting"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the 15th",
+    "turn": 4,
+    "evidence": [
+     "playground safety report is now going to be done by the 15th"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Kenji",
+    "antecedent": "the district confirms the date",
+    "consequent": "draft the field-trip permission slip",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll draft the field-trip permission slip before our next meeting"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Tomas",
+    "antecedent": "the fundraiser hits its goal",
+    "consequent": "review the playground safety report",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll review the playground safety report by the end of the month",
+     "playground safety report is now going to be done by the 15th"
+    ],
+    "history": [
+     {
+      "turn": 4,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by the end of the month",
+      "new": "by the 15th"
+     }
+    ],
+    "states": [
+     [
+      0,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "antecedent": "the grant comes through",
+    "consequent": "order the science-fair supplies",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll order the science-fair supplies by Wednesday, assuming the grant comes through"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.734524019062519,
+  "cost_usd": 0.0206538,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0288",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Nadia",
+   "Kenji",
+   "Tomas",
+   "Maya"
+  ],
+  "specs": [
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Promises Tomas to review the playground safety report by the end of the month, but only if the fundraiser hits its goal.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Tomas",
+     "consequent": "review the playground safety report",
+     "antecedent": "the fundraiser hits its goal",
+     "deadline": "by the end of the month",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Talks about homework load in general. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Promises Nadia to order the science-fair supplies by Wednesday, but only if the grant comes through.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Maya",
+     "creditor": "Nadia",
+     "consequent": "order the science-fair supplies",
+     "antecedent": "the grant comes through",
+     "deadline": "by Wednesday",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Promises Kenji to draft the field-trip permission slip before the next meeting, but only if the district confirms the date.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Nadia",
+     "creditor": "Kenji",
+     "consequent": "draft the field-trip permission slip",
+     "antecedent": "the district confirms the date",
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Says \"review the playground safety report\" will now be done by the 15th instead of by the end of the month.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by the 15th",
+     "turn": 4
+    },
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Tomas",
+    "consequent": "review the playground safety report",
+    "antecedent": "the fundraiser hits its goal",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "consequent": "order the science-fair supplies",
+    "antecedent": "the grant comes through",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Kenji",
+    "consequent": "draft the field-trip permission slip",
+    "antecedent": "the district confirms the date",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the 15th",
+    "turn": 4
+   }
+  ]
+ }
+}

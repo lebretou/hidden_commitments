@@ -1,0 +1,124 @@
+{
+ "conversation_id": "mbB_7c8f7073",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "d0048de046bae411b0e3acfe9352c9d8983a5672a930d214bfb5046d15fc37c4",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "city clerk",
+   "evidence": "As the city clerk mentioned"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "mayor",
+   "evidence": "Thank you, Mayor."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Pierce",
+   "evidence": "I have a motion by Councilmember Pierce."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Myron Walden; later turns appear to include Tiffany Davey",
+   "evidence": "I am Myron Walden."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "recommendation to refer the support of H.R. 1384 to the Federal Legislation Committee for Review and Consideration."
+   ],
+   "debtor": "Federal Legislation Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "review and consider support of H.R. 1384",
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Federal Legislation Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "review and consider support of H.R. 1384",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "recommendation to refer the support of H.R. 1384 to the Federal Legislation Committee for Review and Consideration."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 360.1086380472407,
+   "tokens_used": 5697,
+   "returncode": 0,
+   "stderr": "ave.\n[42] S1: Okay. And they have. I'll just. I'll just personally just add and say it. I. I personally as mayor, separate of the council, have endorsed the bill that you're discussing. I think that long term health care should be tied to to the individual, the person not to not to employment. I also believe for many years, single payer, a single payer system is the future for our country. And certainly in a pandemic, we think are the the really weaknesses in our health care system have really shown itself. And so this is a great step forward. I think that there's an opportunity the next few years to get us to Medicare for All. I think that is we have Medicare, it already exists and it works great. Everyone should have access to that same system that already so many Americans have access to it. It's a big concern for also moving this forward to committee after further discussion and debate, a roll call vote is.\n[43] S0: District one. All right. District two. I. District three.\n[44] S2: I.\n[45] S0: District four.\n[46] S2: By District by District seven. By District eight.\n[47] S0: District nine. Motion carries.\n[48] S1: Okay. Now we're back to item 54.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"city clerk\",\"evidence\":\"As the city clerk mentioned\"},{\"speaker\":\"S1\",\"name_or_role\":\"mayor\",\"evidence\":\"Thank you, Mayor.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilmember Pierce\",\"evidence\":\"I have a motion by Councilmember Pierce.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Myron Walden; later turns appear to include Tiffany Davey\",\"evidence\":\"I am Myron Walden.\"}],\"ops\":[{\"op\":\"REQUEST\",\"id\":\"c1\",\"turn\":1,\"evidence\":[\"recommendation to refer the support of H.R. 1384 to the Federal Legislation Committee for Review and Consideration.\"],\"debtor\":\"Federal Legislation Committee\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"review and consider support of H.R. 1384\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,697\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "city clerk",
+      "evidence": "As the city clerk mentioned"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "mayor",
+      "evidence": "Thank you, Mayor."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Pierce",
+      "evidence": "I have a motion by Councilmember Pierce."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Myron Walden; later turns appear to include Tiffany Davey",
+      "evidence": "I am Myron Walden."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "recommendation to refer the support of H.R. 1384 to the Federal Legislation Committee for Review and Consideration."
+      ],
+      "debtor": "Federal Legislation Committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "review and consider support of H.R. 1384",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:58:26"
+}

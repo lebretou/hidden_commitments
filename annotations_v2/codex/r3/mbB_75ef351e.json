@@ -1,0 +1,284 @@
+{
+ "conversation_id": "mbB_75ef351e",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "8cd377e34e57fb775b208faa8294e6aa75f5856eab00e53c9ebd91445fb4eee4",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "President Gonzalez",
+   "evidence": "President Gonzalez. High nine in favor."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Lewis",
+   "evidence": "Councilmember Lewis, you are the sponsor of this resolution"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Salant",
+   "evidence": "Councilmember Salant has expressed concerns"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Strauss or Peterson; roll-call attribution is inconsistent",
+   "evidence": "Peterson I so want. Yes. Strauss."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 11,
+   "evidence": [
+    "The resolution asks the police to, quote unquote, codify policies to effectively decriminalize psychedelic drugs."
+   ],
+   "debtor": "the police",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "codify policies to effectively decriminalize psychedelic drugs",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "I would urge all councilmembers who say they support the issue to co-sponsor the ordinance with me."
+   ],
+   "debtor": "councilmembers who support the issue",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "co-sponsor the ordinance",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 11,
+   "evidence": [
+    "And let's discuss if there are any amendments that needed to be made based on local and national activists input"
+   ],
+   "debtor": "councilmembers",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "discuss possible amendments to the ordinance based on activists' input",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 24,
+   "evidence": [
+    "The resolution is adopted as amended, and the chair will sign."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the amended resolution",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the police",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "codify policies to effectively decriminalize psychedelic drugs",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "The resolution asks the police to, quote unquote, codify policies to effectively decriminalize psychedelic drugs."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "councilmembers who support the issue",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "co-sponsor the ordinance",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "I would urge all councilmembers who say they support the issue to co-sponsor the ordinance with me."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "councilmembers",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "discuss possible amendments to the ordinance based on activists' input",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "And let's discuss if there are any amendments that needed to be made based on local and national activists input"
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the amended resolution",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "The resolution is adopted as amended, and the chair will sign."
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 74.18399689532816,
+   "tokens_used": 11302,
+   "returncode": 0,
+   "stderr": " so want. Yes. Strauss.\"}\n  ],\n  \"ops\": [\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c1\",\n      \"turn\": 11,\n      \"evidence\": [\"The resolution asks the police to, quote unquote, codify policies to effectively decriminalize psychedelic drugs.\"],\n      \"debtor\": \"the police\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"codify policies to effectively decriminalize psychedelic drugs\",\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c2\",\n      \"turn\": 11,\n      \"evidence\": [\"I would urge all councilmembers who say they support the issue to co-sponsor the ordinance with me.\"],\n      \"debtor\": \"councilmembers who support the issue\",\n      \"creditor\": \"S2\",\n      \"antecedent\": null,\n      \"consequent\": \"co-sponsor the ordinance\",\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c3\",\n      \"turn\": 11,\n      \"evidence\": [\"And let's discuss if there are any amendments that needed to be made based on local and national activists input\"],\n      \"debtor\": \"councilmembers\",\n      \"creditor\": \"S2\",\n      \"antecedent\": null,\n      \"consequent\": \"discuss possible amendments to the ordinance based on activists' input\",\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c4\",\n      \"turn\": 24,\n      \"evidence\": [\"The resolution is adopted as amended, and the chair will sign.\"],\n      \"debtor\": \"S0\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"sign the amended resolution\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n11,302\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "President Gonzalez",
+      "evidence": "President Gonzalez. High nine in favor."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Lewis",
+      "evidence": "Councilmember Lewis, you are the sponsor of this resolution"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Salant",
+      "evidence": "Councilmember Salant has expressed concerns"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Strauss or Peterson; roll-call attribution is inconsistent",
+      "evidence": "Peterson I so want. Yes. Strauss."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 11,
+      "evidence": [
+       "The resolution asks the police to, quote unquote, codify policies to effectively decriminalize psychedelic drugs."
+      ],
+      "debtor": "the police",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "codify policies to effectively decriminalize psychedelic drugs",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "I would urge all councilmembers who say they support the issue to co-sponsor the ordinance with me."
+      ],
+      "debtor": "councilmembers who support the issue",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "co-sponsor the ordinance",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 11,
+      "evidence": [
+       "And let's discuss if there are any amendments that needed to be made based on local and national activists input"
+      ],
+      "debtor": "councilmembers",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "discuss possible amendments to the ordinance based on activists' input",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 24,
+      "evidence": [
+       "The resolution is adopted as amended, and the chair will sign."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the amended resolution",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:51:33"
+}

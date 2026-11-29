@@ -1,0 +1,213 @@
+{
+ "conversation_id": "mbB_49dd7d74",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilman Brown",
+   "evidence": "Thank you, Councilman Brown."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilwoman Sheppard",
+   "evidence": "Thank you, Councilwoman Sheppard."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Council President (chair)",
+   "evidence": "Thank you, Madam President."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "I have asked them to gather data for me specific to those employees",
+    "I am asking for that data to be gathered"
+   ],
+   "debtor": "Career Services Authority Department",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "gather pay data on employees at the bottom of the pay scale",
+   "deadline": null,
+   "note": "Request made earlier and restated here; Career Services does not take it on in the conversation."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "should that data show that there is some really serious disparities",
+    "I will ask this, both this party and the mayor's office to consider making some changes"
+   ],
+   "debtor": "S0",
+   "creditor": "the public",
+   "antecedent": "if the data shows serious pay disparities",
+   "consequent": "ask council and mayor's office to consider changes to pay scale",
+   "deadline": null,
+   "strength": "firm",
+   "note": "'this party' likely a transcription error for 'this body'; creditor is the employees who testified."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Career Services Authority Department",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "gather pay data on employees at the bottom of the pay scale",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I have asked them to gather data for me specific to those employees",
+    "I am asking for that data to be gathered"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S0",
+   "creditor": "the public",
+   "antecedent": "if the data shows serious pay disparities",
+   "consequent": "ask council and mayor's office to consider changes to pay scale",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "should that data show that there is some really serious disparities",
+    "I will ask this, both this party and the mayor's office to consider making some changes"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.459562684874982,
+   "cost_usd": 0.086094,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7425,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1323,
+    "output_tokens_details": {
+     "thinking_tokens": 364
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7425,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1323,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7425,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7425
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilman Brown",
+      "evidence": "Thank you, Councilman Brown."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilwoman Sheppard",
+      "evidence": "Thank you, Councilwoman Sheppard."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Council President (chair)",
+      "evidence": "Thank you, Madam President."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "I have asked them to gather data for me specific to those employees",
+       "I am asking for that data to be gathered"
+      ],
+      "debtor": "Career Services Authority Department",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "gather pay data on employees at the bottom of the pay scale",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Request made earlier and restated here; Career Services does not take it on in the conversation."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "should that data show that there is some really serious disparities",
+       "I will ask this, both this party and the mayor's office to consider making some changes"
+      ],
+      "debtor": "S0",
+      "creditor": "the public",
+      "antecedent": "if the data shows serious pay disparities",
+      "consequent": "ask council and mayor's office to consider changes to pay scale",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'this party' likely a transcription error for 'this body'; creditor is the employees who testified."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:18:15"
+}

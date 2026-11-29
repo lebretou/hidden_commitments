@@ -1,0 +1,301 @@
+{
+ "conversation_id": "syn2_0204",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "93bf9443f5148946946fae344e58f8895600a1e7c121249191c92310bfce55c0",
+ "participants": [
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Yuki, I'll take the parent volunteer list."
+  },
+  {
+   "speaker": "Lena",
+   "name_or_role": "Lena",
+   "evidence": "Okay, Lena, about the sign-up spreadsheet."
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Oh, nice, Kenji."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "If the PTA vote passes, I promise I'll have it fixed by Tuesday."
+   ],
+   "debtor": "Yuki",
+   "creditor": "Lena",
+   "antecedent": "if the PTA vote passes",
+   "consequent": "fix the sign-up spreadsheet",
+   "deadline": "by Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "I'll take the parent volunteer list.",
+    "You have my word it'll be organized before the next meeting."
+   ],
+   "debtor": "Kenji",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "organize the parent volunteer list",
+   "deadline": "before the next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c3",
+   "turn": 4,
+   "evidence": [
+    "Kenji, if you'd like, I could collect the book-fair money by Wednesday for you."
+   ],
+   "debtor": "Lena",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "The book-fair money would be the end of next week, not Wednesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the end of next week",
+   "note": "The guide's transition table doesn't list REVISE for an open OFFER, but the speaker explicitly changes the deadline of the offer she is still extending."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Yuki",
+   "creditor": "Lena",
+   "antecedent": "if the PTA vote passes",
+   "consequent": "fix the sign-up spreadsheet",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "If the PTA vote passes, I promise I'll have it fixed by Tuesday."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Kenji",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "organize the parent volunteer list",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I'll take the parent volunteer list.",
+    "You have my word it'll be organized before the next meeting."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Lena",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": "the end of next week",
+   "strength": "firm",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "Kenji, if you'd like, I could collect the book-fair money by Wednesday for you.",
+    "The book-fair money would be the end of next week, not Wednesday."
+   ],
+   "history": [
+    {
+     "turn": 5,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Wednesday",
+     "new": "the end of next week"
+    }
+   ],
+   "states": [
+    [
+     4,
+     "offered"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.061180651187897,
+   "cost_usd": 0.06885000000000001,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5132,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1378,
+    "output_tokens_details": {
+     "thinking_tokens": 557
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5132,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1378,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5132,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5132
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Yuki, I'll take the parent volunteer list."
+     },
+     {
+      "speaker": "Lena",
+      "name_or_role": "Lena",
+      "evidence": "Okay, Lena, about the sign-up spreadsheet."
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Oh, nice, Kenji."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "If the PTA vote passes, I promise I'll have it fixed by Tuesday."
+      ],
+      "debtor": "Yuki",
+      "creditor": "Lena",
+      "antecedent": "if the PTA vote passes",
+      "consequent": "fix the sign-up spreadsheet",
+      "deadline": "by Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "I'll take the parent volunteer list.",
+       "You have my word it'll be organized before the next meeting."
+      ],
+      "debtor": "Kenji",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "organize the parent volunteer list",
+      "deadline": "before the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c3",
+      "turn": 4,
+      "evidence": [
+       "Kenji, if you'd like, I could collect the book-fair money by Wednesday for you."
+      ],
+      "debtor": "Lena",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "collect the book-fair money",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "The book-fair money would be the end of next week, not Wednesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the end of next week",
+      "note": "The guide's transition table doesn't list REVISE for an open OFFER, but the speaker explicitly changes the deadline of the offer she is still extending."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:41:46"
+}

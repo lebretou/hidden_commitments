@@ -1,0 +1,135 @@
+{
+ "conversation_id": "mbB_ed5419c7",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "7d450571cff47f6e5ee53b72a23b847b8722dee36e4145b966719944a668fbb3",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "chair",
+   "evidence": "Thank you, Mr. Chair."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "council members and clerk (mixed diarization)",
+   "evidence": "I proposed motion 2018 0333 to confirm Brian Carter"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Gossett",
+   "evidence": "Councilmember Gossett, would you like to lead this off?"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Brian Carter and other speakers (mixed diarization)",
+   "evidence": "Mr. Carter is the nominee."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Cole Wells (uncertain)",
+   "evidence": "Councilman Coles, would you move our minutes?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 58,
+   "evidence": [
+    "We'll move that on to Monday's consent agenda with the new best recommendation."
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "place the four consent items on Monday's consent agenda",
+   "deadline": "Monday",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "place the four consent items on Monday's consent agenda",
+   "deadline": "Monday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 58,
+   "evidence": [
+    "We'll move that on to Monday's consent agenda with the new best recommendation."
+   ],
+   "history": [],
+   "states": [
+    [
+     58,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 167.0650148820132,
+   "tokens_used": 8633,
+   "returncode": 0,
+   "stderr": "usually customer calls is next to me, my vice chair.\n[49] S4: So here I am, like.\n[50] S0: All right, I'll let you.\n[51] S1: Thank you, Mr. Chair. I move our consent to the proposed motion number 2018 0300. Proposed motion number 20 20278. Proposed motion number 2018 0279. In proposed motion 2018 0322. Do not read their titles.\n[52] S0: No one is a clinical call to rule on those four items.\n[53] S1: Council member Baldacci Council Member Dunne. Council Member Gaza City Council Member. Commonwealth Council Member Lambert High Council Member McDermott.\n[54] S3: High.\n[55] S1: Council Member of the Grand.\n[56] S3: High.\n[57] S1: Council member. Yvonne, right there. All right, Mr. Chair. Hi, Mr. Chair. 37 days, no no's to excuse.\n[58] S0: All right. We'll move that on to Monday's consent agenda with the new best recommendation. Councilman Coles, would you move our minutes?\n[59] S4: Thank you.\n[60] S1: The chair. And you're the. Excuse me. I'm of approval of the minutes of July 18th, 2018.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"chair\",\"evidence\":\"Thank you, Mr. Chair.\"},{\"speaker\":\"S1\",\"name_or_role\":\"council members and clerk (mixed diarization)\",\"evidence\":\"I proposed motion 2018 0333 to confirm Brian Carter\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilmember Gossett\",\"evidence\":\"Councilmember Gossett, would you like to lead this off?\"},{\"speaker\":\"S3\",\"name_or_role\":\"Brian Carter and other speakers (mixed diarization)\",\"evidence\":\"Mr. Carter is the nominee.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Councilmember Cole Wells (uncertain)\",\"evidence\":\"Councilman Coles, would you move our minutes?\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":58,\"evidence\":[\"We'll move that on to Monday's consent agenda with the new best recommendation.\"],\"debtor\":\"council\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"place the four consent items on Monday's consent agenda\",\"deadline\":\"Monday\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n8,633\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "chair",
+      "evidence": "Thank you, Mr. Chair."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "council members and clerk (mixed diarization)",
+      "evidence": "I proposed motion 2018 0333 to confirm Brian Carter"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Gossett",
+      "evidence": "Councilmember Gossett, would you like to lead this off?"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Brian Carter and other speakers (mixed diarization)",
+      "evidence": "Mr. Carter is the nominee."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Cole Wells (uncertain)",
+      "evidence": "Councilman Coles, would you move our minutes?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 58,
+      "evidence": [
+       "We'll move that on to Monday's consent agenda with the new best recommendation."
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "place the four consent items on Monday's consent agenda",
+      "deadline": "Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:07:04"
+}

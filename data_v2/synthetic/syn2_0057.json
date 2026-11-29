@@ -1,0 +1,308 @@
+{
+ "id": "syn2_0057",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Ben",
+   "text": "You know, it'd be nice if the decorations got picked up at some point. Not urgent or anything, just a thought floating out there."
+  },
+  {
+   "turn": 1,
+   "speaker": "Nadia",
+   "text": "Clara, I'll print the flyers for you, but only if the sponsor confirms the funding. If that doesn't come through, I can't cover it."
+  },
+  {
+   "turn": 2,
+   "speaker": "Nadia",
+   "text": "Honestly, everyone's been stretched so thin lately. I feel like none of us have had a free evening in weeks."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "Nadia, could you post the event on social media by the end of the month?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Ben",
+   "text": "Yeah, tell me about it, Nadia. Oh, did anyone catch the neighborhood farmers market last weekend? It was packed."
+  },
+  {
+   "turn": 5,
+   "speaker": "Nadia",
+   "text": "Sure, Ben, I'll post the event on social media."
+  },
+  {
+   "turn": 6,
+   "speaker": "Nadia",
+   "text": "Actually, scratch the end of the month. I'll have it posted by Wednesday instead."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Clara",
+    "consequent": "print the flyers",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll print the flyers for you, but only if the sponsor confirms the funding"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Ben",
+    "consequent": "post the event on social media",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 3,
+    "evidence": [
+     "could you post the event on social media by the end of the month?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "I'll post the event on social media"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 6,
+    "evidence": [
+     "scratch the end of the month. I'll have it posted by Wednesday instead"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "post the event on social media",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "could you post the event on social media by the end of the month?",
+     "I'll post the event on social media",
+     "scratch the end of the month. I'll have it posted by Wednesday instead"
+    ],
+    "history": [
+     {
+      "turn": 6,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by the end of the month",
+      "new": "by Wednesday"
+     }
+    ],
+    "states": [
+     [
+      3,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Clara",
+    "antecedent": "the sponsor confirms funding",
+    "consequent": "print the flyers",
+    "deadline": null,
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll print the flyers for you, but only if the sponsor confirms the funding"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 6.840128690935671,
+  "cost_usd": 0.014099599999999999,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0057",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Kenji",
+   "Nadia",
+   "Ben",
+   "Clara"
+  ],
+  "specs": [
+   {
+    "speaker": "Ben",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could buy the decorations someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Promises Clara to print the flyers, but only if the sponsor confirms funding.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Nadia",
+     "creditor": "Clara",
+     "consequent": "print the flyers",
+     "antecedent": "the sponsor confirms funding",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Talks about how busy everyone has been. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Asks Nadia to post the event on social media by the end of the month. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Nadia",
+     "creditor": "Ben",
+     "consequent": "post the event on social media",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"post the event on social media\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Says \"post the event on social media\" will now be done by Wednesday instead of by the end of the month.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by Wednesday",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Clara",
+    "consequent": "print the flyers",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Ben",
+    "consequent": "post the event on social media",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 6
+   }
+  ]
+ }
+}

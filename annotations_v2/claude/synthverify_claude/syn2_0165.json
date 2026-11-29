@@ -1,0 +1,184 @@
+{
+ "conversation_id": "syn2_0165",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "1b4d099dcc85aadf899ae07b4ce118a5493660f98527c251f1ea21a9dc56dab2",
+ "participants": [
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Diego, I'll prepare the quarterly roadmap slides for you."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Diego, I'll prepare the quarterly roadmap slides for you."
+   ],
+   "debtor": "Arjun",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "I'll translate the help pages by Wednesday."
+   ],
+   "debtor": "Arjun",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "note": "Creditor inferred as Diego from the preceding turn's address"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Arjun",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Diego, I'll prepare the quarterly roadmap slides for you."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Arjun",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll translate the help pages by Wednesday."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 7.4853836465626955,
+   "cost_usd": 0.05405,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5052,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 670,
+    "output_tokens_details": {
+     "thinking_tokens": 259
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5052,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 670,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5052,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5052
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Diego, I'll prepare the quarterly roadmap slides for you."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Diego, I'll prepare the quarterly roadmap slides for you."
+      ],
+      "debtor": "Arjun",
+      "creditor": "Diego",
+      "antecedent": null,
+      "consequent": "prepare the quarterly roadmap slides",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "I'll translate the help pages by Wednesday."
+      ],
+      "debtor": "Arjun",
+      "creditor": "Diego",
+      "antecedent": null,
+      "consequent": "translate the help pages",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Creditor inferred as Diego from the preceding turn's address"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:06"
+}

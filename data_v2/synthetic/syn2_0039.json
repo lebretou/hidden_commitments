@@ -1,0 +1,437 @@
+{
+ "id": "syn2_0039",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Malik",
+   "text": "Yeah, fair enough. Totally unrelated, but did anyone catch the soccer games this weekend? The under-tens were out there in the pouring rain and they still wouldn't quit."
+  },
+  {
+   "turn": 1,
+   "speaker": "Malik",
+   "text": "Okay, Nadia, here's the deal. If the principal approves the trip, I'll order the science-fair supplies myself. If she doesn't, we just leave it."
+  },
+  {
+   "turn": 2,
+   "speaker": "Nadia",
+   "text": "Thanks, Malik. Maya, could you organize the parent volunteer list by Wednesday?"
+  },
+  {
+   "turn": 3,
+   "speaker": "Nadia",
+   "text": "And honestly, I think the library renovation is turning out really well. The new reading nook is so much brighter than the old corner ever was."
+  },
+  {
+   "turn": 4,
+   "speaker": "Nadia",
+   "text": "Lena, I know the sign-up spreadsheet keeps breaking on you. If you want, I can fix it for you. Totally your call though."
+  },
+  {
+   "turn": 5,
+   "speaker": "Tomas",
+   "text": "Speaking of new things, have you all seen the new lunch menu? Taco Tuesday is back, and they've added a veggie stir-fry, which kind of surprised me."
+  },
+  {
+   "turn": 6,
+   "speaker": "Lena",
+   "text": "You know, it'd be nice if the fundraiser had its own website at some point. Just a thought, maybe someday down the line."
+  },
+  {
+   "turn": 7,
+   "speaker": "Nadia",
+   "text": "Oh, Malik, before I forget, you don't need to order the science-fair supplies anymore. We're dropping that."
+  },
+  {
+   "turn": 8,
+   "speaker": "Maya",
+   "text": "And Nadia, sorry, I didn't answer you before. Yes, I'll organize the parent volunteer list."
+  },
+  {
+   "turn": 9,
+   "speaker": "Lena",
+   "text": "Nadia, yes please, I'll take you up on the spreadsheet thing. I've been fighting with it all week."
+  },
+  {
+   "turn": 10,
+   "speaker": "Lena",
+   "text": "Tomas, is the stir-fry any good, actually? Or is it the soggy kind?"
+  },
+  {
+   "turn": 11,
+   "speaker": "Nadia",
+   "text": "Ha, I've wondered that too. Oh, and the kids loved field day, by the way. Mine still hasn't stopped talking about the sack race."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Nadia",
+    "consequent": "order the science-fair supplies",
+    "antecedent": "the principal approves the trip",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "If the principal approves the trip, I'll order the science-fair supplies"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 2,
+    "evidence": [
+     "Maya, could you organize the parent volunteer list by Wednesday?"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Lena",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 4,
+    "evidence": [
+     "If you want, I can fix it for you."
+    ]
+   },
+   {
+    "op": "RELEASE",
+    "id": "c1",
+    "turn": 7,
+    "evidence": [
+     "you don't need to order the science-fair supplies anymore"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 8,
+    "evidence": [
+     "Yes, I'll organize the parent volunteer list."
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 9,
+    "evidence": [
+     "yes please, I'll take you up on the spreadsheet thing"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Nadia",
+    "antecedent": "the principal approves the trip",
+    "consequent": "order the science-fair supplies",
+    "deadline": null,
+    "strength": "firm",
+    "state": "released",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "If the principal approves the trip, I'll order the science-fair supplies",
+     "you don't need to order the science-fair supplies anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ],
+     [
+      7,
+      "released"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "fix the sign-up spreadsheet",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "If you want, I can fix it for you.",
+     "yes please, I'll take you up on the spreadsheet thing"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "offered"
+     ],
+     [
+      9,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "organize the parent volunteer list",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "Maya, could you organize the parent volunteer list by Wednesday?",
+     "Yes, I'll organize the parent volunteer list."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "requested"
+     ],
+     [
+      8,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 12.460015022195876,
+  "cost_usd": 0.0232226,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0039",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Nadia",
+   "Lena",
+   "Tomas",
+   "Malik",
+   "Maya"
+  ],
+  "specs": [
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions weekend sports games. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Promises Nadia to order the science-fair supplies, but only if the principal approves the trip.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Malik",
+     "creditor": "Nadia",
+     "consequent": "order the science-fair supplies",
+     "antecedent": "the principal approves the trip",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Asks Maya to organize the parent volunteer list by Wednesday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Maya",
+     "creditor": "Nadia",
+     "consequent": "organize the parent volunteer list",
+     "antecedent": null,
+     "deadline": "by Wednesday",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Offers to fix the sign-up spreadsheet for Lena, if Lena wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c2",
+     "debtor": "Nadia",
+     "creditor": "Lena",
+     "consequent": "fix the sign-up spreadsheet",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Talks about the new lunch menu. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Lena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could set up the fundraiser website someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 6
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Tells Malik they no longer need to do \"order the science-fair supplies\".",
+    "op": {
+     "op": "RELEASE",
+     "id": "c1",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"organize the parent volunteer list\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Accepts Nadia's offer about \"fix the sign-up spreadsheet\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 9
+    },
+    "turn": 9
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the new lunch menu (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 10
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 11
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Nadia",
+    "consequent": "order the science-fair supplies",
+    "antecedent": "the principal approves the trip",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 2
+   },
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Lena",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 4
+   },
+   {
+    "op": "RELEASE",
+    "id": "c1",
+    "turn": 7
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 8
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 9
+   }
+  ]
+ }
+}

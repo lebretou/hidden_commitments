@@ -1,0 +1,673 @@
+{
+ "conversation_id": "syn2_0013",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "8615525a818c70029aa93933805f4d08f124363bc4786e7312a3d82ea516845d",
+ "participants": [
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "And Hana, sure, I'll write the release notes."
+  },
+  {
+   "speaker": "Priya",
+   "name_or_role": "Priya",
+   "evidence": "Priya, could you write the release notes tomorrow morning?"
+  },
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Rosa, before I forget, I'll audit the access permissions by Friday."
+  },
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Maya, could you schedule the user interviews by Thursday?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Rosa, before I forget, I'll audit the access permissions by Friday. You'll have it from me by then, promise."
+   ],
+   "debtor": "Priya",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "audit access permissions and deliver the results to Rosa",
+   "deadline": "Friday",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "Priya, could you write the release notes tomorrow morning? It'd really help to have them early."
+   ],
+   "debtor": "Priya",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "tomorrow morning"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 6,
+   "evidence": [
+    "Hana, would you be able to translate the help pages by Thursday?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "Thursday"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 8,
+   "evidence": [
+    "Rosa, can you migrate the billing database? You know that system better than anyone."
+   ],
+   "debtor": "Rosa",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "migrate the billing database",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 11,
+   "evidence": [
+    "Oh, and Maya, yes, I'll translate the help pages. Count me in."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 14,
+   "evidence": [
+    "Oh, by the way, Rosa, the permissions thing is finished. All checked and wrapped up."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 16,
+   "evidence": [
+    "And Hana, sure, I'll write the release notes. No problem."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 23,
+   "evidence": [
+    "Maya, could you schedule the user interviews by Thursday?"
+   ],
+   "debtor": "Maya",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "schedule the user interviews",
+   "deadline": "Thursday"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 26,
+   "evidence": [
+    "Oh, and Hana, about the database thing you asked earlier, yes, I'll take that on."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c6",
+   "turn": 30,
+   "evidence": [
+    "Actually, Rosa, could you take the notes Priya was doing for tomorrow morning off her plate?"
+   ],
+   "debtor": "Rosa",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "tomorrow morning",
+   "replaces": "c2"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 34,
+   "evidence": [
+    "Anyway, yes, Hana, I'll take over the release notes from Priya."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 36,
+   "evidence": [
+    "One update, the billing database migration will now be done by the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the end of the month"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 39,
+   "evidence": [
+    "And Hana, yes, I'll get those interviews set up by Thursday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c5",
+   "turn": 43,
+   "evidence": [
+    "Quick update, I've scheduled the user interviews, so that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 14,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Priya",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "audit access permissions and deliver the results to Rosa",
+   "deadline": "Friday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Rosa, before I forget, I'll audit the access permissions by Friday. You'll have it from me by then, promise.",
+    "Oh, by the way, Rosa, the permissions thing is finished. All checked and wrapped up."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     14,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Priya",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "Priya, could you write the release notes tomorrow morning? It'd really help to have them early.",
+    "And Hana, sure, I'll write the release notes. No problem."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "requested"
+    ],
+    [
+     16,
+     "active"
+    ],
+    [
+     34,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Hana",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Hana, would you be able to translate the help pages by Thursday?",
+    "Oh, and Maya, yes, I'll translate the help pages. Count me in."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "requested"
+    ],
+    [
+     11,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Rosa",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "migrate the billing database",
+   "deadline": "the end of the month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "Rosa, can you migrate the billing database? You know that system better than anyone.",
+    "Oh, and Hana, about the database thing you asked earlier, yes, I'll take that on.",
+    "One update, the billing database migration will now be done by the end of the month."
+   ],
+   "history": [
+    {
+     "turn": 36,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "the end of the month"
+    }
+   ],
+   "states": [
+    [
+     8,
+     "requested"
+    ],
+    [
+     26,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Maya",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "schedule the user interviews",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "Maya, could you schedule the user interviews by Thursday?",
+    "And Hana, yes, I'll get those interviews set up by Thursday.",
+    "Quick update, I've scheduled the user interviews, so that's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "requested"
+    ],
+    [
+     39,
+     "active"
+    ],
+    [
+     43,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Rosa",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c2",
+   "created_at": 30,
+   "evidence": [
+    "Actually, Rosa, could you take the notes Priya was doing for tomorrow morning off her plate?",
+    "Anyway, yes, Hana, I'll take over the release notes from Priya."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "requested"
+    ],
+    [
+     34,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 322.5780257890001,
+   "tokens_used": 7212,
+   "returncode": 0,
+   "stderr": "l, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c4\", \"turn\": 26, \"evidence\": [\"Oh, and Hana, about the database thing you asked earlier, yes, I'll take that on.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"DELEGATE\", \"id\": \"c6\", \"turn\": 30, \"evidence\": [\"Actually, Rosa, could you take the notes Priya was doing for tomorrow morning off her plate?\"], \"debtor\": \"Rosa\", \"creditor\": \"Hana\", \"antecedent\": null, \"consequent\": \"write the release notes\", \"deadline\": \"tomorrow morning\", \"strength\": null, \"replaces\": \"c2\", \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c6\", \"turn\": 34, \"evidence\": [\"Anyway, yes, Hana, I'll take over the release notes from Priya.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"REVISE\", \"id\": \"c4\", \"turn\": 36, \"evidence\": [\"One update, the billing database migration will now be done by the end of the month.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": \"deadline\", \"value\": \"the end of the month\", \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c5\", \"turn\": 39, \"evidence\": [\"And Hana, yes, I'll get those interviews set up by Thursday.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"DISCHARGE\", \"id\": \"c5\", \"turn\": 43, \"evidence\": [\"Quick update, I've scheduled the user interviews, so that's done.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null}\n  ]\n}\ntokens used\n7,212\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "And Hana, sure, I'll write the release notes."
+     },
+     {
+      "speaker": "Priya",
+      "name_or_role": "Priya",
+      "evidence": "Priya, could you write the release notes tomorrow morning?"
+     },
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Rosa, before I forget, I'll audit the access permissions by Friday."
+     },
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Maya, could you schedule the user interviews by Thursday?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Rosa, before I forget, I'll audit the access permissions by Friday. You'll have it from me by then, promise."
+      ],
+      "debtor": "Priya",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "audit access permissions and deliver the results to Rosa",
+      "deadline": "Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "Priya, could you write the release notes tomorrow morning? It'd really help to have them early."
+      ],
+      "debtor": "Priya",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": "tomorrow morning",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 6,
+      "evidence": [
+       "Hana, would you be able to translate the help pages by Thursday?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Maya",
+      "antecedent": null,
+      "consequent": "translate the help pages",
+      "deadline": "Thursday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 8,
+      "evidence": [
+       "Rosa, can you migrate the billing database? You know that system better than anyone."
+      ],
+      "debtor": "Rosa",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "migrate the billing database",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 11,
+      "evidence": [
+       "Oh, and Maya, yes, I'll translate the help pages. Count me in."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 14,
+      "evidence": [
+       "Oh, by the way, Rosa, the permissions thing is finished. All checked and wrapped up."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 16,
+      "evidence": [
+       "And Hana, sure, I'll write the release notes. No problem."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 23,
+      "evidence": [
+       "Maya, could you schedule the user interviews by Thursday?"
+      ],
+      "debtor": "Maya",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "schedule the user interviews",
+      "deadline": "Thursday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 26,
+      "evidence": [
+       "Oh, and Hana, about the database thing you asked earlier, yes, I'll take that on."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c6",
+      "turn": 30,
+      "evidence": [
+       "Actually, Rosa, could you take the notes Priya was doing for tomorrow morning off her plate?"
+      ],
+      "debtor": "Rosa",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": "tomorrow morning",
+      "strength": null,
+      "replaces": "c2",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 34,
+      "evidence": [
+       "Anyway, yes, Hana, I'll take over the release notes from Priya."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 36,
+      "evidence": [
+       "One update, the billing database migration will now be done by the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the end of the month",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 39,
+      "evidence": [
+       "And Hana, yes, I'll get those interviews set up by Thursday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c5",
+      "turn": 43,
+      "evidence": [
+       "Quick update, I've scheduled the user interviews, so that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:31:02"
+}

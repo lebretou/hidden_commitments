@@ -1,0 +1,411 @@
+{
+ "id": "syn2_0282",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Rosa",
+   "text": "Okay, first thing. Yuki, could you reserve the community hall by Friday? It books up fast this time of year."
+  },
+  {
+   "turn": 1,
+   "speaker": "Hana",
+   "text": "Honestly, it feels like none of us have had a free evening in weeks. Everyone's been stretched pretty thin."
+  },
+  {
+   "turn": 2,
+   "speaker": "Marcus",
+   "text": "Yuki, I'll set up the ticketing page for you, but only if the weather forecast looks clear. If it's looking like rain, I'd rather hold off."
+  },
+  {
+   "turn": 3,
+   "speaker": "Hana",
+   "text": "Random question, what music did people actually like last time? I remember the jazz trio getting a lot of love."
+  },
+  {
+   "turn": 4,
+   "speaker": "Marcus",
+   "text": "Oh, quick update, the ticketing page is set up now. It's done."
+  },
+  {
+   "turn": 5,
+   "speaker": "Hana",
+   "text": "Has anyone been to the farmers market on Elm lately? I heard they've got a new bakery stall."
+  },
+  {
+   "turn": 6,
+   "speaker": "Marcus",
+   "text": "Hana, I'll apply for the street-closure permit, but only once the sponsor confirms the funding. No point filing it before that."
+  },
+  {
+   "turn": 7,
+   "speaker": "Yuki",
+   "text": "Sorry, Rosa, back to your question. Yes, I'll reserve the community hall."
+  },
+  {
+   "turn": 8,
+   "speaker": "Marcus",
+   "text": "And on the street-closure permit, that'll be done by the end of next week now."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Rosa",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 0,
+    "evidence": [
+     "Yuki, could you reserve the community hall by Friday?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Yuki",
+    "consequent": "set up the ticketing page",
+    "antecedent": "the weather forecast is clear",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll set up the ticketing page for you, but only if the weather forecast looks clear"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c3",
+    "turn": 4,
+    "evidence": [
+     "the ticketing page is set up now. It's done."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Hana",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 6,
+    "evidence": [
+     "I'll apply for the street-closure permit, but only once the sponsor confirms"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 7,
+    "evidence": [
+     "Yes, I'll reserve the community hall."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 8,
+    "evidence": [
+     "street-closure permit, that'll be done by the end of next week"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Hana",
+    "antecedent": "the sponsor confirms funding",
+    "consequent": "apply for the street-closure permit",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "I'll apply for the street-closure permit, but only once the sponsor confirms",
+     "street-closure permit, that'll be done by the end of next week"
+    ],
+    "history": [
+     {
+      "turn": 8,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "by the end of next week"
+     }
+    ],
+    "states": [
+     [
+      6,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Rosa",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "Yuki, could you reserve the community hall by Friday?",
+     "Yes, I'll reserve the community hall."
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Yuki",
+    "antecedent": "the weather forecast is clear",
+    "consequent": "set up the ticketing page",
+    "deadline": null,
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll set up the ticketing page for you, but only if the weather forecast looks clear",
+     "the ticketing page is set up now. It's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "conditional"
+     ],
+     [
+      4,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 15.351650881115347,
+  "cost_usd": 0.0257178,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0282",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Yuki",
+   "Marcus",
+   "Rosa",
+   "Hana"
+  ],
+  "specs": [
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Asks Yuki to reserve the community hall by Friday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Yuki",
+     "creditor": "Rosa",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Talks about how busy everyone has been. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Promises Yuki to set up the ticketing page, but only if the weather forecast is clear.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Marcus",
+     "creditor": "Yuki",
+     "consequent": "set up the ticketing page",
+     "antecedent": "the weather forecast is clear",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about which music people enjoyed last time (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Reports that \"set up the ticketing page\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c3",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the neighborhood farmers market (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Promises Hana to apply for the street-closure permit, but only if the sponsor confirms funding.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Marcus",
+     "creditor": "Hana",
+     "consequent": "apply for the street-closure permit",
+     "antecedent": "the sponsor confirms funding",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"reserve the community hall\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Says \"apply for the street-closure permit\" will now be done by the end of next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by the end of next week",
+     "turn": 8
+    },
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Rosa",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Yuki",
+    "consequent": "set up the ticketing page",
+    "antecedent": "the weather forecast is clear",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c3",
+    "turn": 4
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Marcus",
+    "creditor": "Hana",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 6
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 7
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "conversation_id": "mbB_7e65187c",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "President Harrell",
+   "evidence": "Thank you, President Harrell."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Sawant (transcribed 'Swan')",
+   "evidence": "Any other comments would be Councilmember Swan."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Gonzalez",
+   "evidence": "Thank you, Councilmember Gonzales."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Harris Tally",
+   "evidence": "Council member Harris Tally."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Clerk (calling the roll)",
+   "evidence": "Eight in favor. One opposed."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilmember Johnson",
+   "evidence": "Herbold, I. Johnson."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "we are looking forward to in my committee very soon after passage of this particular bill to reopen the police accountability legislation"
+   ],
+   "debtor": "S6",
+   "creditor": "council",
+   "antecedent": "passage of this bill",
+   "consequent": "reopen police accountability legislation in committee to make changes required by contract",
+   "deadline": "very soon after passage of this particular bill",
+   "strength": "tentative",
+   "note": "'looking forward to' read as hedged; debtor could be S6's committee."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 19,
+   "evidence": [
+    "And we will, through the process of opening up the police accountability legislation, make sure that our law is clear"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": "passage of this bill",
+   "consequent": "clarify in law that arbitration proceedings will be open to the public",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Done through the post-passage reopening (c1), so conditional on passage."
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 27,
+   "evidence": [
+    "Eight in favor. One opposed."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Bill passed."
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 27,
+   "evidence": [
+    "Eight in favor. One opposed."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Bill passed."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S6",
+   "creditor": "council",
+   "antecedent": "passage of this bill",
+   "consequent": "reopen police accountability legislation in committee to make changes required by contract",
+   "deadline": "very soon after passage of this particular bill",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "we are looking forward to in my committee very soon after passage of this particular bill to reopen the police accountability legislation",
+    "Eight in favor. One opposed."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ],
+    [
+     27,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": "passage of this bill",
+   "consequent": "clarify in law that arbitration proceedings will be open to the public",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "And we will, through the process of opening up the police accountability legislation, make sure that our law is clear",
+    "Eight in favor. One opposed."
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "conditional"
+    ],
+    [
+     27,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 15.44067207397893,
+   "cost_usd": 0.11613,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9972,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1806,
+    "output_tokens_details": {
+     "thinking_tokens": 385
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9972,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1806,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9972,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9972
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "President Harrell",
+      "evidence": "Thank you, President Harrell."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Sawant (transcribed 'Swan')",
+      "evidence": "Any other comments would be Councilmember Swan."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Gonzalez",
+      "evidence": "Thank you, Councilmember Gonzales."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Harris Tally",
+      "evidence": "Council member Harris Tally."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Clerk (calling the roll)",
+      "evidence": "Eight in favor. One opposed."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilmember Johnson",
+      "evidence": "Herbold, I. Johnson."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "we are looking forward to in my committee very soon after passage of this particular bill to reopen the police accountability legislation"
+      ],
+      "debtor": "S6",
+      "creditor": "council",
+      "antecedent": "passage of this bill",
+      "consequent": "reopen police accountability legislation in committee to make changes required by contract",
+      "deadline": "very soon after passage of this particular bill",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'looking forward to' read as hedged; debtor could be S6's committee."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 19,
+      "evidence": [
+       "And we will, through the process of opening up the police accountability legislation, make sure that our law is clear"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": "passage of this bill",
+      "consequent": "clarify in law that arbitration proceedings will be open to the public",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Done through the post-passage reopening (c1), so conditional on passage."
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 27,
+      "evidence": [
+       "Eight in favor. One opposed."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Bill passed."
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 27,
+      "evidence": [
+       "Eight in favor. One opposed."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Bill passed."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:56:01"
+}

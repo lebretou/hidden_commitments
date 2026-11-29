@@ -1,0 +1,440 @@
+{
+ "conversation_id": "syn2_0055",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "0fffde80fa8a3aea02be7cb7218d995ec2eaea2835f363b361501765fea9444c",
+ "participants": [
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Fair point, Omar."
+  },
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Thanks, Grace."
+  },
+  {
+   "speaker": "Priya",
+   "name_or_role": "Priya",
+   "evidence": "That bunting cape story Priya told"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "Okay, Omar, I'll reserve the community hall, you can count on me for that one."
+   ],
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "Omar, I'll print the flyers early next week, but only if the weather forecast looks clear."
+   ],
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": "if the weather forecast looks clear",
+   "consequent": "print the flyers",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 12,
+   "evidence": [
+    "quick update, the flyers are printed. That's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Reported done; antecedent never explicitly confirmed."
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 15,
+   "evidence": [
+    "on the community hall, I'll now have that reserved by Friday noon."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday noon"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "Grace, I'll post the event on social media, I promise, by the end of next week at the latest."
+   ],
+   "debtor": "Priya",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by the end of next week at the latest",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 24,
+   "evidence": [
+    "Grace, I'll apply for the street-closure permit. Consider that mine."
+   ],
+   "debtor": "Priya",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 30,
+   "evidence": [
+    "Priya, I'll recruit volunteers for setup, I promise, I'll have that sorted by the end of next week."
+   ],
+   "debtor": "Omar",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Okay, Omar, I'll reserve the community hall, you can count on me for that one.",
+    "on the community hall, I'll now have that reserved by Friday noon."
+   ],
+   "history": [
+    {
+     "turn": 15,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Friday noon"
+    }
+   ],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": "if the weather forecast looks clear",
+   "consequent": "print the flyers",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "Omar, I'll print the flyers early next week, but only if the weather forecast looks clear.",
+    "quick update, the flyers are printed. That's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "conditional"
+    ],
+    [
+     12,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Priya",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by the end of next week at the latest",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "Grace, I'll post the event on social media, I promise, by the end of next week at the latest."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Priya",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "Grace, I'll apply for the street-closure permit. Consider that mine."
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Omar",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "Priya, I'll recruit volunteers for setup, I promise, I'll have that sorted by the end of next week."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.13714755931869,
+   "cost_usd": 0.083322,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6441,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1578,
+    "output_tokens_details": {
+     "thinking_tokens": 438
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6441,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1578,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6441,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6441
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Fair point, Omar."
+     },
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Thanks, Grace."
+     },
+     {
+      "speaker": "Priya",
+      "name_or_role": "Priya",
+      "evidence": "That bunting cape story Priya told"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "Okay, Omar, I'll reserve the community hall, you can count on me for that one."
+      ],
+      "debtor": "Grace",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "Omar, I'll print the flyers early next week, but only if the weather forecast looks clear."
+      ],
+      "debtor": "Grace",
+      "creditor": "Omar",
+      "antecedent": "if the weather forecast looks clear",
+      "consequent": "print the flyers",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 12,
+      "evidence": [
+       "quick update, the flyers are printed. That's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Reported done; antecedent never explicitly confirmed."
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 15,
+      "evidence": [
+       "on the community hall, I'll now have that reserved by Friday noon."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday noon",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "Grace, I'll post the event on social media, I promise, by the end of next week at the latest."
+      ],
+      "debtor": "Priya",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "by the end of next week at the latest",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 24,
+      "evidence": [
+       "Grace, I'll apply for the street-closure permit. Consider that mine."
+      ],
+      "debtor": "Priya",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 30,
+      "evidence": [
+       "Priya, I'll recruit volunteers for setup, I promise, I'll have that sorted by the end of next week."
+      ],
+      "debtor": "Omar",
+      "creditor": "Priya",
+      "antecedent": null,
+      "consequent": "recruit volunteers for setup",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:35:34"
+}

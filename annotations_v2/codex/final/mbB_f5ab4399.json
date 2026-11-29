@@ -1,0 +1,312 @@
+{
+ "conversation_id": "mbB_f5ab4399",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "345b5c7ab5d37a8c0ad5482db73ba838044e876d025bef34a75f4a408a20fb7e",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Madam President."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Associate City Planner with CBD",
+   "evidence": "My name is Trump, NFL Associate City Planner with CBD."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Sandoval",
+   "evidence": "Councilmember Sandoval."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Jessie Parris / Councilmember Hines (speaker ID reused)",
+   "evidence": "Jessie Parris, and we're going to go online for Jessie."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 12,
+   "evidence": [
+    "That survey will be going out at the end of January and will be open through January."
+   ],
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "send out the survey",
+   "deadline": "the end of January",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 12,
+   "evidence": [
+    "That survey will be going out at the end of January and will be open through January."
+   ],
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "keep the survey open",
+   "deadline": "through January",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 12,
+   "evidence": [
+    "I'm sorry, that's where we will be going out at the end of December and will be open through January and February."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the end of December"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 12,
+   "evidence": [
+    "I'm sorry, that's where we will be going out at the end of December and will be open through January and February."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "through January and February"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "So if you live in West Highland neighborhood, please participate."
+   ],
+   "debtor": "West Highland neighborhood residents",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "participate in the survey",
+   "deadline": "through January and February"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "send out the survey",
+   "deadline": "the end of December",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "That survey will be going out at the end of January and will be open through January.",
+    "I'm sorry, that's where we will be going out at the end of December and will be open through January and February."
+   ],
+   "history": [
+    {
+     "turn": 12,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "the end of January",
+     "new": "the end of December"
+    }
+   ],
+   "states": [
+    [
+     12,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S3",
+   "creditor": "West Highland neighborhood residents",
+   "antecedent": null,
+   "consequent": "keep the survey open",
+   "deadline": "through January and February",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "That survey will be going out at the end of January and will be open through January.",
+    "I'm sorry, that's where we will be going out at the end of December and will be open through January and February."
+   ],
+   "history": [
+    {
+     "turn": 12,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "through January",
+     "new": "through January and February"
+    }
+   ],
+   "states": [
+    [
+     12,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "West Highland neighborhood residents",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "participate in the survey",
+   "deadline": "through January and February",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "So if you live in West Highland neighborhood, please participate."
+   ],
+   "history": [],
+   "states": [
+    [
+     12,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 151.67874661600217,
+   "tokens_used": 7229,
+   "returncode": 0,
+   "stderr": "member Sandoval\",\"evidence\":\"Councilmember Sandoval.\"},{\"speaker\":\"S8\",\"name_or_role\":\"Jessie Parris / Councilmember Hines (speaker ID reused)\",\"evidence\":\"Jessie Parris, and we're going to go online for Jessie.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":12,\"evidence\":[\"That survey will be going out at the end of January and will be open through January.\"],\"debtor\":\"S3\",\"creditor\":\"West Highland neighborhood residents\",\"antecedent\":null,\"consequent\":\"send out the survey\",\"deadline\":\"the end of January\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":12,\"evidence\":[\"That survey will be going out at the end of January and will be open through January.\"],\"debtor\":\"S3\",\"creditor\":\"West Highland neighborhood residents\",\"antecedent\":null,\"consequent\":\"keep the survey open\",\"deadline\":\"through January\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REVISE\",\"id\":\"c1\",\"turn\":12,\"evidence\":[\"I'm sorry, that's where we will be going out at the end of December and will be open through January and February.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"the end of December\",\"note\":null},{\"op\":\"REVISE\",\"id\":\"c2\",\"turn\":12,\"evidence\":[\"I'm sorry, that's where we will be going out at the end of December and will be open through January and February.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"through January and February\",\"note\":null},{\"op\":\"REQUEST\",\"id\":\"c3\",\"turn\":12,\"evidence\":[\"So if you live in West Highland neighborhood, please participate.\"],\"debtor\":\"West Highland neighborhood residents\",\"creditor\":\"S3\",\"antecedent\":null,\"consequent\":\"participate in the survey\",\"deadline\":\"through January and February\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n7,229\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Madam President."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Associate City Planner with CBD",
+      "evidence": "My name is Trump, NFL Associate City Planner with CBD."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Sandoval",
+      "evidence": "Councilmember Sandoval."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Jessie Parris / Councilmember Hines (speaker ID reused)",
+      "evidence": "Jessie Parris, and we're going to go online for Jessie."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 12,
+      "evidence": [
+       "That survey will be going out at the end of January and will be open through January."
+      ],
+      "debtor": "S3",
+      "creditor": "West Highland neighborhood residents",
+      "antecedent": null,
+      "consequent": "send out the survey",
+      "deadline": "the end of January",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 12,
+      "evidence": [
+       "That survey will be going out at the end of January and will be open through January."
+      ],
+      "debtor": "S3",
+      "creditor": "West Highland neighborhood residents",
+      "antecedent": null,
+      "consequent": "keep the survey open",
+      "deadline": "through January",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 12,
+      "evidence": [
+       "I'm sorry, that's where we will be going out at the end of December and will be open through January and February."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the end of December",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 12,
+      "evidence": [
+       "I'm sorry, that's where we will be going out at the end of December and will be open through January and February."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "through January and February",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "So if you live in West Highland neighborhood, please participate."
+      ],
+      "debtor": "West Highland neighborhood residents",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "participate in the survey",
+      "deadline": "through January and February",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:52:24"
+}

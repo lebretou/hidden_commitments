@@ -1,0 +1,521 @@
+{
+ "conversation_id": "syn2_0001",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "c785085c8654b2392c798051a99f4457d20dd864bfe85a2cb88ac7255ea3e998",
+ "participants": [
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "I believe it, Theo."
+  },
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, could you order the science-fair supplies by Thursday?"
+  },
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Nadia, would you be willing to meet with the principal about the budget?"
+  },
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Marcus, before I forget"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll have the fundraiser website set up by Wednesday. You can count on that."
+   ],
+   "debtor": "Nadia",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "set up the fundraiser website",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "The fundraiser website is set up and live now, so that one's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "I'll update it by the end of the month, but only if the district confirms the date."
+   ],
+   "debtor": "Nadia",
+   "creditor": "Theo",
+   "antecedent": "if the district confirms the date",
+   "consequent": "update the parent newsletter",
+   "deadline": "by the end of the month",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 13,
+   "evidence": [
+    "Hana, could you order the science-fair supplies by Thursday?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "order the science-fair supplies",
+   "deadline": "by Thursday"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 17,
+   "evidence": [
+    "The parent newsletter update is now going to be done by Thursday instead of by the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  },
+  {
+   "op": "DECLINE",
+   "id": "c3",
+   "turn": 19,
+   "evidence": [
+    "about the science-fair supplies, I'm sorry, but I can't take that one on."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 22,
+   "evidence": [
+    "Nadia, would you be willing to meet with the principal about the budget?"
+   ],
+   "debtor": "Nadia",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "meet with the principal about the budget",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 25,
+   "evidence": [
+    "Hana, yes, I'll take care of the budget conversation. Happy to do it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 28,
+   "evidence": [
+    "Small update on the budget sit-down, I'll have that done by Friday now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday"
+  },
+  {
+   "op": "OFFER",
+   "id": "c5",
+   "turn": 32,
+   "evidence": [
+    "I could collect the book-fair money for you. Only if you want me to, no pressure."
+   ],
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": null,
+   "strength": "tentative"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Nadia",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "set up the fundraiser website",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll have the fundraiser website set up by Wednesday. You can count on that.",
+    "The fundraiser website is set up and live now, so that one's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ],
+    [
+     7,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Nadia",
+   "creditor": "Theo",
+   "antecedent": "if the district confirms the date",
+   "consequent": "update the parent newsletter",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "I'll update it by the end of the month, but only if the district confirms the date.",
+    "The parent newsletter update is now going to be done by Thursday instead of by the end of the month."
+   ],
+   "history": [
+    {
+     "turn": 17,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the end of the month",
+     "new": "by Thursday"
+    }
+   ],
+   "states": [
+    [
+     10,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "order the science-fair supplies",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "Hana, could you order the science-fair supplies by Thursday?",
+    "about the science-fair supplies, I'm sorry, but I can't take that one on."
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "requested"
+    ],
+    [
+     19,
+     "declined"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Nadia",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "meet with the principal about the budget",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 22,
+   "evidence": [
+    "Nadia, would you be willing to meet with the principal about the budget?",
+    "Hana, yes, I'll take care of the budget conversation. Happy to do it.",
+    "Small update on the budget sit-down, I'll have that done by Friday now."
+   ],
+   "history": [
+    {
+     "turn": 28,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Friday"
+    }
+   ],
+   "states": [
+    [
+     22,
+     "requested"
+    ],
+    [
+     25,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Hana",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 32,
+   "evidence": [
+    "I could collect the book-fair money for you. Only if you want me to, no pressure."
+   ],
+   "history": [],
+   "states": [
+    [
+     32,
+     "offered"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 236.33330721780658,
+   "tokens_used": 7538,
+   "returncode": 0,
+   "stderr": ",\"creditor\":\"Nadia\",\"antecedent\":null,\"consequent\":\"order the science-fair supplies\",\"deadline\":\"by Thursday\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REVISE\",\"id\":\"c2\",\"turn\":17,\"evidence\":[\"The parent newsletter update is now going to be done by Thursday instead of by the end of the month.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"by Thursday\",\"note\":null},{\"op\":\"DECLINE\",\"id\":\"c3\",\"turn\":19,\"evidence\":[\"about the science-fair supplies, I'm sorry, but I can't take that one on.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REQUEST\",\"id\":\"c4\",\"turn\":22,\"evidence\":[\"Nadia, would you be willing to meet with the principal about the budget?\"],\"debtor\":\"Nadia\",\"creditor\":\"Hana\",\"antecedent\":null,\"consequent\":\"meet with the principal about the budget\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"ACCEPT\",\"id\":\"c4\",\"turn\":25,\"evidence\":[\"Hana, yes, I'll take care of the budget conversation. Happy to do it.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REVISE\",\"id\":\"c4\",\"turn\":28,\"evidence\":[\"Small update on the budget sit-down, I'll have that done by Friday now.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"by Friday\",\"note\":null},{\"op\":\"OFFER\",\"id\":\"c5\",\"turn\":32,\"evidence\":[\"I could collect the book-fair money for you. Only if you want me to, no pressure.\"],\"debtor\":\"Hana\",\"creditor\":\"Nadia\",\"antecedent\":null,\"consequent\":\"collect the book-fair money\",\"deadline\":null,\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n7,538\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "I believe it, Theo."
+     },
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, could you order the science-fair supplies by Thursday?"
+     },
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Nadia, would you be willing to meet with the principal about the budget?"
+     },
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Marcus, before I forget"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll have the fundraiser website set up by Wednesday. You can count on that."
+      ],
+      "debtor": "Nadia",
+      "creditor": "Marcus",
+      "antecedent": null,
+      "consequent": "set up the fundraiser website",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "The fundraiser website is set up and live now, so that one's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "I'll update it by the end of the month, but only if the district confirms the date."
+      ],
+      "debtor": "Nadia",
+      "creditor": "Theo",
+      "antecedent": "if the district confirms the date",
+      "consequent": "update the parent newsletter",
+      "deadline": "by the end of the month",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 13,
+      "evidence": [
+       "Hana, could you order the science-fair supplies by Thursday?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "order the science-fair supplies",
+      "deadline": "by Thursday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 17,
+      "evidence": [
+       "The parent newsletter update is now going to be done by Thursday instead of by the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c3",
+      "turn": 19,
+      "evidence": [
+       "about the science-fair supplies, I'm sorry, but I can't take that one on."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 22,
+      "evidence": [
+       "Nadia, would you be willing to meet with the principal about the budget?"
+      ],
+      "debtor": "Nadia",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "meet with the principal about the budget",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 25,
+      "evidence": [
+       "Hana, yes, I'll take care of the budget conversation. Happy to do it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 28,
+      "evidence": [
+       "Small update on the budget sit-down, I'll have that done by Friday now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday",
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c5",
+      "turn": 32,
+      "evidence": [
+       "I could collect the book-fair money for you. Only if you want me to, no pressure."
+      ],
+      "debtor": "Hana",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "collect the book-fair money",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:14:07"
+}

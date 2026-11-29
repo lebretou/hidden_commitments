@@ -1,0 +1,285 @@
+{
+ "conversation_id": "amiD_IS1005b",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "6a38ba36aee4b98f344f61d67340bf97239bbac459bf8bf7e5075345d46275e6",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "meeting lead",
+   "evidence": "for this meeting I will take the notes and do the minutes."
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "Manager Expert",
+   "evidence": "we will start with the uh Manager Expert"
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "User Interface Manager",
+   "evidence": "I I'm User Interface Manager."
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "Peter, function designer",
+   "evidence": "Okay, thank you Peter."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "for this meeting I will take the notes and do the minutes."
+   ],
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "prepare the meeting minutes",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 48,
+   "evidence": [
+    "I think as a function designer that we will use the already made uh circuits which we probably bu buy."
+   ],
+   "debtor": "the design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "use purchased, prebuilt circuits",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 61,
+   "evidence": [
+    "I would be glad if you can tell me about them."
+   ],
+   "debtor": "the team",
+   "creditor": "ID",
+   "antecedent": null,
+   "consequent": "tell ID about contacts at relevant companies",
+   "deadline": "after our discussion"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 277,
+   "evidence": [
+    "And uh you are going to work on your individual works."
+   ],
+   "debtor": "ME, UI, and ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on their individual assignments",
+   "deadline": "after lunch"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "prepare the meeting minutes",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "for this meeting I will take the notes and do the minutes."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "use purchased, prebuilt circuits",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 48,
+   "evidence": [
+    "I think as a function designer that we will use the already made uh circuits which we probably bu buy."
+   ],
+   "history": [],
+   "states": [
+    [
+     48,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the team",
+   "creditor": "ID",
+   "antecedent": null,
+   "consequent": "tell ID about contacts at relevant companies",
+   "deadline": "after our discussion",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 61,
+   "evidence": [
+    "I would be glad if you can tell me about them."
+   ],
+   "history": [],
+   "states": [
+    [
+     61,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "ME, UI, and ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on their individual assignments",
+   "deadline": "after lunch",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 277,
+   "evidence": [
+    "And uh you are going to work on your individual works."
+   ],
+   "history": [],
+   "states": [
+    [
+     277,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 175.07478054007515,
+   "tokens_used": 13366,
+   "returncode": 0,
+   "stderr": "dual works. And uh I will do the minutes. And uh you are going to work on your individual works. And uh you will receive as usual your specific instruction and so on. Thank you everybody.\n[278] ME: Okay, cool. Okay\n[279] UI: Thanks.\n[280] ME: Thank you.\n\ncodex\n{\"participants\":[{\"speaker\":\"PM\",\"name_or_role\":\"meeting lead\",\"evidence\":\"for this meeting I will take the notes and do the minutes.\"},{\"speaker\":\"ME\",\"name_or_role\":\"Manager Expert\",\"evidence\":\"we will start with the uh Manager Expert\"},{\"speaker\":\"UI\",\"name_or_role\":\"User Interface Manager\",\"evidence\":\"I I'm User Interface Manager.\"},{\"speaker\":\"ID\",\"name_or_role\":\"Peter, function designer\",\"evidence\":\"Okay, thank you Peter.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":0,\"evidence\":[\"for this meeting I will take the notes and do the minutes.\"],\"debtor\":\"PM\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"prepare the meeting minutes\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":48,\"evidence\":[\"I think as a function designer that we will use the already made uh circuits which we probably bu buy.\"],\"debtor\":\"the design team\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"use purchased, prebuilt circuits\",\"deadline\":null,\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REQUEST\",\"id\":\"c3\",\"turn\":61,\"evidence\":[\"I would be glad if you can tell me about them.\"],\"debtor\":\"the team\",\"creditor\":\"ID\",\"antecedent\":null,\"consequent\":\"tell ID about contacts at relevant companies\",\"deadline\":\"after our discussion\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REQUEST\",\"id\":\"c4\",\"turn\":277,\"evidence\":[\"And uh you are going to work on your individual works.\"],\"debtor\":\"ME, UI, and ID\",\"creditor\":\"PM\",\"antecedent\":null,\"consequent\":\"work on their individual assignments\",\"deadline\":\"after lunch\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n13,366\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "meeting lead",
+      "evidence": "for this meeting I will take the notes and do the minutes."
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "Manager Expert",
+      "evidence": "we will start with the uh Manager Expert"
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "User Interface Manager",
+      "evidence": "I I'm User Interface Manager."
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Peter, function designer",
+      "evidence": "Okay, thank you Peter."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "for this meeting I will take the notes and do the minutes."
+      ],
+      "debtor": "PM",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "prepare the meeting minutes",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 48,
+      "evidence": [
+       "I think as a function designer that we will use the already made uh circuits which we probably bu buy."
+      ],
+      "debtor": "the design team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "use purchased, prebuilt circuits",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 61,
+      "evidence": [
+       "I would be glad if you can tell me about them."
+      ],
+      "debtor": "the team",
+      "creditor": "ID",
+      "antecedent": null,
+      "consequent": "tell ID about contacts at relevant companies",
+      "deadline": "after our discussion",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 277,
+      "evidence": [
+       "And uh you are going to work on your individual works."
+      ],
+      "debtor": "ME, UI, and ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work on their individual assignments",
+      "deadline": "after lunch",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:50:05"
+}

@@ -1,0 +1,116 @@
+{
+ "conversation_id": "mbA_f8b5b86c",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "cb737d5385c7a29cce22c37a121a9dbce887c0abca45b487b818668fdb206a8c",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Sergio / Mr. Wood (speaker attribution appears conflated)",
+   "evidence": "So none Mr. Wood here."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Pearce",
+   "evidence": "Councilmember Pearce."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "meeting presider",
+   "evidence": "Thank you. Please cast your vote."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "They are ready to go and we will be breaking ground as soon as entitlements are received."
+   ],
+   "debtor": "S4",
+   "creditor": null,
+   "antecedent": "entitlements are received",
+   "consequent": "break ground on the Raintree project",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The speaker says “we,” but the project actor is unclear."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S4",
+   "creditor": null,
+   "antecedent": "entitlements are received",
+   "consequent": "break ground on the Raintree project",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "They are ready to go and we will be breaking ground as soon as entitlements are received."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 157.33231288800016,
+   "tokens_used": 21121,
+   "returncode": 0,
+   "stderr": "wonder it's no wonder the that company came to Long Beach. And got the contract for, what is it, near $10 million to build a parking lot? If he knew right where the garbage was. Right where the garbage was, right here. And then what if we find they had an extensive record of fraud, embezzlement, crime? They felt a long basis for police to come so forth. Thank you.\n[12] S7: There's a motion in a second, Councilmember Pearce.\n[13] S3: Yes, I did want to just take a little the opportunity that I didn't take previously to say when I met with Raintree, I just really was excited about thinking outside of the box and going above and beyond what's required in a project like this. And so looking at the alleyways, talking about doing the mural, the walkability there, connecting the promenade to areas that we typically don't think to connect to, including the arts, and also thinking creatively about our parking challenges that we have. So I just wanted to publicly say I really appreciate the partnership that we've already started. So thank you.\n[14] S7: Thank you. Please cast your vote.\n[15] S6: Motion carries.\n[16] S7: Okay. Thank you. Thanks again. And we're going to go ahead, go back to the regular agenda item 29.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Sergio / Mr. Wood (speaker attribution appears conflated)\",\"evidence\":\"So none Mr. Wood here.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Councilmember Pearce\",\"evidence\":\"Councilmember Pearce.\"},{\"speaker\":\"S7\",\"name_or_role\":\"meeting presider\",\"evidence\":\"Thank you. Please cast your vote.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":6,\"evidence\":[\"They are ready to go and we will be breaking ground as soon as entitlements are received.\"],\"debtor\":\"S4\",\"creditor\":null,\"antecedent\":\"entitlements are received\",\"consequent\":\"break ground on the Raintree project\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The speaker says “we,” but the project actor is unclear.\"}]}\ntokens used\n21,121\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Sergio / Mr. Wood (speaker attribution appears conflated)",
+      "evidence": "So none Mr. Wood here."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Pearce",
+      "evidence": "Councilmember Pearce."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "meeting presider",
+      "evidence": "Thank you. Please cast your vote."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "They are ready to go and we will be breaking ground as soon as entitlements are received."
+      ],
+      "debtor": "S4",
+      "creditor": null,
+      "antecedent": "entitlements are received",
+      "consequent": "break ground on the Raintree project",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker says “we,” but the project actor is unclear."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:43:29"
+}

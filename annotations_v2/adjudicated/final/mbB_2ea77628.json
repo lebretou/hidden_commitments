@@ -1,0 +1,597 @@
+{
+ "conversation_id": "mbB_2ea77628",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor Spencer (chair)",
+   "evidence": "I know you have, Mayor Spencer."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Matarrese",
+   "evidence": "Member matter."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Oddie in turns 18 onward; resident and neighbor in turn 2",
+   "evidence": "And and Brody, then vice or member matter."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Vice Mayor",
+   "evidence": "Vice Mayor, you want to comment?"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "public commenter (turns 4-8)",
+   "evidence": "I'm here tonight in support of my neighbors"
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "public commenter / homeowner",
+   "evidence": "It's cost us about 10% of the value of our homes."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "But please get some ordinance in place so we don't have an uphill battle"
+   ],
+   "debtor": "council",
+   "creditor": "S10",
+   "antecedent": null,
+   "consequent": "put an outdoor lighting ordinance in place",
+   "deadline": null,
+   "note": "Public comment asking for future legislation, which goes beyond tonight's referral vote"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "my plea to you would be to at least look into this",
+    "Look into the audiences at other cities have there is a lot of information"
+   ],
+   "debtor": "council",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "look into other cities' light pollution ordinances for building codes",
+   "deadline": null,
+   "note": "Diarization: S3 is a resident (Gary Thompson) here but a council member later"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 4,
+   "evidence": [
+    "ask you to please, please pass regulations and work with the planning codes and department"
+   ],
+   "debtor": "council",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "pass light pollution regulations working with the planning department",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 10,
+   "evidence": [
+    "I'd like to see how this intersects or or relates to that document as well"
+   ],
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "show how the lighting referral relates to the 2008 local climate action plan",
+   "deadline": null,
+   "note": "Debtor inferred; the ask is phrased as a wish"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 13,
+   "evidence": [
+    "it would be something that we would discuss along with all the other referrals that are outstanding at the Priority Setting Workshop"
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": "if council supports submitting the referral",
+   "consequent": "discuss lighting referral with other outstanding referrals at priority workshop",
+   "deadline": "February 17 Priority Setting Workshop",
+   "strength": "firm",
+   "note": "Mayor speaking for council; detached when the motion carries"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 31,
+   "evidence": [
+    "does focus on the borders between commercial and residents"
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "focus lighting review on commercial-residential borders",
+   "deadline": null,
+   "note": "Restated as an addition to the motion in turns 35-41. Anchored at the earliest mention"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 31,
+   "evidence": [
+    "there's a consideration of public safety in anything that goes forward"
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "consider public safety in the lighting regulation review",
+   "deadline": null,
+   "note": "Restated in turns 37-41 as an addition to the motion"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 33,
+   "evidence": [
+    "I'm ready to make a motion to give the direction as per the referral"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "review and update outdoor lighting regulations to reduce light pollution",
+   "deadline": null,
+   "note": "Motion directing staff. The turn-19 review topics are not split into separate records because the motion treats them only as illustrations. Turn 16 support folded in here"
+  },
+  {
+   "op": "DETACH",
+   "id": "c5",
+   "turn": 42,
+   "evidence": [
+    "So we have a motion and a second. All those in favor by motion carries unanimously."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 9,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": "S10",
+   "antecedent": null,
+   "consequent": "put an outdoor lighting ordinance in place",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "But please get some ordinance in place so we don't have an uphill battle"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "council",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "look into other cities' light pollution ordinances for building codes",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "my plea to you would be to at least look into this",
+    "Look into the audiences at other cities have there is a lot of information"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "council",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "pass light pollution regulations working with the planning department",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "ask you to please, please pass regulations and work with the planning codes and department"
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "show how the lighting referral relates to the 2008 local climate action plan",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "I'd like to see how this intersects or or relates to that document as well"
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": "if council supports submitting the referral",
+   "consequent": "discuss lighting referral with other outstanding referrals at priority workshop",
+   "deadline": "February 17 Priority Setting Workshop",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "it would be something that we would discuss along with all the other referrals that are outstanding at the Priority Setting Workshop",
+    "So we have a motion and a second. All those in favor by motion carries unanimously."
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "conditional"
+    ],
+    [
+     42,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "focus lighting review on commercial-residential borders",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 31,
+   "evidence": [
+    "does focus on the borders between commercial and residents"
+   ],
+   "history": [],
+   "states": [
+    [
+     31,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "consider public safety in the lighting regulation review",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 31,
+   "evidence": [
+    "there's a consideration of public safety in anything that goes forward"
+   ],
+   "history": [],
+   "states": [
+    [
+     31,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "review and update outdoor lighting regulations to reduce light pollution",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "I'm ready to make a motion to give the direction as per the referral"
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 33.32699691783637,
+   "cost_usd": 0.18918200000000002,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 14536,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3633,
+    "output_tokens_details": {
+     "thinking_tokens": 1743
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 14536,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3633,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 14536,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 14536
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor Spencer (chair)",
+      "evidence": "I know you have, Mayor Spencer."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Matarrese",
+      "evidence": "Member matter."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Oddie in turns 18 onward; resident and neighbor in turn 2",
+      "evidence": "And and Brody, then vice or member matter."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Vice Mayor",
+      "evidence": "Vice Mayor, you want to comment?"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "public commenter (turns 4-8)",
+      "evidence": "I'm here tonight in support of my neighbors"
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "public commenter / homeowner",
+      "evidence": "It's cost us about 10% of the value of our homes."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "But please get some ordinance in place so we don't have an uphill battle"
+      ],
+      "debtor": "council",
+      "creditor": "S10",
+      "antecedent": null,
+      "consequent": "put an outdoor lighting ordinance in place",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public comment asking for future legislation, which goes beyond tonight's referral vote"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "my plea to you would be to at least look into this",
+       "Look into the audiences at other cities have there is a lot of information"
+      ],
+      "debtor": "council",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "look into other cities' light pollution ordinances for building codes",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Diarization: S3 is a resident (Gary Thompson) here but a council member later"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 4,
+      "evidence": [
+       "ask you to please, please pass regulations and work with the planning codes and department"
+      ],
+      "debtor": "council",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "pass light pollution regulations working with the planning department",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 10,
+      "evidence": [
+       "I'd like to see how this intersects or or relates to that document as well"
+      ],
+      "debtor": "city staff",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "show how the lighting referral relates to the 2008 local climate action plan",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Debtor inferred; the ask is phrased as a wish"
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 13,
+      "evidence": [
+       "it would be something that we would discuss along with all the other referrals that are outstanding at the Priority Setting Workshop"
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": "if council supports submitting the referral",
+      "consequent": "discuss lighting referral with other outstanding referrals at priority workshop",
+      "deadline": "February 17 Priority Setting Workshop",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Mayor speaking for council; detached when the motion carries"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 31,
+      "evidence": [
+       "does focus on the borders between commercial and residents"
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "focus lighting review on commercial-residential borders",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Restated as an addition to the motion in turns 35-41. Anchored at the earliest mention"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 31,
+      "evidence": [
+       "there's a consideration of public safety in anything that goes forward"
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "consider public safety in the lighting regulation review",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Restated in turns 37-41 as an addition to the motion"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 33,
+      "evidence": [
+       "I'm ready to make a motion to give the direction as per the referral"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "review and update outdoor lighting regulations to reduce light pollution",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Motion directing staff. The turn-19 review topics are not split into separate records because the motion treats them only as illustrations. Turn 16 support folded in here"
+     },
+     {
+      "op": "DETACH",
+      "id": "c5",
+      "turn": 42,
+      "evidence": [
+       "So we have a motion and a second. All those in favor by motion carries unanimously."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:56:43"
+}

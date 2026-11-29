@@ -1,0 +1,318 @@
+{
+ "conversation_id": "syn2_0273",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "ca3435afca276be95b5c9a2b487b13ff53c270a74f0e5c27a23af3244fa6dad0",
+ "participants": [
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Oh, and Maya, I'll recruit volunteers"
+  },
+  {
+   "speaker": "Elena",
+   "name_or_role": "Elena",
+   "evidence": "Elena, could you reserve the community hall tomorrow morning?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "Elena, could you reserve the community hall tomorrow morning?"
+   ],
+   "debtor": "Elena",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "tomorrow morning",
+   "note": "'tomorrow morning' may be the reservation date, not the time to make the booking"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "I'll recruit volunteers for setup by Friday noon, but only if the treasurer releases the deposit"
+   ],
+   "debtor": "Elena",
+   "creditor": "Maya",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "recruit volunteers for setup",
+   "deadline": "Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "going back to your first question, I'll reserve the community hall."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Turn 1 'Sure, one sec though' put off the answer; the explicit uptake is here"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "Kenji, could you take over reserving the community hall from Elena?"
+   ],
+   "debtor": "Kenji",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "tomorrow morning",
+   "replaces": "c1",
+   "note": "Kenji never accepts in the transcript; Elena's 'Fine by me' is not Kenji's uptake"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "Recruiting volunteers for setup is done, we've got everyone we need."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Reported done, but no one ever says the deposit was released"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Elena",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "Elena, could you reserve the community hall tomorrow morning?",
+    "going back to your first question, I'll reserve the community hall."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ],
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Elena",
+   "creditor": "Maya",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "recruit volunteers for setup",
+   "deadline": "Friday noon",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I'll recruit volunteers for setup by Friday noon, but only if the treasurer releases the deposit",
+    "Recruiting volunteers for setup is done, we've got everyone we need."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ],
+    [
+     8,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Kenji",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c1",
+   "created_at": 5,
+   "evidence": [
+    "Kenji, could you take over reserving the community hall from Elena?"
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 14.197501188144088,
+   "cost_usd": 0.070258,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5248,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1402,
+    "output_tokens_details": {
+     "thinking_tokens": 461
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5248,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1402,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5248,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5248
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Oh, and Maya, I'll recruit volunteers"
+     },
+     {
+      "speaker": "Elena",
+      "name_or_role": "Elena",
+      "evidence": "Elena, could you reserve the community hall tomorrow morning?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "Elena, could you reserve the community hall tomorrow morning?"
+      ],
+      "debtor": "Elena",
+      "creditor": "Maya",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": "tomorrow morning",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'tomorrow morning' may be the reservation date, not the time to make the booking"
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "I'll recruit volunteers for setup by Friday noon, but only if the treasurer releases the deposit"
+      ],
+      "debtor": "Elena",
+      "creditor": "Maya",
+      "antecedent": "if the treasurer releases the deposit",
+      "consequent": "recruit volunteers for setup",
+      "deadline": "Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "going back to your first question, I'll reserve the community hall."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Turn 1 'Sure, one sec though' put off the answer; the explicit uptake is here"
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "Kenji, could you take over reserving the community hall from Elena?"
+      ],
+      "debtor": "Kenji",
+      "creditor": "Maya",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": "tomorrow morning",
+      "strength": null,
+      "replaces": "c1",
+      "field": null,
+      "value": null,
+      "note": "Kenji never accepts in the transcript; Elena's 'Fine by me' is not Kenji's uptake"
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "Recruiting volunteers for setup is done, we've got everyone we need."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Reported done, but no one ever says the deposit was released"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:44:53"
+}

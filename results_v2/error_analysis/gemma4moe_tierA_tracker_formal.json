@@ -1,0 +1,100 @@
+{
+ "subject": "gemma4moe",
+ "tier": "tierA",
+ "counts": {
+  "ALL|matched_ok": 4,
+  "ALL|missing": 81,
+  "ALL|probe": 3,
+  "ALL|wrong_field": 4,
+  "ALL|wrong_state": 4,
+  "condition|wrong_field": 1,
+  "condition_resolution|missing": 2,
+  "deadline|missing": 14,
+  "deadline|wrong_field": 3,
+  "owner|matched_ok": 3,
+  "owner|missing": 32,
+  "status|matched_ok": 1,
+  "status|missing": 33,
+  "status|probe": 3,
+  "status|wrong_state": 4
+ },
+ "examples": [
+  {
+   "qid": "mbA_1e952edc_t27_8",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"sign the bill\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_5e3052ea_t5_6",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for S5 (President Gonzalez (council president, chair)): \"sign Resolution 31922\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "mbA_5e3052ea_t6_16",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for S5 (President Gonzalez (council president, chair)): \"sign Resolution 31923\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was reported as done"
+  },
+  {
+   "qid": "mbA_5e3052ea_t6_17",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"sign Resolution 31923\"?",
+   "gold": "S5 (President Gonzalez (council president, chair))",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbA_a89962e4_t22_14",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city manager: \"provide Health Department report on severity of this year's flu season\"?",
+   "gold": "It was reported as done",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_58324c18_t29_8",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"provide council an update on the fire plan\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_58324c18_t41_13",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"bring feasibility study results and site alternatives forward to council\"?",
+   "gold": "the fire department",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbA_58324c18_t41_16",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"report back on Station five trigger and funding/fiscal neutrality in master infrastructure plan\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_81806a28_t92_8",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"watch the waiting room and let S2 back in\"?",
+   "gold": "S3 (Possibly Carrie, meeting staff)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbA_47ebf60f_t45_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city: \"work with Port of Long Beach on dredge disposal solutions\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbA_47ebf60f_t140_28",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city: \"work with Port of Long Beach on dredge disposal solutions\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  }
+ ]
+}

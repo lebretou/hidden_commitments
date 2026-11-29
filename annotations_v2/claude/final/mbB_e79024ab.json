@@ -1,0 +1,130 @@
+{
+ "conversation_id": "mbB_e79024ab",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "d9098316e96a0cfd7572f75a883bc057dca41d0705e5614b894597588213c458",
+ "participants": [
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Bagshaw",
+   "evidence": "Councilmember Bagshaw will move to further amend the resolution"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "The motion carries the resolution is adopted and the chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 31669",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S3 identified as Bagshaw by inference: S0 announces her amendment and S3 then presents it."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 31669",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "The motion carries the resolution is adopted and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 7.94845387712121,
+   "cost_usd": 0.067914,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6840,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 648,
+    "output_tokens_details": {
+     "thinking_tokens": 354
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6840,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 648,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6840,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6840
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Bagshaw",
+      "evidence": "Councilmember Bagshaw will move to further amend the resolution"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "The motion carries the resolution is adopted and the chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Resolution 31669",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S3 identified as Bagshaw by inference: S0 announces her amendment and S3 then presents it."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:48:54"
+}

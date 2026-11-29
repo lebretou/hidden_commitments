@@ -1,0 +1,173 @@
+{
+ "conversation_id": "mbB_608a3586",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Madam Chair",
+   "evidence": "Thank you, Madam Chair."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "John Risha, chief policy officer",
+   "evidence": "John Risha stopped King County Council today"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Gossett (also transcribed Garcia/Garza/Gardner)",
+   "evidence": "Thank you, Mr. Gosset."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Lambert (diarization also merges Ms. Jacobs and roll call)",
+   "evidence": "Councilmember Lambert."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember McDermott",
+   "evidence": "Councilmember McDermott."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 49,
+   "evidence": [
+    "the amended version will be available probably within a day or so, depending upon processing time"
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "make the amended version of the ordinance available online",
+   "deadline": "within a day or so",
+   "strength": "tentative",
+   "note": "Borderline: may be a processing forecast rather than an undertaking. It answers S3's question, so S3 is the creditor. 'City staff' is the rule-16 default because the processing office is not named."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "make the amended version of the ordinance available online",
+   "deadline": "within a day or so",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 49,
+   "evidence": [
+    "the amended version will be available probably within a day or so, depending upon processing time"
+   ],
+   "history": [],
+   "states": [
+    [
+     49,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 25.804451572243124,
+   "cost_usd": 0.123502,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 11096,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1725,
+    "output_tokens_details": {
+     "thinking_tokens": 504
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 11096,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1725,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 11096,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 11096
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Madam Chair",
+      "evidence": "Thank you, Madam Chair."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "John Risha, chief policy officer",
+      "evidence": "John Risha stopped King County Council today"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Gossett (also transcribed Garcia/Garza/Gardner)",
+      "evidence": "Thank you, Mr. Gosset."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Lambert (diarization also merges Ms. Jacobs and roll call)",
+      "evidence": "Councilmember Lambert."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember McDermott",
+      "evidence": "Councilmember McDermott."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 49,
+      "evidence": [
+       "the amended version will be available probably within a day or so, depending upon processing time"
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "make the amended version of the ordinance available online",
+      "deadline": "within a day or so",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Borderline: may be a processing forecast rather than an undertaking. It answers S3's question, so S3 is the creditor. 'City staff' is the rule-16 default because the processing office is not named."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:10:42"
+}

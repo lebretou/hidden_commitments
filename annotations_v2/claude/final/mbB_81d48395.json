@@ -1,0 +1,180 @@
+{
+ "conversation_id": "mbB_81d48395",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "98f22509e8804e5527f27e93ee0b63e4ea6f177b0a04e2394ef04c8b76bb65fd",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Council President."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Hines",
+   "evidence": "Thank you, Councilmember Hines."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Crystal Porter, IDEAS Program Manager, Denver Human Services",
+   "evidence": "My name is Crystal Porter. I am the IDEAS Program Manager with Denver Human Services."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember Ortega",
+   "evidence": "Next up in the queue, we have Councilmember Ortega."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Kenny",
+   "evidence": "Next up, we have Councilmember Kenny."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Flynn",
+   "evidence": "Councilmember Kinney, Councilmember Flynn."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 68,
+   "evidence": [
+    "We are hoping to start services in the beginning of October"
+   ],
+   "debtor": "Denver Human Services",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "start START model services",
+   "deadline": "beginning of October",
+   "strength": "tentative",
+   "note": "Speaker S4 diarization is mixed; this turn is plausibly Crystal Porter of Denver Human Services."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Denver Human Services",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "start START model services",
+   "deadline": "beginning of October",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 68,
+   "evidence": [
+    "We are hoping to start services in the beginning of October"
+   ],
+   "history": [],
+   "states": [
+    [
+     68,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 11.322218289133161,
+   "cost_usd": 0.08983000000000001,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8392,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1123,
+    "output_tokens_details": {
+     "thinking_tokens": 563
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8392,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1123,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8392,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8392
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Council President."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Hines",
+      "evidence": "Thank you, Councilmember Hines."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Crystal Porter, IDEAS Program Manager, Denver Human Services",
+      "evidence": "My name is Crystal Porter. I am the IDEAS Program Manager with Denver Human Services."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember Ortega",
+      "evidence": "Next up in the queue, we have Councilmember Ortega."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Kenny",
+      "evidence": "Next up, we have Councilmember Kenny."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Flynn",
+      "evidence": "Councilmember Kinney, Councilmember Flynn."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 68,
+      "evidence": [
+       "We are hoping to start services in the beginning of October"
+      ],
+      "debtor": "Denver Human Services",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "start START model services",
+      "deadline": "beginning of October",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker S4 diarization is mixed; this turn is plausibly Crystal Porter of Denver Human Services."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:51:55"
+}

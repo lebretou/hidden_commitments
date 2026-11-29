@@ -1,0 +1,228 @@
+{
+ "conversation_id": "syn2_0102",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "23844e3556a5f657a8e02e7a64a2fc7be88f0224130e39ca47c9f3e155d8e002",
+ "participants": [
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Okay Grace, I'll take care of it."
+  },
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Yeah, I agree with Omar, the folk band went over really well."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "I'll reserve the community hall for us, so you can cross that one off your list."
+   ],
+   "debtor": "Jonah",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "I'm not going to be able to reserve the community hall after all, so I'm taking that back."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "Ben, I'll get the ticketing page set up by the 15th."
+   ],
+   "debtor": "Grace",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "note": "Ben is addressed but is not a speaker in the transcript."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Jonah",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "I'll reserve the community hall for us, so you can cross that one off your list.",
+    "I'm not going to be able to reserve the community hall after all, so I'm taking that back."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "active"
+    ],
+    [
+     2,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Grace",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "Ben, I'll get the ticketing page set up by the 15th."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 8.425557204056531,
+   "cost_usd": 0.059894,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5230,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 891,
+    "output_tokens_details": {
+     "thinking_tokens": 320
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5230,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 891,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5230,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5230
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Okay Grace, I'll take care of it."
+     },
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Yeah, I agree with Omar, the folk band went over really well."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "I'll reserve the community hall for us, so you can cross that one off your list."
+      ],
+      "debtor": "Jonah",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "I'm not going to be able to reserve the community hall after all, so I'm taking that back."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "Ben, I'll get the ticketing page set up by the 15th."
+      ],
+      "debtor": "Grace",
+      "creditor": "Ben",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Ben is addressed but is not a speaker in the transcript."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:37:29"
+}

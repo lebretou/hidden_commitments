@@ -1,0 +1,365 @@
+{
+ "conversation_id": "syn2_0048",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "a52c0f4d88d3f449dc0b372709d7a85905e40a96dc943fbf44f94cabc75f4de0",
+ "participants": [
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Marcus: Okay, before we dive in"
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Kenji, I'll get in touch with the local band by Monday"
+  },
+  {
+   "speaker": "Priya",
+   "name_or_role": "Priya",
+   "evidence": "Priya, I'll post the event on social media for you"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "Kenji, I'll get in touch with the local band by Monday, I promise."
+   ],
+   "debtor": "Marcus",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "get in touch with the local band",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "I'm not going to be able to contact the local band after all"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "Priya, I'll post the event on social media for you, but only if the weather forecast comes back clear."
+   ],
+   "debtor": "Kenji",
+   "creditor": "Priya",
+   "antecedent": "if the weather forecast comes back clear",
+   "consequent": "post the event on social media",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "the forecast is clear for the whole weekend. Sunshine all the way."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 6,
+   "evidence": [
+    "And Marcus, I'll apply for the street-closure permit tomorrow morning."
+   ],
+   "debtor": "Kenji",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 7,
+   "evidence": [
+    "I'll get the street-closure permit application in by Thursday instead of tomorrow morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Marcus",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "get in touch with the local band",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "Kenji, I'll get in touch with the local band by Monday, I promise.",
+    "I'm not going to be able to contact the local band after all"
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "active"
+    ],
+    [
+     2,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Kenji",
+   "creditor": "Priya",
+   "antecedent": "if the weather forecast comes back clear",
+   "consequent": "post the event on social media",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Priya, I'll post the event on social media for you, but only if the weather forecast comes back clear.",
+    "the forecast is clear for the whole weekend. Sunshine all the way."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "conditional"
+    ],
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Kenji",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "And Marcus, I'll apply for the street-closure permit tomorrow morning.",
+    "I'll get the street-closure permit application in by Thursday instead of tomorrow morning."
+   ],
+   "history": [
+    {
+     "turn": 7,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "tomorrow morning",
+     "new": "by Thursday"
+    }
+   ],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 7.985921062994748,
+   "cost_usd": 0.061746,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5209,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 992,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5209,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 992,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5209,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5209
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Marcus: Okay, before we dive in"
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Kenji, I'll get in touch with the local band by Monday"
+     },
+     {
+      "speaker": "Priya",
+      "name_or_role": "Priya",
+      "evidence": "Priya, I'll post the event on social media for you"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "Kenji, I'll get in touch with the local band by Monday, I promise."
+      ],
+      "debtor": "Marcus",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "get in touch with the local band",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "I'm not going to be able to contact the local band after all"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "Priya, I'll post the event on social media for you, but only if the weather forecast comes back clear."
+      ],
+      "debtor": "Kenji",
+      "creditor": "Priya",
+      "antecedent": "if the weather forecast comes back clear",
+      "consequent": "post the event on social media",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "the forecast is clear for the whole weekend. Sunshine all the way."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 6,
+      "evidence": [
+       "And Marcus, I'll apply for the street-closure permit tomorrow morning."
+      ],
+      "debtor": "Kenji",
+      "creditor": "Marcus",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 7,
+      "evidence": [
+       "I'll get the street-closure permit application in by Thursday instead of tomorrow morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:35:07"
+}

@@ -1,0 +1,364 @@
+{
+ "id": "syn2_0318",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Grace",
+   "text": "Okay, before we go any further, Rosa, could you fix the tokenizer bug? It's still splitting the hyphenated compounds weirdly and it's messing up the eval numbers."
+  },
+  {
+   "turn": 1,
+   "speaker": "Rosa",
+   "text": "Yeah, sure, I'll fix the tokenizer bug. I think I already know roughly where it's going wrong."
+  },
+  {
+   "turn": 2,
+   "speaker": "Rosa",
+   "text": "Oh, and on the travel side, the flights to Lisbon got way more expensive this week. Most of us seem to be landing the Sunday before, and the hotel near the venue is basically full, so people are ending up across the river."
+  },
+  {
+   "turn": 3,
+   "speaker": "Rosa",
+   "text": "Grace, I'll try to get the reimbursement forms over to you by Friday noon, but honestly no guarantees. It depends on whether finance gets back to me about the receipts."
+  },
+  {
+   "turn": 4,
+   "speaker": "Grace",
+   "text": "Speaking of conferences, I went to that talk on retrieval-augmented evaluation last week. The speaker was great, kind of provocative, and the Q&A got pretty heated near the end."
+  },
+  {
+   "turn": 5,
+   "speaker": "Priya",
+   "text": "Rosa, sorry to pile on, but would you be able to review the camera-ready PDF? I'd just like a second pair of eyes on it."
+  },
+  {
+   "turn": 6,
+   "speaker": "Rosa",
+   "text": "Ha, no worries. Oh, totally unrelated, but did anyone see that preprint on sparse attention distillation that came out yesterday? Their scaling plots look kind of wild."
+  },
+  {
+   "turn": 7,
+   "speaker": "Rosa",
+   "text": "But yes, Priya, I'll review the camera-ready PDF, that's no problem."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Grace",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 0,
+    "evidence": [
+     "Rosa, could you fix the tokenizer bug?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 1,
+    "evidence": [
+     "Yeah, sure, I'll fix the tokenizer bug."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Grace",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "tentative",
+    "turn": 3,
+    "evidence": [
+     "I'll try to get the reimbursement forms over to you by Friday noon"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Rosa",
+    "creditor": "Priya",
+    "consequent": "review the camera-ready PDF",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 5,
+    "evidence": [
+     "would you be able to review the camera-ready PDF?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7,
+    "evidence": [
+     "I'll review the camera-ready PDF, that's no problem."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "Rosa, could you fix the tokenizer bug?",
+     "Yeah, sure, I'll fix the tokenizer bug."
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "send the reimbursement forms",
+    "deadline": "by Friday noon",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll try to get the reimbursement forms over to you by Friday noon"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Rosa",
+    "creditor": "Priya",
+    "antecedent": null,
+    "consequent": "review the camera-ready PDF",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "would you be able to review the camera-ready PDF?",
+     "I'll review the camera-ready PDF, that's no problem."
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.417140782810748,
+  "cost_usd": 0.025653799999999997,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0318",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Priya",
+   "Grace",
+   "Rosa",
+   "Malik"
+  ],
+  "specs": [
+   {
+    "speaker": "Grace",
+    "kind": "EVENT",
+    "spec": "Asks Rosa to fix the tokenizer bug. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Rosa",
+     "creditor": "Grace",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"fix the tokenizer bug\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Talks about conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to send the reimbursement forms by Friday noon, clearly hedged and not a firm promise, addressed to Grace.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Rosa",
+     "creditor": "Grace",
+     "consequent": "send the reimbursement forms",
+     "antecedent": null,
+     "deadline": "by Friday noon",
+     "strength": "tentative",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Talks about a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Asks Rosa to review the camera-ready PDF. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Rosa",
+     "creditor": "Priya",
+     "consequent": "review the camera-ready PDF",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an interesting new preprint. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"review the camera-ready PDF\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 7
+    },
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Grace",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 0
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Grace",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "tentative",
+    "turn": 3
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Rosa",
+    "creditor": "Priya",
+    "consequent": "review the camera-ready PDF",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 5
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7
+   }
+  ]
+ }
+}

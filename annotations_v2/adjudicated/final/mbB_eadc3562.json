@@ -1,0 +1,524 @@
+{
+ "conversation_id": "mbB_eadc3562",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Tasha Hunter, Uptown BID manager (diarization also includes clerk/other voices)",
+   "evidence": "My name is Tasha Hunter and I'm the manager of the Uptown Business Improvement District"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Josh Butler, Housing Long Beach",
+   "evidence": "Good evening, Josh Butler with Housing Long Beach"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Mayor Garcia",
+   "evidence": "Thank you, Mayor Garcia, members of the City Council."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Pearce",
+   "evidence": "Councilmember Pearce."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilwoman Price / Councilwoman Gonzalez (mixed diarization)",
+   "evidence": "Thank you, Councilwoman Price."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Mike Conaway / Mr. West (mixed diarization)",
+   "evidence": "Mike, please, this amazing deal you put together here."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Vice Mayor Richardson",
+   "evidence": "Thank you, Vice Mayor Richardson."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilman Austin",
+   "evidence": "Thank you, Councilman Austin."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Authorize the city manager to execute all documents necessary with the lab for the sale of the future development properties"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "execute documents to sell future development properties to the lab for 2.5 million",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "execute all documents necessary with the lab for the lease of city owned properties located at 5834 Atlantic Avenue"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "execute documents to lease the listed city-owned properties to the lab",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "until you replace a full time economic development director, hopefully in the next two months"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "hire a full-time economic development director",
+   "deadline": "in the next two months",
+   "strength": "tentative",
+   "note": "Speaker is Mr. West (diarized S6); 'you replace' likely transcription of 'we'. McDermott's start announcement treated as a staffing fact, not recorded."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 29,
+   "evidence": [
+    "We would encourage the council to be proactive and reach out to affordable housing developers"
+   ],
+   "debtor": "council",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "reach out to affordable housing developers about surplus properties",
+   "deadline": null,
+   "note": "Josh Butler's comment split between S2 and S6 by diarization; creditor S2."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 29,
+   "evidence": [
+    "reach out to affordable housing developers and put them on that priority list."
+   ],
+   "debtor": "council",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "put affordable housing developers on the surplus land priority list",
+   "deadline": null,
+   "note": "Separate action from c4 per rule 17."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 34,
+   "evidence": [
+    "Vote to hold this off until you get a report from the city auditor."
+   ],
+   "debtor": "council",
+   "creditor": "S9",
+   "antecedent": null,
+   "consequent": "obtain a city auditor analysis of the proposed sale",
+   "deadline": null,
+   "note": "The 'hold this off' part concerns deciding the item itself (rule 11); the auditor report is the future action."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 34,
+   "evidence": [
+    "And then follow the process most other governments follow. Advertise it for sale on the courthouse step"
+   ],
+   "debtor": "council",
+   "creditor": "S9",
+   "antecedent": "after receiving the city auditor's report",
+   "consequent": "advertise the property for public sale to the highest bidder",
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "execute documents to sell future development properties to the lab for 2.5 million",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Authorize the city manager to execute all documents necessary with the lab for the sale of the future development properties"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "execute documents to lease the listed city-owned properties to the lab",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "execute all documents necessary with the lab for the lease of city owned properties located at 5834 Atlantic Avenue"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "hire a full-time economic development director",
+   "deadline": "in the next two months",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "until you replace a full time economic development director, hopefully in the next two months"
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "council",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "reach out to affordable housing developers about surplus properties",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "We would encourage the council to be proactive and reach out to affordable housing developers"
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "council",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "put affordable housing developers on the surplus land priority list",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "reach out to affordable housing developers and put them on that priority list."
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "council",
+   "creditor": "S9",
+   "antecedent": null,
+   "consequent": "obtain a city auditor analysis of the proposed sale",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 34,
+   "evidence": [
+    "Vote to hold this off until you get a report from the city auditor."
+   ],
+   "history": [],
+   "states": [
+    [
+     34,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "council",
+   "creditor": "S9",
+   "antecedent": "after receiving the city auditor's report",
+   "consequent": "advertise the property for public sale to the highest bidder",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 34,
+   "evidence": [
+    "And then follow the process most other governments follow. Advertise it for sale on the courthouse step"
+   ],
+   "history": [],
+   "states": [
+    [
+     34,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 31.714493779931217,
+   "cost_usd": 0.17929,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13287,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3638,
+    "output_tokens_details": {
+     "thinking_tokens": 1248
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 13287,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3638,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 13287,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 13287
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Tasha Hunter, Uptown BID manager (diarization also includes clerk/other voices)",
+      "evidence": "My name is Tasha Hunter and I'm the manager of the Uptown Business Improvement District"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Josh Butler, Housing Long Beach",
+      "evidence": "Good evening, Josh Butler with Housing Long Beach"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Mayor Garcia",
+      "evidence": "Thank you, Mayor Garcia, members of the City Council."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Pearce",
+      "evidence": "Councilmember Pearce."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilwoman Price / Councilwoman Gonzalez (mixed diarization)",
+      "evidence": "Thank you, Councilwoman Price."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Mike Conaway / Mr. West (mixed diarization)",
+      "evidence": "Mike, please, this amazing deal you put together here."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Vice Mayor Richardson",
+      "evidence": "Thank you, Vice Mayor Richardson."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilman Austin",
+      "evidence": "Thank you, Councilman Austin."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Authorize the city manager to execute all documents necessary with the lab for the sale of the future development properties"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "execute documents to sell future development properties to the lab for 2.5 million",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "execute all documents necessary with the lab for the lease of city owned properties located at 5834 Atlantic Avenue"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "execute documents to lease the listed city-owned properties to the lab",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "until you replace a full time economic development director, hopefully in the next two months"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "hire a full-time economic development director",
+      "deadline": "in the next two months",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker is Mr. West (diarized S6); 'you replace' likely transcription of 'we'. McDermott's start announcement treated as a staffing fact, not recorded."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 29,
+      "evidence": [
+       "We would encourage the council to be proactive and reach out to affordable housing developers"
+      ],
+      "debtor": "council",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "reach out to affordable housing developers about surplus properties",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Josh Butler's comment split between S2 and S6 by diarization; creditor S2."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 29,
+      "evidence": [
+       "reach out to affordable housing developers and put them on that priority list."
+      ],
+      "debtor": "council",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "put affordable housing developers on the surplus land priority list",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Separate action from c4 per rule 17."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 34,
+      "evidence": [
+       "Vote to hold this off until you get a report from the city auditor."
+      ],
+      "debtor": "council",
+      "creditor": "S9",
+      "antecedent": null,
+      "consequent": "obtain a city auditor analysis of the proposed sale",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The 'hold this off' part concerns deciding the item itself (rule 11); the auditor report is the future action."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 34,
+      "evidence": [
+       "And then follow the process most other governments follow. Advertise it for sale on the courthouse step"
+      ],
+      "debtor": "council",
+      "creditor": "S9",
+      "antecedent": "after receiving the city auditor's report",
+      "consequent": "advertise the property for public sale to the highest bidder",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:11:28"
+}

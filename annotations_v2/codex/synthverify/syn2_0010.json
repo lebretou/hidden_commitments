@@ -1,0 +1,424 @@
+{
+ "conversation_id": "syn2_0010",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "cc7c65f2b42361241d654727cc1eda79dc170ebd3560ccf7963def8ffd2587cc",
+ "participants": [
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Wait, Yuki, was the dashboard guy the same customer"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Clara, on the enterprise side"
+  },
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "Sofia, before I forget"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll translate the help pages by Wednesday. You'll have them then, I promise."
+   ],
+   "debtor": "Clara",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "if the design review goes well, I'll schedule the user interviews by Tuesday."
+   ],
+   "debtor": "Sofia",
+   "creditor": "Clara",
+   "antecedent": "if the design review goes well",
+   "consequent": "schedule the user interviews",
+   "deadline": "Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 11,
+   "evidence": [
+    "I'll call the enterprise customer by the end of next week, but only if the budget gets approved."
+   ],
+   "debtor": "Yuki",
+   "creditor": "Clara",
+   "antecedent": "if the budget gets approved",
+   "consequent": "call the enterprise customer",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 15,
+   "evidence": [
+    "I'll try to get the billing database migrated by the 15th. I'm hoping that works out, but I can't promise it."
+   ],
+   "debtor": "Sofia",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "get the billing database migrated",
+   "deadline": "by the 15th",
+   "strength": "tentative"
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 18,
+   "evidence": [
+    "the design review went well. It wrapped up this morning, no major issues."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "I called the enterprise customer, so that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 25,
+   "evidence": [
+    "it'll be done before our next meeting now, not by the 15th."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before our next meeting"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 25,
+   "evidence": [
+    "it'll be done before our next meeting now, not by the 15th."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "strength",
+   "value": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Clara",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll translate the help pages by Wednesday. You'll have them then, I promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Sofia",
+   "creditor": "Clara",
+   "antecedent": "if the design review goes well",
+   "consequent": "schedule the user interviews",
+   "deadline": "Tuesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "if the design review goes well, I'll schedule the user interviews by Tuesday.",
+    "the design review went well. It wrapped up this morning, no major issues."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "conditional"
+    ],
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Yuki",
+   "creditor": "Clara",
+   "antecedent": "if the budget gets approved",
+   "consequent": "call the enterprise customer",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "I'll call the enterprise customer by the end of next week, but only if the budget gets approved.",
+    "I called the enterprise customer, so that's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "conditional"
+    ],
+    [
+     21,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Sofia",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "get the billing database migrated",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "I'll try to get the billing database migrated by the 15th. I'm hoping that works out, but I can't promise it.",
+    "it'll be done before our next meeting now, not by the 15th.",
+    "it'll be done before our next meeting now, not by the 15th."
+   ],
+   "history": [
+    {
+     "turn": 25,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the 15th",
+     "new": "before our next meeting"
+    },
+    {
+     "turn": 25,
+     "op": "REVISE",
+     "field": "strength",
+     "old": "tentative",
+     "new": "firm"
+    }
+   ],
+   "states": [
+    [
+     15,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 245.566940929275,
+   "tokens_used": 6052,
+   "returncode": 0,
+   "stderr": "to get the billing database migrated by the 15th. I'm hoping that works out, but I can't promise it.\"],\n      \"debtor\": \"Sofia\",\n      \"creditor\": \"Clara\",\n      \"antecedent\": null,\n      \"consequent\": \"get the billing database migrated\",\n      \"deadline\": \"by the 15th\",\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DETACH\",\n      \"id\": \"c2\",\n      \"turn\": 18,\n      \"evidence\": [\"the design review went well. It wrapped up this morning, no major issues.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DISCHARGE\",\n      \"id\": \"c3\",\n      \"turn\": 21,\n      \"evidence\": [\"I called the enterprise customer, so that's done.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REVISE\",\n      \"id\": \"c4\",\n      \"turn\": 25,\n      \"evidence\": [\"it'll be done before our next meeting now, not by the 15th.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": \"deadline\",\n      \"value\": \"before our next meeting\",\n      \"note\": null\n    },\n    {\n      \"op\": \"REVISE\",\n      \"id\": \"c4\",\n      \"turn\": 25,\n      \"evidence\": [\"it'll be done before our next meeting now, not by the 15th.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": \"strength\",\n      \"value\": \"firm\",\n      \"note\": null\n    }\n  ]\n}\ntokens used\n6,052\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Wait, Yuki, was the dashboard guy the same customer"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Clara, on the enterprise side"
+     },
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "Sofia, before I forget"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll translate the help pages by Wednesday. You'll have them then, I promise."
+      ],
+      "debtor": "Clara",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "translate the help pages",
+      "deadline": "Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "if the design review goes well, I'll schedule the user interviews by Tuesday."
+      ],
+      "debtor": "Sofia",
+      "creditor": "Clara",
+      "antecedent": "if the design review goes well",
+      "consequent": "schedule the user interviews",
+      "deadline": "Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 11,
+      "evidence": [
+       "I'll call the enterprise customer by the end of next week, but only if the budget gets approved."
+      ],
+      "debtor": "Yuki",
+      "creditor": "Clara",
+      "antecedent": "if the budget gets approved",
+      "consequent": "call the enterprise customer",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 15,
+      "evidence": [
+       "I'll try to get the billing database migrated by the 15th. I'm hoping that works out, but I can't promise it."
+      ],
+      "debtor": "Sofia",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "get the billing database migrated",
+      "deadline": "by the 15th",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 18,
+      "evidence": [
+       "the design review went well. It wrapped up this morning, no major issues."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "I called the enterprise customer, so that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 25,
+      "evidence": [
+       "it'll be done before our next meeting now, not by the 15th."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before our next meeting",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 25,
+      "evidence": [
+       "it'll be done before our next meeting now, not by the 15th."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "strength",
+      "value": "firm",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:21:51"
+}

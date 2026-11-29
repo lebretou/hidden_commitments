@@ -1,0 +1,259 @@
+{
+ "conversation_id": "mbB_e653e887",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "2bde76316ee3a82dc39951966175df3f3f28e5cb9c8fa6c2990e57f422705172",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "John Gross, Director of Financial Management",
+   "evidence": "This is John GROSS. I can continue this."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Grace, budget manager",
+   "evidence": "This is Greece. This is the first performance report"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "the clerk",
+   "evidence": "Madam Court."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "The Budget Office, under the direction of the city manager, will develop a plan to address the situation"
+   ],
+   "debtor": "the Budget Office",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop a plan, possibly multi-year, to address the projected budget shortfall",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "We will continue to update our projections and update City Council on new development strategies and actions being taken"
+   ],
+   "debtor": "Financial Management",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "update projections and update City Council on strategies and actions taken",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S0 diarization merges the mayor, city manager and John Gross; here it is John Gross speaking for Financial Management."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 24,
+   "evidence": [
+    "before we completely cancel any projects that, you know, you'll get a report from us on, on what our recommendations are"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "before completely cancelling any major projects",
+   "consequent": "give council a report with recommendations so council can weigh in",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Speaker seems to be the city manager (diarized as S0) answering the councilmember."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the Budget Office",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop a plan, possibly multi-year, to address the projected budget shortfall",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "The Budget Office, under the direction of the city manager, will develop a plan to address the situation"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Financial Management",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "update projections and update City Council on strategies and actions taken",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "We will continue to update our projections and update City Council on new development strategies and actions being taken"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "before completely cancelling any major projects",
+   "consequent": "give council a report with recommendations so council can weigh in",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "before we completely cancel any projects that, you know, you'll get a report from us on, on what our recommendations are"
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.137161382939667,
+   "cost_usd": 0.101134,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8410,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1681,
+    "output_tokens_details": {
+     "thinking_tokens": 958
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8410,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1681,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8410,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8410
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "John Gross, Director of Financial Management",
+      "evidence": "This is John GROSS. I can continue this."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Grace, budget manager",
+      "evidence": "This is Greece. This is the first performance report"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "the clerk",
+      "evidence": "Madam Court."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "The Budget Office, under the direction of the city manager, will develop a plan to address the situation"
+      ],
+      "debtor": "the Budget Office",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "develop a plan, possibly multi-year, to address the projected budget shortfall",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "We will continue to update our projections and update City Council on new development strategies and actions being taken"
+      ],
+      "debtor": "Financial Management",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "update projections and update City Council on strategies and actions taken",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S0 diarization merges the mayor, city manager and John Gross; here it is John Gross speaking for Financial Management."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 24,
+      "evidence": [
+       "before we completely cancel any projects that, you know, you'll get a report from us on, on what our recommendations are"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "before completely cancelling any major projects",
+      "consequent": "give council a report with recommendations so council can weigh in",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker seems to be the city manager (diarized as S0) answering the councilmember."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:50:14"
+}

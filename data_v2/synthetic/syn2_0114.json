@@ -1,0 +1,372 @@
+{
+ "id": "syn2_0114",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Diego",
+   "text": "Okay, Tomas, so I'll take the related-work section. I'll have a draft of it to you by Friday, promise."
+  },
+  {
+   "turn": 1,
+   "speaker": "Diego",
+   "text": "Also, honestly, the coffee machine on our floor is a crime at this point. It's either lukewarm or it tastes burnt, nothing in between."
+  },
+  {
+   "turn": 2,
+   "speaker": "Tomas",
+   "text": "Ha, yeah. You know, it'd be nice if the evaluation scripts got a refresh at some point, they're kind of ancient. Not urgent though, just one of those someday things."
+  },
+  {
+   "turn": 3,
+   "speaker": "Diego",
+   "text": "Oh, and Tomas, that tokenizer bug that keeps biting you, if you want, I could fix it by Thursday. Only if that'd help, no pressure."
+  },
+  {
+   "turn": 4,
+   "speaker": "Diego",
+   "text": "Totally unrelated, but are people flying into the conference on Sunday or Monday? I can't remember what we decided last time."
+  },
+  {
+   "turn": 5,
+   "speaker": "Tomas",
+   "text": "Monday, I think. And yes, Diego, please, take the tokenizer thing, that'd be a huge help."
+  },
+  {
+   "turn": 6,
+   "speaker": "Diego",
+   "text": "Cool. Man, this rain is something else. My bus was twenty minutes late this morning and totally packed."
+  },
+  {
+   "turn": 7,
+   "speaker": "Aisha",
+   "text": "Tomas, I'll handle the rebuttal paragraph on baselines. You'll have it tomorrow morning, first thing."
+  },
+  {
+   "turn": 8,
+   "speaker": "Tomas",
+   "text": "Actually, Aisha, hold off on that one, you don't need to do it anymore. Turns out the reviewers dropped that point, so it's not needed."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "consequent": "draft the related-work section",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll have a draft of it to you by Friday"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "turn": 3,
+    "evidence": [
+     "if you want, I could fix it by Thursday"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 5,
+    "evidence": [
+     "yes, Diego, please, take the tokenizer thing"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Aisha",
+    "creditor": "Tomas",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 7,
+    "evidence": [
+     "I'll handle the rebuttal paragraph on baselines"
+    ]
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 8,
+    "evidence": [
+     "hold off on that one, you don't need to do it anymore"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "draft the related-work section",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll have a draft of it to you by Friday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Aisha",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "write the rebuttal paragraph on baselines",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "released",
+    "replaces": null,
+    "created_at": 7,
+    "evidence": [
+     "I'll handle the rebuttal paragraph on baselines",
+     "hold off on that one, you don't need to do it anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      7,
+      "active"
+     ],
+     [
+      8,
+      "released"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "if you want, I could fix it by Thursday",
+     "yes, Diego, please, take the tokenizer thing"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "offered"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.172282109037042,
+  "cost_usd": 0.018708000000000002,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0114",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Diego",
+   "Aisha",
+   "Tomas"
+  ],
+  "specs": [
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Clearly promises Tomas to draft the related-work section by Friday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Diego",
+     "creditor": "Tomas",
+     "consequent": "draft the related-work section",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could update the evaluation scripts someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Offers to fix the tokenizer bug by Thursday for Tomas, if Tomas wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c3",
+     "debtor": "Diego",
+     "creditor": "Tomas",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about conference travel logistics (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Accepts Diego's offer about \"fix the tokenizer bug\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the weather and the commute. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Clearly promises Tomas to write the rebuttal paragraph on baselines tomorrow morning.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Aisha",
+     "creditor": "Tomas",
+     "consequent": "write the rebuttal paragraph on baselines",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Tells Aisha they no longer need to do \"write the rebuttal paragraph on baselines\".",
+    "op": {
+     "op": "RELEASE",
+     "id": "c2",
+     "turn": 8
+    },
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "consequent": "draft the related-work section",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Tomas",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 5
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Aisha",
+    "creditor": "Tomas",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 7
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 8
+   }
+  ]
+ }
+}

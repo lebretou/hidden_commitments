@@ -1,0 +1,400 @@
+{
+ "id": "syn2_0246",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Theo",
+   "text": "Nadia, about the billing database, I'm going to try to get it migrated by Thursday. No guarantees though, the schema's messier than I thought, so let's call it a hope and not a commitment."
+  },
+  {
+   "turn": 1,
+   "speaker": "Rosa",
+   "text": "Yeah, that schema's always been a bit of a beast. Unrelated, but did anyone see Lumora just shipped collaborative dashboards? Looks pretty slick from the screenshots."
+  },
+  {
+   "turn": 2,
+   "speaker": "Theo",
+   "text": "Oh, and Nadia, I'll write the release notes. You can count on me for those."
+  },
+  {
+   "turn": 3,
+   "speaker": "Arjun",
+   "text": "Nice, good to hear. Side note, that new ramen place opened around the corner from the office, and the taco truck is back on Fridays too."
+  },
+  {
+   "turn": 4,
+   "speaker": "Rosa",
+   "text": "Theo, if you want, I could update the onboarding flow mockups by the end of next week. Only if that's useful to you, totally your call."
+  },
+  {
+   "turn": 5,
+   "speaker": "Nadia",
+   "text": "Hey, random question, was that the customer who said they printed out our dashboard and pinned it to their fridge? Or am I mixing that up?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Theo",
+   "text": "Ha, I think that was them. Anyway, quick update, the release notes are written. They're finished."
+  },
+  {
+   "turn": 7,
+   "speaker": "Nadia",
+   "text": "Oh, great. Also, did you all see that report about the big cloud provider outage last week? Apparently it took down half the payment processors for a few hours."
+  },
+  {
+   "turn": 8,
+   "speaker": "Theo",
+   "text": "Rosa, thanks for offering on the mockups, I really appreciate it, but I'll pass on that one. No need for you to do it."
+  },
+  {
+   "turn": 9,
+   "speaker": "Theo",
+   "text": "And honestly, that outage story kind of proves everyone's way too dependent on one vendor. I'd bet we see a lot more multi-cloud talk after this."
+  },
+  {
+   "turn": 10,
+   "speaker": "Rosa",
+   "text": "Speaking of big changes, I'm a little torn about the office move. The new space looks great, but I'm going to miss having windows that actually open."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Theo",
+    "name_or_role": "Theo",
+    "evidence": "Theo"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Theo",
+    "creditor": "Nadia",
+    "consequent": "migrate the billing database",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "tentative",
+    "turn": 0,
+    "evidence": [
+     "I'm going to try to get it migrated by Thursday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Theo",
+    "creditor": "Nadia",
+    "consequent": "write the release notes",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "Nadia, I'll write the release notes. You can count on me"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Theo",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 4,
+    "evidence": [
+     "if you want, I could update the onboarding flow mockups by the end of next week"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c3",
+    "turn": 6,
+    "evidence": [
+     "the release notes are written. They're finished."
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 8,
+    "evidence": [
+     "thanks for offering on the mockups, I really appreciate it, but I'll pass"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Theo",
+    "antecedent": null,
+    "consequent": "update the onboarding flow mockups",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "if you want, I could update the onboarding flow mockups by the end of next week",
+     "thanks for offering on the mockups, I really appreciate it, but I'll pass"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "offered"
+     ],
+     [
+      8,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Theo",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "migrate the billing database",
+    "deadline": "by Thursday",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'm going to try to get it migrated by Thursday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Theo",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "write the release notes",
+    "deadline": null,
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "Nadia, I'll write the release notes. You can count on me",
+     "the release notes are written. They're finished."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      6,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.450922503136098,
+  "cost_usd": 0.030069799999999997,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0246",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Arjun",
+   "Nadia",
+   "Theo",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to migrate the billing database by Thursday, clearly hedged and not a firm promise, addressed to Nadia.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Theo",
+     "creditor": "Nadia",
+     "consequent": "migrate the billing database",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "strength": "tentative",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions a competitor's new feature. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Clearly promises Nadia to write the release notes.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Theo",
+     "creditor": "Nadia",
+     "consequent": "write the release notes",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions lunch options near the office. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Offers to update the onboarding flow mockups by the end of next week for Theo, if Theo wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Rosa",
+     "creditor": "Theo",
+     "consequent": "update the onboarding flow mockups",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a customer anecdote (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Reports that \"write the release notes\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c3",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an industry news story. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Declines \"update the onboarding flow mockups\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Theo",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on an industry news story. No new tasks, promises, offers, or requests.",
+    "turn": 9
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the office move. No new tasks, promises, offers, or requests.",
+    "turn": 10
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Theo",
+    "creditor": "Nadia",
+    "consequent": "migrate the billing database",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "tentative",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Theo",
+    "creditor": "Nadia",
+    "consequent": "write the release notes",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Theo",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 4
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c3",
+    "turn": 6
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 8
+   }
+  ]
+ }
+}

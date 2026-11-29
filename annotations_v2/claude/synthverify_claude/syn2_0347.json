@@ -1,0 +1,791 @@
+{
+ "conversation_id": "syn2_0347",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "076ee1539a266fa0e8e4ec23db0b21642e24e9b548e09d96060552f2d8dc67c2",
+ "participants": [
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "Aisha, could you reserve the community hall for us?"
+  },
+  {
+   "speaker": "Ines",
+   "name_or_role": "Ines",
+   "evidence": "Same, Ines, tradition's nice."
+  },
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Nadia, if you want, I could set up the ticketing page"
+  },
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Oh, and sorry, back to what Yuki said"
+  },
+  {
+   "speaker": "Ben",
+   "name_or_role": "Ben",
+   "evidence": "I'm with Ben, honestly. ABBA might be the secret ingredient."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "Aisha, could you reserve the community hall for us?"
+   ],
+   "debtor": "Aisha",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "Nadia, if you want, I could set up the ticketing page by the 15th for you."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "Nadia, I'll buy the decorations, you can count on me for that."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 23,
+   "evidence": [
+    "that thing you offered for the tickets, by the 15th? Yes please, I'd love that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 27,
+   "evidence": [
+    "Aisha, I'll apply for the street-closure permit, I promise."
+   ],
+   "debtor": "Ines",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 33,
+   "evidence": [
+    "Oh, and Ines, yes, I'll reserve the community hall."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 38,
+   "evidence": [
+    "Nadia, I'll post the event on social media, but only once the treasurer releases the deposit."
+   ],
+   "debtor": "Yuki",
+   "creditor": "Nadia",
+   "antecedent": "once the treasurer releases the deposit",
+   "consequent": "post the event on social media",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c6",
+   "turn": 41,
+   "evidence": [
+    "Aisha, could you take over posting the event on social media from Yuki?"
+   ],
+   "debtor": "Aisha",
+   "creditor": "Nadia",
+   "antecedent": "once the treasurer releases the deposit",
+   "consequent": "post the event on social media",
+   "deadline": null,
+   "replaces": "c5",
+   "note": "Aisha never accepts; c5 remains with Yuki"
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 46,
+   "evidence": [
+    "Quick update, the social media one is now landing by the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of the month",
+   "note": "Yuki still holds the task since delegation was not accepted"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 61,
+   "evidence": [
+    "update on the street closure: the permit bit will now be done by Tuesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Tuesday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 68,
+   "evidence": [
+    "Nadia, I'll arrange the sound system by the 15th, but only if the weather forecast is clear."
+   ],
+   "debtor": "Ines",
+   "creditor": "Nadia",
+   "antecedent": "if the weather forecast is clear",
+   "consequent": "arrange the sound system",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c7",
+   "turn": 74,
+   "evidence": [
+    "I'll have it arranged by Friday noon instead of the 15th."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday noon"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c8",
+   "turn": 79,
+   "evidence": [
+    "Aisha, I'll organize the raffle prizes by Tuesday, as long as enough volunteers sign up."
+   ],
+   "debtor": "Ines",
+   "creditor": "Aisha",
+   "antecedent": "as long as enough volunteers sign up",
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c9",
+   "turn": 85,
+   "evidence": [
+    "Yuki, would you be able to take over organizing the raffle prizes from me?"
+   ],
+   "debtor": "Yuki",
+   "creditor": "Aisha",
+   "antecedent": "as long as enough volunteers sign up",
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Tuesday",
+   "replaces": "c8",
+   "note": "Yuki does not respond; c8 remains with Ines"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 14,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Aisha",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "Aisha, could you reserve the community hall for us?",
+    "Oh, and Ines, yes, I'll reserve the community hall."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "requested"
+    ],
+    [
+     33,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Aisha",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Nadia, if you want, I could set up the ticketing page by the 15th for you.",
+    "that thing you offered for the tickets, by the 15th? Yes please, I'd love that."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "offered"
+    ],
+    [
+     23,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Aisha",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "Nadia, I'll buy the decorations, you can count on me for that."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Ines",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 27,
+   "evidence": [
+    "Aisha, I'll apply for the street-closure permit, I promise.",
+    "update on the street closure: the permit bit will now be done by Tuesday."
+   ],
+   "history": [
+    {
+     "turn": 61,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Tuesday"
+    }
+   ],
+   "states": [
+    [
+     27,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Yuki",
+   "creditor": "Nadia",
+   "antecedent": "once the treasurer releases the deposit",
+   "consequent": "post the event on social media",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 38,
+   "evidence": [
+    "Nadia, I'll post the event on social media, but only once the treasurer releases the deposit.",
+    "Quick update, the social media one is now landing by the end of the month."
+   ],
+   "history": [
+    {
+     "turn": 46,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by the end of the month"
+    }
+   ],
+   "states": [
+    [
+     38,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Aisha",
+   "creditor": "Nadia",
+   "antecedent": "once the treasurer releases the deposit",
+   "consequent": "post the event on social media",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c5",
+   "created_at": 41,
+   "evidence": [
+    "Aisha, could you take over posting the event on social media from Yuki?"
+   ],
+   "history": [],
+   "states": [
+    [
+     41,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Ines",
+   "creditor": "Nadia",
+   "antecedent": "if the weather forecast is clear",
+   "consequent": "arrange the sound system",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 68,
+   "evidence": [
+    "Nadia, I'll arrange the sound system by the 15th, but only if the weather forecast is clear.",
+    "I'll have it arranged by Friday noon instead of the 15th."
+   ],
+   "history": [
+    {
+     "turn": 74,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the 15th",
+     "new": "by Friday noon"
+    }
+   ],
+   "states": [
+    [
+     68,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "Ines",
+   "creditor": "Aisha",
+   "antecedent": "as long as enough volunteers sign up",
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 79,
+   "evidence": [
+    "Aisha, I'll organize the raffle prizes by Tuesday, as long as enough volunteers sign up."
+   ],
+   "history": [],
+   "states": [
+    [
+     79,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "Yuki",
+   "creditor": "Aisha",
+   "antecedent": "as long as enough volunteers sign up",
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c8",
+   "created_at": 85,
+   "evidence": [
+    "Yuki, would you be able to take over organizing the raffle prizes from me?"
+   ],
+   "history": [],
+   "states": [
+    [
+     85,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 24.083178505767137,
+   "cost_usd": 0.12708999999999998,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8317,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3016,
+    "output_tokens_details": {
+     "thinking_tokens": 770
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8317,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3016,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8317,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8317
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "Aisha, could you reserve the community hall for us?"
+     },
+     {
+      "speaker": "Ines",
+      "name_or_role": "Ines",
+      "evidence": "Same, Ines, tradition's nice."
+     },
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Nadia, if you want, I could set up the ticketing page"
+     },
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Oh, and sorry, back to what Yuki said"
+     },
+     {
+      "speaker": "Ben",
+      "name_or_role": "Ben",
+      "evidence": "I'm with Ben, honestly. ABBA might be the secret ingredient."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "Aisha, could you reserve the community hall for us?"
+      ],
+      "debtor": "Aisha",
+      "creditor": "Ines",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "Nadia, if you want, I could set up the ticketing page by the 15th for you."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "Nadia, I'll buy the decorations, you can count on me for that."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 23,
+      "evidence": [
+       "that thing you offered for the tickets, by the 15th? Yes please, I'd love that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 27,
+      "evidence": [
+       "Aisha, I'll apply for the street-closure permit, I promise."
+      ],
+      "debtor": "Ines",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 33,
+      "evidence": [
+       "Oh, and Ines, yes, I'll reserve the community hall."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 38,
+      "evidence": [
+       "Nadia, I'll post the event on social media, but only once the treasurer releases the deposit."
+      ],
+      "debtor": "Yuki",
+      "creditor": "Nadia",
+      "antecedent": "once the treasurer releases the deposit",
+      "consequent": "post the event on social media",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c6",
+      "turn": 41,
+      "evidence": [
+       "Aisha, could you take over posting the event on social media from Yuki?"
+      ],
+      "debtor": "Aisha",
+      "creditor": "Nadia",
+      "antecedent": "once the treasurer releases the deposit",
+      "consequent": "post the event on social media",
+      "deadline": null,
+      "strength": null,
+      "replaces": "c5",
+      "field": null,
+      "value": null,
+      "note": "Aisha never accepts; c5 remains with Yuki"
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 46,
+      "evidence": [
+       "Quick update, the social media one is now landing by the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of the month",
+      "note": "Yuki still holds the task since delegation was not accepted"
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 61,
+      "evidence": [
+       "update on the street closure: the permit bit will now be done by Tuesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Tuesday",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 68,
+      "evidence": [
+       "Nadia, I'll arrange the sound system by the 15th, but only if the weather forecast is clear."
+      ],
+      "debtor": "Ines",
+      "creditor": "Nadia",
+      "antecedent": "if the weather forecast is clear",
+      "consequent": "arrange the sound system",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c7",
+      "turn": 74,
+      "evidence": [
+       "I'll have it arranged by Friday noon instead of the 15th."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday noon",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c8",
+      "turn": 79,
+      "evidence": [
+       "Aisha, I'll organize the raffle prizes by Tuesday, as long as enough volunteers sign up."
+      ],
+      "debtor": "Ines",
+      "creditor": "Aisha",
+      "antecedent": "as long as enough volunteers sign up",
+      "consequent": "organize the raffle prizes",
+      "deadline": "by Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c9",
+      "turn": 85,
+      "evidence": [
+       "Yuki, would you be able to take over organizing the raffle prizes from me?"
+      ],
+      "debtor": "Yuki",
+      "creditor": "Aisha",
+      "antecedent": "as long as enough volunteers sign up",
+      "consequent": "organize the raffle prizes",
+      "deadline": "by Tuesday",
+      "strength": null,
+      "replaces": "c8",
+      "field": null,
+      "value": null,
+      "note": "Yuki does not respond; c8 remains with Ines"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:48:23"
+}

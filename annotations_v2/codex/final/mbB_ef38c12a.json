@@ -1,0 +1,135 @@
+{
+ "conversation_id": "mbB_ef38c12a",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "dd960699172f30a29a1e36fe272dc4795ba7a087e9e8597235062d9851dfafcc",
+ "participants": [
+  {
+   "speaker": "S2",
+   "name_or_role": "President Pro Tem",
+   "evidence": "Thank you, Mr. President. Pro Tem."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Councilwoman Ortega."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, please close voting and announce the results."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Espinosa; also diarized as Susan Lee",
+   "evidence": "It's Susan Lee from the Office of Economic Development."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilman New",
+   "evidence": "Councilman New, will you please put 1085 and 1086"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 38,
+   "evidence": [
+    "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold a public hearing on Council Bill 1022",
+   "deadline": "Monday, November 13th",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold a public hearing on Council Bill 1022",
+   "deadline": "Monday, November 13th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 38,
+   "evidence": [
+    "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+   ],
+   "history": [],
+   "states": [
+    [
+     38,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 212.98288693791255,
+   "tokens_used": 6020,
+   "returncode": 0,
+   "stderr": ".\n[34] S4: I.\n[35] S3: Mr. President.\n[36] S2: I. Madam Secretary, please close voting and announce the results.\n[37] S3: Nine eyes.\n[38] S2: Nine eyes. The resolutions have been adopted and the bills have been placed upon final consideration and do pass. Since there are no public hearings, and if there are no objections from members of council, we will not take a recess. On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022 changing the zoning classification for 2001 through 2005 East 18th Avenue in City Park West. Any protest against Council Bill 1022 must be filed with the Council offices no later than noon on Monday, November 6th.\n\ncodex\n{\n  \"participants\": [\n    {\n      \"speaker\": \"S2\",\n      \"name_or_role\": \"President Pro Tem\",\n      \"evidence\": \"Thank you, Mr. President. Pro Tem.\"\n    },\n    {\n      \"speaker\": \"S0\",\n      \"name_or_role\": \"Councilwoman Ortega\",\n      \"evidence\": \"Councilwoman Ortega.\"\n    },\n    {\n      \"speaker\": \"S3\",\n      \"name_or_role\": \"Madam Secretary\",\n      \"evidence\": \"Madam Secretary, please close voting and announce the results.\"\n    },\n    {\n      \"speaker\": \"S5\",\n      \"name_or_role\": \"Councilman Espinosa; also diarized as Susan Lee\",\n      \"evidence\": \"It's Susan Lee from the Office of Economic Development.\"\n    },\n    {\n      \"speaker\": \"S6\",\n      \"name_or_role\": \"Councilman New\",\n      \"evidence\": \"Councilman New, will you please put 1085 and 1086\"\n    }\n  ],\n  \"ops\": [\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c1\",\n      \"turn\": 38,\n      \"evidence\": [\n        \"On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022\"\n      ],\n      \"debtor\": \"council\",\n      \"creditor\": \"the public\",\n      \"antecedent\": null,\n      \"consequent\": \"hold a public hearing on Council Bill 1022\",\n      \"deadline\": \"Monday, November 13th\",\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n6,020\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S2",
+      "name_or_role": "President Pro Tem",
+      "evidence": "Thank you, Mr. President. Pro Tem."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Councilwoman Ortega."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, please close voting and announce the results."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Espinosa; also diarized as Susan Lee",
+      "evidence": "It's Susan Lee from the Office of Economic Development."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilman New",
+      "evidence": "Councilman New, will you please put 1085 and 1086"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 38,
+      "evidence": [
+       "On Monday, November 13th, Council will hold a required public hearing on Council Bill 1022"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "hold a public hearing on Council Bill 1022",
+      "deadline": "Monday, November 13th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:04:21"
+}

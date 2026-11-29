@@ -1,0 +1,115 @@
+{
+ "subject": "qwen38",
+ "tier": "tierB",
+ "counts": {
+  "ALL|matched_ok": 149,
+  "ALL|missing": 849,
+  "ALL|probe": 13,
+  "ALL|wrong_field": 56,
+  "ALL|wrong_state": 114,
+  "condition|matched_ok": 2,
+  "condition|missing": 30,
+  "condition|wrong_field": 5,
+  "condition_resolution|matched_ok": 12,
+  "condition_resolution|missing": 112,
+  "condition_resolution|wrong_state": 29,
+  "deadline|matched_ok": 21,
+  "deadline|missing": 83,
+  "deadline|wrong_field": 34,
+  "owner|matched_ok": 87,
+  "owner|missing": 313,
+  "owner|wrong_field": 17,
+  "revision|matched_ok": 2,
+  "revision|missing": 3,
+  "status|matched_ok": 25,
+  "status|missing": 308,
+  "status|probe": 13,
+  "status|wrong_state": 85
+ },
+ "examples": [
+  {
+   "qid": "mbB_26e45387_t12_2",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for the Urban Drainage and Flood Control District: \"ensure seniors have sufficient signal time to cross to the parks\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "They withdrew from it"
+  },
+  {
+   "qid": "mbB_9c7b444d_t19_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for S0 (Council President): \"return to Councilman Lopez so he can call out a bill\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbB_9c7b444d_t19_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"return to Councilman Lopez so he can call out a bill\"?",
+   "gold": "S0 (Council President)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbB_9c7b444d_t26_4",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for S0 (Council President): \"return to Councilman Lopez so he can call out a bill\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbB_9c7b444d_t26_5",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"return to Councilman Lopez so he can call out a bill\"?",
+   "gold": "S0 (Council President)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbB_aaea0d30_t7_6",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"bring any future spending of resources back to council\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbB_602c46aa_t25_25",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"work with Peterson to add worker-protection questions to his letter\"?",
+   "gold": "S0 (Council President Gonzales)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbB_25e856df_t20_3",
+   "kind": "matched_ok",
+   "q": "By when is this expected: \"report back to council on emergency lending RFP\" (the City Manager)?",
+   "gold": "in 90 days",
+   "tracker": "No time was stated"
+  },
+  {
+   "qid": "mbB_4a981721_t42_2",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for the family: \"be involved at the park: attend, plant trees, fundraisers, community day\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "mbB_4a981721_t134_6",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the family: \"be involved at the park: attend, plant trees, fundraisers, community day\"?",
+   "gold": "They committed, but only if a stated condition is met (not met yet)",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "mbB_6b65ea2b_t26_9",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for the city manager: \"submit a grant application for Spring Street and Orange Avenue backbone networks\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "mbB_5b7c529a_t53_14",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city manager and the Department of Health and Human Services: \"report back on feasibility, strategy, benefits of public health detailing campaign\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  }
+ ]
+}

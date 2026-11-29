@@ -1,0 +1,402 @@
+{
+ "id": "syn2_0315",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Kenji",
+   "text": "Yeah, fair point. Did you guys see that one of the big cloud providers just announced they're shutting down their low-code platform? Kind of wild, a lot of people built on that thing."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ben",
+   "text": "Oh wow, I hadn't heard. Anyway, Kenji, I'll set up the staging environment for you, you can count on me for that."
+  },
+  {
+   "turn": 2,
+   "speaker": "Ben",
+   "text": "Totally unrelated, but how's everyone feeling about the new standup format? Is it working better than the old round-robin thing?"
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Honestly it's fine, a bit quicker. Oh, and Ben, I'll write the release notes by Thursday, I promise."
+  },
+  {
+   "turn": 4,
+   "speaker": "Ben",
+   "text": "Thanks. Actually, Aisha, could you take over setting up the staging environment from me? My week's gotten pretty packed."
+  },
+  {
+   "turn": 5,
+   "speaker": "Aisha",
+   "text": "Before that, I keep thinking about yesterday's outage. The timeline felt kind of messy to me, we took ages to notice anything was off, and then everything happened really fast."
+  },
+  {
+   "turn": 6,
+   "speaker": "Aisha",
+   "text": "But yes, Ben, sure, I'll take over the staging environment from you."
+  },
+  {
+   "turn": 7,
+   "speaker": "Kenji",
+   "text": "Aisha, I'll get the quarterly roadmap slides ready for you by the end of the month, but only if QA passes the regression suite. If it doesn't, all bets are off."
+  },
+  {
+   "turn": 8,
+   "speaker": "Aisha",
+   "text": "Fair enough. Has anyone seen the floor plan for the new office? I heard the kitchen's way bigger, but I'm not sure about the open seating."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Kenji",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "Kenji, I'll set up the staging environment for you"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Ben",
+    "consequent": "write the release notes",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "Ben, I'll write the release notes by Thursday, I promise"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c3",
+    "debtor": "Aisha",
+    "turn": 4,
+    "evidence": [
+     "Aisha, could you take over setting up the staging environment from me?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 6,
+    "evidence": [
+     "sure, I'll take over the staging environment from you"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Aisha",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": "QA passes the regression suite",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 7,
+    "evidence": [
+     "I'll get the quarterly roadmap slides ready for you by the end of the month, but only if QA passes the regression suite"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "write the release notes",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "Ben, I'll write the release notes by Thursday, I promise"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Aisha",
+    "antecedent": "QA passes the regression suite",
+    "consequent": "prepare the quarterly roadmap slides",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 7,
+    "evidence": [
+     "I'll get the quarterly roadmap slides ready for you by the end of the month, but only if QA passes the regression suite"
+    ],
+    "history": [],
+    "states": [
+     [
+      7,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "set up the staging environment",
+    "deadline": null,
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Kenji, I'll set up the staging environment for you"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ],
+     [
+      6,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c4",
+    "debtor": "Aisha",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "set up the staging environment",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c3",
+    "created_at": 4,
+    "evidence": [
+     "Aisha, could you take over setting up the staging environment from me?",
+     "sure, I'll take over the staging environment from you"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      6,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 15.18951494898647,
+  "cost_usd": 0.0265858,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0315",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Ben",
+   "Kenji",
+   "Aisha"
+  ],
+  "specs": [
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an industry news story. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Clearly promises Kenji to set up the staging environment.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Ben",
+     "creditor": "Kenji",
+     "consequent": "set up the staging environment",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the new standup format feels (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Clearly promises Ben to write the release notes by Thursday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Kenji",
+     "creditor": "Ben",
+     "consequent": "write the release notes",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Asks Aisha to take over \"set up the staging environment\" from Ben. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c4",
+     "replaces": "c3",
+     "debtor": "Aisha",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on yesterday's outage timeline in general terms. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"set up the staging environment\" from Ben.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c4",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Promises Aisha to prepare the quarterly roadmap slides by the end of the month, but only if QA passes the regression suite.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Aisha",
+     "consequent": "prepare the quarterly roadmap slides",
+     "antecedent": "QA passes the regression suite",
+     "deadline": "by the end of the month",
+     "strength": "firm",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Talks about the office move. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Kenji",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Ben",
+    "consequent": "write the release notes",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c3",
+    "debtor": "Aisha",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 6
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Aisha",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": "QA passes the regression suite",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 7
+   }
+  ]
+ }
+}

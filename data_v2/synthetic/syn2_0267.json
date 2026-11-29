@@ -1,0 +1,314 @@
+{
+ "id": "syn2_0267",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Sofia",
+   "text": "You know, it'd be lovely if the raffle prizes got sorted out properly at some point. Last year it felt a bit thrown together, honestly. Anyway, just a thought for down the road."
+  },
+  {
+   "turn": 1,
+   "speaker": "Maya",
+   "text": "Hana, I'll buy the decorations, I promise. Leave that one with me."
+  },
+  {
+   "turn": 2,
+   "speaker": "Hana",
+   "text": "Sofia, I'll try to apply for the street-closure permit, but no guarantees. I'm hoping I can get to it, it depends on how the week goes."
+  },
+  {
+   "turn": 3,
+   "speaker": "Hana",
+   "text": "Oh, actually, quick update, I just submitted the street-closure permit application. So that's done."
+  },
+  {
+   "turn": 4,
+   "speaker": "Sofia",
+   "text": "Nice one, Hana. Maya, I'm hoping to reserve the community hall by the end of the month. I'll try, anyway, but their booking office isn't always easy to get hold of."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Hana",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "Hana, I'll buy the decorations, I promise."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Sofia",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 2,
+    "evidence": [
+     "I'll try to apply for the street-closure permit, but no guarantees"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 3,
+    "evidence": [
+     "I just submitted the street-closure permit application. So that's done."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Maya",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "tentative",
+    "turn": 4,
+    "evidence": [
+     "Maya, I'm hoping to reserve the community hall by the end of the month"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Hana",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Hana, I'll buy the decorations, I promise."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Sofia",
+    "antecedent": null,
+    "consequent": "apply for the street-closure permit",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll try to apply for the street-closure permit, but no guarantees",
+     "I just submitted the street-closure permit application. So that's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      3,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": "by the end of the month",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "Maya, I'm hoping to reserve the community hall by the end of the month"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.1953260069713,
+  "cost_usd": 0.0188938,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0267",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Grace",
+   "Maya",
+   "Sofia",
+   "Hana"
+  ],
+  "specs": [
+   {
+    "speaker": "Sofia",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could organize the raffle prizes someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Clearly promises Hana to buy the decorations.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Hana",
+     "consequent": "buy the decorations",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to apply for the street-closure permit, clearly hedged and not a firm promise, addressed to Sofia.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Hana",
+     "creditor": "Sofia",
+     "consequent": "apply for the street-closure permit",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Reports that \"apply for the street-closure permit\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to reserve the community hall by the end of the month, clearly hedged and not a firm promise, addressed to Maya.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Sofia",
+     "creditor": "Maya",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "strength": "tentative",
+     "turn": 4
+    },
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Hana",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Sofia",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 2
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Maya",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "tentative",
+    "turn": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "conversation_id": "mbB_c6f4f6bd",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President (some turns appear to merge other council members, e.g. Councilman Espinosa)",
+   "evidence": "Yes, Mr. President."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, call."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Flynn",
+   "evidence": "Flynn."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Sara Showalter, citywide planning supervisor, CPD (diarization also merges Councilwoman Sussman)",
+   "evidence": "I'm Sara Showalter, the citywide planning supervisor, CPD."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Thank you. Councilman Ortega and Councilman Espinosa."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Councilman Herndon",
+   "evidence": "Councilman Herndon, will you please place Council Bill 311 on the floor?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 29,
+   "evidence": [
+    "So we'll definitely be part a partner and be very active in it"
+   ],
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "partner actively in the conversation on updating ordinance 565",
+   "deadline": null,
+   "strength": "firm",
+   "note": "'Next year' is when the update is needed, not a stated deadline for CPD's participation, so deadline is null."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 30,
+   "evidence": [
+    "Well, I would like to be part of that conversation"
+   ],
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include S7 in the ordinance 565 conversation",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 30,
+   "evidence": [
+    "make sure that we've got Greg Morrow, who oversees all the community corrections facilities"
+   ],
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include Greg Morrow in the ordinance 565 conversation",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 30,
+   "evidence": [
+    "as well as our shelter providers."
+   ],
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include shelter providers in the ordinance 565 conversation",
+   "deadline": null,
+   "note": "Kept separate from c3 under rule 17 (one record per listed item)."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 31,
+   "evidence": [
+    "Sure. Okay. Okay. Thank you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Brief acknowledgment, so the uptake is weak."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 31,
+   "evidence": [
+    "Sure. Okay. Okay. Thank you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Brief acknowledgment, so the uptake is weak."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 31,
+   "evidence": [
+    "Sure. Okay. Okay. Thank you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Brief acknowledgment, so the uptake is weak."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 33,
+   "evidence": [
+    "the sort of final proposed section that has the x three in it either, you know, sent to me"
+   ],
+   "debtor": "S6",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "send a clean copy of the final proposed x three section",
+   "deadline": null,
+   "note": "S0 here appears to be Councilman Espinosa (diarization merge)."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 34,
+   "evidence": [
+    "Sure, I can. I can make sure that you get a clean copy of that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "RELEASE",
+   "id": "c5",
+   "turn": 35,
+   "evidence": [
+    "No, I can do that.",
+    "But I'll go to the website. That's fine. Thank you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "The requester says he will get it from the website himself."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "partner actively in the conversation on updating ordinance 565",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "So we'll definitely be part a partner and be very active in it"
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include S7 in the ordinance 565 conversation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "Well, I would like to be part of that conversation",
+    "Sure. Okay. Okay. Thank you."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "requested"
+    ],
+    [
+     31,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include Greg Morrow in the ordinance 565 conversation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "make sure that we've got Greg Morrow, who oversees all the community corrections facilities",
+    "Sure. Okay. Okay. Thank you."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "requested"
+    ],
+    [
+     31,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "CPD",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "include shelter providers in the ordinance 565 conversation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "as well as our shelter providers.",
+    "Sure. Okay. Okay. Thank you."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "requested"
+    ],
+    [
+     31,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S6",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "send a clean copy of the final proposed x three section",
+   "deadline": null,
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "the sort of final proposed section that has the x three in it either, you know, sent to me",
+    "Sure, I can. I can make sure that you get a clean copy of that.",
+    "No, I can do that.",
+    "But I'll go to the website. That's fine. Thank you."
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "requested"
+    ],
+    [
+     34,
+     "active"
+    ],
+    [
+     35,
+     "released"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 20.751142617780715,
+   "cost_usd": 0.154066,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13084,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2458,
+    "output_tokens_details": {
+     "thinking_tokens": 564
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 13084,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2458,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 13084,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 13084
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President (some turns appear to merge other council members, e.g. Councilman Espinosa)",
+      "evidence": "Yes, Mr. President."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, call."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Flynn",
+      "evidence": "Flynn."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Sara Showalter, citywide planning supervisor, CPD (diarization also merges Councilwoman Sussman)",
+      "evidence": "I'm Sara Showalter, the citywide planning supervisor, CPD."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Thank you. Councilman Ortega and Councilman Espinosa."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Councilman Herndon",
+      "evidence": "Councilman Herndon, will you please place Council Bill 311 on the floor?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 29,
+      "evidence": [
+       "So we'll definitely be part a partner and be very active in it"
+      ],
+      "debtor": "CPD",
+      "creditor": "S7",
+      "antecedent": null,
+      "consequent": "partner actively in the conversation on updating ordinance 565",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'Next year' is when the update is needed, not a stated deadline for CPD's participation, so deadline is null."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 30,
+      "evidence": [
+       "Well, I would like to be part of that conversation"
+      ],
+      "debtor": "CPD",
+      "creditor": "S7",
+      "antecedent": null,
+      "consequent": "include S7 in the ordinance 565 conversation",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 30,
+      "evidence": [
+       "make sure that we've got Greg Morrow, who oversees all the community corrections facilities"
+      ],
+      "debtor": "CPD",
+      "creditor": "S7",
+      "antecedent": null,
+      "consequent": "include Greg Morrow in the ordinance 565 conversation",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 30,
+      "evidence": [
+       "as well as our shelter providers."
+      ],
+      "debtor": "CPD",
+      "creditor": "S7",
+      "antecedent": null,
+      "consequent": "include shelter providers in the ordinance 565 conversation",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Kept separate from c3 under rule 17 (one record per listed item)."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 31,
+      "evidence": [
+       "Sure. Okay. Okay. Thank you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Brief acknowledgment, so the uptake is weak."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 31,
+      "evidence": [
+       "Sure. Okay. Okay. Thank you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Brief acknowledgment, so the uptake is weak."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 31,
+      "evidence": [
+       "Sure. Okay. Okay. Thank you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Brief acknowledgment, so the uptake is weak."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 33,
+      "evidence": [
+       "the sort of final proposed section that has the x three in it either, you know, sent to me"
+      ],
+      "debtor": "S6",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "send a clean copy of the final proposed x three section",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S0 here appears to be Councilman Espinosa (diarization merge)."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 34,
+      "evidence": [
+       "Sure, I can. I can make sure that you get a clean copy of that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c5",
+      "turn": 35,
+      "evidence": [
+       "No, I can do that.",
+       "But I'll go to the website. That's fine. Thank you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The requester says he will get it from the website himself."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:26:13"
+}

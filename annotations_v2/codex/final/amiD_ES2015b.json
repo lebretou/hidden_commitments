@@ -1,0 +1,487 @@
+{
+ "conversation_id": "amiD_ES2015b",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "1594b25a04a295f313e939ce98a2f647f0d7724075029d7d5e8ad785d7cd2c12",
+ "participants": [
+  {
+   "speaker": "ID",
+   "name_or_role": "Poppy",
+   "evidence": "the first presentation we'll be looking at is Poppy's presentation"
+  },
+  {
+   "speaker": "PM",
+   "name_or_role": "Heather",
+   "evidence": "Heather you mentioned before, um like how it should be accessible to everybody"
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "Tara, User Interface Designer",
+   "evidence": "I'm the User um User Interface Designer"
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "Genevieve",
+   "evidence": "are you ready for your presentation Genevieve?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 14,
+   "evidence": [
+    "we'll have to investigate how much that will cost us, cost the company"
+   ],
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "investigate the cost of recycling products using shape-memory alloys",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 37,
+   "evidence": [
+    "By taking inspiration from other similar designs, we'll try and come up with an original trendy remote control"
+   ],
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "design an original, trendy remote control",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 184,
+   "evidence": [
+    "We'll incorporate our logo and colour in in some way."
+   ],
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "incorporate the company logo and colour into the remote-control design",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c4",
+   "turn": 186,
+   "evidence": [
+    "if that could be um somewhere on the design so that we can be recognisable"
+   ],
+   "debtor": "ID",
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "replaces": "c3"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 187,
+   "evidence": [
+    "Okay. Work on that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 252,
+   "evidence": [
+    "That's your department you'll have to sort that out."
+   ],
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "research how to power the remote-finder device",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 367,
+   "evidence": [
+    "if it takes off then we'll, we'll, we'll try that out."
+   ],
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": "if the remote control takes off",
+   "consequent": "try television-show-themed faceplates",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "“That” refers to the proposed television-show-themed faceplates."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 379,
+   "evidence": [
+    "Let's have lunch and we'll discuss this later."
+   ],
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "discuss the environmental factor",
+   "deadline": "later",
+   "strength": "firm",
+   "note": "“This” most plausibly refers to the environmental factor discussed just before closing."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "investigate the cost of recycling products using shape-memory alloys",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "we'll have to investigate how much that will cost us, cost the company"
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "design an original, trendy remote control",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 37,
+   "evidence": [
+    "By taking inspiration from other similar designs, we'll try and come up with an original trendy remote control"
+   ],
+   "history": [],
+   "states": [
+    [
+     37,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "incorporate the company logo and colour into the remote-control design",
+   "deadline": null,
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 184,
+   "evidence": [
+    "We'll incorporate our logo and colour in in some way."
+   ],
+   "history": [],
+   "states": [
+    [
+     184,
+     "active"
+    ],
+    [
+     187,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "ID",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "incorporate the company logo and colour into the remote-control design",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c3",
+   "created_at": 186,
+   "evidence": [
+    "if that could be um somewhere on the design so that we can be recognisable",
+    "Okay. Work on that."
+   ],
+   "history": [],
+   "states": [
+    [
+     186,
+     "requested"
+    ],
+    [
+     187,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "research how to power the remote-finder device",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 252,
+   "evidence": [
+    "That's your department you'll have to sort that out."
+   ],
+   "history": [],
+   "states": [
+    [
+     252,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": "if the remote control takes off",
+   "consequent": "try television-show-themed faceplates",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 367,
+   "evidence": [
+    "if it takes off then we'll, we'll, we'll try that out."
+   ],
+   "history": [],
+   "states": [
+    [
+     367,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Real Reaction design team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "discuss the environmental factor",
+   "deadline": "later",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 379,
+   "evidence": [
+    "Let's have lunch and we'll discuss this later."
+   ],
+   "history": [],
+   "states": [
+    [
+     379,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 237.61112922336906,
+   "tokens_used": 20758,
+   "returncode": 0,
+   "stderr": "uent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": \"c3\",\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"ACCEPT\",\n      \"id\": \"c4\",\n      \"turn\": 187,\n      \"evidence\": [\"Okay. Work on that.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c5\",\n      \"turn\": 252,\n      \"evidence\": [\"That's your department you'll have to sort that out.\"],\n      \"debtor\": \"ID\",\n      \"creditor\": \"PM\",\n      \"antecedent\": null,\n      \"consequent\": \"research how to power the remote-finder device\",\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c6\",\n      \"turn\": 367,\n      \"evidence\": [\"if it takes off then we'll, we'll, we'll try that out.\"],\n      \"debtor\": \"Real Reaction design team\",\n      \"creditor\": null,\n      \"antecedent\": \"if the remote control takes off\",\n      \"consequent\": \"try television-show-themed faceplates\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"“That” refers to the proposed television-show-themed faceplates.\"\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c7\",\n      \"turn\": 379,\n      \"evidence\": [\"Let's have lunch and we'll discuss this later.\"],\n      \"debtor\": \"Real Reaction design team\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"discuss the environmental factor\",\n      \"deadline\": \"later\",\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"“This” most plausibly refers to the environmental factor discussed just before closing.\"\n    }\n  ]\n}\ntokens used\n20,758\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "ID",
+      "name_or_role": "Poppy",
+      "evidence": "the first presentation we'll be looking at is Poppy's presentation"
+     },
+     {
+      "speaker": "PM",
+      "name_or_role": "Heather",
+      "evidence": "Heather you mentioned before, um like how it should be accessible to everybody"
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "Tara, User Interface Designer",
+      "evidence": "I'm the User um User Interface Designer"
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "Genevieve",
+      "evidence": "are you ready for your presentation Genevieve?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 14,
+      "evidence": [
+       "we'll have to investigate how much that will cost us, cost the company"
+      ],
+      "debtor": "Real Reaction design team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "investigate the cost of recycling products using shape-memory alloys",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 37,
+      "evidence": [
+       "By taking inspiration from other similar designs, we'll try and come up with an original trendy remote control"
+      ],
+      "debtor": "Real Reaction design team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "design an original, trendy remote control",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 184,
+      "evidence": [
+       "We'll incorporate our logo and colour in in some way."
+      ],
+      "debtor": "Real Reaction design team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "incorporate the company logo and colour into the remote-control design",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c4",
+      "turn": 186,
+      "evidence": [
+       "if that could be um somewhere on the design so that we can be recognisable"
+      ],
+      "debtor": "ID",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": "c3",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 187,
+      "evidence": [
+       "Okay. Work on that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 252,
+      "evidence": [
+       "That's your department you'll have to sort that out."
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "research how to power the remote-finder device",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 367,
+      "evidence": [
+       "if it takes off then we'll, we'll, we'll try that out."
+      ],
+      "debtor": "Real Reaction design team",
+      "creditor": null,
+      "antecedent": "if the remote control takes off",
+      "consequent": "try television-show-themed faceplates",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "“That” refers to the proposed television-show-themed faceplates."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 379,
+      "evidence": [
+       "Let's have lunch and we'll discuss this later."
+      ],
+      "debtor": "Real Reaction design team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "discuss the environmental factor",
+      "deadline": "later",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "“This” most plausibly refers to the environmental factor discussed just before closing."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:50:47"
+}

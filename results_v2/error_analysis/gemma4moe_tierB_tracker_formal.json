@@ -1,0 +1,116 @@
+{
+ "subject": "gemma4moe",
+ "tier": "tierB",
+ "counts": {
+  "ALL|matched_ok": 110,
+  "ALL|missing": 879,
+  "ALL|probe": 19,
+  "ALL|wrong_field": 57,
+  "ALL|wrong_state": 117,
+  "condition|matched_ok": 3,
+  "condition|missing": 54,
+  "condition|wrong_field": 9,
+  "condition_resolution|matched_ok": 11,
+  "condition_resolution|missing": 108,
+  "condition_resolution|wrong_state": 31,
+  "deadline|matched_ok": 15,
+  "deadline|missing": 92,
+  "deadline|wrong_field": 20,
+  "owner|matched_ok": 62,
+  "owner|missing": 299,
+  "owner|wrong_field": 27,
+  "revision|matched_ok": 3,
+  "revision|missing": 3,
+  "revision|wrong_field": 1,
+  "status|matched_ok": 16,
+  "status|missing": 323,
+  "status|probe": 19,
+  "status|wrong_state": 86
+ },
+ "examples": [
+  {
+   "qid": "mbB_a3debfc2_t46_0",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for S4 (Mayor): \"come back to Councilman Manga's background image later in the meeting\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "mbB_a3debfc2_t46_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"come back to Councilman Manga's background image later in the meeting\"?",
+   "gold": "S4 (Mayor)",
+   "tracker": "S3 (Councilmember Supernova and Vice Mayor Richardson (shared diarization ID))"
+  },
+  {
+   "qid": "mbB_a92d00bb_t48_2",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the H.R. department: \"evaluate criteria for current contract workers to become city employees\"?",
+   "gold": "It was asked of them, but they have not accepted it",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "mbB_3b349825_t10_10",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for city staff: \"work with community to verify additional vacant lots not initially identified\"?",
+   "gold": "They committed, but only if a stated condition is met (not met yet)",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "mbB_3b349825_t10_13",
+   "kind": "wrong_state",
+   "q": "For city staff's item \"work with community to verify additional vacant lots not initially identified\", has its condition (\"once the ordinance is implemented\") been met?",
+   "gold": "Not yet; it is still open",
+   "tracker": "There was never a condition"
+  },
+  {
+   "qid": "mbB_2b09161e_t47_4",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for S15 (Health and Human Services Director Kelly Collopy): \"find out whether participants are vetted for drug use/criminal records and report back\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbB_2b09161e_t47_5",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"find out whether participants are vetted for drug use/criminal records and report back\"?",
+   "gold": "S15 (Health and Human Services Director Kelly Collopy)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "mbB_602c46aa_t25_24",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for S0 (Council President Gonzales): \"work with Peterson to add worker-protection questions to his letter\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It no longer applies because its condition failed"
+  },
+  {
+   "qid": "mbB_9afab638_t6_7",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for the Third District council office staff: \"bring the administrative citation option back as a potential agenda item\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "They withdrew from it"
+  },
+  {
+   "qid": "mbB_34fc1cb0_t45_2",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for council: \"send letter to Alameda Health System and health insurance plans urging agreements\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbB_5906b45f_t27_3",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for the city manager: \"report back on procedural changes for training city employees\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "mbB_71cb8066_t10_2",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for S1 (Council President (presiding chair)): \"bring a fee pass-through ordinance to council\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was asked of them, but they have not accepted it"
+  }
+ ]
+}

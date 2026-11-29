@@ -1,0 +1,291 @@
+{
+ "conversation_id": "mbB_90559e77",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S2",
+   "name_or_role": "Council President",
+   "evidence": "Yes, Mr. President."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilman Cashman",
+   "evidence": "Councilman Cashman, will you put Council Bill 1210 on the floor?"
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, roll call."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilman Ortega",
+   "evidence": "questions by members of council. Councilman Ortega."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Chairman Sekou",
+   "evidence": "My name is Chairman Sekou"
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Andrew Webb, Community Planning and Development",
+   "evidence": "I am Andrew Webb from Community Planning and Development"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "You'll be hearing the larger rezoning case beginning early next year."
+   ],
+   "debtor": "Community Planning and Development",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the larger rezoning case before council",
+   "deadline": "beginning early next year",
+   "strength": "firm",
+   "note": "Kept from X: a staff undertaking to bring the case forward later, not just a description of ongoing work."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "I implore the folks who are now currently managing and benefiting from the marijuana expansion"
+   ],
+   "debtor": "folks managing and benefiting from the marijuana expansion",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "lobby for a just resolution for people imprisoned for marijuana",
+   "deadline": null,
+   "note": "Both annotators had this. It is a broad public appeal, and the people it addresses are only vaguely identified (possibly including the applicant's marijuana-retail owner)."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "Councilmember Ortega I'll have to I'll have to go look that up."
+   ],
+   "debtor": "S9",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "look up why the Cross-Community Coalition was left off the notification list",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Community Planning and Development",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the larger rezoning case before council",
+   "deadline": "beginning early next year",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "You'll be hearing the larger rezoning case beginning early next year."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "folks managing and benefiting from the marijuana expansion",
+   "creditor": "S7",
+   "antecedent": null,
+   "consequent": "lobby for a just resolution for people imprisoned for marijuana",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "I implore the folks who are now currently managing and benefiting from the marijuana expansion"
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S9",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "look up why the Cross-Community Coalition was left off the notification list",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "Councilmember Ortega I'll have to I'll have to go look that up."
+   ],
+   "history": [],
+   "states": [
+    [
+     12,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 16.514300441369414,
+   "cost_usd": 0.12010599999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10829,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1662,
+    "output_tokens_details": {
+     "thinking_tokens": 727
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 10829,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1662,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 10829,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 10829
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S2",
+      "name_or_role": "Council President",
+      "evidence": "Yes, Mr. President."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilman Cashman",
+      "evidence": "Councilman Cashman, will you put Council Bill 1210 on the floor?"
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, roll call."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilman Ortega",
+      "evidence": "questions by members of council. Councilman Ortega."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Chairman Sekou",
+      "evidence": "My name is Chairman Sekou"
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Andrew Webb, Community Planning and Development",
+      "evidence": "I am Andrew Webb from Community Planning and Development"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "You'll be hearing the larger rezoning case beginning early next year."
+      ],
+      "debtor": "Community Planning and Development",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring the larger rezoning case before council",
+      "deadline": "beginning early next year",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Kept from X: a staff undertaking to bring the case forward later, not just a description of ongoing work."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "I implore the folks who are now currently managing and benefiting from the marijuana expansion"
+      ],
+      "debtor": "folks managing and benefiting from the marijuana expansion",
+      "creditor": "S7",
+      "antecedent": null,
+      "consequent": "lobby for a just resolution for people imprisoned for marijuana",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Both annotators had this. It is a broad public appeal, and the people it addresses are only vaguely identified (possibly including the applicant's marijuana-retail owner)."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "Councilmember Ortega I'll have to I'll have to go look that up."
+      ],
+      "debtor": "S9",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "look up why the Cross-Community Coalition was left off the notification list",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:54:40"
+}

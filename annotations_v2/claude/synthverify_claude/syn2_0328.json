@@ -1,0 +1,514 @@
+{
+ "conversation_id": "syn2_0328",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "3b65d5ffe75e5619db5c6a9addb66a8790c8c036a18b0189d411c1f99bf67b44",
+ "participants": [
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Yuki, could you take over setting up the ticketing page"
+  },
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "take over setting up the ticketing page from Theo"
+  },
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Nadia, I'll get the ticketing page set up by Friday"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I'll get the ticketing page set up by Friday, as long as the hall's still available"
+   ],
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "as long as the hall's still available",
+   "consequent": "set up the ticketing page",
+   "deadline": "by Friday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "I'll sort out the raffle prizes by Friday noon, but only if the sponsor confirms the funding"
+   ],
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "if the sponsor confirms the funding",
+   "consequent": "sort out the raffle prizes",
+   "deadline": "by Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 7,
+   "evidence": [
+    "I'll write the thank-you emails to the sponsors, and I'll have them done by Thursday"
+   ],
+   "debtor": "Yuki",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to the sponsors",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "the sponsor confirmed the funding. Got the email this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c4",
+   "turn": 14,
+   "evidence": [
+    "Yuki, could you take over setting up the ticketing page from Theo?"
+   ],
+   "debtor": "Yuki",
+   "creditor": "Nadia",
+   "antecedent": "as long as the hall's still available",
+   "consequent": "set up the ticketing page",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "replaces": "c1",
+   "note": "c1 is still conditional on hall availability (never explicitly confirmed); delegation recorded per the guide's intent"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 17,
+   "evidence": [
+    "Nadia, sure, I'll take the ticketing page over from Theo."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 21,
+   "evidence": [
+    "I'll reserve the community hall, but only once the treasurer releases the deposit"
+   ],
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "once the treasurer releases the deposit",
+   "consequent": "reserve the community hall",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DETACH",
+   "id": "c5",
+   "turn": 23,
+   "evidence": [
+    "the treasurer released the deposit, it went through yesterday afternoon"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 28,
+   "evidence": [
+    "About the hall booking, the one waiting on the deposit, I'll have that done by Tuesday now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Tuesday",
+   "note": "'the one waiting on the deposit' resolved to hall reservation c5"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 9,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "as long as the hall's still available",
+   "consequent": "set up the ticketing page",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I'll get the ticketing page set up by Friday, as long as the hall's still available"
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "conditional"
+    ],
+    [
+     17,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "if the sponsor confirms the funding",
+   "consequent": "sort out the raffle prizes",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "I'll sort out the raffle prizes by Friday noon, but only if the sponsor confirms the funding",
+    "the sponsor confirmed the funding. Got the email this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "conditional"
+    ],
+    [
+     10,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Yuki",
+   "creditor": "Nadia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to the sponsors",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "I'll write the thank-you emails to the sponsors, and I'll have them done by Thursday"
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Yuki",
+   "creditor": "Nadia",
+   "antecedent": "as long as the hall's still available",
+   "consequent": "set up the ticketing page",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": "c1",
+   "created_at": 14,
+   "evidence": [
+    "Yuki, could you take over setting up the ticketing page from Theo?",
+    "Nadia, sure, I'll take the ticketing page over from Theo."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "requested"
+    ],
+    [
+     17,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Theo",
+   "creditor": "Nadia",
+   "antecedent": "once the treasurer releases the deposit",
+   "consequent": "reserve the community hall",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "I'll reserve the community hall, but only once the treasurer releases the deposit",
+    "the treasurer released the deposit, it went through yesterday afternoon",
+    "About the hall booking, the one waiting on the deposit, I'll have that done by Tuesday now."
+   ],
+   "history": [
+    {
+     "turn": 28,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Tuesday"
+    }
+   ],
+   "states": [
+    [
+     21,
+     "conditional"
+    ],
+    [
+     23,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 21.0499905529432,
+   "cost_usd": 0.09709399999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6160,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2379,
+    "output_tokens_details": {
+     "thinking_tokens": 881
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6160,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2379,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6160,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6160
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Yuki, could you take over setting up the ticketing page"
+     },
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "take over setting up the ticketing page from Theo"
+     },
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Nadia, I'll get the ticketing page set up by Friday"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I'll get the ticketing page set up by Friday, as long as the hall's still available"
+      ],
+      "debtor": "Theo",
+      "creditor": "Nadia",
+      "antecedent": "as long as the hall's still available",
+      "consequent": "set up the ticketing page",
+      "deadline": "by Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "I'll sort out the raffle prizes by Friday noon, but only if the sponsor confirms the funding"
+      ],
+      "debtor": "Theo",
+      "creditor": "Nadia",
+      "antecedent": "if the sponsor confirms the funding",
+      "consequent": "sort out the raffle prizes",
+      "deadline": "by Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 7,
+      "evidence": [
+       "I'll write the thank-you emails to the sponsors, and I'll have them done by Thursday"
+      ],
+      "debtor": "Yuki",
+      "creditor": "Nadia",
+      "antecedent": null,
+      "consequent": "write the thank-you emails to the sponsors",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "the sponsor confirmed the funding. Got the email this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c4",
+      "turn": 14,
+      "evidence": [
+       "Yuki, could you take over setting up the ticketing page from Theo?"
+      ],
+      "debtor": "Yuki",
+      "creditor": "Nadia",
+      "antecedent": "as long as the hall's still available",
+      "consequent": "set up the ticketing page",
+      "deadline": "by Friday",
+      "strength": "firm",
+      "replaces": "c1",
+      "field": null,
+      "value": null,
+      "note": "c1 is still conditional on hall availability (never explicitly confirmed); delegation recorded per the guide's intent"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 17,
+      "evidence": [
+       "Nadia, sure, I'll take the ticketing page over from Theo."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 21,
+      "evidence": [
+       "I'll reserve the community hall, but only once the treasurer releases the deposit"
+      ],
+      "debtor": "Theo",
+      "creditor": "Nadia",
+      "antecedent": "once the treasurer releases the deposit",
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c5",
+      "turn": 23,
+      "evidence": [
+       "the treasurer released the deposit, it went through yesterday afternoon"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 28,
+      "evidence": [
+       "About the hall booking, the one waiting on the deposit, I'll have that done by Tuesday now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Tuesday",
+      "note": "'the one waiting on the deposit' resolved to hall reservation c5"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:27"
+}

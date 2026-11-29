@@ -1,0 +1,540 @@
+{
+ "id": "syn2_0154",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "medium",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Honestly, parking near the venue is going to be a nightmare. That little lot behind the hall fills up by ten on a normal Saturday, never mind an event day."
+  },
+  {
+   "turn": 1,
+   "speaker": "Jonah",
+   "text": "Elena, I'll contact the local band, I promise. I know their drummer a bit, so leave that one with me."
+  },
+  {
+   "turn": 2,
+   "speaker": "Elena",
+   "text": "Thanks. Did anyone else catch the local news last night? I feel like it's all road closures and weather lately, which is kind of depressing."
+  },
+  {
+   "turn": 3,
+   "speaker": "Elena",
+   "text": "It'd be nice if the event ended up on social media at some point, you know? Somebody posting it someday would get the word out."
+  },
+  {
+   "turn": 4,
+   "speaker": "Jonah",
+   "text": "Actually, scratch what I said about the band. I can't take that on anymore, sorry."
+  },
+  {
+   "turn": 5,
+   "speaker": "Jonah",
+   "text": "It's just been nonstop for everyone lately. Feels like nobody's had a free evening in weeks."
+  },
+  {
+   "turn": 6,
+   "speaker": "Clara",
+   "text": "Jonah, I'll arrange the sound system. You can count on me for that."
+  },
+  {
+   "turn": 7,
+   "speaker": "Jonah",
+   "text": "Thanks, Clara. Is it just me, or has everyone been swamped this month?"
+  },
+  {
+   "turn": 8,
+   "speaker": "Jonah",
+   "text": "Someday it'd be nice if someone applied for the street-closure permit, I guess. Then we could spill out onto the road."
+  },
+  {
+   "turn": 9,
+   "speaker": "Clara",
+   "text": "Elena, I'll recruit volunteers for setup, but only if the hall is still available. If it's not, there's no point."
+  },
+  {
+   "turn": 10,
+   "speaker": "Clara",
+   "text": "How did last year's event go, by the way? I missed it."
+  },
+  {
+   "turn": 11,
+   "speaker": "Elena",
+   "text": "And what's parking near the venue usually like? Is there street parking, or is it all permit-only?"
+  },
+  {
+   "turn": 12,
+   "speaker": "Elena",
+   "text": "It'd be lovely if someone ordered the food at some point. Just saying, people do like to eat."
+  },
+  {
+   "turn": 13,
+   "speaker": "Clara",
+   "text": "Quick update on the sound system: I'll have it arranged by the end of next week now."
+  },
+  {
+   "turn": 14,
+   "speaker": "Elena",
+   "text": "For the kids, I really think face painting and a bubble station beat a bouncy castle. Cheaper and way less chaotic."
+  },
+  {
+   "turn": 15,
+   "speaker": "Clara",
+   "text": "Ha, true, bouncy castles are chaos. I keep wondering whether we should change the theme this year, though, or stick with what people know."
+  },
+  {
+   "turn": 16,
+   "speaker": "Elena",
+   "text": "What music did people actually enjoy last time? I can't remember if the folk stuff went over well."
+  },
+  {
+   "turn": 17,
+   "speaker": "Elena",
+   "text": "Oh, and I heard back this morning: the hall's definitely not available anymore. Someone else booked it, it's confirmed."
+  },
+  {
+   "turn": 18,
+   "speaker": "Clara",
+   "text": "Ugh. Well, the neighborhood farmers market has been great lately, by the way. The bakery stall there sells out by nine."
+  },
+  {
+   "turn": 19,
+   "speaker": "Jonah",
+   "text": "Speaking of neighbors, noise complaints in general drive me nuts. A bit of sound on a weekend afternoon really shouldn't be a crisis."
+  },
+  {
+   "turn": 20,
+   "speaker": "Clara",
+   "text": "Does anyone remember the very first event, years ago? I've heard it was tiny."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Jonah",
+    "creditor": "Elena",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "Elena, I'll contact the local band, I promise."
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c3",
+    "turn": 4,
+    "evidence": [
+     "scratch what I said about the band. I can't take that on anymore"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Jonah",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 6,
+    "evidence": [
+     "Jonah, I'll arrange the sound system."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Elena",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": "the hall is still available",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 9,
+    "evidence": [
+     "I'll recruit volunteers for setup, but only if the hall is still available"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 13,
+    "evidence": [
+     "I'll have it arranged by the end of next week now"
+    ]
+   },
+   {
+    "op": "EXPIRE",
+    "id": "c1",
+    "turn": 17,
+    "evidence": [
+     "the hall's definitely not available anymore"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Elena",
+    "antecedent": "the hall is still available",
+    "consequent": "recruit volunteers for setup",
+    "deadline": null,
+    "strength": "firm",
+    "state": "expired",
+    "replaces": null,
+    "created_at": 9,
+    "evidence": [
+     "I'll recruit volunteers for setup, but only if the hall is still available",
+     "the hall's definitely not available anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      9,
+      "conditional"
+     ],
+     [
+      17,
+      "expired"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "arrange the sound system",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "Jonah, I'll arrange the sound system.",
+     "I'll have it arranged by the end of next week now"
+    ],
+    "history": [
+     {
+      "turn": 13,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "by the end of next week"
+     }
+    ],
+    "states": [
+     [
+      6,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Jonah",
+    "creditor": "Elena",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": null,
+    "strength": "firm",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Elena, I'll contact the local band, I promise.",
+     "scratch what I said about the band. I can't take that on anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ],
+     [
+      4,
+      "cancelled"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 19.27778851473704,
+  "cost_usd": 0.0478098,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0154",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "medium",
+  "people": [
+   "Jonah",
+   "Clara",
+   "Elena"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Clearly promises Elena to contact the local band.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Jonah",
+     "creditor": "Elena",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the local news. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Elena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could post the event on social media someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 3
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do the task \"contact the local band\" [IN THE UTTERANCE refer to this task indirectly, without restating its wording, but unambiguously for listeners, e.g. by one distinctive object word or its current deadline; never mention a different deadline].",
+    "op": {
+     "op": "CANCEL",
+     "id": "c3",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Talks about how busy everyone has been. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Clearly promises Jonah to arrange the sound system.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Clara",
+     "creditor": "Jonah",
+     "consequent": "arrange the sound system",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how busy everyone has been (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could apply for the street-closure permit someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 8
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Promises Elena to recruit volunteers for setup, but only if the hall is still available.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Clara",
+     "creditor": "Elena",
+     "consequent": "recruit volunteers for setup",
+     "antecedent": "the hall is still available",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 9
+    },
+    "turn": 9
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how last year's event went (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 10
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about parking near the venue (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 11
+   },
+   {
+    "speaker": "Elena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could order the food someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 12
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Says \"arrange the sound system\" will now be done by the end of next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by the end of next week",
+     "turn": 13
+    },
+    "turn": 13
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on kids' activities ideas. No new tasks, promises, offers, or requests.",
+    "turn": 14
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions whether to change the event theme. No new tasks, promises, offers, or requests.",
+    "turn": 15
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about which music people enjoyed last time (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 16
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Reports that it is now certain that it will NOT be the case that the hall is still available (do not mention the task).",
+    "op": {
+     "op": "EXPIRE",
+     "id": "c1",
+     "turn": 17
+    },
+    "turn": 17
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Talks about the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 18
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a neighbor's complaint about noise in general. No new tasks, promises, offers, or requests.",
+    "turn": 19
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about memories from the first event years ago (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 20
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Jonah",
+    "creditor": "Elena",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "CANCEL",
+    "id": "c3",
+    "turn": 4
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Jonah",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 6
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Elena",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": "the hall is still available",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 9
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 13
+   },
+   {
+    "op": "EXPIRE",
+    "id": "c1",
+    "turn": 17
+   }
+  ]
+ }
+}

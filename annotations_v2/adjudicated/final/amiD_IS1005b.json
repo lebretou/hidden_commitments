@@ -1,0 +1,326 @@
+{
+ "conversation_id": "amiD_IS1005b",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "Project Manager (takes the notes and minutes)",
+   "evidence": "for this meeting I will take the notes and do the minutes"
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "Manager Expert",
+   "evidence": "we will start with the uh Manager Expert"
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "User Interface Manager",
+   "evidence": "I'm User Interface Manager"
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "Peter, function designer",
+   "evidence": "Okay, thank you Peter."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "for this meeting I will take the notes and do the minutes"
+   ],
+   "debtor": "PM",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "take the notes and write the meeting minutes",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Restated at turn 277 ('I will do the minutes'); not a new record."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 61,
+   "evidence": [
+    "I would be glad if you can tell me about them"
+   ],
+   "debtor": "the team",
+   "creditor": "ID",
+   "antecedent": null,
+   "consequent": "tell ID about company contacts who can report on available circuits",
+   "deadline": "after our discussion",
+   "note": "Asked of the group in general; PM's 'Mm. Yeah.' at 62 is too weak to count as acceptance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 274,
+   "evidence": [
+    "So maybe we think we can think more about that, and discuss that maybe last time next time."
+   ],
+   "debtor": "the team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "think more about and discuss the speech recognition feature",
+   "deadline": "next time",
+   "strength": "tentative",
+   "note": "PM speaks for the group. This is a hedged plan that points past the current meeting."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 277,
+   "evidence": [
+    "And uh you are going to work on your individual works."
+   ],
+   "debtor": "ME, UI, and ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on their individual assignments",
+   "deadline": "after lunch",
+   "note": "PM directs work to be done after the meeting. Y's turn-48 'use prebuilt circuits' was dropped because it is a design opinion, not an undertaking."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "PM",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "take the notes and write the meeting minutes",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "for this meeting I will take the notes and do the minutes"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the team",
+   "creditor": "ID",
+   "antecedent": null,
+   "consequent": "tell ID about company contacts who can report on available circuits",
+   "deadline": "after our discussion",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 61,
+   "evidence": [
+    "I would be glad if you can tell me about them"
+   ],
+   "history": [],
+   "states": [
+    [
+     61,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "think more about and discuss the speech recognition feature",
+   "deadline": "next time",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 274,
+   "evidence": [
+    "So maybe we think we can think more about that, and discuss that maybe last time next time."
+   ],
+   "history": [],
+   "states": [
+    [
+     274,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "ME, UI, and ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on their individual assignments",
+   "deadline": "after lunch",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 277,
+   "evidence": [
+    "And uh you are going to work on your individual works."
+   ],
+   "history": [],
+   "states": [
+    [
+     277,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 14.902239750139415,
+   "cost_usd": 0.168994,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 17300,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1518,
+    "output_tokens_details": {
+     "thinking_tokens": 547
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 17300,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1518,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 17300,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 17300
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "Project Manager (takes the notes and minutes)",
+      "evidence": "for this meeting I will take the notes and do the minutes"
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "Manager Expert",
+      "evidence": "we will start with the uh Manager Expert"
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "User Interface Manager",
+      "evidence": "I'm User Interface Manager"
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Peter, function designer",
+      "evidence": "Okay, thank you Peter."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "for this meeting I will take the notes and do the minutes"
+      ],
+      "debtor": "PM",
+      "creditor": "the team",
+      "antecedent": null,
+      "consequent": "take the notes and write the meeting minutes",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Restated at turn 277 ('I will do the minutes'); not a new record."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 61,
+      "evidence": [
+       "I would be glad if you can tell me about them"
+      ],
+      "debtor": "the team",
+      "creditor": "ID",
+      "antecedent": null,
+      "consequent": "tell ID about company contacts who can report on available circuits",
+      "deadline": "after our discussion",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Asked of the group in general; PM's 'Mm. Yeah.' at 62 is too weak to count as acceptance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 274,
+      "evidence": [
+       "So maybe we think we can think more about that, and discuss that maybe last time next time."
+      ],
+      "debtor": "the team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "think more about and discuss the speech recognition feature",
+      "deadline": "next time",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "PM speaks for the group. This is a hedged plan that points past the current meeting."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 277,
+      "evidence": [
+       "And uh you are going to work on your individual works."
+      ],
+      "debtor": "ME, UI, and ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work on their individual assignments",
+      "deadline": "after lunch",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "PM directs work to be done after the meeting. Y's turn-48 'use prebuilt circuits' was dropped because it is a design opinion, not an undertaking."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:55:10"
+}

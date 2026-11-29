@@ -1,0 +1,607 @@
+{
+ "conversation_id": "syn2_0014",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "0fa5406b7a9b3a421cd911cbcae7feeec17f51aa42c41195f719c3f3fa73acbc",
+ "participants": [
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Diego, could you set up the ticketing page early next week?"
+  },
+  {
+   "speaker": "Elena",
+   "name_or_role": "Elena",
+   "evidence": "Elena, I'll try to get the flyers printed"
+  },
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Wait, Yuki, was that the year it rained the whole afternoon?"
+  },
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "Wait, Aisha, didn't someone bring a pony to the first one?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "Elena, I'll try to get the flyers printed, but honestly I can't promise anything"
+   ],
+   "debtor": "Diego",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "get the flyers printed",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 9,
+   "evidence": [
+    "Oh, actually, update: the flyers are printed. That's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 12,
+   "evidence": [
+    "Diego, could you set up the ticketing page early next week?"
+   ],
+   "debtor": "Diego",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "early next week"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 19,
+   "evidence": [
+    "Yuki, I'll write the thank-you emails to the sponsors tomorrow morning. You have my word."
+   ],
+   "debtor": "Elena",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to the sponsors",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 26,
+   "evidence": [
+    "Oh, and Yuki, yes, I'll take care of the ticketing thing for early next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 39,
+   "evidence": [
+    "Quick heads up on the ticketing thing, it's going to be by the 15th now instead of early next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the 15th"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 47,
+   "evidence": [
+    "Diego, would you be able to order the food before the next meeting?"
+   ],
+   "debtor": "Diego",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "before the next meeting"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 53,
+   "evidence": [
+    "But yes, Yuki, I'll handle the catering side of things before we meet again."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 59,
+   "evidence": [
+    "Elena, I'll post the event on social media by Monday. I promise."
+   ],
+   "debtor": "Diego",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c6",
+   "turn": 72,
+   "evidence": [
+    "Elena, could you take over ordering the food from Diego?"
+   ],
+   "debtor": "Elena",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "before the next meeting",
+   "replaces": "c4"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 75,
+   "evidence": [
+    "Oh, and yes, Yuki, I'll take the catering over from Diego, before the next meeting."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c5",
+   "turn": 85,
+   "evidence": [
+    "Actually, Elena, I'm going to back out of the social media posting. I won't be doing that after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 12,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Diego",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "get the flyers printed",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Elena, I'll try to get the flyers printed, but honestly I can't promise anything",
+    "Oh, actually, update: the flyers are printed. That's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ],
+    [
+     9,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Diego",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "Diego, could you set up the ticketing page early next week?",
+    "Oh, and Yuki, yes, I'll take care of the ticketing thing for early next week.",
+    "Quick heads up on the ticketing thing, it's going to be by the 15th now instead of early next week."
+   ],
+   "history": [
+    {
+     "turn": 39,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "early next week",
+     "new": "by the 15th"
+    }
+   ],
+   "states": [
+    [
+     12,
+     "requested"
+    ],
+    [
+     26,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Elena",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to the sponsors",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "Yuki, I'll write the thank-you emails to the sponsors tomorrow morning. You have my word."
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Diego",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 47,
+   "evidence": [
+    "Diego, would you be able to order the food before the next meeting?",
+    "But yes, Yuki, I'll handle the catering side of things before we meet again."
+   ],
+   "history": [],
+   "states": [
+    [
+     47,
+     "requested"
+    ],
+    [
+     53,
+     "active"
+    ],
+    [
+     75,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Diego",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 59,
+   "evidence": [
+    "Elena, I'll post the event on social media by Monday. I promise.",
+    "Actually, Elena, I'm going to back out of the social media posting. I won't be doing that after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     59,
+     "active"
+    ],
+    [
+     85,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Elena",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c4",
+   "created_at": 72,
+   "evidence": [
+    "Elena, could you take over ordering the food from Diego?",
+    "Oh, and yes, Yuki, I'll take the catering over from Diego, before the next meeting."
+   ],
+   "history": [],
+   "states": [
+    [
+     72,
+     "requested"
+    ],
+    [
+     75,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 305.07170124491677,
+   "tokens_used": 7498,
+   "returncode": 0,
+   "stderr": "p\": \"REQUEST\", \"id\": \"c4\", \"turn\": 47, \"evidence\": [\"Diego, would you be able to order the food before the next meeting?\"], \"debtor\": \"Diego\", \"creditor\": \"Yuki\", \"antecedent\": null, \"consequent\": \"order the food\", \"deadline\": \"before the next meeting\", \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c4\", \"turn\": 53, \"evidence\": [\"But yes, Yuki, I'll handle the catering side of things before we meet again.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"COMMIT\", \"id\": \"c5\", \"turn\": 59, \"evidence\": [\"Elena, I'll post the event on social media by Monday. I promise.\"], \"debtor\": \"Diego\", \"creditor\": \"Elena\", \"antecedent\": null, \"consequent\": \"post the event on social media\", \"deadline\": \"by Monday\", \"strength\": \"firm\", \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"DELEGATE\", \"id\": \"c6\", \"turn\": 72, \"evidence\": [\"Elena, could you take over ordering the food from Diego?\"], \"debtor\": \"Elena\", \"creditor\": \"Yuki\", \"antecedent\": null, \"consequent\": \"order the food\", \"deadline\": \"before the next meeting\", \"strength\": null, \"replaces\": \"c4\", \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c6\", \"turn\": 75, \"evidence\": [\"Oh, and yes, Yuki, I'll take the catering over from Diego, before the next meeting.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"CANCEL\", \"id\": \"c5\", \"turn\": 85, \"evidence\": [\"Actually, Elena, I'm going to back out of the social media posting. I won't be doing that after all.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null}\n  ]\n}\ntokens used\n7,498\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Diego, could you set up the ticketing page early next week?"
+     },
+     {
+      "speaker": "Elena",
+      "name_or_role": "Elena",
+      "evidence": "Elena, I'll try to get the flyers printed"
+     },
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Wait, Yuki, was that the year it rained the whole afternoon?"
+     },
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "Wait, Aisha, didn't someone bring a pony to the first one?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "Elena, I'll try to get the flyers printed, but honestly I can't promise anything"
+      ],
+      "debtor": "Diego",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "get the flyers printed",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 9,
+      "evidence": [
+       "Oh, actually, update: the flyers are printed. That's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 12,
+      "evidence": [
+       "Diego, could you set up the ticketing page early next week?"
+      ],
+      "debtor": "Diego",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "early next week",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 19,
+      "evidence": [
+       "Yuki, I'll write the thank-you emails to the sponsors tomorrow morning. You have my word."
+      ],
+      "debtor": "Elena",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "write the thank-you emails to the sponsors",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 26,
+      "evidence": [
+       "Oh, and Yuki, yes, I'll take care of the ticketing thing for early next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 39,
+      "evidence": [
+       "Quick heads up on the ticketing thing, it's going to be by the 15th now instead of early next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the 15th",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 47,
+      "evidence": [
+       "Diego, would you be able to order the food before the next meeting?"
+      ],
+      "debtor": "Diego",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": "before the next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 53,
+      "evidence": [
+       "But yes, Yuki, I'll handle the catering side of things before we meet again."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 59,
+      "evidence": [
+       "Elena, I'll post the event on social media by Monday. I promise."
+      ],
+      "debtor": "Diego",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c6",
+      "turn": 72,
+      "evidence": [
+       "Elena, could you take over ordering the food from Diego?"
+      ],
+      "debtor": "Elena",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": "before the next meeting",
+      "strength": null,
+      "replaces": "c4",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 75,
+      "evidence": [
+       "Oh, and yes, Yuki, I'll take the catering over from Diego, before the next meeting."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c5",
+      "turn": 85,
+      "evidence": [
+       "Actually, Elena, I'm going to back out of the social media posting. I won't be doing that after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:30:45"
+}

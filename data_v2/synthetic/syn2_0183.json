@@ -1,0 +1,339 @@
+{
+ "id": "syn2_0183",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Malik",
+   "text": "Yeah, fair point. Honestly, I keep coming back to EMNLP for this one. The framing feels much more like their crowd than a general ML venue."
+  },
+  {
+   "turn": 1,
+   "speaker": "Omar",
+   "text": "Marcus, I'll get the annotation data cleaned up for you by Monday, but only if the advisor signs off on the budget. If that doesn't come through, I can't commit to it."
+  },
+  {
+   "turn": 2,
+   "speaker": "Omar",
+   "text": "Oh, and Priya, could you prepare the poster tomorrow morning?"
+  },
+  {
+   "turn": 3,
+   "speaker": "Priya",
+   "text": "Sure, yeah. I'll prepare the poster."
+  },
+  {
+   "turn": 4,
+   "speaker": "Omar",
+   "text": "Man, training runs are taking forever lately. The last one went nearly three days, and half of that was just sitting in the queue."
+  },
+  {
+   "turn": 5,
+   "speaker": "Omar",
+   "text": "Marcus, I'll try to book the GPU cluster time by Friday. No guarantees though, it's been pretty packed, so let's call it a hope for now."
+  },
+  {
+   "turn": 6,
+   "speaker": "Tomas",
+   "text": "Yeah, the queue's been brutal. Anyway, did anyone else get caught in that rain this morning? The commute took me twice as long as usual."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Marcus",
+    "consequent": "clean the annotation data",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll get the annotation data cleaned up for you by Monday, but only if"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Priya",
+    "creditor": "Omar",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 2,
+    "evidence": [
+     "Priya, could you prepare the poster tomorrow morning?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 3,
+    "evidence": [
+     "Sure, yeah. I'll prepare the poster."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Marcus",
+    "consequent": "book the GPU cluster time",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "tentative",
+    "turn": 5,
+    "evidence": [
+     "I'll try to book the GPU cluster time by Friday. No guarantees though"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Marcus",
+    "antecedent": null,
+    "consequent": "book the GPU cluster time",
+    "deadline": "by Friday",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "I'll try to book the GPU cluster time by Friday. No guarantees though"
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Marcus",
+    "antecedent": "the advisor approves the budget",
+    "consequent": "clean the annotation data",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll get the annotation data cleaned up for you by Monday, but only if"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Priya",
+    "creditor": "Omar",
+    "antecedent": null,
+    "consequent": "prepare the poster",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "Priya, could you prepare the poster tomorrow morning?",
+     "Sure, yeah. I'll prepare the poster."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "requested"
+     ],
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.238630865234882,
+  "cost_usd": 0.0219938,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0183",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Tomas",
+   "Marcus",
+   "Priya",
+   "Omar",
+   "Malik"
+  ],
+  "specs": [
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions which venue fits the paper best. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Promises Marcus to clean the annotation data by Monday, but only if the advisor approves the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Omar",
+     "creditor": "Marcus",
+     "consequent": "clean the annotation data",
+     "antecedent": "the advisor approves the budget",
+     "deadline": "by Monday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Asks Priya to prepare the poster tomorrow morning. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Priya",
+     "creditor": "Omar",
+     "consequent": "prepare the poster",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"prepare the poster\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Talks about how long training runs are taking these days. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to book the GPU cluster time by Friday, clearly hedged and not a firm promise, addressed to Marcus.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Omar",
+     "creditor": "Marcus",
+     "consequent": "book the GPU cluster time",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "strength": "tentative",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the weather and the commute. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Marcus",
+    "consequent": "clean the annotation data",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Priya",
+    "creditor": "Omar",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 2
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Marcus",
+    "consequent": "book the GPU cluster time",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "tentative",
+    "turn": 5
+   }
+  ]
+ }
+}

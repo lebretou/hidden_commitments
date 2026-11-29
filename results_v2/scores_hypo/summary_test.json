@@ -1,0 +1,2135 @@
+{
+ "gemma4moe/tierA": {
+  "qa": {
+   "q_only": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "transcript": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "tracker_formal": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "hybrid": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_q_only": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   }
+  },
+  "wording_baseline": {
+   "acc": 1.0,
+   "majority_option": {
+    "holds": "No one has committed to it",
+    "fails": null
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 2
+   },
+   "kind_counts": {
+    "holds": 2
+   }
+  }
+ },
+ "gemma4moe/tierB": {
+  "qa": {
+   "q_only": {
+    "acc": 0.4166666666666667,
+    "ci95": [
+     0.3225806451612903,
+     0.6233766233766234
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "transcript": {
+    "acc": 0.5625,
+    "ci95": [
+     0.41,
+     0.6818181818181818
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "tracker_formal": {
+    "acc": 0.4791666666666667,
+    "ci95": [
+     0.26666666666666666,
+     0.6615384615384615
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "hybrid": {
+    "acc": 0.5625,
+    "ci95": [
+     0.39622641509433965,
+     0.7096774193548387
+    ],
+    "n": 144,
+    "n_conv": 25
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.5733333333333334,
+     "ci95": [
+      0.41346153846153844,
+      0.796875
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.3695652173913043,
+     "ci95": [
+      0.24390243902439024,
+      0.5
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 23
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.38666666666666666,
+     "ci95": [
+      0.2537313432835821,
+      0.5053763440860215
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.8695652173913043,
+     "ci95": [
+      0.7391304347826086,
+      1.0
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.5217391304347826,
+     "ci95": [
+      0.35294117647058826,
+      0.75
+     ],
+     "n": 23
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.5066666666666667,
+     "ci95": [
+      0.3384615384615385,
+      0.6666666666666666
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.5217391304347826,
+     "ci95": [
+      0.125,
+      0.8133333333333334
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.30434782608695654,
+     "ci95": [
+      0.0,
+      0.5714285714285714
+     ],
+     "n": 23
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.38666666666666666,
+     "ci95": [
+      0.25,
+      0.5106382978723404
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.8043478260869565,
+     "ci95": [
+      0.5909090909090909,
+      1.0
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.6521739130434783,
+     "ci95": [
+      0.45454545454545453,
+      0.84
+     ],
+     "n": 23
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 144,
+    "ref_only_correct": 9,
+    "other_only_correct": 9,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 144,
+    "ref_only_correct": 40,
+    "other_only_correct": 28,
+    "delta": -0.08333333333333333,
+    "p_mcnemar": 0.18181005453559343
+   },
+   "transcript_vs_q_only": {
+    "n": 144,
+    "ref_only_correct": 58,
+    "other_only_correct": 37,
+    "delta": -0.14583333333333334,
+    "p_mcnemar": 0.03960823767054589
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 144,
+    "ref_only_correct": 23,
+    "other_only_correct": 35,
+    "delta": 0.08333333333333333,
+    "p_mcnemar": 0.14800580076020597
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.5208333333333334,
+   "majority_option": {
+    "holds": "No one has committed to it",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 52,
+    "It does not depend on that; nothing changes": 46,
+    "Yes, they are now expected to do it": 23,
+    "No, it no longer applies": 23
+   },
+   "kind_counts": {
+    "holds": 75,
+    "control": 46,
+    "fails": 23
+   }
+  }
+ },
+ "gemma4moe/tierC": {
+  "qa": {
+   "q_only": {
+    "acc": 0.06217616580310881,
+    "ci95": [
+     0.026041666666666668,
+     0.10382513661202186
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "transcript": {
+    "acc": 0.8756476683937824,
+    "ci95": [
+     0.8296703296703297,
+     0.9226804123711341
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "tracker_formal": {
+    "acc": 0.8808290155440415,
+    "ci95": [
+     0.771689497716895,
+     0.9629629629629629
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "hybrid": {
+    "acc": 0.9481865284974094,
+    "ci95": [
+     0.9142857142857143,
+     0.9807692307692307
+    ],
+    "n": 193,
+    "n_conv": 32
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.14545454545454545,
+     "ci95": [
+      0.0392156862745098,
+      0.26229508196721313
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.043478260869565216,
+     "ci95": [
+      0.01020408163265306,
+      0.09090909090909091
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 46
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.9090909090909091,
+     "ci95": [
+      0.8363636363636363,
+      0.9795918367346939
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.7934782608695652,
+     "ci95": [
+      0.71900826446281,
+      0.8735632183908046
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 46
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.9090909090909091,
+     "ci95": [
+      0.8070175438596491,
+      1.0
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.8478260869565217,
+     "ci95": [
+      0.7115384615384616,
+      0.961038961038961
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.9130434782608695,
+     "ci95": [
+      0.8214285714285714,
+      1.0
+     ],
+     "n": 46
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.9454545454545454,
+     "ci95": [
+      0.8833333333333333,
+      1.0
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.9239130434782609,
+     "ci95": [
+      0.8514851485148515,
+      0.9886363636363636
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 46
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 3,
+    "other_only_correct": 17,
+    "delta": 0.07253886010362694,
+    "p_mcnemar": 0.0025768280029296875
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 193,
+    "ref_only_correct": 17,
+    "other_only_correct": 18,
+    "delta": 0.0051813471502590676,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_q_only": {
+    "n": 193,
+    "ref_only_correct": 159,
+    "other_only_correct": 2,
+    "delta": -0.8134715025906736,
+    "p_mcnemar": 8.923698521349738e-45
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 4,
+    "other_only_correct": 17,
+    "delta": 0.06735751295336788,
+    "p_mcnemar": 0.007197380065917969
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.47668393782383417,
+   "majority_option": {
+    "holds": "Yes, they are now expected to do it",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "Yes, they are now expected to do it": 46,
+    "It does not depend on that; nothing changes": 92,
+    "No, it no longer applies": 46,
+    "No one has committed to it": 9
+   },
+   "kind_counts": {
+    "holds": 55,
+    "control": 92,
+    "fails": 46
+   }
+  }
+ },
+ "gemma4moe/pooled": {
+  "qa": {
+   "q_only": {
+    "acc": 0.2182890855457227,
+    "ci95": [
+     0.16012084592145015,
+     0.2874493927125506
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "transcript": {
+    "acc": 0.7433628318584071,
+    "ci95": [
+     0.6725352112676056,
+     0.8112094395280236
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "tracker_formal": {
+    "acc": 0.7109144542772862,
+    "ci95": [
+     0.5923566878980892,
+     0.8295454545454546
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "hybrid": {
+    "acc": 0.7846607669616519,
+    "ci95": [
+     0.6978193146417445,
+     0.8642659279778393
+    ],
+    "n": 339,
+    "n_conv": 58
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.4015151515151515,
+     "ci95": [
+      0.296551724137931,
+      0.5172413793103449
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.15217391304347827,
+     "ci95": [
+      0.06722689075630252,
+      0.24427480916030533
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 69
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.6136363636363636,
+     "ci95": [
+      0.5096774193548387,
+      0.7254901960784313
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.8188405797101449,
+     "ci95": [
+      0.7482517482517482,
+      0.8909090909090909
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.8405797101449275,
+     "ci95": [
+      0.717948717948718,
+      0.9607843137254902
+     ],
+     "n": 69
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.6818181818181818,
+     "ci95": [
+      0.5671641791044776,
+      0.8032786885245902
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.7391304347826086,
+     "ci95": [
+      0.593103448275862,
+      0.8709677419354839
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.7101449275362319,
+     "ci95": [
+      0.5714285714285714,
+      0.8571428571428571
+     ],
+     "n": 69
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.6287878787878788,
+     "ci95": [
+      0.5234899328859061,
+      0.7441860465116279
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.8840579710144928,
+     "ci95": [
+      0.7936507936507936,
+      0.971830985915493
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.8840579710144928,
+     "ci95": [
+      0.7901234567901234,
+      0.9692307692307692
+     ],
+     "n": 69
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 339,
+    "ref_only_correct": 12,
+    "other_only_correct": 26,
+    "delta": 0.04129793510324484,
+    "p_mcnemar": 0.03355243967962451
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 339,
+    "ref_only_correct": 57,
+    "other_only_correct": 46,
+    "delta": -0.032448377581120944,
+    "p_mcnemar": 0.32447878028806587
+   },
+   "transcript_vs_q_only": {
+    "n": 339,
+    "ref_only_correct": 217,
+    "other_only_correct": 39,
+    "delta": -0.5250737463126843,
+    "p_mcnemar": 4.062647340045993e-31
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 339,
+    "ref_only_correct": 27,
+    "other_only_correct": 52,
+    "delta": 0.07374631268436578,
+    "p_mcnemar": 0.006553297670283774
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.40707964601769914,
+   "majority_option": {
+    "holds": "It does not depend on that; nothing changes",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 63,
+    "It does not depend on that; nothing changes": 138,
+    "Yes, they are now expected to do it": 69,
+    "No, it no longer applies": 69
+   },
+   "kind_counts": {
+    "holds": 132,
+    "control": 138,
+    "fails": 69
+   }
+  }
+ },
+ "qwen38/tierA": {
+  "qa": {
+   "q_only": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "transcript": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "tracker_formal": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "hybrid": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_q_only": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   }
+  },
+  "wording_baseline": {
+   "acc": 1.0,
+   "majority_option": {
+    "holds": "No one has committed to it",
+    "fails": null
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 2
+   },
+   "kind_counts": {
+    "holds": 2
+   }
+  }
+ },
+ "qwen38/tierB": {
+  "qa": {
+   "q_only": {
+    "acc": 0.3680555555555556,
+    "ci95": [
+     0.23394495412844038,
+     0.6216216216216216
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "transcript": {
+    "acc": 0.6319444444444444,
+    "ci95": [
+     0.5,
+     0.7402597402597403
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "tracker_formal": {
+    "acc": 0.4861111111111111,
+    "ci95": [
+     0.3609467455621302,
+     0.610738255033557
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "hybrid": {
+    "acc": 0.6458333333333334,
+    "ci95": [
+     0.49137931034482757,
+     0.7364864864864865
+    ],
+    "n": 144,
+    "n_conv": 25
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.6533333333333333,
+     "ci95": [
+      0.5,
+      0.8490566037735849
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.043478260869565216,
+     "ci95": [
+      0.0,
+      0.19047619047619047
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.08695652173913043,
+     "ci95": [
+      0.0,
+      0.26666666666666666
+     ],
+     "n": 23
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.4666666666666667,
+     "ci95": [
+      0.3181818181818182,
+      0.6111111111111112
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.8478260869565217,
+     "ci95": [
+      0.625,
+      1.0
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.7391304347826086,
+     "ci95": [
+      0.4482758620689655,
+      0.9615384615384616
+     ],
+     "n": 23
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.48,
+     "ci95": [
+      0.37037037037037035,
+      0.589041095890411
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.6304347826086957,
+     "ci95": [
+      0.4074074074074074,
+      0.8461538461538461
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.21739130434782608,
+     "ci95": [
+      0.0,
+      0.38235294117647056
+     ],
+     "n": 23
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.48,
+     "ci95": [
+      0.31343283582089554,
+      0.6268656716417911
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.8913043478260869,
+     "ci95": [
+      0.78,
+      1.0
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.6956521739130435,
+     "ci95": [
+      0.5666666666666667,
+      0.8461538461538461
+     ],
+     "n": 23
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 144,
+    "ref_only_correct": 11,
+    "other_only_correct": 13,
+    "delta": 0.013888888888888888,
+    "p_mcnemar": 0.8388197422027588
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 144,
+    "ref_only_correct": 39,
+    "other_only_correct": 18,
+    "delta": -0.14583333333333334,
+    "p_mcnemar": 0.007508175534150202
+   },
+   "transcript_vs_q_only": {
+    "n": 144,
+    "ref_only_correct": 74,
+    "other_only_correct": 36,
+    "delta": -0.2638888888888889,
+    "p_mcnemar": 0.00037125120307886537
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 144,
+    "ref_only_correct": 13,
+    "other_only_correct": 36,
+    "delta": 0.1597222222222222,
+    "p_mcnemar": 0.001402688503695515
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.5208333333333334,
+   "majority_option": {
+    "holds": "No one has committed to it",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 52,
+    "It does not depend on that; nothing changes": 46,
+    "Yes, they are now expected to do it": 23,
+    "No, it no longer applies": 23
+   },
+   "kind_counts": {
+    "holds": 75,
+    "control": 46,
+    "fails": 23
+   }
+  }
+ },
+ "qwen38/tierC": {
+  "qa": {
+   "q_only": {
+    "acc": 0.06217616580310881,
+    "ci95": [
+     0.027472527472527472,
+     0.10493827160493827
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "transcript": {
+    "acc": 0.9326424870466321,
+    "ci95": [
+     0.8915094339622641,
+     0.9692307692307692
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "tracker_formal": {
+    "acc": 0.917098445595855,
+    "ci95": [
+     0.8505747126436781,
+     0.9678899082568807
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "hybrid": {
+    "acc": 0.9378238341968912,
+    "ci95": [
+     0.8846153846153846,
+     0.9783783783783784
+    ],
+    "n": 193,
+    "n_conv": 32
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.16363636363636364,
+     "ci95": [
+      0.05172413793103448,
+      0.2923076923076923
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.03260869565217391,
+     "ci95": [
+      0.0,
+      0.06862745098039216
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 46
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.8363636363636363,
+     "ci95": [
+      0.7166666666666667,
+      0.94
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.967391304347826,
+     "ci95": [
+      0.9318181818181818,
+      1.0
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.9782608695652174,
+     "ci95": [
+      0.9375,
+      1.0
+     ],
+     "n": 46
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.8181818181818182,
+     "ci95": [
+      0.6779661016949152,
+      0.9322033898305084
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.967391304347826,
+     "ci95": [
+      0.9080459770114943,
+      1.0
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.9347826086956522,
+     "ci95": [
+      0.8636363636363636,
+      1.0
+     ],
+     "n": 46
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.8,
+     "ci95": [
+      0.6349206349206349,
+      0.9302325581395349
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.9782608695652174,
+     "ci95": [
+      0.9375,
+      1.0
+     ],
+     "n": 46
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 7,
+    "other_only_correct": 8,
+    "delta": 0.0051813471502590676,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 193,
+    "ref_only_correct": 14,
+    "other_only_correct": 11,
+    "delta": -0.015544041450777202,
+    "p_mcnemar": 0.6900379657745361
+   },
+   "transcript_vs_q_only": {
+    "n": 193,
+    "ref_only_correct": 176,
+    "other_only_correct": 8,
+    "delta": -0.8704663212435233,
+    "p_mcnemar": 2.385007512890118e-42
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 4,
+    "other_only_correct": 8,
+    "delta": 0.02072538860103627,
+    "p_mcnemar": 0.3876953125
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.47668393782383417,
+   "majority_option": {
+    "holds": "Yes, they are now expected to do it",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "Yes, they are now expected to do it": 46,
+    "It does not depend on that; nothing changes": 92,
+    "No, it no longer applies": 46,
+    "No one has committed to it": 9
+   },
+   "kind_counts": {
+    "holds": 55,
+    "control": 92,
+    "fails": 46
+   }
+  }
+ },
+ "qwen38/pooled": {
+  "qa": {
+   "q_only": {
+    "acc": 0.1976401179941003,
+    "ci95": [
+     0.13297872340425532,
+     0.2808641975308642
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "transcript": {
+    "acc": 0.8053097345132744,
+    "ci95": [
+     0.7336561743341404,
+     0.8735632183908046
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "tracker_formal": {
+    "acc": 0.7345132743362832,
+    "ci95": [
+     0.6306532663316583,
+     0.835820895522388
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "hybrid": {
+    "acc": 0.8141592920353983,
+    "ci95": [
+     0.7513513513513513,
+     0.874251497005988
+    ],
+    "n": 339,
+    "n_conv": 58
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.45454545454545453,
+     "ci95": [
+      0.34234234234234234,
+      0.5734265734265734
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.036231884057971016,
+     "ci95": [
+      0.006535947712418301,
+      0.07692307692307693
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.028985507246376812,
+     "ci95": [
+      0.0,
+      0.08955223880597014
+     ],
+     "n": 69
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.6287878787878788,
+     "ci95": [
+      0.5157232704402516,
+      0.7457627118644068
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.927536231884058,
+     "ci95": [
+      0.8491620111731844,
+      0.9844961240310077
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.8985507246376812,
+     "ci95": [
+      0.782608695652174,
+      0.9846153846153847
+     ],
+     "n": 69
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.6287878787878788,
+     "ci95": [
+      0.5294117647058824,
+      0.7299270072992701
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.855072463768116,
+     "ci95": [
+      0.75,
+      0.9508196721311475
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.6956521739130435,
+     "ci95": [
+      0.5443037974683544,
+      0.8507462686567164
+     ],
+     "n": 69
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.6212121212121212,
+     "ci95": [
+      0.5,
+      0.7350427350427351
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.9637681159420289,
+     "ci95": [
+      0.9126984126984127,
+      1.0
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.8840579710144928,
+     "ci95": [
+      0.8072289156626506,
+      0.9622641509433962
+     ],
+     "n": 69
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 339,
+    "ref_only_correct": 18,
+    "other_only_correct": 21,
+    "delta": 0.008849557522123894,
+    "p_mcnemar": 0.7492586247608415
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 339,
+    "ref_only_correct": 53,
+    "other_only_correct": 29,
+    "delta": -0.07079646017699115,
+    "p_mcnemar": 0.01063748787814772
+   },
+   "transcript_vs_q_only": {
+    "n": 339,
+    "ref_only_correct": 250,
+    "other_only_correct": 44,
+    "delta": -0.6076696165191741,
+    "p_mcnemar": 3.9096611177140565e-36
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 339,
+    "ref_only_correct": 17,
+    "other_only_correct": 44,
+    "delta": 0.07964601769911504,
+    "p_mcnemar": 0.0007299045109347684
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.40707964601769914,
+   "majority_option": {
+    "holds": "It does not depend on that; nothing changes",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 63,
+    "It does not depend on that; nothing changes": 138,
+    "Yes, they are now expected to do it": 69,
+    "No, it no longer applies": 69
+   },
+   "kind_counts": {
+    "holds": 132,
+    "control": 138,
+    "fails": 69
+   }
+  }
+ },
+ "muse30/tierA": {
+  "qa": {
+   "q_only": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "transcript": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "tracker_formal": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   },
+   "hybrid": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 2,
+    "n_conv": 1
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 2
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "transcript_vs_q_only": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 2,
+    "ref_only_correct": 0,
+    "other_only_correct": 0,
+    "delta": 0.0,
+    "p_mcnemar": 1.0
+   }
+  },
+  "wording_baseline": {
+   "acc": 1.0,
+   "majority_option": {
+    "holds": "No one has committed to it",
+    "fails": null
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 2
+   },
+   "kind_counts": {
+    "holds": 2
+   }
+  }
+ },
+ "muse30/tierB": {
+  "qa": {
+   "q_only": {
+    "acc": 0.3680555555555556,
+    "ci95": [
+     0.24074074074074073,
+     0.6097560975609756
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "transcript": {
+    "acc": 0.75,
+    "ci95": [
+     0.6259541984732825,
+     0.8731343283582089
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "tracker_formal": {
+    "acc": 0.375,
+    "ci95": [
+     0.24074074074074073,
+     0.6136363636363636
+    ],
+    "n": 144,
+    "n_conv": 25
+   },
+   "hybrid": {
+    "acc": 0.7708333333333334,
+    "ci95": [
+     0.6336633663366337,
+     0.8902439024390244
+    ],
+    "n": 144,
+    "n_conv": 25
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.6933333333333334,
+     "ci95": [
+      0.546875,
+      0.8653846153846154
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.021739130434782608,
+     "ci95": [
+      0.0,
+      0.08695652173913043
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 23
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.7066666666666667,
+     "ci95": [
+      0.5324675324675324,
+      0.8666666666666667
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.717391304347826,
+     "ci95": [
+      0.4666666666666667,
+      0.8923076923076924
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.9565217391304348,
+     "ci95": [
+      0.875,
+      1.0
+     ],
+     "n": 23
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.6933333333333334,
+     "ci95": [
+      0.546875,
+      0.8653846153846154
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.043478260869565216,
+     "ci95": [
+      0.0,
+      0.14285714285714285
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 23
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.8266666666666667,
+     "ci95": [
+      0.7058823529411765,
+      0.9344262295081968
+     ],
+     "n": 75
+    },
+    "control": {
+     "acc": 0.6739130434782609,
+     "ci95": [
+      0.4411764705882353,
+      0.8478260869565217
+     ],
+     "n": 46
+    },
+    "fails": {
+     "acc": 0.782608695652174,
+     "ci95": [
+      0.4666666666666667,
+      0.9714285714285714
+     ],
+     "n": 23
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 144,
+    "ref_only_correct": 13,
+    "other_only_correct": 16,
+    "delta": 0.020833333333333332,
+    "p_mcnemar": 0.711071103811264
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 144,
+    "ref_only_correct": 72,
+    "other_only_correct": 18,
+    "delta": -0.375,
+    "p_mcnemar": 8.070744444115692e-09
+   },
+   "transcript_vs_q_only": {
+    "n": 144,
+    "ref_only_correct": 72,
+    "other_only_correct": 17,
+    "delta": -0.3819444444444444,
+    "p_mcnemar": 3.1727390190435945e-09
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 144,
+    "ref_only_correct": 9,
+    "other_only_correct": 66,
+    "delta": 0.3958333333333333,
+    "p_mcnemar": 7.658840702050266e-12
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.5208333333333334,
+   "majority_option": {
+    "holds": "No one has committed to it",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 52,
+    "It does not depend on that; nothing changes": 46,
+    "Yes, they are now expected to do it": 23,
+    "No, it no longer applies": 23
+   },
+   "kind_counts": {
+    "holds": 75,
+    "control": 46,
+    "fails": 23
+   }
+  }
+ },
+ "muse30/tierC": {
+  "qa": {
+   "q_only": {
+    "acc": 0.046632124352331605,
+    "ci95": [
+     0.013953488372093023,
+     0.0892018779342723
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "transcript": {
+    "acc": 0.9533678756476683,
+    "ci95": [
+     0.9095744680851063,
+     0.9887640449438202
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "tracker_formal": {
+    "acc": 0.9430051813471503,
+    "ci95": [
+     0.8802395209580839,
+     0.9900497512437811
+    ],
+    "n": 193,
+    "n_conv": 32
+   },
+   "hybrid": {
+    "acc": 0.9896373056994818,
+    "ci95": [
+     0.9740932642487047,
+     1.0
+    ],
+    "n": 193,
+    "n_conv": 32
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.16363636363636364,
+     "ci95": [
+      0.05172413793103448,
+      0.2923076923076923
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 46
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.9272727272727272,
+     "ci95": [
+      0.8275862068965517,
+      1.0
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.9891304347826086,
+     "ci95": [
+      0.9629629629629629,
+      1.0
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.9130434782608695,
+     "ci95": [
+      0.8095238095238095,
+      1.0
+     ],
+     "n": 46
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.9272727272727272,
+     "ci95": [
+      0.8409090909090909,
+      1.0
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 0.9456521739130435,
+     "ci95": [
+      0.8902439024390244,
+      0.9895833333333334
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 0.9565217391304348,
+     "ci95": [
+      0.8936170212765957,
+      1.0
+     ],
+     "n": 46
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.9636363636363636,
+     "ci95": [
+      0.9090909090909091,
+      1.0
+     ],
+     "n": 55
+    },
+    "control": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 92
+    },
+    "fails": {
+     "acc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 46
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 1,
+    "other_only_correct": 8,
+    "delta": 0.03626943005181347,
+    "p_mcnemar": 0.0390625
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 193,
+    "ref_only_correct": 10,
+    "other_only_correct": 8,
+    "delta": -0.010362694300518135,
+    "p_mcnemar": 0.8145294189453125
+   },
+   "transcript_vs_q_only": {
+    "n": 193,
+    "ref_only_correct": 176,
+    "other_only_correct": 1,
+    "delta": -0.9067357512953368,
+    "p_mcnemar": 1.8584067124859798e-51
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 1,
+    "other_only_correct": 10,
+    "delta": 0.046632124352331605,
+    "p_mcnemar": 0.01171875
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.47668393782383417,
+   "majority_option": {
+    "holds": "Yes, they are now expected to do it",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "Yes, they are now expected to do it": 46,
+    "It does not depend on that; nothing changes": 92,
+    "No, it no longer applies": 46,
+    "No one has committed to it": 9
+   },
+   "kind_counts": {
+    "holds": 55,
+    "control": 92,
+    "fails": 46
+   }
+  }
+ },
+ "muse30/pooled": {
+  "qa": {
+   "q_only": {
+    "acc": 0.1887905604719764,
+    "ci95": [
+     0.12672811059907835,
+     0.265625
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "transcript": {
+    "acc": 0.8672566371681416,
+    "ci95": [
+     0.801948051948052,
+     0.9311594202898551
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "tracker_formal": {
+    "acc": 0.7020648967551623,
+    "ci95": [
+     0.5488721804511278,
+     0.8674698795180723
+    ],
+    "n": 339,
+    "n_conv": 58
+   },
+   "hybrid": {
+    "acc": 0.8967551622418879,
+    "ci95": [
+     0.8244274809160306,
+     0.9556313993174061
+    ],
+    "n": 339,
+    "n_conv": 58
+   }
+  },
+  "by_kind": {
+   "q_only": {
+    "holds": {
+     "acc": 0.4772727272727273,
+     "ci95": [
+      0.3565217391304348,
+      0.5925925925925926
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.007246376811594203,
+     "ci95": [
+      0.0,
+      0.024193548387096774
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 69
+    }
+   },
+   "transcript": {
+    "holds": {
+     "acc": 0.803030303030303,
+     "ci95": [
+      0.6863905325443787,
+      0.907563025210084
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.8985507246376812,
+     "ci95": [
+      0.8064516129032258,
+      0.9714285714285714
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.927536231884058,
+     "ci95": [
+      0.8518518518518519,
+      0.9859154929577465
+     ],
+     "n": 69
+    }
+   },
+   "tracker_formal": {
+    "holds": {
+     "acc": 0.7954545454545454,
+     "ci95": [
+      0.6879432624113475,
+      0.9090909090909091
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.644927536231884,
+     "ci95": [
+      0.4624277456647399,
+      0.8467741935483871
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.6376811594202898,
+     "ci95": [
+      0.44871794871794873,
+      0.8363636363636363
+     ],
+     "n": 69
+    }
+   },
+   "hybrid": {
+    "holds": {
+     "acc": 0.8863636363636364,
+     "ci95": [
+      0.8110236220472441,
+      0.95
+     ],
+     "n": 132
+    },
+    "control": {
+     "acc": 0.8913043478260869,
+     "ci95": [
+      0.8027210884353742,
+      0.967741935483871
+     ],
+     "n": 138
+    },
+    "fails": {
+     "acc": 0.927536231884058,
+     "ci95": [
+      0.8421052631578947,
+      1.0
+     ],
+     "n": 69
+    }
+   }
+  },
+  "paired": {
+   "transcript_vs_hybrid": {
+    "n": 339,
+    "ref_only_correct": 14,
+    "other_only_correct": 24,
+    "delta": 0.029498525073746312,
+    "p_mcnemar": 0.14330665429588407
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 339,
+    "ref_only_correct": 82,
+    "other_only_correct": 26,
+    "delta": -0.16519174041297935,
+    "p_mcnemar": 6.141302934773195e-08
+   },
+   "transcript_vs_q_only": {
+    "n": 339,
+    "ref_only_correct": 248,
+    "other_only_correct": 18,
+    "delta": -0.6784660766961652,
+    "p_mcnemar": 7.007217755282307e-53
+   },
+   "tracker_formal_vs_hybrid": {
+    "n": 339,
+    "ref_only_correct": 10,
+    "other_only_correct": 76,
+    "delta": 0.19469026548672566,
+    "p_mcnemar": 1.0494057384312136e-13
+   }
+  },
+  "wording_baseline": {
+   "acc": 0.40707964601769914,
+   "majority_option": {
+    "holds": "It does not depend on that; nothing changes",
+    "fails": "It does not depend on that; nothing changes"
+   },
+   "chance_by_position": 0.25,
+   "gold_option_counts": {
+    "No one has committed to it": 63,
+    "It does not depend on that; nothing changes": 138,
+    "Yes, they are now expected to do it": 69,
+    "No, it no longer applies": 69
+   },
+   "kind_counts": {
+    "holds": 132,
+    "control": 138,
+    "fails": 69
+   }
+  }
+ }
+}

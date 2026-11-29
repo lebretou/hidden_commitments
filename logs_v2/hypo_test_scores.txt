@@ -1,0 +1,144 @@
+
+## gemma4moe/tierA   (wording baseline 1.000, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| transcript | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| tracker_formal | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| hybrid | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+  transcript_vs_hybrid: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  transcript_vs_tracker_formal: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  transcript_vs_q_only: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  tracker_formal_vs_hybrid: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+
+## gemma4moe/tierB   (wording baseline 0.521, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.417 | [0.323, 0.623] | 144 | 0.573 (n=75) | 0.000 (n=23) | 0.370 (n=46) |
+| transcript | 0.562 | [0.410, 0.682] | 144 | 0.387 (n=75) | 0.522 (n=23) | 0.870 (n=46) |
+| tracker_formal | 0.479 | [0.267, 0.662] | 144 | 0.507 (n=75) | 0.304 (n=23) | 0.522 (n=46) |
+| hybrid | 0.562 | [0.396, 0.710] | 144 | 0.387 (n=75) | 0.652 (n=23) | 0.804 (n=46) |
+  transcript_vs_hybrid: n=144 ref_only=9 other_only=9 delta=+0.000 p=1
+  transcript_vs_tracker_formal: n=144 ref_only=40 other_only=28 delta=-0.083 p=0.182
+  transcript_vs_q_only: n=144 ref_only=58 other_only=37 delta=-0.146 p=0.0396
+  tracker_formal_vs_hybrid: n=144 ref_only=23 other_only=35 delta=+0.083 p=0.148
+
+## gemma4moe/tierC   (wording baseline 0.477, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.062 | [0.026, 0.104] | 193 | 0.145 (n=55) | 0.000 (n=46) | 0.043 (n=92) |
+| transcript | 0.876 | [0.830, 0.923] | 193 | 0.909 (n=55) | 1.000 (n=46) | 0.793 (n=92) |
+| tracker_formal | 0.881 | [0.772, 0.963] | 193 | 0.909 (n=55) | 0.913 (n=46) | 0.848 (n=92) |
+| hybrid | 0.948 | [0.914, 0.981] | 193 | 0.945 (n=55) | 1.000 (n=46) | 0.924 (n=92) |
+  transcript_vs_hybrid: n=193 ref_only=3 other_only=17 delta=+0.073 p=0.00258
+  transcript_vs_tracker_formal: n=193 ref_only=17 other_only=18 delta=+0.005 p=1
+  transcript_vs_q_only: n=193 ref_only=159 other_only=2 delta=-0.813 p=8.92e-45
+  tracker_formal_vs_hybrid: n=193 ref_only=4 other_only=17 delta=+0.067 p=0.0072
+
+## gemma4moe/pooled   (wording baseline 0.407, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.218 | [0.160, 0.287] | 339 | 0.402 (n=132) | 0.000 (n=69) | 0.152 (n=138) |
+| transcript | 0.743 | [0.673, 0.811] | 339 | 0.614 (n=132) | 0.841 (n=69) | 0.819 (n=138) |
+| tracker_formal | 0.711 | [0.592, 0.830] | 339 | 0.682 (n=132) | 0.710 (n=69) | 0.739 (n=138) |
+| hybrid | 0.785 | [0.698, 0.864] | 339 | 0.629 (n=132) | 0.884 (n=69) | 0.884 (n=138) |
+  transcript_vs_hybrid: n=339 ref_only=12 other_only=26 delta=+0.041 p=0.0336
+  transcript_vs_tracker_formal: n=339 ref_only=57 other_only=46 delta=-0.032 p=0.324
+  transcript_vs_q_only: n=339 ref_only=217 other_only=39 delta=-0.525 p=4.06e-31
+  tracker_formal_vs_hybrid: n=339 ref_only=27 other_only=52 delta=+0.074 p=0.00655
+
+## qwen38/tierA   (wording baseline 1.000, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| transcript | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| tracker_formal | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| hybrid | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+  transcript_vs_hybrid: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  transcript_vs_tracker_formal: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  transcript_vs_q_only: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  tracker_formal_vs_hybrid: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+
+## qwen38/tierB   (wording baseline 0.521, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.368 | [0.234, 0.622] | 144 | 0.653 (n=75) | 0.087 (n=23) | 0.043 (n=46) |
+| transcript | 0.632 | [0.500, 0.740] | 144 | 0.467 (n=75) | 0.739 (n=23) | 0.848 (n=46) |
+| tracker_formal | 0.486 | [0.361, 0.611] | 144 | 0.480 (n=75) | 0.217 (n=23) | 0.630 (n=46) |
+| hybrid | 0.646 | [0.491, 0.736] | 144 | 0.480 (n=75) | 0.696 (n=23) | 0.891 (n=46) |
+  transcript_vs_hybrid: n=144 ref_only=11 other_only=13 delta=+0.014 p=0.839
+  transcript_vs_tracker_formal: n=144 ref_only=39 other_only=18 delta=-0.146 p=0.00751
+  transcript_vs_q_only: n=144 ref_only=74 other_only=36 delta=-0.264 p=0.000371
+  tracker_formal_vs_hybrid: n=144 ref_only=13 other_only=36 delta=+0.160 p=0.0014
+
+## qwen38/tierC   (wording baseline 0.477, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.062 | [0.027, 0.105] | 193 | 0.164 (n=55) | 0.000 (n=46) | 0.033 (n=92) |
+| transcript | 0.933 | [0.892, 0.969] | 193 | 0.836 (n=55) | 0.978 (n=46) | 0.967 (n=92) |
+| tracker_formal | 0.917 | [0.851, 0.968] | 193 | 0.818 (n=55) | 0.935 (n=46) | 0.967 (n=92) |
+| hybrid | 0.938 | [0.885, 0.978] | 193 | 0.800 (n=55) | 0.978 (n=46) | 1.000 (n=92) |
+  transcript_vs_hybrid: n=193 ref_only=7 other_only=8 delta=+0.005 p=1
+  transcript_vs_tracker_formal: n=193 ref_only=14 other_only=11 delta=-0.016 p=0.69
+  transcript_vs_q_only: n=193 ref_only=176 other_only=8 delta=-0.870 p=2.39e-42
+  tracker_formal_vs_hybrid: n=193 ref_only=4 other_only=8 delta=+0.021 p=0.388
+
+## qwen38/pooled   (wording baseline 0.407, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.198 | [0.133, 0.281] | 339 | 0.455 (n=132) | 0.029 (n=69) | 0.036 (n=138) |
+| transcript | 0.805 | [0.734, 0.874] | 339 | 0.629 (n=132) | 0.899 (n=69) | 0.928 (n=138) |
+| tracker_formal | 0.735 | [0.631, 0.836] | 339 | 0.629 (n=132) | 0.696 (n=69) | 0.855 (n=138) |
+| hybrid | 0.814 | [0.751, 0.874] | 339 | 0.621 (n=132) | 0.884 (n=69) | 0.964 (n=138) |
+  transcript_vs_hybrid: n=339 ref_only=18 other_only=21 delta=+0.009 p=0.749
+  transcript_vs_tracker_formal: n=339 ref_only=53 other_only=29 delta=-0.071 p=0.0106
+  transcript_vs_q_only: n=339 ref_only=250 other_only=44 delta=-0.608 p=3.91e-36
+  tracker_formal_vs_hybrid: n=339 ref_only=17 other_only=44 delta=+0.080 p=0.00073
+
+## muse30/tierA   (wording baseline 1.000, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| transcript | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| tracker_formal | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+| hybrid | 1.000 | [1.000, 1.000] | 2 | 1.000 (n=2) | - | - |
+  transcript_vs_hybrid: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  transcript_vs_tracker_formal: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  transcript_vs_q_only: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+  tracker_formal_vs_hybrid: n=2 ref_only=0 other_only=0 delta=+0.000 p=1
+
+## muse30/tierB   (wording baseline 0.521, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.368 | [0.241, 0.610] | 144 | 0.693 (n=75) | 0.000 (n=23) | 0.022 (n=46) |
+| transcript | 0.750 | [0.626, 0.873] | 144 | 0.707 (n=75) | 0.957 (n=23) | 0.717 (n=46) |
+| tracker_formal | 0.375 | [0.241, 0.614] | 144 | 0.693 (n=75) | 0.000 (n=23) | 0.043 (n=46) |
+| hybrid | 0.771 | [0.634, 0.890] | 144 | 0.827 (n=75) | 0.783 (n=23) | 0.674 (n=46) |
+  transcript_vs_hybrid: n=144 ref_only=13 other_only=16 delta=+0.021 p=0.711
+  transcript_vs_tracker_formal: n=144 ref_only=72 other_only=18 delta=-0.375 p=8.07e-09
+  transcript_vs_q_only: n=144 ref_only=72 other_only=17 delta=-0.382 p=3.17e-09
+  tracker_formal_vs_hybrid: n=144 ref_only=9 other_only=66 delta=+0.396 p=7.66e-12
+
+## muse30/tierC   (wording baseline 0.477, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.047 | [0.014, 0.089] | 193 | 0.164 (n=55) | 0.000 (n=46) | 0.000 (n=92) |
+| transcript | 0.953 | [0.910, 0.989] | 193 | 0.927 (n=55) | 0.913 (n=46) | 0.989 (n=92) |
+| tracker_formal | 0.943 | [0.880, 0.990] | 193 | 0.927 (n=55) | 0.957 (n=46) | 0.946 (n=92) |
+| hybrid | 0.990 | [0.974, 1.000] | 193 | 0.964 (n=55) | 1.000 (n=46) | 1.000 (n=92) |
+  transcript_vs_hybrid: n=193 ref_only=1 other_only=8 delta=+0.036 p=0.0391
+  transcript_vs_tracker_formal: n=193 ref_only=10 other_only=8 delta=-0.010 p=0.815
+  transcript_vs_q_only: n=193 ref_only=176 other_only=1 delta=-0.907 p=1.86e-51
+  tracker_formal_vs_hybrid: n=193 ref_only=1 other_only=10 delta=+0.047 p=0.0117
+
+## muse30/pooled   (wording baseline 0.407, chance 0.25)
+| method | acc | 95% CI | n | holds | fails | control |
+|---|---|---|---|---|---|---|
+| q_only | 0.189 | [0.127, 0.266] | 339 | 0.477 (n=132) | 0.000 (n=69) | 0.007 (n=138) |
+| transcript | 0.867 | [0.802, 0.931] | 339 | 0.803 (n=132) | 0.928 (n=69) | 0.899 (n=138) |
+| tracker_formal | 0.702 | [0.549, 0.867] | 339 | 0.795 (n=132) | 0.638 (n=69) | 0.645 (n=138) |
+| hybrid | 0.897 | [0.824, 0.956] | 339 | 0.886 (n=132) | 0.928 (n=69) | 0.891 (n=138) |
+  transcript_vs_hybrid: n=339 ref_only=14 other_only=24 delta=+0.029 p=0.143
+  transcript_vs_tracker_formal: n=339 ref_only=82 other_only=26 delta=-0.165 p=6.14e-08
+  transcript_vs_q_only: n=339 ref_only=248 other_only=18 delta=-0.678 p=7.01e-53
+  tracker_formal_vs_hybrid: n=339 ref_only=10 other_only=76 delta=+0.195 p=1.05e-13

@@ -1,0 +1,70 @@
+=== muse30 tierA 2026-11-01T03:31:02-08:00
+muse30 thinking=False: 30 conversations, methods=['q_only', 'transcript', 'reference_summary', 'gen_summary', 'legacy_ledger', 'oneshot_formal', 'tracker_formal', 'hybrid', 'tracker_novalid']
+[1/30] mbA_90a8e438 done=9 errors=0 84s elapsed=84s
+[2/30] mbA_3c05ef79 done=9 errors=0 91s elapsed=91s
+[3/30] mbA_46d9a1dc done=9 errors=0 93s elapsed=93s
+[4/30] mbA_a9d1e868 done=9 errors=0 95s elapsed=95s
+[5/30] mbA_a9aa055a done=9 errors=0 111s elapsed=111s
+[6/30] mbA_f8b5b86c done=9 errors=0 113s elapsed=113s
+[7/30] mbA_55a5d14d done=9 errors=0 149s elapsed=149s
+[8/30] mbA_179f459e done=9 errors=0 162s elapsed=162s
+[9/30] mbA_48fe6879 done=9 errors=0 171s elapsed=171s
+[10/30] mbA_7cd954b0 done=9 errors=0 175s elapsed=175s
+[11/30] mbA_b82b636e done=9 errors=0 80s elapsed=194s
+[12/30] mbA_6214e1d9 done=9 errors=0 215s elapsed=215s
+[13/30] mbA_774e1f31 done=9 errors=0 106s elapsed=217s
+[14/30] mbA_67e0d7fd done=9 errors=0 257s elapsed=257s
+[15/30] mbA_2410b971 done=9 errors=0 131s elapsed=280s
+[16/30] mbA_2d07e313 done=9 errors=0 280s elapsed=280s
+[17/30] mbA_4f1f9357 done=9 errors=0 291s elapsed=291s
+[18/30] mbA_0f4d6b42 done=9 errors=0 293s elapsed=293s
+[19/30] mbA_3c681ec7 done=9 errors=0 314s elapsed=314s
+[20/30] mbA_fbbee7f6 done=9 errors=0 324s elapsed=324s
+[21/30] mbA_693be76c done=9 errors=0 334s elapsed=427s
+[22/30] mbA_7eeafce0 done=9 errors=0 390s elapsed=485s
+[23/30] mbA_1e952edc done=9 errors=0 419s elapsed=504s
+[24/30] mbA_a89962e4 done=9 errors=0 389s elapsed=551s
+[25/30] mbA_5e3052ea done=9 errors=0 574s elapsed=574s
+[26/30] mbA_4e5f22f3 done=9 errors=0 557s elapsed=647s
+[27/30] mbA_81806a28 done=9 errors=0 493s elapsed=664s
+[28/30] mbA_acb8606e done=9 errors=0 733s elapsed=733s
+[29/30] mbA_58324c18 done=9 errors=0 661s elapsed=836s
+[30/30] mbA_47ebf60f done=9 errors=0 1334s elapsed=1334s
+| method | QA acc | 95% CI | n | chance | F1 (lex) | state acc | tokens/conv |
+|---|---|---|---|---|---|---|---|
+| transcript | 0.880 | [0.818, 0.931] | 267 | 0.26 | nan | nan | 4,561 |
+| hybrid | 0.828 | [0.737, 0.911] | 267 | 0.26 | nan | nan | 4,740 |
+| gen_summary | 0.663 | [0.589, 0.728] | 267 | 0.26 | nan | nan | 5,988 |
+| legacy_ledger | 0.498 | [0.374, 0.616] | 267 | 0.26 | 0.369 | 0.660 | 7,989 |
+| tracker_formal | 0.431 | [0.330, 0.514] | 267 | 0.26 | 0.385 | 0.767 | 22,644 |
+| oneshot_formal | 0.416 | [0.305, 0.514] | 267 | 0.26 | 0.398 | 0.750 | 12,343 |
+| tracker_novalid | 0.412 | [0.313, 0.488] | 267 | 0.26 | 0.344 | 0.808 | 22,088 |
+| q_only | 0.255 | [0.208, 0.305] | 267 | 0.26 | nan | nan | 1,627 |
+| reference_summary | 0.246 | [0.198, 0.308] | 167 | 0.26 | nan | nan | 1,118 |
+=== muse30 tierD 2026-11-01T03:53:27-08:00
+muse30 thinking=False: 14 conversations, methods=['q_only', 'transcript', 'reference_summary', 'gen_summary', 'legacy_ledger', 'oneshot_formal', 'tracker_formal', 'hybrid', 'tracker_novalid']
+[1/14] amiD_ES2003a done=9 errors=0 205s elapsed=206s
+[2/14] amiD_ES2004a done=9 errors=0 392s elapsed=392s
+[3/14] amiD_TS3004b done=9 errors=0 504s elapsed=504s
+[4/14] amiD_ES2014a done=9 errors=0 608s elapsed=608s
+[5/14] amiD_ES2009b done=9 errors=0 642s elapsed=642s
+[6/14] amiD_ES2006c done=9 errors=0 878s elapsed=878s
+[7/14] amiD_IS1005b done=9 errors=0 1039s elapsed=1039s
+[8/14] amiD_TS3006a done=9 errors=0 1130s elapsed=1130s
+[9/14] amiD_ES2007c done=9 errors=0 1194s elapsed=1194s
+[10/14] amiD_ES2005b done=9 errors=0 1259s elapsed=1259s
+[11/14] amiD_ES2015b done=9 errors=0 1272s elapsed=1272s
+[12/14] amiD_IS1008b done=9 errors=0 1308s elapsed=1308s
+[13/14] amiD_TS3008c done=9 errors=0 1332s elapsed=1332s
+[14/14] amiD_TS3012d done=9 errors=0 1593s elapsed=1593s
+| method | QA acc | 95% CI | n | chance | F1 (lex) | state acc | tokens/conv |
+|---|---|---|---|---|---|---|---|
+| transcript | 0.882 | [0.826, 0.937] | 220 | 0.26 | nan | nan | 17,548 |
+| hybrid | 0.818 | [0.714, 0.903] | 220 | 0.26 | nan | nan | 17,991 |
+| legacy_ledger | 0.618 | [0.494, 0.732] | 220 | 0.26 | 0.206 | 0.887 | 50,885 |
+| gen_summary | 0.509 | [0.434, 0.589] | 220 | 0.26 | nan | nan | 19,439 |
+| tracker_novalid | 0.495 | [0.403, 0.610] | 220 | 0.26 | 0.511 | 0.804 | 123,686 |
+| tracker_formal | 0.441 | [0.369, 0.524] | 220 | 0.26 | 0.516 | 0.850 | 119,832 |
+| oneshot_formal | 0.400 | [0.321, 0.497] | 220 | 0.26 | 0.428 | 0.806 | 35,877 |
+| q_only | 0.205 | [0.176, 0.239] | 220 | 0.26 | nan | nan | 2,684 |
+=== done 2026-11-01T04:20:17-08:00

@@ -1,0 +1,310 @@
+{
+ "id": "syn2_0345",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Yuki",
+   "text": "Ha, yeah, fair enough. Did anyone else actually finish last week's reading group paper? I thought the ablations were kind of thin, honestly, for how strong the claims were."
+  },
+  {
+   "turn": 1,
+   "speaker": "Lena",
+   "text": "I got through most of it. Unrelated, but it'd be nice if someone booked GPU cluster time at some point, it always fills up before anyone thinks of it. Anyway, just a thought."
+  },
+  {
+   "turn": 2,
+   "speaker": "Omar",
+   "text": "Elena, I'll draft the related-work section for you by Thursday, but only if the new dataset actually shows up. If it doesn't arrive, I can't commit to that."
+  },
+  {
+   "turn": 3,
+   "speaker": "Lena",
+   "text": "Sure. Oh, and that tokenizer bug is still around, right? Would be great if somebody got around to fixing it eventually, it's been lingering forever."
+  },
+  {
+   "turn": 4,
+   "speaker": "Lena",
+   "text": "Omar, about the human ratings, I'll have them all collected before our next meeting. You can count on that."
+  },
+  {
+   "turn": 5,
+   "speaker": "Omar",
+   "text": "Great. Also, has everyone seen the coffee machine? It's making that grinding noise again, and this morning it gave me what I can only describe as hot brown water."
+  },
+  {
+   "turn": 6,
+   "speaker": "Elena",
+   "text": "Ugh, tragic. Totally different topic, Yuki, how was that talk you went to last week? The one on retrieval, I think?"
+  },
+  {
+   "turn": 7,
+   "speaker": "Omar",
+   "text": "Oh, before I forget, Elena, scratch Thursday. The related-work draft will be done by the end of next week instead."
+  },
+  {
+   "turn": 8,
+   "speaker": "Lena",
+   "text": "Wait, back to the coffee machine, is it the whole thing that's broken or just the grinder? I've been bringing my own, so I haven't been keeping up."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Elena",
+    "consequent": "draft the related-work section",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll draft the related-work section for you by Thursday, but only if"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Omar",
+    "consequent": "collect the human ratings",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll have them all collected before our next meeting"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 7,
+    "evidence": [
+     "The related-work draft will be done by the end of next week instead"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Omar",
+    "antecedent": null,
+    "consequent": "collect the human ratings",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll have them all collected before our next meeting"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Elena",
+    "antecedent": "the new dataset arrives",
+    "consequent": "draft the related-work section",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll draft the related-work section for you by Thursday, but only if",
+     "The related-work draft will be done by the end of next week instead"
+    ],
+    "history": [
+     {
+      "turn": 7,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Thursday",
+      "new": "by the end of next week"
+     }
+    ],
+    "states": [
+     [
+      2,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.075439100153744,
+  "cost_usd": 0.027525799999999996,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0345",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Yuki",
+   "Lena",
+   "Omar",
+   "Elena"
+  ],
+  "specs": [
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions last week's reading group paper. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Lena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could book the GPU cluster time someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Promises Elena to draft the related-work section by Thursday, but only if the new dataset arrives.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Omar",
+     "creditor": "Elena",
+     "consequent": "draft the related-work section",
+     "antecedent": "the new dataset arrives",
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Lena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could fix the tokenizer bug someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 3
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Omar to collect the human ratings before the next meeting.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Lena",
+     "creditor": "Omar",
+     "consequent": "collect the human ratings",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Talks about the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a talk someone attended last week (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Says \"draft the related-work section\" will now be done by the end of next week instead of by Thursday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by the end of next week",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the lab coffee machine situation (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Elena",
+    "consequent": "draft the related-work section",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Omar",
+    "consequent": "collect the human ratings",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 7
+   }
+  ]
+ }
+}

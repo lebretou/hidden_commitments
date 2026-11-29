@@ -1,0 +1,418 @@
+{
+ "id": "syn2_0024",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Rosa",
+   "text": "Before I forget, Sofia, could you send the reimbursement forms? The admin office keeps pinging me about them."
+  },
+  {
+   "turn": 1,
+   "speaker": "Jonah",
+   "text": "Totally unrelated, but where do you all think the paper fits best? I keep going back and forth between a main conference and one of the workshops."
+  },
+  {
+   "turn": 2,
+   "speaker": "Sofia",
+   "text": "Sure, Rosa, yes, I'll send the reimbursement forms. Not a problem."
+  },
+  {
+   "turn": 3,
+   "speaker": "Sofia",
+   "text": "And Lena, about the poster, I'll prepare it for you, but only if the advisor approves the budget. If that doesn't go through I can't really commit to it."
+  },
+  {
+   "turn": 4,
+   "speaker": "Sofia",
+   "text": "Also, I thought the reading group paper last week was kind of overhyped. The ablations felt thin to me, honestly."
+  },
+  {
+   "turn": 5,
+   "speaker": "Rosa",
+   "text": "Oh, wait, Sofia, scratch what I said about the forms. You don't need to send them anymore, it turns out admin already has them."
+  },
+  {
+   "turn": 6,
+   "speaker": "Lena",
+   "text": "Rosa, the tokenizer bug is on me. I'll have it fixed early next week, promise."
+  },
+  {
+   "turn": 7,
+   "speaker": "Jonah",
+   "text": "Can we talk about the coffee machine for a second? It's making this burnt-sludge stuff now and I'm pretty sure nobody's descaled it in months."
+  },
+  {
+   "turn": 8,
+   "speaker": "Lena",
+   "text": "Quick update, actually, I got to that bug sooner than I thought. The tokenizer fix is done and pushed."
+  },
+  {
+   "turn": 9,
+   "speaker": "Sofia",
+   "text": "Going back to the reading group paper, did anyone else feel like their baseline comparison was a bit cherry-picked? Or was that just me?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Rosa",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 0,
+    "evidence": [
+     "Sofia, could you send the reimbursement forms?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2,
+    "evidence": [
+     "yes, I'll send the reimbursement forms"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "consequent": "prepare the poster",
+    "antecedent": "the advisor approves the budget",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll prepare it for you, but only if the advisor approves the budget"
+    ]
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "You don't need to send them anymore"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Rosa",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 6,
+    "evidence": [
+     "I'll have it fixed early next week, promise"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 8,
+    "evidence": [
+     "The tokenizer fix is done and pushed"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Rosa",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "I'll have it fixed early next week, promise",
+     "The tokenizer fix is done and pushed"
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "active"
+     ],
+     [
+      8,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Rosa",
+    "antecedent": null,
+    "consequent": "send the reimbursement forms",
+    "deadline": null,
+    "strength": "firm",
+    "state": "released",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "Sofia, could you send the reimbursement forms?",
+     "yes, I'll send the reimbursement forms",
+     "You don't need to send them anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      2,
+      "active"
+     ],
+     [
+      5,
+      "released"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "antecedent": "the advisor approves the budget",
+    "consequent": "prepare the poster",
+    "deadline": null,
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll prepare it for you, but only if the advisor approves the budget"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.355486448854208,
+  "cost_usd": 0.0196312,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0024",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Sofia",
+   "Jonah",
+   "Lena",
+   "Rosa",
+   "Yuki"
+  ],
+  "specs": [
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Asks Sofia to send the reimbursement forms. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Sofia",
+     "creditor": "Rosa",
+     "consequent": "send the reimbursement forms",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about which venue fits the paper best (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"send the reimbursement forms\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Promises Lena to prepare the poster, but only if the advisor approves the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Sofia",
+     "creditor": "Lena",
+     "consequent": "prepare the poster",
+     "antecedent": "the advisor approves the budget",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last week's reading group paper. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Tells Sofia they no longer need to do \"send the reimbursement forms\".",
+    "op": {
+     "op": "RELEASE",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Rosa to fix the tokenizer bug early next week.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Lena",
+     "creditor": "Rosa",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": "early next week",
+     "strength": "firm",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Reports that \"fix the tokenizer bug\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about last week's reading group paper (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 9
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Rosa",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 0
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Sofia",
+    "creditor": "Lena",
+    "consequent": "prepare the poster",
+    "antecedent": "the advisor approves the budget",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 5
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Rosa",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 6
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 8
+   }
+  ]
+ }
+}

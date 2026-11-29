@@ -1,0 +1,417 @@
+{
+ "id": "syn2_0279",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Arjun",
+   "text": "Okay, Yuki, first thing. I'll ship the login fix by Monday, you have my word on that. I know it's been hanging around way too long."
+  },
+  {
+   "turn": 1,
+   "speaker": "Arjun",
+   "text": "Totally unrelated, but has anyone heard how hiring for the open role is going? I keep wondering if we've gotten any good candidates."
+  },
+  {
+   "turn": 2,
+   "speaker": "Yuki",
+   "text": "Not that I know of. Anyway, Arjun, I'll triage the open support tickets by the end of next week, but only if the vendor API gets fixed. If it's still broken I really can't get through them."
+  },
+  {
+   "turn": 3,
+   "speaker": "Arjun",
+   "text": "Hmm, that's a big if. Rosa, could you take over triaging the open support tickets from Yuki?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Rosa",
+   "text": "Yeah, sure, I can take the support tickets off Yuki's plate. No problem."
+  },
+  {
+   "turn": 5,
+   "speaker": "Yuki",
+   "text": "Thanks, Rosa. You know, it'd be nice if the load test got run someday, just to see where we stand. Not now, obviously."
+  },
+  {
+   "turn": 6,
+   "speaker": "Yuki",
+   "text": "Actually, Rosa, while we're shuffling things, would you take over shipping the login fix from Arjun? He's got a lot going on."
+  },
+  {
+   "turn": 7,
+   "speaker": "Rosa",
+   "text": "Oh, okay. Yeah, I'll take the login fix over from Arjun, that's fine."
+  },
+  {
+   "turn": 8,
+   "speaker": "Arjun",
+   "text": "Huh, appreciate it. I guess someone could update the onboarding flow mockups at some point too, they're looking pretty dated."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Yuki",
+    "consequent": "ship the login fix",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll ship the login fix by Monday, you have my word"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Arjun",
+    "consequent": "triage the open support tickets",
+    "antecedent": "the vendor API is fixed",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll triage the open support tickets by the end of next week, but only if the vendor API"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Rosa",
+    "turn": 3,
+    "evidence": [
+     "Rosa, could you take over triaging the open support tickets from Yuki?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 4,
+    "evidence": [
+     "I can take the support tickets off Yuki's plate"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c1",
+    "debtor": "Rosa",
+    "turn": 6,
+    "evidence": [
+     "Rosa, while we're shuffling things, would you take over shipping the login fix from Arjun?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 7,
+    "evidence": [
+     "I'll take the login fix over from Arjun, that's fine"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "ship the login fix",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll ship the login fix by Monday, you have my word"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ],
+     [
+      7,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Arjun",
+    "antecedent": "the vendor API is fixed",
+    "consequent": "triage the open support tickets",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll triage the open support tickets by the end of next week, but only if the vendor API"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "conditional"
+     ],
+     [
+      4,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Rosa",
+    "creditor": "Arjun",
+    "antecedent": "the vendor API is fixed",
+    "consequent": "triage the open support tickets",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": "c2",
+    "created_at": 3,
+    "evidence": [
+     "Rosa, could you take over triaging the open support tickets from Yuki?",
+     "I can take the support tickets off Yuki's plate"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "requested"
+     ],
+     [
+      4,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c4",
+    "debtor": "Rosa",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "ship the login fix",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c1",
+    "created_at": 6,
+    "evidence": [
+     "Rosa, while we're shuffling things, would you take over shipping the login fix from Arjun?",
+     "I'll take the login fix over from Arjun, that's fine"
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 13.116766549181193,
+  "cost_usd": 0.026657800000000002,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0279",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Arjun",
+   "Yuki",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Clearly promises Yuki to ship the login fix by Monday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Arjun",
+     "creditor": "Yuki",
+     "consequent": "ship the login fix",
+     "antecedent": null,
+     "deadline": "by Monday",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about hiring for the open role (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Promises Arjun to triage the open support tickets by the end of next week, but only if the vendor API is fixed.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Yuki",
+     "creditor": "Arjun",
+     "consequent": "triage the open support tickets",
+     "antecedent": "the vendor API is fixed",
+     "deadline": "by the end of next week",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Asks Rosa to take over \"triage the open support tickets\" from Yuki. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c2",
+     "debtor": "Rosa",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"triage the open support tickets\" from Yuki.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could run the load test someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 5
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Asks Rosa to take over \"ship the login fix\" from Arjun. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c4",
+     "replaces": "c1",
+     "debtor": "Rosa",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"ship the login fix\" from Arjun.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c4",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "LURE",
+    "spec": "Muses that someone could update the onboarding flow mockups at some point; nobody volunteers or is asked.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Yuki",
+    "consequent": "ship the login fix",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Arjun",
+    "consequent": "triage the open support tickets",
+    "antecedent": "the vendor API is fixed",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Rosa",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 4
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c1",
+    "debtor": "Rosa",
+    "turn": 6
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 7
+   }
+  ]
+ }
+}

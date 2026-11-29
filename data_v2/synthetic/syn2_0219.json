@@ -1,0 +1,370 @@
+{
+ "id": "syn2_0219",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Clara",
+   "text": "Yeah, totally fair point. Honestly though, has anyone seen the parking lot at pickup lately? It's chaos. Cars are double-parked all the way down to the corner."
+  },
+  {
+   "turn": 1,
+   "speaker": "Clara",
+   "text": "And, I don't know, it might be nice if the parent newsletter got a refresh at some point. It's looking a little dated. Just a thought, not for today."
+  },
+  {
+   "turn": 2,
+   "speaker": "Priya",
+   "text": "Clara, while I have you, could you organize the parent volunteer list by Thursday? We're kind of all over the place with it right now."
+  },
+  {
+   "turn": 3,
+   "speaker": "Clara",
+   "text": "Oh, before I forget, have you all met the new third grade teacher? Ms. Alvarez? She seems great, the kids already love her."
+  },
+  {
+   "turn": 4,
+   "speaker": "Clara",
+   "text": "But yes, Priya, sorry, back to your question. I'll organize the parent volunteer list, no problem."
+  },
+  {
+   "turn": 5,
+   "speaker": "Ben",
+   "text": "Speaking of new stuff, I've been by the library a couple times and I have to say the renovation looks really good. The reading nook especially, it's so much brighter in there."
+  },
+  {
+   "turn": 6,
+   "speaker": "Sofia",
+   "text": "Ben, I know you've been waiting on me, so I promise I'll review the playground safety report by Thursday."
+  },
+  {
+   "turn": 7,
+   "speaker": "Sofia",
+   "text": "Totally random, but has anyone tried the new lunch menu yet? My son keeps talking about the taco bowls."
+  },
+  {
+   "turn": 8,
+   "speaker": "Sofia",
+   "text": "Oh, and quick update, Ben, I actually just finished reviewing the playground safety report. So that's done."
+  },
+  {
+   "turn": 9,
+   "speaker": "Clara",
+   "text": "Priya, one change on my end. The parent volunteer list is going to be Friday noon instead of Thursday, if that's okay."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Priya",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "turn": 2,
+    "evidence": [
+     "Clara, while I have you, could you organize the parent volunteer list by Thursday?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4,
+    "evidence": [
+     "I'll organize the parent volunteer list, no problem."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Ben",
+    "consequent": "review the playground safety report",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 6,
+    "evidence": [
+     "I promise I'll review the playground safety report by Thursday."
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 8,
+    "evidence": [
+     "I actually just finished reviewing the playground safety report. So that's done."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 9,
+    "evidence": [
+     "The parent volunteer list is going to be Friday noon instead of Thursday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Priya",
+    "antecedent": null,
+    "consequent": "organize the parent volunteer list",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "Clara, while I have you, could you organize the parent volunteer list by Thursday?",
+     "I'll organize the parent volunteer list, no problem.",
+     "The parent volunteer list is going to be Friday noon instead of Thursday"
+    ],
+    "history": [
+     {
+      "turn": 9,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Thursday",
+      "new": "by Friday noon"
+     }
+    ],
+    "states": [
+     [
+      2,
+      "requested"
+     ],
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "review the playground safety report",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "I promise I'll review the playground safety report by Thursday.",
+     "I actually just finished reviewing the playground safety report. So that's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "active"
+     ],
+     [
+      8,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.611989941913635,
+  "cost_usd": 0.027885800000000002,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0219",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Jonah",
+   "Priya",
+   "Sofia",
+   "Ben",
+   "Clara"
+  ],
+  "specs": [
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the parking situation at pickup. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Clara",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could update the parent newsletter someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Asks Clara to organize the parent volunteer list by Thursday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Clara",
+     "creditor": "Priya",
+     "consequent": "organize the parent volunteer list",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Talks about the new teacher in third grade. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"organize the parent volunteer list\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Clearly promises Ben to review the playground safety report by Thursday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Sofia",
+     "creditor": "Ben",
+     "consequent": "review the playground safety report",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the new lunch menu (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Reports that \"review the playground safety report\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Says \"organize the parent volunteer list\" will now be done by Friday noon instead of by Thursday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by Friday noon",
+     "turn": 9
+    },
+    "turn": 9
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Priya",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "turn": 2
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Ben",
+    "consequent": "review the playground safety report",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 6
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 8
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 9
+   }
+  ]
+ }
+}

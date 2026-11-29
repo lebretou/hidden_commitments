@@ -1,0 +1,463 @@
+{
+ "conversation_id": "syn2_0130",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "3ce353fd4a09eb6d903fddead36a336cd898693c69e6e3eac572b1ee6f2beb39",
+ "participants": [
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Yeah, I'm with you, Marcus."
+  },
+  {
+   "speaker": "Priya",
+   "name_or_role": "Priya",
+   "evidence": "Priya, I'll triage the open support tickets"
+  },
+  {
+   "speaker": "Arjun",
+   "name_or_role": "Arjun",
+   "evidence": "Arjun, here's where I land on the roadmap"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll triage the open support tickets before our next meeting, I promise"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": "before our next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "if the customer renews, I'll have the quarterly roadmap slides ready for you by the end of next week"
+   ],
+   "debtor": "Priya",
+   "creditor": "Arjun",
+   "antecedent": "if the customer renews",
+   "consequent": "have the quarterly roadmap slides ready",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "I'll have it done by Thursday instead of before the next meeting."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "the customer renewed. Contract got signed this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "Marcus, I'll run the load test for you. Consider it mine."
+   ],
+   "debtor": "Arjun",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c4",
+   "turn": 14,
+   "evidence": [
+    "Priya, would you be able to take the load one off his plate?"
+   ],
+   "debtor": "Priya",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": null,
+   "replaces": "c3",
+   "note": "Marcus says 'just thinking out loud' at turn 15, but Priya explicitly takes it over at turn 17."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 17,
+   "evidence": [
+    "Yeah, sure, I can take the load test over from Arjun. No problem."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 22,
+   "evidence": [
+    "It'll be done by the end of next week now, not Thursday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Marcus",
+   "creditor": "Priya",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll triage the open support tickets before our next meeting, I promise",
+    "I'll have it done by Thursday instead of before the next meeting.",
+    "It'll be done by the end of next week now, not Thursday."
+   ],
+   "history": [
+    {
+     "turn": 7,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "before our next meeting",
+     "new": "by Thursday"
+    },
+    {
+     "turn": 22,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Thursday",
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Priya",
+   "creditor": "Arjun",
+   "antecedent": "if the customer renews",
+   "consequent": "have the quarterly roadmap slides ready",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "if the customer renews, I'll have the quarterly roadmap slides ready for you by the end of next week",
+    "the customer renewed. Contract got signed this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "conditional"
+    ],
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Arjun",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": null,
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "Marcus, I'll run the load test for you. Consider it mine."
+   ],
+   "history": [],
+   "states": [
+    [
+     12,
+     "active"
+    ],
+    [
+     17,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Priya",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c3",
+   "created_at": 14,
+   "evidence": [
+    "Priya, would you be able to take the load one off his plate?",
+    "Yeah, sure, I can take the load test over from Arjun. No problem."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "requested"
+    ],
+    [
+     17,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 14.227975005283952,
+   "cost_usd": 0.082122,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6141,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1638,
+    "output_tokens_details": {
+     "thinking_tokens": 385
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6141,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1638,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6141,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6141
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Yeah, I'm with you, Marcus."
+     },
+     {
+      "speaker": "Priya",
+      "name_or_role": "Priya",
+      "evidence": "Priya, I'll triage the open support tickets"
+     },
+     {
+      "speaker": "Arjun",
+      "name_or_role": "Arjun",
+      "evidence": "Arjun, here's where I land on the roadmap"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll triage the open support tickets before our next meeting, I promise"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Priya",
+      "antecedent": null,
+      "consequent": "triage the open support tickets",
+      "deadline": "before our next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "if the customer renews, I'll have the quarterly roadmap slides ready for you by the end of next week"
+      ],
+      "debtor": "Priya",
+      "creditor": "Arjun",
+      "antecedent": "if the customer renews",
+      "consequent": "have the quarterly roadmap slides ready",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "I'll have it done by Thursday instead of before the next meeting."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "the customer renewed. Contract got signed this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "Marcus, I'll run the load test for you. Consider it mine."
+      ],
+      "debtor": "Arjun",
+      "creditor": "Marcus",
+      "antecedent": null,
+      "consequent": "run the load test",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c4",
+      "turn": 14,
+      "evidence": [
+       "Priya, would you be able to take the load one off his plate?"
+      ],
+      "debtor": "Priya",
+      "creditor": "Marcus",
+      "antecedent": null,
+      "consequent": "run the load test",
+      "deadline": null,
+      "strength": null,
+      "replaces": "c3",
+      "field": null,
+      "value": null,
+      "note": "Marcus says 'just thinking out loud' at turn 15, but Priya explicitly takes it over at turn 17."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 17,
+      "evidence": [
+       "Yeah, sure, I can take the load test over from Arjun. No problem."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 22,
+      "evidence": [
+       "It'll be done by the end of next week now, not Thursday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:38:43"
+}

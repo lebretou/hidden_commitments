@@ -1,0 +1,54 @@
+% Methods diagram (plain-language labels): how every compared source is built from the conversation so far, and how
+% questions and correct answers come from the reference list of events. Included by midterm_short.tex (needs tikz + positioning).
+\begin{tikzpicture}[
+  font=\scriptsize, >=stealth, node distance=1mm,
+  box/.style={draw=black!45, rounded corners=1.5pt, align=left, inner sep=2.2pt, text width=#1},
+  box/.default=5.0cm,
+  src/.style={box=5.0cm, minimum height=4.2mm},
+  ctl/.style={src, fill=black!6},
+  txt/.style={src, fill=blue!8},
+  sum/.style={src, fill=orange!12},
+  lab/.style={src, fill=green!10},
+  sup/.style={src, fill=teal!14, draw=teal!70!black, thick},
+  ceil/.style={src, fill=violet!10, dashed},
+  hdr/.style={font=\scriptsize\bfseries, anchor=south west, inner sep=1pt},
+  arr/.style={->, black!55},
+]
+% ---- gold side (top) ----
+\node[box=2.3cm, fill=yellow!15] (lab1) at (0,0) {Claude Opus and\\Codex each label\\the meeting};
+\node[box=1.9cm, fill=yellow!15, right=4mm of lab1] (adj) {A third pass\\merges the two};
+\node[box=2.6cm, fill=yellow!15, right=4mm of adj] (log) {Commitment timeline\\(request, accept,\\revise, \ldots)};
+\node[box=2.1cm, fill=yellow!15, right=4mm of log] (rep) {Read the timeline\\up to turn $t$: status\\of each commitment};
+\node[box=2.2cm, fill=yellow!15, right=4mm of rep] (qgen) {Write questions\\and correct\\answers};
+\draw[arr] (lab1) -- (adj); \draw[arr] (adj) -- (log); \draw[arr] (log) -- (rep); \draw[arr] (rep) -- (qgen);
+\node[hdr] at ([yshift=1mm]lab1.north west) {AI labels (made in advance; manual check pending)};
+
+% ---- conversation (left) ----
+\node[box=1.75cm, fill=black!4, minimum height=3.2cm, align=center] (conv) at (0.15,-3.55)
+  {Conversation\\up to turn $t$\\[3pt]\textit{(meeting or}\\\textit{synthetic dialogue)}};
+
+% ---- sources (middle) ----
+\node[ctl, anchor=north west] (s0) at (2.05,-1.15) {\textbf{Questions only} \hfill control};
+\node[txt, below=of s0] (s1) {\textbf{Transcript} up to turn $t$};
+\node[sum, below=of s1] (s2) {\textbf{Official meeting summary} (end of meeting only)};
+\node[sum, below=of s2] (s3) {\textbf{Model-written summary} up to turn $t$};
+\node[lab, below=of s3] (s4) {\textbf{Pilot notes}: our earlier free-form tracker};
+\node[lab, below=of s4] (s5) {\textbf{Single pass}: list all commitments in one request};
+\node[lab, below=of s5, text width=5.0cm] (s6) {\textbf{Our tracker}: reads the meeting chunk by chunk and proposes updates; a checker rejects impossible ones (one retry)};
+\node[sup, below=of s6] (s7) {\textbf{Transcript + our tracker's list} \hfill \textit{main}};
+\node[ceil, below=of s7] (s8) {\textbf{Transcript + labelers' list} \hfill \textit{upper bound}};
+\node[hdr] at ([yshift=0.3mm]s0.north west) {What the answering model reads};
+
+\foreach \s in {s1,s2,s3,s4,s5,s6} \draw[arr] (conv.east) -- (\s.west);
+% gold state feeds the ceiling condition
+\draw[arr, dashed, violet!70!black] (rep.south) |- ([yshift=-0.5mm]s8.east) node[pos=0.25, right, font=\tiny, text=violet!70!black] {labelers' list (records only)};
+
+% ---- subject model and scoring (right) ----
+\node[box=2.15cm, fill=black!4, align=center, minimum height=1.25cm] (subj) at (9.45,-3.2)
+  {Answering model,\\same prompt\\(Qwen3.8, Muse,\\Gemma-4)};
+\node[box=2.15cm, fill=black!4, align=center, below=6mm of subj] (score) {Compare with the\\correct answers:\\accuracy};
+\foreach \s in {s0,s1,s2,s3,s4,s5,s6,s7,s8} \draw[arr, black!35] (\s.east) -- (subj.west);
+\draw[arr] (subj) -- node[right, font=\tiny] {answer} (score);
+\draw[arr] (qgen.south) |- node[pos=0.3, right, font=\tiny, align=left] {questions} (subj.east);
+\draw[arr] (qgen.south east) ++(-0.15,0) |- node[pos=0.75, below, font=\tiny] {correct answers} (score.east);
+\end{tikzpicture}

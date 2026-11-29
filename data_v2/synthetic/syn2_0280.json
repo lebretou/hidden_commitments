@@ -1,0 +1,557 @@
+{
+ "id": "syn2_0280",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "medium",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Elena",
+   "text": "Okay, good, glad we're all here. Has everyone had a chance to meet Ms. Alvarez, the new third-grade teacher? She seems to be settling in really well."
+  },
+  {
+   "turn": 1,
+   "speaker": "Elena",
+   "text": "Kenji, could you get in touch with the bus company for us? We need someone to reach out to them."
+  },
+  {
+   "turn": 2,
+   "speaker": "Priya",
+   "text": "Oh, side note, the kids were still talking about field day this morning. My daughter says the water balloon relay was the best part of her entire year."
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Ha, I believe it. So where did Ms. Alvarez come from, anyway? Was she teaching somewhere else before this?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Kenji",
+   "text": "And, totally unrelated, has anyone actually tried the new lunch menu yet? I keep hearing mixed things about the taco bowls."
+  },
+  {
+   "turn": 5,
+   "speaker": "Elena",
+   "text": "You know, it'd be nice if at some point somebody collected the book-fair money. It's just kind of sitting there. Anyway, not today's problem."
+  },
+  {
+   "turn": 6,
+   "speaker": "Kenji",
+   "text": "Elena, would you be able to update the parent newsletter before our next meeting?"
+  },
+  {
+   "turn": 7,
+   "speaker": "Priya",
+   "text": "Honestly, I think the snow-day policy is way too cautious. Last year we closed twice for what was barely a dusting."
+  },
+  {
+   "turn": 8,
+   "speaker": "Priya",
+   "text": "It would be lovely if, someday, somebody set up a proper fundraiser website. I mean, it's 2026. But, you know, someday."
+  },
+  {
+   "turn": 9,
+   "speaker": "Kenji",
+   "text": "About the bus thing, Elena, I'm sorry, but I really can't take that one on right now. My plate's just too full."
+  },
+  {
+   "turn": 10,
+   "speaker": "Kenji",
+   "text": "Speaking of which, the library renovation is apparently moving along. They've got the new shelving in, and the reading nook looks pretty great from what I saw."
+  },
+  {
+   "turn": 11,
+   "speaker": "Elena",
+   "text": "Priya, I'll have the welcome packets prepared before the next meeting, I promise."
+  },
+  {
+   "turn": 12,
+   "speaker": "Kenji",
+   "text": "Nice. Oh, and I've been thinking about spirit week. What if we did a mismatched socks day, or maybe a decades day?"
+  },
+  {
+   "turn": 13,
+   "speaker": "Elena",
+   "text": "Kenji, about the parent newsletter, I'm going to have to say no, sorry. I just don't have the bandwidth for it."
+  },
+  {
+   "turn": 14,
+   "speaker": "Elena",
+   "text": "And can I just say, the parking situation at pickup is getting ridiculous. People are double-parking right in front of the crosswalk."
+  },
+  {
+   "turn": 15,
+   "speaker": "Elena",
+   "text": "Oh, and update, the welcome packets are done. Finished them last night, actually."
+  },
+  {
+   "turn": 16,
+   "speaker": "Elena",
+   "text": "Back to pickup, though, I really think the drop-off loop is just badly designed. It funnels everyone into one lane."
+  },
+  {
+   "turn": 17,
+   "speaker": "Kenji",
+   "text": "Yeah. Going back to field day, my son came home completely wiped out but so happy. He loved the sack race."
+  },
+  {
+   "turn": 18,
+   "speaker": "Priya",
+   "text": "Kenji, was the decades day thing your idea or did you see it somewhere? I kind of love it."
+  },
+  {
+   "turn": 19,
+   "speaker": "Kenji",
+   "text": "Saw it somewhere, honestly. But yeah, I think field day was probably the best one we've had in years. The kids were just so into it."
+  },
+  {
+   "turn": 20,
+   "speaker": "Priya",
+   "text": "It'd be great if the science-fair supplies got ordered at some point, too. Someday, anyway, whenever that happens."
+  },
+  {
+   "turn": 21,
+   "speaker": "Elena",
+   "text": "Hey, does anyone remember how long the holiday concert ran last year? It felt like forever."
+  },
+  {
+   "turn": 22,
+   "speaker": "Elena",
+   "text": "I mean, the kids were adorable, but I think it was too long. Twelve songs is a lot for kindergartners."
+  },
+  {
+   "turn": 23,
+   "speaker": "Elena",
+   "text": "Right, exactly. And if we get a snow day that week like last year, I guess the whole snow-day thing comes up again anyway."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Elena",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1,
+    "evidence": [
+     "Kenji, could you get in touch with the bus company for us?"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Kenji",
+    "consequent": "update the parent newsletter",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 6,
+    "evidence": [
+     "would you be able to update the parent newsletter before our next meeting?"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 9,
+    "evidence": [
+     "About the bus thing, Elena, I'm sorry, but I really can't take that one on"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Priya",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 11,
+    "evidence": [
+     "Priya, I'll have the welcome packets prepared before the next meeting, I promise."
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c3",
+    "turn": 13,
+    "evidence": [
+     "about the parent newsletter, I'm going to have to say no, sorry"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 15,
+    "evidence": [
+     "the welcome packets are done. Finished them last night"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Elena",
+    "antecedent": null,
+    "consequent": "contact the bus company",
+    "deadline": null,
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Kenji, could you get in touch with the bus company for us?",
+     "About the bus thing, Elena, I'm sorry, but I really can't take that one on"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      9,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Priya",
+    "antecedent": null,
+    "consequent": "prepare the welcome packets",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 11,
+    "evidence": [
+     "Priya, I'll have the welcome packets prepared before the next meeting, I promise.",
+     "the welcome packets are done. Finished them last night"
+    ],
+    "history": [],
+    "states": [
+     [
+      11,
+      "active"
+     ],
+     [
+      15,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "update the parent newsletter",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "would you be able to update the parent newsletter before our next meeting?",
+     "about the parent newsletter, I'm going to have to say no, sorry"
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "requested"
+     ],
+     [
+      13,
+      "declined"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 19.755635424982756,
+  "cost_usd": 0.0552458,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0280",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "medium",
+  "people": [
+   "Elena",
+   "Kenji",
+   "Priya"
+  ],
+  "specs": [
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the new teacher in third grade. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Asks Kenji to contact the bus company. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Kenji",
+     "creditor": "Elena",
+     "consequent": "contact the bus company",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Talks about how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the new teacher in third grade (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the new lunch menu (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Elena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could collect the book-fair money someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 5
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Asks Elena to update the parent newsletter before the next meeting. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Elena",
+     "creditor": "Kenji",
+     "consequent": "update the parent newsletter",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on snow-day policies. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Priya",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could set up the fundraiser website someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 8
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Declines the task \"contact the bus company\" [IN THE UTTERANCE refer to this task indirectly, without restating its wording, but unambiguously for listeners, e.g. by one distinctive object word or its current deadline; never mention a different deadline] (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 9
+    },
+    "turn": 9
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Talks about the library renovation. No new tasks, promises, offers, or requests.",
+    "turn": 10
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Priya to prepare the welcome packets before the next meeting.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Elena",
+     "creditor": "Priya",
+     "consequent": "prepare the welcome packets",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 11
+    },
+    "turn": 11
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions school spirit week ideas. No new tasks, promises, offers, or requests.",
+    "turn": 12
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Declines \"update the parent newsletter\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c3",
+     "turn": 13
+    },
+    "turn": 13
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the parking situation at pickup. No new tasks, promises, offers, or requests.",
+    "turn": 14
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Reports that \"prepare the welcome packets\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 15
+    },
+    "turn": 15
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the parking situation at pickup. No new tasks, promises, offers, or requests.",
+    "turn": 16
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Talks about how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 17
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about school spirit week ideas (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 18
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 19
+   },
+   {
+    "speaker": "Priya",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could order the science-fair supplies someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 20
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the holiday concert last year (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 21
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the holiday concert last year. No new tasks, promises, offers, or requests.",
+    "turn": 22
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions snow-day policies. No new tasks, promises, offers, or requests.",
+    "turn": 23
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Elena",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Kenji",
+    "consequent": "update the parent newsletter",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "turn": 6
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 9
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Priya",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 11
+   },
+   {
+    "op": "DECLINE",
+    "id": "c3",
+    "turn": 13
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 15
+   }
+  ]
+ }
+}

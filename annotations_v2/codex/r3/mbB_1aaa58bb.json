@@ -1,0 +1,170 @@
+{
+ "conversation_id": "mbB_1aaa58bb",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "33aa914823e1d3ea4f80f60b96d66b28446118776af0596042a38a5cf7895a1e",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Gonzales",
+   "evidence": "President Gonzales."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Madam Park",
+   "evidence": "Thank you, Madam Park."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Peterson",
+   "evidence": "Peterson."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "there is a commitment to make those whole in a subsequent piece of legislation"
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "make rental assistance funding whole in a subsequent piece of legislation",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The speaker reports a commitment but does not clearly identify who made it."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "The bill passes and the chair will sign it"
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "make rental assistance funding whole in a subsequent piece of legislation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "there is a commitment to make those whole in a subsequent piece of legislation"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "The bill passes and the chair will sign it"
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 59.26097499066964,
+   "tokens_used": 8056,
+   "returncode": 0,
+   "stderr": "ars. I don't think the you know, the leverage has obviously been a release. I think it's definitely initiated conversations that hadn't happened prior. And I appreciate, I think, our joint interest in both the intensification and rental assistance. This effort, I think, allows for both those policies to move forward in a complementary way. Add to that. Any other comments on the bill, colleagues? Okay. Seen no other comments on the bill. I'm going to go ahead and ask that the clerk please call the roll on the passage of the bill. Herbold, I.\n[4] S1: Juarez. I. Is I? Morale is high. Let's get her. I. Peterson.\n[5] S2: I.\n[6] S1: So i. I.\n[7] S3: Drought high.\n[8] S1: President Gonzales.\n[9] S0: I.\n[10] S1: Not in favor, not opposed.\n[11] S0: Thank you so much. The bill passes and the chair will sign it and I the to fix my signature to the legislation on my behalf. We're not going to move to agenda items two and three, and I'd ask that the clerk please read both items two and three into the record.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Council President Gonzales\",\"evidence\":\"President Gonzales.\"},{\"speaker\":\"S1\",\"name_or_role\":\"Madam Park\",\"evidence\":\"Thank you, Madam Park.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Peterson\",\"evidence\":\"Peterson.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":3,\"evidence\":[\"there is a commitment to make those whole in a subsequent piece of legislation\"],\"debtor\":\"council\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"make rental assistance funding whole in a subsequent piece of legislation\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The speaker reports a commitment but does not clearly identify who made it.\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":11,\"evidence\":[\"The bill passes and the chair will sign it\"],\"debtor\":\"S0\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign the bill\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n8,056\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Gonzales",
+      "evidence": "President Gonzales."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Madam Park",
+      "evidence": "Thank you, Madam Park."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Peterson",
+      "evidence": "Peterson."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "there is a commitment to make those whole in a subsequent piece of legislation"
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "make rental assistance funding whole in a subsequent piece of legislation",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker reports a commitment but does not clearly identify who made it."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "The bill passes and the chair will sign it"
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:50:51"
+}

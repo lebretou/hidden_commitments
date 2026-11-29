@@ -1,0 +1,1046 @@
+{
+ "conversation_id": "syn2_0170",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "5f08062ba674d0a28c63304686987738c87fc7a209a57621d8a5f7b441445c7a",
+ "participants": [
+  {
+   "speaker": "Elena",
+   "name_or_role": "Elena",
+   "evidence": "Elena, I'll try to get the release notes written by Monday"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Clara, could you ship the login fix by Monday?"
+  },
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Diego, totally unrelated, but was that you"
+  },
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "Sofia, yes, the login one is mine."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Elena, I'll try to get the release notes written by Monday, but honestly I can't promise it."
+   ],
+   "debtor": "Diego",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "Monday",
+   "strength": "tentative"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "Clara, could you ship the login fix by Monday?"
+   ],
+   "debtor": "Clara",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "Monday"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "Sofia, yes, the login one is mine. I'll have it out by Monday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 14,
+   "evidence": [
+    "Oh, and the login thing is done. It went out this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 22,
+   "evidence": [
+    "Clara, can you run the load test by the 15th?"
+   ],
+   "debtor": "Clara",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": "the 15th",
+   "note": "Clara replies only 'Mm, noted.' at turn 23; not treated as acceptance"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 27,
+   "evidence": [
+    "Clara, I'll migrate the billing database by Wednesday, as long as QA passes the regression suite."
+   ],
+   "debtor": "Elena",
+   "creditor": "Clara",
+   "antecedent": "if QA passes the regression suite",
+   "consequent": "migrate the billing database",
+   "deadline": "Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 34,
+   "evidence": [
+    "Sofia, I'll audit the access permissions by the 15th, but only if the design review goes well."
+   ],
+   "debtor": "Clara",
+   "creditor": "Sofia",
+   "antecedent": "if the design review goes well",
+   "consequent": "audit the access permissions",
+   "deadline": "the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 37,
+   "evidence": [
+    "About the notes I was aiming to have by Monday, that's going to be Wednesday instead now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Wednesday"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c4",
+   "turn": 44,
+   "evidence": [
+    "Oh, the billing one is finished, by the way. Everything's moved over and checks out."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 48,
+   "evidence": [
+    "Sofia, I'll triage the open support tickets. Consider it handled."
+   ],
+   "debtor": "Elena",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 53,
+   "evidence": [
+    "Elena, I'll prepare the quarterly roadmap slides early next week, but only if the vendor API is fixed."
+   ],
+   "debtor": "Sofia",
+   "creditor": "Elena",
+   "antecedent": "if the vendor API is fixed",
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 57,
+   "evidence": [
+    "About the permissions thing I said for the 15th, realistically it'll be the end of the month instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the end of the month"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c8",
+   "turn": 60,
+   "evidence": [
+    "Diego, could you take the tickets over from me? My week just got really full."
+   ],
+   "debtor": "Diego",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": null,
+   "replaces": "c6"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c8",
+   "turn": 66,
+   "evidence": [
+    "Sure, Elena, I'll take over triaging the support tickets from you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c9",
+   "turn": 70,
+   "evidence": [
+    "Clara, would you take over preparing the quarterly roadmap slides from Sofia?"
+   ],
+   "debtor": "Clara",
+   "creditor": "Elena",
+   "antecedent": "if the vendor API is fixed",
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": "early next week",
+   "replaces": "c7"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c10",
+   "turn": 78,
+   "evidence": [
+    "Clara, could you take Diego's Wednesday notes off his hands?"
+   ],
+   "debtor": "Clara",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "Wednesday",
+   "replaces": "c1",
+   "note": "'Wednesday notes' resolved to the release notes (c1, revised to Wednesday)"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c10",
+   "turn": 83,
+   "evidence": [
+    "Okay, I'll take the release notes over from Diego."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c11",
+   "turn": 89,
+   "evidence": [
+    "Clara, I'll try to set up the staging environment, but I can't guarantee it."
+   ],
+   "debtor": "Diego",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c7",
+   "turn": 100,
+   "evidence": [
+    "Heads up, I'm not doing the slides anymore. I'm withdrawing from that one."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Delegation c9 to Clara was never accepted"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c12",
+   "turn": 109,
+   "evidence": [
+    "Sofia, could you take over setting up the staging environment from me?"
+   ],
+   "debtor": "Sofia",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": null,
+   "replaces": "c11"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 20,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Diego",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "Wednesday",
+   "strength": "tentative",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Elena, I'll try to get the release notes written by Monday, but honestly I can't promise it.",
+    "About the notes I was aiming to have by Monday, that's going to be Wednesday instead now."
+   ],
+   "history": [
+    {
+     "turn": 37,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Monday",
+     "new": "Wednesday"
+    }
+   ],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     83,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Clara",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "Monday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "Clara, could you ship the login fix by Monday?",
+    "Sofia, yes, the login one is mine. I'll have it out by Monday.",
+    "Oh, and the login thing is done. It went out this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "requested"
+    ],
+    [
+     10,
+     "active"
+    ],
+    [
+     14,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Clara",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": "the 15th",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 22,
+   "evidence": [
+    "Clara, can you run the load test by the 15th?"
+   ],
+   "history": [],
+   "states": [
+    [
+     22,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Elena",
+   "creditor": "Clara",
+   "antecedent": "if QA passes the regression suite",
+   "consequent": "migrate the billing database",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 27,
+   "evidence": [
+    "Clara, I'll migrate the billing database by Wednesday, as long as QA passes the regression suite.",
+    "Oh, the billing one is finished, by the way. Everything's moved over and checks out."
+   ],
+   "history": [],
+   "states": [
+    [
+     27,
+     "conditional"
+    ],
+    [
+     44,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Clara",
+   "creditor": "Sofia",
+   "antecedent": "if the design review goes well",
+   "consequent": "audit the access permissions",
+   "deadline": "the end of the month",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 34,
+   "evidence": [
+    "Sofia, I'll audit the access permissions by the 15th, but only if the design review goes well.",
+    "About the permissions thing I said for the 15th, realistically it'll be the end of the month instead."
+   ],
+   "history": [
+    {
+     "turn": 57,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "the 15th",
+     "new": "the end of the month"
+    }
+   ],
+   "states": [
+    [
+     34,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Elena",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": null,
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 48,
+   "evidence": [
+    "Sofia, I'll triage the open support tickets. Consider it handled."
+   ],
+   "history": [],
+   "states": [
+    [
+     48,
+     "active"
+    ],
+    [
+     66,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Sofia",
+   "creditor": "Elena",
+   "antecedent": "if the vendor API is fixed",
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 53,
+   "evidence": [
+    "Elena, I'll prepare the quarterly roadmap slides early next week, but only if the vendor API is fixed.",
+    "Heads up, I'm not doing the slides anymore. I'm withdrawing from that one."
+   ],
+   "history": [],
+   "states": [
+    [
+     53,
+     "conditional"
+    ],
+    [
+     100,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "Diego",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c6",
+   "created_at": 60,
+   "evidence": [
+    "Diego, could you take the tickets over from me? My week just got really full.",
+    "Sure, Elena, I'll take over triaging the support tickets from you."
+   ],
+   "history": [],
+   "states": [
+    [
+     60,
+     "requested"
+    ],
+    [
+     66,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "Clara",
+   "creditor": "Elena",
+   "antecedent": "if the vendor API is fixed",
+   "consequent": "prepare the quarterly roadmap slides",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c7",
+   "created_at": 70,
+   "evidence": [
+    "Clara, would you take over preparing the quarterly roadmap slides from Sofia?"
+   ],
+   "history": [],
+   "states": [
+    [
+     70,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "Clara",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "Wednesday",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": "c1",
+   "created_at": 78,
+   "evidence": [
+    "Clara, could you take Diego's Wednesday notes off his hands?",
+    "Okay, I'll take the release notes over from Diego."
+   ],
+   "history": [],
+   "states": [
+    [
+     78,
+     "requested"
+    ],
+    [
+     83,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "debtor": "Diego",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 89,
+   "evidence": [
+    "Clara, I'll try to set up the staging environment, but I can't guarantee it."
+   ],
+   "history": [],
+   "states": [
+    [
+     89,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "debtor": "Sofia",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "requested",
+   "replaces": "c11",
+   "created_at": 109,
+   "evidence": [
+    "Sofia, could you take over setting up the staging environment from me?"
+   ],
+   "history": [],
+   "states": [
+    [
+     109,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 27.13250057119876,
+   "cost_usd": 0.14928599999999997,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9059,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3829,
+    "output_tokens_details": {
+     "thinking_tokens": 887
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9059,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3829,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9059,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9059
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Elena",
+      "name_or_role": "Elena",
+      "evidence": "Elena, I'll try to get the release notes written by Monday"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Clara, could you ship the login fix by Monday?"
+     },
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Diego, totally unrelated, but was that you"
+     },
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "Sofia, yes, the login one is mine."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Elena, I'll try to get the release notes written by Monday, but honestly I can't promise it."
+      ],
+      "debtor": "Diego",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": "Monday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "Clara, could you ship the login fix by Monday?"
+      ],
+      "debtor": "Clara",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "ship the login fix",
+      "deadline": "Monday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "Sofia, yes, the login one is mine. I'll have it out by Monday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 14,
+      "evidence": [
+       "Oh, and the login thing is done. It went out this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 22,
+      "evidence": [
+       "Clara, can you run the load test by the 15th?"
+      ],
+      "debtor": "Clara",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "run the load test",
+      "deadline": "the 15th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Clara replies only 'Mm, noted.' at turn 23; not treated as acceptance"
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 27,
+      "evidence": [
+       "Clara, I'll migrate the billing database by Wednesday, as long as QA passes the regression suite."
+      ],
+      "debtor": "Elena",
+      "creditor": "Clara",
+      "antecedent": "if QA passes the regression suite",
+      "consequent": "migrate the billing database",
+      "deadline": "Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 34,
+      "evidence": [
+       "Sofia, I'll audit the access permissions by the 15th, but only if the design review goes well."
+      ],
+      "debtor": "Clara",
+      "creditor": "Sofia",
+      "antecedent": "if the design review goes well",
+      "consequent": "audit the access permissions",
+      "deadline": "the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 37,
+      "evidence": [
+       "About the notes I was aiming to have by Monday, that's going to be Wednesday instead now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Wednesday",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c4",
+      "turn": 44,
+      "evidence": [
+       "Oh, the billing one is finished, by the way. Everything's moved over and checks out."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 48,
+      "evidence": [
+       "Sofia, I'll triage the open support tickets. Consider it handled."
+      ],
+      "debtor": "Elena",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "triage the open support tickets",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 53,
+      "evidence": [
+       "Elena, I'll prepare the quarterly roadmap slides early next week, but only if the vendor API is fixed."
+      ],
+      "debtor": "Sofia",
+      "creditor": "Elena",
+      "antecedent": "if the vendor API is fixed",
+      "consequent": "prepare the quarterly roadmap slides",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 57,
+      "evidence": [
+       "About the permissions thing I said for the 15th, realistically it'll be the end of the month instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the end of the month",
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c8",
+      "turn": 60,
+      "evidence": [
+       "Diego, could you take the tickets over from me? My week just got really full."
+      ],
+      "debtor": "Diego",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "triage the open support tickets",
+      "deadline": null,
+      "strength": null,
+      "replaces": "c6",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c8",
+      "turn": 66,
+      "evidence": [
+       "Sure, Elena, I'll take over triaging the support tickets from you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c9",
+      "turn": 70,
+      "evidence": [
+       "Clara, would you take over preparing the quarterly roadmap slides from Sofia?"
+      ],
+      "debtor": "Clara",
+      "creditor": "Elena",
+      "antecedent": "if the vendor API is fixed",
+      "consequent": "prepare the quarterly roadmap slides",
+      "deadline": "early next week",
+      "strength": null,
+      "replaces": "c7",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c10",
+      "turn": 78,
+      "evidence": [
+       "Clara, could you take Diego's Wednesday notes off his hands?"
+      ],
+      "debtor": "Clara",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": "Wednesday",
+      "strength": null,
+      "replaces": "c1",
+      "field": null,
+      "value": null,
+      "note": "'Wednesday notes' resolved to the release notes (c1, revised to Wednesday)"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c10",
+      "turn": 83,
+      "evidence": [
+       "Okay, I'll take the release notes over from Diego."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c11",
+      "turn": 89,
+      "evidence": [
+       "Clara, I'll try to set up the staging environment, but I can't guarantee it."
+      ],
+      "debtor": "Diego",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c7",
+      "turn": 100,
+      "evidence": [
+       "Heads up, I'm not doing the slides anymore. I'm withdrawing from that one."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Delegation c9 to Clara was never accepted"
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c12",
+      "turn": 109,
+      "evidence": [
+       "Sofia, could you take over setting up the staging environment from me?"
+      ],
+      "debtor": "Sofia",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": null,
+      "strength": null,
+      "replaces": "c11",
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:41"
+}

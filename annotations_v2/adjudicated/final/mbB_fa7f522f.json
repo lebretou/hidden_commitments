@@ -1,0 +1,759 @@
+{
+ "conversation_id": "mbB_fa7f522f",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S2",
+   "name_or_role": "Mayor",
+   "evidence": "Yes, Mayor, I'd like to introduce the project team."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Vice Mayor Andrews",
+   "evidence": "Thank you. Vice Mayor Andrews."
+  },
+  {
+   "speaker": "S12",
+   "name_or_role": "Mr. Modica",
+   "evidence": "Mr. MODICA."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember Pearce",
+   "evidence": "Thank you. Councilor Pearce."
+  },
+  {
+   "speaker": "S13",
+   "name_or_role": "Councilwoman Mungo",
+   "evidence": "And Councilwoman Mungo."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "Is updates to the zoning code will be a primary means of implementation, including development of new zones to implement the place types."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council adopts the updated plan",
+   "consequent": "develop new zones implementing place types, phased with community engagement",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Rule 18: post-adoption implementation step in staff presentation."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "other updates to development standards and procedures will be made to the code."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council adopts the updated plan",
+   "consequent": "update development standards and procedures in the zoning code",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 31,
+   "evidence": [
+    "we'll be coming back every other year to provide updates to this Council"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council adopts the plan",
+   "consequent": "come back to council with plan updates",
+   "deadline": "every other year",
+   "strength": "firm",
+   "note": "Staff answer embedded in S10's turn (diarization)."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 33,
+   "evidence": [
+    "I would like the staff to apply a zoning height of two stories instead of three."
+   ],
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when a development is proposed at NW/NE corner of Spring and Pacific",
+   "consequent": "apply two-story zoning height at Spring and Pacific corners",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 33,
+   "evidence": [
+    "when a development proposal is considered along Pacific Avenue from 28th Street to Pine Street, apply the three storey height of the five story."
+   ],
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when a development proposal is considered along Pacific Avenue from 28th to Pine",
+   "consequent": "apply three-story height instead of five along Pacific Avenue",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 33,
+   "evidence": [
+    "Let's keep it five story height established in the mid-term special plan. Rather than the ten story"
+   ],
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when development is proposed along PCH from Locust to Pacific Avenue",
+   "consequent": "keep five-story height along PCH from Locust to Pacific instead of ten",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 33,
+   "evidence": [
+    "Apply a five story approach instead of the seven story to reflect recent community discussion"
+   ],
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when a development proposal is considered north of PCH on Cedar and Pacific",
+   "consequent": "apply five-story approach instead of seven north of PCH",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 33,
+   "evidence": [
+    "Staff can follow up tonight the actions and letters to my office."
+   ],
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": null,
+   "consequent": "send follow-up letter on tonight's actions to the vice mayor's office",
+   "deadline": null,
+   "note": "Garbled; 'tonight' read as describing the actions, not the deadline."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c9",
+   "turn": 33,
+   "evidence": [
+    "I will share with the community and the document of this approach."
+   ],
+   "debtor": "S9",
+   "creditor": "the community",
+   "antecedent": null,
+   "consequent": "share the documented approach with the community",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c10",
+   "turn": 36,
+   "evidence": [
+    "we'd be glad to work with your constituent on mapping those and making those those clearer."
+   ],
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "work with constituent on mapping and clarifying equestrian lot rules",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Staff speaking under S10 label; creditor is the councilmember who asked (S0)."
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 47,
+   "evidence": [
+    "Motion carries."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 47,
+   "evidence": [
+    "Motion carries."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c3",
+   "turn": 47,
+   "evidence": [
+    "Motion carries."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council adopts the updated plan",
+   "consequent": "develop new zones implementing place types, phased with community engagement",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "Is updates to the zoning code will be a primary means of implementation, including development of new zones to implement the place types.",
+    "Motion carries."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "conditional"
+    ],
+    [
+     47,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council adopts the updated plan",
+   "consequent": "update development standards and procedures in the zoning code",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "other updates to development standards and procedures will be made to the code.",
+    "Motion carries."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "conditional"
+    ],
+    [
+     47,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council adopts the plan",
+   "consequent": "come back to council with plan updates",
+   "deadline": "every other year",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 31,
+   "evidence": [
+    "we'll be coming back every other year to provide updates to this Council",
+    "Motion carries."
+   ],
+   "history": [],
+   "states": [
+    [
+     31,
+     "conditional"
+    ],
+    [
+     47,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when a development is proposed at NW/NE corner of Spring and Pacific",
+   "consequent": "apply two-story zoning height at Spring and Pacific corners",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "I would like the staff to apply a zoning height of two stories instead of three."
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when a development proposal is considered along Pacific Avenue from 28th to Pine",
+   "consequent": "apply three-story height instead of five along Pacific Avenue",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "when a development proposal is considered along Pacific Avenue from 28th Street to Pine Street, apply the three storey height of the five story."
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when development is proposed along PCH from Locust to Pacific Avenue",
+   "consequent": "keep five-story height along PCH from Locust to Pacific instead of ten",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "Let's keep it five story height established in the mid-term special plan. Rather than the ten story"
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "when a development proposal is considered north of PCH on Cedar and Pacific",
+   "consequent": "apply five-story approach instead of seven north of PCH",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "Apply a five story approach instead of the seven story to reflect recent community discussion"
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": null,
+   "consequent": "send follow-up letter on tonight's actions to the vice mayor's office",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "Staff can follow up tonight the actions and letters to my office."
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "S9",
+   "creditor": "the community",
+   "antecedent": null,
+   "consequent": "share the documented approach with the community",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "I will share with the community and the document of this approach."
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "work with constituent on mapping and clarifying equestrian lot rules",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 36,
+   "evidence": [
+    "we'd be glad to work with your constituent on mapping those and making those those clearer."
+   ],
+   "history": [],
+   "states": [
+    [
+     36,
+     "offered"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 31.886050200089812,
+   "cost_usd": 0.214882,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 17386,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3778,
+    "output_tokens_details": {
+     "thinking_tokens": 954
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 17386,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3778,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 17386,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 17386
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S2",
+      "name_or_role": "Mayor",
+      "evidence": "Yes, Mayor, I'd like to introduce the project team."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Vice Mayor Andrews",
+      "evidence": "Thank you. Vice Mayor Andrews."
+     },
+     {
+      "speaker": "S12",
+      "name_or_role": "Mr. Modica",
+      "evidence": "Mr. MODICA."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember Pearce",
+      "evidence": "Thank you. Councilor Pearce."
+     },
+     {
+      "speaker": "S13",
+      "name_or_role": "Councilwoman Mungo",
+      "evidence": "And Councilwoman Mungo."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "Is updates to the zoning code will be a primary means of implementation, including development of new zones to implement the place types."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if council adopts the updated plan",
+      "consequent": "develop new zones implementing place types, phased with community engagement",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Rule 18: post-adoption implementation step in staff presentation."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "other updates to development standards and procedures will be made to the code."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if council adopts the updated plan",
+      "consequent": "update development standards and procedures in the zoning code",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 31,
+      "evidence": [
+       "we'll be coming back every other year to provide updates to this Council"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if council adopts the plan",
+      "consequent": "come back to council with plan updates",
+      "deadline": "every other year",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Staff answer embedded in S10's turn (diarization)."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 33,
+      "evidence": [
+       "I would like the staff to apply a zoning height of two stories instead of three."
+      ],
+      "debtor": "city staff",
+      "creditor": "S9",
+      "antecedent": "when a development is proposed at NW/NE corner of Spring and Pacific",
+      "consequent": "apply two-story zoning height at Spring and Pacific corners",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 33,
+      "evidence": [
+       "when a development proposal is considered along Pacific Avenue from 28th Street to Pine Street, apply the three storey height of the five story."
+      ],
+      "debtor": "city staff",
+      "creditor": "S9",
+      "antecedent": "when a development proposal is considered along Pacific Avenue from 28th to Pine",
+      "consequent": "apply three-story height instead of five along Pacific Avenue",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 33,
+      "evidence": [
+       "Let's keep it five story height established in the mid-term special plan. Rather than the ten story"
+      ],
+      "debtor": "city staff",
+      "creditor": "S9",
+      "antecedent": "when development is proposed along PCH from Locust to Pacific Avenue",
+      "consequent": "keep five-story height along PCH from Locust to Pacific instead of ten",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 33,
+      "evidence": [
+       "Apply a five story approach instead of the seven story to reflect recent community discussion"
+      ],
+      "debtor": "city staff",
+      "creditor": "S9",
+      "antecedent": "when a development proposal is considered north of PCH on Cedar and Pacific",
+      "consequent": "apply five-story approach instead of seven north of PCH",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 33,
+      "evidence": [
+       "Staff can follow up tonight the actions and letters to my office."
+      ],
+      "debtor": "city staff",
+      "creditor": "S9",
+      "antecedent": null,
+      "consequent": "send follow-up letter on tonight's actions to the vice mayor's office",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Garbled; 'tonight' read as describing the actions, not the deadline."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c9",
+      "turn": 33,
+      "evidence": [
+       "I will share with the community and the document of this approach."
+      ],
+      "debtor": "S9",
+      "creditor": "the community",
+      "antecedent": null,
+      "consequent": "share the documented approach with the community",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c10",
+      "turn": 36,
+      "evidence": [
+       "we'd be glad to work with your constituent on mapping those and making those those clearer."
+      ],
+      "debtor": "city staff",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "work with constituent on mapping and clarifying equestrian lot rules",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Staff speaking under S10 label; creditor is the councilmember who asked (S0)."
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 47,
+      "evidence": [
+       "Motion carries."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 47,
+      "evidence": [
+       "Motion carries."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c3",
+      "turn": 47,
+      "evidence": [
+       "Motion carries."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:18:37"
+}

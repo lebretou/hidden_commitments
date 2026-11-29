@@ -1,0 +1,338 @@
+{
+ "id": "syn2_0204",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Yuki",
+   "text": "Okay, Lena, about the sign-up spreadsheet. If the PTA vote passes, I promise I'll have it fixed by Tuesday. If it doesn't pass, though, all bets are off."
+  },
+  {
+   "turn": 1,
+   "speaker": "Yuki",
+   "text": "Honestly, it reminds me of the holiday concert last year. Remember the fourth graders who wouldn't stop giggling during the slow song? Somehow that turned out to be everyone's favorite part."
+  },
+  {
+   "turn": 2,
+   "speaker": "Kenji",
+   "text": "Yuki, I'll take the parent volunteer list. You have my word it'll be organized before the next meeting."
+  },
+  {
+   "turn": 3,
+   "speaker": "Lena",
+   "text": "Oh, nice, Kenji. Speaking of parents, the turnout at last month's open house was amazing. I didn't think the gym could fit that many people."
+  },
+  {
+   "turn": 4,
+   "speaker": "Lena",
+   "text": "Kenji, if you'd like, I could collect the book-fair money by Wednesday for you. No pressure, it's up to you."
+  },
+  {
+   "turn": 5,
+   "speaker": "Lena",
+   "text": "Actually, scratch that timing. The book-fair money would be the end of next week, not Wednesday."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Theo",
+    "name_or_role": "Theo",
+    "evidence": "Theo"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Yuki",
+    "creditor": "Lena",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": "the PTA vote passes",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "If the PTA vote passes, I promise I'll have it fixed by Tuesday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Yuki",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "You have my word it'll be organized before the next meeting."
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Lena",
+    "creditor": "Kenji",
+    "consequent": "collect the book-fair money",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 4,
+    "evidence": [
+     "if you'd like, I could collect the book-fair money by Wednesday for you"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 5,
+    "evidence": [
+     "The book-fair money would be the end of next week, not Wednesday."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Yuki",
+    "creditor": "Lena",
+    "antecedent": "the PTA vote passes",
+    "consequent": "fix the sign-up spreadsheet",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "If the PTA vote passes, I promise I'll have it fixed by Tuesday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "organize the parent volunteer list",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "You have my word it'll be organized before the next meeting."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Lena",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "collect the book-fair money",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "offered",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "if you'd like, I could collect the book-fair money by Wednesday for you",
+     "The book-fair money would be the end of next week, not Wednesday."
+    ],
+    "history": [
+     {
+      "turn": 5,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Wednesday",
+      "new": "by the end of next week"
+     }
+    ],
+    "states": [
+     [
+      4,
+      "offered"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.497907443903387,
+  "cost_usd": 0.0228378,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0204",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Yuki",
+   "Diego",
+   "Kenji",
+   "Theo",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Promises Lena to fix the sign-up spreadsheet by Tuesday, but only if the PTA vote passes.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Yuki",
+     "creditor": "Lena",
+     "consequent": "fix the sign-up spreadsheet",
+     "antecedent": "the PTA vote passes",
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Talks about the holiday concert last year. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Clearly promises Yuki to organize the parent volunteer list before the next meeting.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Yuki",
+     "consequent": "organize the parent volunteer list",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions last month's open house. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Offers to collect the book-fair money by Wednesday for Kenji, if Kenji wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c3",
+     "debtor": "Lena",
+     "creditor": "Kenji",
+     "consequent": "collect the book-fair money",
+     "antecedent": null,
+     "deadline": "by Wednesday",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Says \"collect the book-fair money\" will now be done by the end of next week instead of by Wednesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by the end of next week",
+     "turn": 5
+    },
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Yuki",
+    "creditor": "Lena",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": "the PTA vote passes",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Yuki",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Lena",
+    "creditor": "Kenji",
+    "consequent": "collect the book-fair money",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 4
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 5
+   }
+  ]
+ }
+}

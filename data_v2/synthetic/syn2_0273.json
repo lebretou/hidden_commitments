@@ -1,0 +1,372 @@
+{
+ "id": "syn2_0273",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Maya",
+   "text": "Okay, first thing. Elena, could you reserve the community hall tomorrow morning? I'd like it locked in before somebody else takes the date."
+  },
+  {
+   "turn": 1,
+   "speaker": "Elena",
+   "text": "Sure, one sec though. Did anyone else hear about that neighbor on Birch Street complaining about noise? I'm curious how that kind of thing usually goes around here."
+  },
+  {
+   "turn": 2,
+   "speaker": "Elena",
+   "text": "Oh, and Maya, I'll recruit volunteers for setup by Friday noon, but only if the treasurer releases the deposit. Without that I can't really tell people it's happening."
+  },
+  {
+   "turn": 3,
+   "speaker": "Maya",
+   "text": "Makes sense. Totally random question, but what do kids even like these days? Face painting, bouncy castles, something else?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Elena",
+   "text": "Ha, no idea, honestly. And yes, going back to your first question, I'll reserve the community hall."
+  },
+  {
+   "turn": 5,
+   "speaker": "Maya",
+   "text": "Actually, you've got a lot on your plate. Kenji, could you take over reserving the community hall from Elena?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Elena",
+   "text": "Fine by me. Also, for what it's worth, I'd keep the harvest theme. Switching now feels kind of late, and people seemed to like it."
+  },
+  {
+   "turn": 7,
+   "speaker": "Elena",
+   "text": "Someday it'd be nice to have a proper ticketing page for these things, you know? Not now, it's just a thought."
+  },
+  {
+   "turn": 8,
+   "speaker": "Elena",
+   "text": "Oh, quick update. Recruiting volunteers for setup is done, we've got everyone we need."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 0,
+    "evidence": [
+     "Elena, could you reserve the community hall tomorrow morning?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": "the treasurer releases the deposit",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll recruit volunteers for setup by Friday noon, but only if the treasurer releases the deposit"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4,
+    "evidence": [
+     "yes, going back to your first question, I'll reserve the community hall"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Kenji",
+    "turn": 5,
+    "evidence": [
+     "Kenji, could you take over reserving the community hall from Elena?"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 8,
+    "evidence": [
+     "Recruiting volunteers for setup is done, we've got everyone we need"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "Elena, could you reserve the community hall tomorrow morning?",
+     "yes, going back to your first question, I'll reserve the community hall"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "antecedent": "the treasurer releases the deposit",
+    "consequent": "recruit volunteers for setup",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll recruit volunteers for setup by Friday noon, but only if the treasurer releases the deposit",
+     "Recruiting volunteers for setup is done, we've got everyone we need"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "conditional"
+     ],
+     [
+      8,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Kenji",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "requested",
+    "replaces": "c1",
+    "created_at": 5,
+    "evidence": [
+     "Kenji, could you take over reserving the community hall from Elena?"
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "requested"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.694796154275537,
+  "cost_usd": 0.0264898,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0273",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Maya",
+   "Kenji",
+   "Elena",
+   "Malik",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Asks Elena to reserve the community hall tomorrow morning. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Elena",
+     "creditor": "Maya",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a neighbor's complaint about noise in general (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Promises Maya to recruit volunteers for setup by Friday noon, but only if the treasurer releases the deposit.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Elena",
+     "creditor": "Maya",
+     "consequent": "recruit volunteers for setup",
+     "antecedent": "the treasurer releases the deposit",
+     "deadline": "by Friday noon",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about kids' activities ideas (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"reserve the community hall\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Asks Kenji to take over \"reserve the community hall\" from Elena. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c1",
+     "debtor": "Kenji",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on whether to change the event theme. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Elena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could set up the ticketing page someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 7
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Reports that \"recruit volunteers for setup\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 8
+    },
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": "the treasurer releases the deposit",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Kenji",
+    "turn": 5
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 8
+   }
+  ]
+ }
+}

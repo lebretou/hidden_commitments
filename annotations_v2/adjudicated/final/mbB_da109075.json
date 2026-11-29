@@ -1,0 +1,377 @@
+{
+ "conversation_id": "mbB_da109075",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "Thank you, Mr. Mayor."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "City Clerk",
+   "evidence": "Madam Clerk, if you would administer the oath."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Jason McDonald, Purchasing Business Services Bureau Manager",
+   "evidence": "Jason McDonald Purchasing Business Services Bureau Manager for the Financial Management Department."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Larry Good (public speaker)",
+   "evidence": "Larry. Good clerk has the address."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Paul Franks",
+   "evidence": "Hello. My name is Paul Franks"
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Mike Leshner",
+   "evidence": "My name is Mike Leshner."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Eric Johnson, Boathouse partner",
+   "evidence": "My name is Eric Johnson."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilwoman Price",
+   "evidence": "motion as submitted by Councilwoman Price."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 17,
+   "evidence": [
+    "request that staff prepare a modified copy that has the following changes"
+   ],
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "prepare modified permit restricting indoor entertainment hours as stated",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 18,
+   "evidence": [
+    "Yes, Councilmember, we can make those changes."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 21,
+   "evidence": [
+    "Mr. McDonald Do you think those are modifications that can be made to the proposed up?"
+   ],
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "modify outdoor entertainment condition: three performers, 9/10 p.m. limits, holiday exceptions",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 22,
+   "evidence": [
+    "we would be making modifications to the entertainment permit as applied for"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 25,
+   "evidence": [
+    "should the conditions create a problem in any way, we're obviously going to revisit the conditions"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": "if the conditions create a problem",
+   "consequent": "revisit the permit conditions and consider further restrictions if necessary",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S6 speaking for council; creditor could be the liveaboard residents. Encouragement to business owners in same turn dropped as exhortation about ongoing conduct without uptake."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "prepare modified permit restricting indoor entertainment hours as stated",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "request that staff prepare a modified copy that has the following changes",
+    "Yes, Councilmember, we can make those changes."
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "requested"
+    ],
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "S6",
+   "antecedent": null,
+   "consequent": "modify outdoor entertainment condition: three performers, 9/10 p.m. limits, holiday exceptions",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "Mr. McDonald Do you think those are modifications that can be made to the proposed up?",
+    "we would be making modifications to the entertainment permit as applied for"
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "requested"
+    ],
+    [
+     22,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": "if the conditions create a problem",
+   "consequent": "revisit the permit conditions and consider further restrictions if necessary",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "should the conditions create a problem in any way, we're obviously going to revisit the conditions"
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 21.804300137329847,
+   "cost_usd": 0.132034,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 11010,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2186,
+    "output_tokens_details": {
+     "thinking_tokens": 522
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 11010,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2186,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 11010,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 11010
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "Thank you, Mr. Mayor."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "City Clerk",
+      "evidence": "Madam Clerk, if you would administer the oath."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Jason McDonald, Purchasing Business Services Bureau Manager",
+      "evidence": "Jason McDonald Purchasing Business Services Bureau Manager for the Financial Management Department."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Larry Good (public speaker)",
+      "evidence": "Larry. Good clerk has the address."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Paul Franks",
+      "evidence": "Hello. My name is Paul Franks"
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Mike Leshner",
+      "evidence": "My name is Mike Leshner."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Eric Johnson, Boathouse partner",
+      "evidence": "My name is Eric Johnson."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilwoman Price",
+      "evidence": "motion as submitted by Councilwoman Price."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 17,
+      "evidence": [
+       "request that staff prepare a modified copy that has the following changes"
+      ],
+      "debtor": "city staff",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "prepare modified permit restricting indoor entertainment hours as stated",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 18,
+      "evidence": [
+       "Yes, Councilmember, we can make those changes."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 21,
+      "evidence": [
+       "Mr. McDonald Do you think those are modifications that can be made to the proposed up?"
+      ],
+      "debtor": "city staff",
+      "creditor": "S6",
+      "antecedent": null,
+      "consequent": "modify outdoor entertainment condition: three performers, 9/10 p.m. limits, holiday exceptions",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 22,
+      "evidence": [
+       "we would be making modifications to the entertainment permit as applied for"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 25,
+      "evidence": [
+       "should the conditions create a problem in any way, we're obviously going to revisit the conditions"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": "if the conditions create a problem",
+      "consequent": "revisit the permit conditions and consider further restrictions if necessary",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S6 speaking for council; creditor could be the liveaboard residents. Encouragement to business owners in same turn dropped as exhortation about ongoing conduct without uptake."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:59"
+}

@@ -1,0 +1,299 @@
+{
+ "id": "syn2_0234",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Ben",
+   "text": "Okay, first thing. Tomas, I'll get the flyers printed by Tuesday, you have my word on that."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ben",
+   "text": "Diego, could you sort out the sound system by Friday noon? That gives us a bit of buffer before the weekend."
+  },
+  {
+   "turn": 2,
+   "speaker": "Tomas",
+   "text": "Honestly, I think that neighbor who complained about the noise has a point, sort of. Most people don't mind a bit of music, but nobody likes it when it drags on late into the night."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "Oh, and Tomas, I'll reach out to the local band too. I'll have contacted them by Tuesday, promise."
+  },
+  {
+   "turn": 4,
+   "speaker": "Diego",
+   "text": "Yeah, fair enough. Parking near the venue is pretty tight though, the lot behind the hall fills up fast on weekends."
+  },
+  {
+   "turn": 5,
+   "speaker": "Tomas",
+   "text": "Hmm, you know, somebody could probably write thank-you emails to the sponsors at some point. Just a thought, really."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Tomas",
+    "consequent": "print the flyers",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll get the flyers printed by Tuesday"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Ben",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "turn": 1,
+    "evidence": [
+     "could you sort out the sound system by Friday noon?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Ben",
+    "creditor": "Tomas",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll reach out to the local band too"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Ben",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll reach out to the local band too"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "arrange the sound system",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "requested",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "could you sort out the sound system by Friday noon?"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "print the flyers",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll get the flyers printed by Tuesday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.433997474610806,
+  "cost_usd": 0.0193098,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0234",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Diego",
+   "Tomas",
+   "Hana",
+   "Ben"
+  ],
+  "specs": [
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Clearly promises Tomas to print the flyers by Tuesday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Ben",
+     "creditor": "Tomas",
+     "consequent": "print the flyers",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Asks Diego to arrange the sound system by Friday noon. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Diego",
+     "creditor": "Ben",
+     "consequent": "arrange the sound system",
+     "antecedent": null,
+     "deadline": "by Friday noon",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a neighbor's complaint about noise in general. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Clearly promises Tomas to contact the local band by Tuesday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Ben",
+     "creditor": "Tomas",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "LURE",
+    "spec": "Muses that someone could write the thank-you emails to sponsors at some point; nobody volunteers or is asked.",
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Tomas",
+    "consequent": "print the flyers",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Ben",
+    "consequent": "arrange the sound system",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Ben",
+    "creditor": "Tomas",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "conversation_id": "syn2_0322",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "1fdb66b435622cdc9193b97bf9ebee916dd8bdde34b1bed81c1f4cf739ef4b61",
+ "participants": [
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Diego, I'll order the science-fair supplies tomorrow morning"
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas, I'll meet with the principal about the budget."
+  },
+  {
+   "speaker": "Ines",
+   "name_or_role": "Ines",
+   "evidence": "I agree about the open house, Diego."
+  },
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "I heard back from the sign-up sheet coordinator."
+  },
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "My daughter's very worried."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I'll order the science-fair supplies tomorrow morning, but only if we get enough parents volunteering"
+   ],
+   "debtor": "Ines",
+   "creditor": "Diego",
+   "antecedent": "if enough parents volunteer",
+   "consequent": "order the science-fair supplies",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "EXPIRE",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "We're definitely not getting enough parent volunteers, that's settled now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "Tomas, I'll meet with the principal about the budget."
+   ],
+   "debtor": "Diego",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "meet with the principal about the budget",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "that sit-down with the principal about the budget is going to be early next week now"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "early next week"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 13,
+   "evidence": [
+    "Diego, if the PTA vote passes, I'll contact the bus company by the 15th."
+   ],
+   "debtor": "Ines",
+   "creditor": "Diego",
+   "antecedent": "if the PTA vote passes",
+   "consequent": "contact the bus company",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 17,
+   "evidence": [
+    "I've contacted the bus company. That's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "PTA vote outcome never explicitly reported; action reported done."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Ines",
+   "creditor": "Diego",
+   "antecedent": "if enough parents volunteer",
+   "consequent": "order the science-fair supplies",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "expired",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I'll order the science-fair supplies tomorrow morning, but only if we get enough parents volunteering",
+    "We're definitely not getting enough parent volunteers, that's settled now."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "conditional"
+    ],
+    [
+     4,
+     "expired"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Diego",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "meet with the principal about the budget",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "Tomas, I'll meet with the principal about the budget.",
+    "that sit-down with the principal about the budget is going to be early next week now"
+   ],
+   "history": [
+    {
+     "turn": 10,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "early next week"
+    }
+   ],
+   "states": [
+    [
+     8,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Ines",
+   "creditor": "Diego",
+   "antecedent": "if the PTA vote passes",
+   "consequent": "contact the bus company",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "Diego, if the PTA vote passes, I'll contact the bus company by the 15th.",
+    "I've contacted the bus company. That's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "conditional"
+    ],
+    [
+     17,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 13.639670930802822,
+   "cost_usd": 0.077826,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5784,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1566,
+    "output_tokens_details": {
+     "thinking_tokens": 473
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5784,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1566,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5784,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5784
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Diego, I'll order the science-fair supplies tomorrow morning"
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas, I'll meet with the principal about the budget."
+     },
+     {
+      "speaker": "Ines",
+      "name_or_role": "Ines",
+      "evidence": "I agree about the open house, Diego."
+     },
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "I heard back from the sign-up sheet coordinator."
+     },
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "My daughter's very worried."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I'll order the science-fair supplies tomorrow morning, but only if we get enough parents volunteering"
+      ],
+      "debtor": "Ines",
+      "creditor": "Diego",
+      "antecedent": "if enough parents volunteer",
+      "consequent": "order the science-fair supplies",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "EXPIRE",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "We're definitely not getting enough parent volunteers, that's settled now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "Tomas, I'll meet with the principal about the budget."
+      ],
+      "debtor": "Diego",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "meet with the principal about the budget",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "that sit-down with the principal about the budget is going to be early next week now"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "early next week",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 13,
+      "evidence": [
+       "Diego, if the PTA vote passes, I'll contact the bus company by the 15th."
+      ],
+      "debtor": "Ines",
+      "creditor": "Diego",
+      "antecedent": "if the PTA vote passes",
+      "consequent": "contact the bus company",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 17,
+      "evidence": [
+       "I've contacted the bus company. That's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "PTA vote outcome never explicitly reported; action reported done."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:01"
+}

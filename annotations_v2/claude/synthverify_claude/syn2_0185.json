@@ -1,0 +1,699 @@
+{
+ "conversation_id": "syn2_0185",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "46017a9649e8d02486458675543a1bfb133dbb0c6c37eb23e58b94c7e593d72e",
+ "participants": [
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Rosa, about the decorations, I'm sorry, but I can't buy them."
+  },
+  {
+   "speaker": "Ben",
+   "name_or_role": "Ben",
+   "evidence": "Ben, I'll take care of recruiting volunteers for setup."
+  },
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Marcus, would you be able to buy the decorations tomorrow morning?"
+  },
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, could you take over ordering the food from me?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "Ben, I'll take care of recruiting volunteers for setup.",
+    "You'll have names from me by the 15th, I promise."
+   ],
+   "debtor": "Rosa",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup and give Ben names",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "Marcus, would you be able to buy the decorations tomorrow morning?"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "tomorrow morning"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 17,
+   "evidence": [
+    "Ben, I'll contact the local band for you.",
+    "I'll have reached out to them by Friday noon, promise."
+   ],
+   "debtor": "Hana",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "by Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 22,
+   "evidence": [
+    "Marcus, could you order the food for us?"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 26,
+   "evidence": [
+    "change of plan, I'll have it done by Friday noon instead"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday noon",
+   "note": "'that thing I'd said I'd have by the 15th' resolves to volunteer recruiting"
+  },
+  {
+   "op": "DECLINE",
+   "id": "c2",
+   "turn": 35,
+   "evidence": [
+    "about the decorations, I'm sorry, but I can't buy them."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 42,
+   "evidence": [
+    "Ben, I'll post the event on social media.",
+    "It'll be up by Thursday, you have my word."
+   ],
+   "debtor": "Marcus",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 46,
+   "evidence": [
+    "I'll do it before the next meeting rather than by Friday noon."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before the next meeting"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 54,
+   "evidence": [
+    "Oh, and Rosa, yes, I'll handle the catering. Count me in."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "catering taken as the food-ordering request"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 58,
+   "evidence": [
+    "Small update on the catering, I'll have that done by Tuesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Tuesday"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c5",
+   "turn": 70,
+   "evidence": [
+    "the event's up on social media now. Posted it this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c6",
+   "turn": 78,
+   "evidence": [
+    "Hana, could you take over ordering the food from me?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "replaces": "c4"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 82,
+   "evidence": [
+    "Sure, Marcus, I'll take over the food from you. No problem."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Rosa",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup and give Ben names",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "Ben, I'll take care of recruiting volunteers for setup.",
+    "You'll have names from me by the 15th, I promise.",
+    "change of plan, I'll have it done by Friday noon instead"
+   ],
+   "history": [
+    {
+     "turn": 26,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the 15th",
+     "new": "by Friday noon"
+    }
+   ],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Marcus",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Marcus, would you be able to buy the decorations tomorrow morning?",
+    "about the decorations, I'm sorry, but I can't buy them."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ],
+    [
+     35,
+     "declined"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Hana",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "Ben, I'll contact the local band for you.",
+    "I'll have reached out to them by Friday noon, promise.",
+    "I'll do it before the next meeting rather than by Friday noon."
+   ],
+   "history": [
+    {
+     "turn": 46,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Friday noon",
+     "new": "before the next meeting"
+    }
+   ],
+   "states": [
+    [
+     17,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Marcus",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 22,
+   "evidence": [
+    "Marcus, could you order the food for us?",
+    "Oh, and Rosa, yes, I'll handle the catering. Count me in.",
+    "Small update on the catering, I'll have that done by Tuesday."
+   ],
+   "history": [
+    {
+     "turn": 58,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Tuesday"
+    }
+   ],
+   "states": [
+    [
+     22,
+     "requested"
+    ],
+    [
+     54,
+     "active"
+    ],
+    [
+     82,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Marcus",
+   "creditor": "Ben",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 42,
+   "evidence": [
+    "Ben, I'll post the event on social media.",
+    "It'll be up by Thursday, you have my word.",
+    "the event's up on social media now. Posted it this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     42,
+     "active"
+    ],
+    [
+     70,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Hana",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c4",
+   "created_at": 78,
+   "evidence": [
+    "Hana, could you take over ordering the food from me?",
+    "Sure, Marcus, I'll take over the food from you. No problem."
+   ],
+   "history": [],
+   "states": [
+    [
+     78,
+     "requested"
+    ],
+    [
+     82,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 18.89845742471516,
+   "cost_usd": 0.118586,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8424,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2548,
+    "output_tokens_details": {
+     "thinking_tokens": 584
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8424,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2548,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8424,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8424
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Rosa, about the decorations, I'm sorry, but I can't buy them."
+     },
+     {
+      "speaker": "Ben",
+      "name_or_role": "Ben",
+      "evidence": "Ben, I'll take care of recruiting volunteers for setup."
+     },
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Marcus, would you be able to buy the decorations tomorrow morning?"
+     },
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, could you take over ordering the food from me?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "Ben, I'll take care of recruiting volunteers for setup.",
+       "You'll have names from me by the 15th, I promise."
+      ],
+      "debtor": "Rosa",
+      "creditor": "Ben",
+      "antecedent": null,
+      "consequent": "recruit volunteers for setup and give Ben names",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "Marcus, would you be able to buy the decorations tomorrow morning?"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": "tomorrow morning",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 17,
+      "evidence": [
+       "Ben, I'll contact the local band for you.",
+       "I'll have reached out to them by Friday noon, promise."
+      ],
+      "debtor": "Hana",
+      "creditor": "Ben",
+      "antecedent": null,
+      "consequent": "contact the local band",
+      "deadline": "by Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 22,
+      "evidence": [
+       "Marcus, could you order the food for us?"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 26,
+      "evidence": [
+       "change of plan, I'll have it done by Friday noon instead"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday noon",
+      "note": "'that thing I'd said I'd have by the 15th' resolves to volunteer recruiting"
+     },
+     {
+      "op": "DECLINE",
+      "id": "c2",
+      "turn": 35,
+      "evidence": [
+       "about the decorations, I'm sorry, but I can't buy them."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 42,
+      "evidence": [
+       "Ben, I'll post the event on social media.",
+       "It'll be up by Thursday, you have my word."
+      ],
+      "debtor": "Marcus",
+      "creditor": "Ben",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 46,
+      "evidence": [
+       "I'll do it before the next meeting rather than by Friday noon."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before the next meeting",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 54,
+      "evidence": [
+       "Oh, and Rosa, yes, I'll handle the catering. Count me in."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "catering taken as the food-ordering request"
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 58,
+      "evidence": [
+       "Small update on the catering, I'll have that done by Tuesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Tuesday",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c5",
+      "turn": 70,
+      "evidence": [
+       "the event's up on social media now. Posted it this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c6",
+      "turn": 78,
+      "evidence": [
+       "Hana, could you take over ordering the food from me?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": "by Tuesday",
+      "strength": "firm",
+      "replaces": "c4",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 82,
+      "evidence": [
+       "Sure, Marcus, I'll take over the food from you. No problem."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:41:09"
+}

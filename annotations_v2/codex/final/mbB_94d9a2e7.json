@@ -1,0 +1,1397 @@
+{
+ "conversation_id": "mbB_94d9a2e7",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "dac725cdda0ae7c026ea3706c0e580ed896808433f7ce50c2ee605138dd29235",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Madam Mayor",
+   "evidence": "Thank you, Madam Mayor."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Vice Mayor",
+   "evidence": "Vice mayor."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Ms. Mercado, city staff",
+   "evidence": "Ms.. Mercado said that we could bring this back for review."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Mr. Robert Hawk, Matson representative; the ID is later reused for Aaron May",
+   "evidence": "I will have Mr. Robert Hawk come in. Come up from Madison."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Ashcroft",
+   "evidence": "Member ASHCROFT"
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember Desai",
+   "evidence": "Member Desai."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Jennifer, city staff",
+   "evidence": "I just want to piggyback on what Jennifer also said"
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilmember Odie",
+   "evidence": "council member Odie threw out a suggestion"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "Mattson has made a commitment based on some of the comments that we received over the weeks, that they would not be stacking their containers."
+   ],
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "not stack containers at Building 167",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 0,
+   "evidence": [
+    "when the move occurs. 167 And they're going to take all those parts and they will be stored inside of Building 167."
+   ],
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "when the move occurs",
+   "consequent": "store the ship parts inside Building 167",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "They will not be containing putting any containers outside of their area."
+   ],
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "keep containers within the leased area",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 9,
+   "evidence": [
+    "They will not be using this for logistics."
+   ],
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "not use Building 167 for logistics",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c5",
+   "turn": 27,
+   "evidence": [
+    "we can even amend the lease to say quite specifically that we won't be stacking cargo and that we will not be utilizing the facility as a logistics facility"
+   ],
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "agree to lease terms banning container stacking and logistics use",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 29,
+   "evidence": [
+    "would you be willing to put a restricted number of containers and in in this"
+   ],
+   "debtor": "Matson",
+   "creditor": "S3",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "accept a numerical cap on containers in the lease",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 53,
+   "evidence": [
+    "I'd like to see the at least amended to put stacking prohibition of stacking any containers and in the lease."
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "amend the lease to prohibit container stacking",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 53,
+   "evidence": [
+    "I'd like this to come back for review after a year of operation with fracking truck truck trips"
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "if Matson begins operating at Building 167",
+   "consequent": "report truck trips to council for lease review",
+   "deadline": "after a year of operation"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c9",
+   "turn": 53,
+   "evidence": [
+    "and get a census of the containers"
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "if Matson begins operating at Building 167",
+   "consequent": "provide a count of the containers for lease review",
+   "deadline": "after a year of operation"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c10",
+   "turn": 55,
+   "evidence": [
+    "And the screening, I think is also should be part of the emotion."
+   ],
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "provide screening for the facility",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c8",
+   "turn": 68,
+   "evidence": [
+    "we would come back to you and in a year with with information on the number of truck trips."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c10",
+   "turn": 68,
+   "evidence": [
+    "We will screen the facility."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c7",
+   "turn": 68,
+   "evidence": [
+    "We will amend the list to say no stacking of the cargo containers."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c11",
+   "turn": 89,
+   "evidence": [
+    "You put them in your motion, we can we can amend the lease and circulate it for."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council approves a motion containing the lease conditions",
+   "consequent": "circulate the amended lease",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 94,
+   "evidence": [
+    "36. Feels very, very comfortable. I don't know if the council's comfortable with that, but I would be very happy with 36."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Matson accepts a cap of 36, rather than the proposed 30."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c12",
+   "turn": 140,
+   "evidence": [
+    "would you be comfortable putting the 36 and that area as part of the lease?"
+   ],
+   "debtor": "Matson",
+   "creditor": "S1",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "keep up to 36 containers in the indicated area under the lease",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c12",
+   "turn": 141,
+   "evidence": [
+    "Yes, ma'am."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c7",
+   "turn": 162,
+   "evidence": [
+    "there will be no logistics operations. There will be no stacking of containers. There will be a maximum of 36 containers stored on the side of the building",
+    "There will be screening enhancement so that the visual effect of those containers will be mitigated"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "consequent",
+   "value": "amend lease to ban stacking and logistics, cap containers at 36, specify location and screening"
+  },
+  {
+   "op": "REVISE",
+   "id": "c10",
+   "turn": 162,
+   "evidence": [
+    "There will be screening enhancement so that the visual effect of those containers will be mitigated"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "consequent",
+   "value": "enhance screening to reduce container visibility"
+  },
+  {
+   "op": "REVISE",
+   "id": "c12",
+   "turn": 222,
+   "evidence": [
+    "Okay."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "consequent",
+   "value": "keep up to 36 containers in the two newly indicated areas under the lease",
+   "note": "Matson agrees to the revised locations indicated verbally at turn 220."
+  },
+  {
+   "op": "REVISE",
+   "id": "c7",
+   "turn": 223,
+   "evidence": [
+    "we can allude to where you pointed as part of the motion.",
+    "We're counting the truck trips. And we're limited to 36."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "consequent",
+   "value": "amend lease to ban stacking and logistics, cap containers at 36, specify the two indicated areas and screening"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "The approved motion includes the offered lease restrictions."
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c3",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c4",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c6",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c7",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c10",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c11",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c12",
+   "turn": 230,
+   "evidence": [
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 30,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "not stack containers at Building 167",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "Mattson has made a commitment based on some of the comments that we received over the weeks, that they would not be stacking their containers.",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "when the move occurs",
+   "consequent": "store the ship parts inside Building 167",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "when the move occurs. 167 And they're going to take all those parts and they will be stored inside of Building 167."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "keep containers within the leased area",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "They will not be containing putting any containers outside of their area.",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "not use Building 167 for logistics",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "They will not be using this for logistics.",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Matson",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "agree to lease terms banning container stacking and logistics use",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 27,
+   "evidence": [
+    "we can even amend the lease to say quite specifically that we won't be stacking cargo and that we will not be utilizing the facility as a logistics facility",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [],
+   "states": [
+    [
+     27,
+     "offered"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Matson",
+   "creditor": "S3",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "accept a numerical cap on containers in the lease",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "would you be willing to put a restricted number of containers and in in this",
+    "36. Feels very, very comfortable. I don't know if the council's comfortable with that, but I would be very happy with 36.",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "requested"
+    ],
+    [
+     94,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "amend lease to ban stacking and logistics, cap containers at 36, specify the two indicated areas and screening",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 53,
+   "evidence": [
+    "I'd like to see the at least amended to put stacking prohibition of stacking any containers and in the lease.",
+    "We will amend the list to say no stacking of the cargo containers.",
+    "there will be no logistics operations. There will be no stacking of containers. There will be a maximum of 36 containers stored on the side of the building",
+    "There will be screening enhancement so that the visual effect of those containers will be mitigated",
+    "we can allude to where you pointed as part of the motion.",
+    "We're counting the truck trips. And we're limited to 36.",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [
+    {
+     "turn": 162,
+     "op": "REVISE",
+     "field": "consequent",
+     "old": "amend the lease to prohibit container stacking",
+     "new": "amend lease to ban stacking and logistics, cap containers at 36, specify location and screening"
+    },
+    {
+     "turn": 223,
+     "op": "REVISE",
+     "field": "consequent",
+     "old": "amend lease to ban stacking and logistics, cap containers at 36, specify location and screening",
+     "new": "amend lease to ban stacking and logistics, cap containers at 36, specify the two indicated areas and screening"
+    }
+   ],
+   "states": [
+    [
+     53,
+     "requested"
+    ],
+    [
+     68,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "if Matson begins operating at Building 167",
+   "consequent": "report truck trips to council for lease review",
+   "deadline": "after a year of operation",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 53,
+   "evidence": [
+    "I'd like this to come back for review after a year of operation with fracking truck truck trips",
+    "we would come back to you and in a year with with information on the number of truck trips."
+   ],
+   "history": [],
+   "states": [
+    [
+     53,
+     "requested"
+    ],
+    [
+     68,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": "if Matson begins operating at Building 167",
+   "consequent": "provide a count of the containers for lease review",
+   "deadline": "after a year of operation",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 53,
+   "evidence": [
+    "and get a census of the containers"
+   ],
+   "history": [],
+   "states": [
+    [
+     53,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "enhance screening to reduce container visibility",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 55,
+   "evidence": [
+    "And the screening, I think is also should be part of the emotion.",
+    "We will screen the facility.",
+    "There will be screening enhancement so that the visual effect of those containers will be mitigated",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [
+    {
+     "turn": 162,
+     "op": "REVISE",
+     "field": "consequent",
+     "old": "provide screening for the facility",
+     "new": "enhance screening to reduce container visibility"
+    }
+   ],
+   "states": [
+    [
+     55,
+     "requested"
+    ],
+    [
+     68,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council approves a motion containing the lease conditions",
+   "consequent": "circulate the amended lease",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 89,
+   "evidence": [
+    "You put them in your motion, we can we can amend the lease and circulate it for.",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [],
+   "states": [
+    [
+     89,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "debtor": "Matson",
+   "creditor": "S1",
+   "antecedent": "if council approves the lease for Building 167",
+   "consequent": "keep up to 36 containers in the two newly indicated areas under the lease",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 140,
+   "evidence": [
+    "would you be comfortable putting the 36 and that area as part of the lease?",
+    "Yes, ma'am.",
+    "Okay.",
+    "Of motion. Carries four in favor. One oppose."
+   ],
+   "history": [
+    {
+     "turn": 222,
+     "op": "REVISE",
+     "field": "consequent",
+     "old": "keep up to 36 containers in the indicated area under the lease",
+     "new": "keep up to 36 containers in the two newly indicated areas under the lease"
+    }
+   ],
+   "states": [
+    [
+     140,
+     "requested"
+    ],
+    [
+     141,
+     "conditional"
+    ],
+    [
+     230,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 394.795397836715,
+   "tokens_used": 25754,
+   "returncode": 0,
+   "stderr": ",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c3\",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c4\",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c6\",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c7\",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c10\",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c11\",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c12\",\"turn\":230,\"evidence\":[\"Of motion. Carries four in favor. One oppose.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n25,754\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Madam Mayor",
+      "evidence": "Thank you, Madam Mayor."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Vice Mayor",
+      "evidence": "Vice mayor."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Ms. Mercado, city staff",
+      "evidence": "Ms.. Mercado said that we could bring this back for review."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Mr. Robert Hawk, Matson representative; the ID is later reused for Aaron May",
+      "evidence": "I will have Mr. Robert Hawk come in. Come up from Madison."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Ashcroft",
+      "evidence": "Member ASHCROFT"
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember Desai",
+      "evidence": "Member Desai."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Jennifer, city staff",
+      "evidence": "I just want to piggyback on what Jennifer also said"
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilmember Odie",
+      "evidence": "council member Odie threw out a suggestion"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "Mattson has made a commitment based on some of the comments that we received over the weeks, that they would not be stacking their containers."
+      ],
+      "debtor": "Matson",
+      "creditor": "council",
+      "antecedent": "if council approves the lease for Building 167",
+      "consequent": "not stack containers at Building 167",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 0,
+      "evidence": [
+       "when the move occurs. 167 And they're going to take all those parts and they will be stored inside of Building 167."
+      ],
+      "debtor": "Matson",
+      "creditor": "council",
+      "antecedent": "when the move occurs",
+      "consequent": "store the ship parts inside Building 167",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "They will not be containing putting any containers outside of their area."
+      ],
+      "debtor": "Matson",
+      "creditor": "council",
+      "antecedent": "if council approves the lease for Building 167",
+      "consequent": "keep containers within the leased area",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 9,
+      "evidence": [
+       "They will not be using this for logistics."
+      ],
+      "debtor": "Matson",
+      "creditor": "council",
+      "antecedent": "if council approves the lease for Building 167",
+      "consequent": "not use Building 167 for logistics",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c5",
+      "turn": 27,
+      "evidence": [
+       "we can even amend the lease to say quite specifically that we won't be stacking cargo and that we will not be utilizing the facility as a logistics facility"
+      ],
+      "debtor": "Matson",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "agree to lease terms banning container stacking and logistics use",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 29,
+      "evidence": [
+       "would you be willing to put a restricted number of containers and in in this"
+      ],
+      "debtor": "Matson",
+      "creditor": "S3",
+      "antecedent": "if council approves the lease for Building 167",
+      "consequent": "accept a numerical cap on containers in the lease",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 53,
+      "evidence": [
+       "I'd like to see the at least amended to put stacking prohibition of stacking any containers and in the lease."
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": "if council approves the lease for Building 167",
+      "consequent": "amend the lease to prohibit container stacking",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 53,
+      "evidence": [
+       "I'd like this to come back for review after a year of operation with fracking truck truck trips"
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": "if Matson begins operating at Building 167",
+      "consequent": "report truck trips to council for lease review",
+      "deadline": "after a year of operation",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c9",
+      "turn": 53,
+      "evidence": [
+       "and get a census of the containers"
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": "if Matson begins operating at Building 167",
+      "consequent": "provide a count of the containers for lease review",
+      "deadline": "after a year of operation",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c10",
+      "turn": 55,
+      "evidence": [
+       "And the screening, I think is also should be part of the emotion."
+      ],
+      "debtor": "city staff",
+      "creditor": "S9",
+      "antecedent": "if council approves the lease for Building 167",
+      "consequent": "provide screening for the facility",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c8",
+      "turn": 68,
+      "evidence": [
+       "we would come back to you and in a year with with information on the number of truck trips."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c10",
+      "turn": 68,
+      "evidence": [
+       "We will screen the facility."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c7",
+      "turn": 68,
+      "evidence": [
+       "We will amend the list to say no stacking of the cargo containers."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c11",
+      "turn": 89,
+      "evidence": [
+       "You put them in your motion, we can we can amend the lease and circulate it for."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if council approves a motion containing the lease conditions",
+      "consequent": "circulate the amended lease",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 94,
+      "evidence": [
+       "36. Feels very, very comfortable. I don't know if the council's comfortable with that, but I would be very happy with 36."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Matson accepts a cap of 36, rather than the proposed 30."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c12",
+      "turn": 140,
+      "evidence": [
+       "would you be comfortable putting the 36 and that area as part of the lease?"
+      ],
+      "debtor": "Matson",
+      "creditor": "S1",
+      "antecedent": "if council approves the lease for Building 167",
+      "consequent": "keep up to 36 containers in the indicated area under the lease",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c12",
+      "turn": 141,
+      "evidence": [
+       "Yes, ma'am."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c7",
+      "turn": 162,
+      "evidence": [
+       "there will be no logistics operations. There will be no stacking of containers. There will be a maximum of 36 containers stored on the side of the building",
+       "There will be screening enhancement so that the visual effect of those containers will be mitigated"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "consequent",
+      "value": "amend lease to ban stacking and logistics, cap containers at 36, specify location and screening",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c10",
+      "turn": 162,
+      "evidence": [
+       "There will be screening enhancement so that the visual effect of those containers will be mitigated"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "consequent",
+      "value": "enhance screening to reduce container visibility",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c12",
+      "turn": 222,
+      "evidence": [
+       "Okay."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "consequent",
+      "value": "keep up to 36 containers in the two newly indicated areas under the lease",
+      "note": "Matson agrees to the revised locations indicated verbally at turn 220."
+     },
+     {
+      "op": "REVISE",
+      "id": "c7",
+      "turn": 223,
+      "evidence": [
+       "we can allude to where you pointed as part of the motion.",
+       "We're counting the truck trips. And we're limited to 36."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "consequent",
+      "value": "amend lease to ban stacking and logistics, cap containers at 36, specify the two indicated areas and screening",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The approved motion includes the offered lease restrictions."
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c3",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c4",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c6",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c7",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c10",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c11",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c12",
+      "turn": 230,
+      "evidence": [
+       "Of motion. Carries four in favor. One oppose."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:59:54"
+}

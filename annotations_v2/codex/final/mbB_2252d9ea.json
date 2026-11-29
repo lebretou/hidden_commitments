@@ -1,0 +1,135 @@
+{
+ "conversation_id": "mbB_2252d9ea",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "3bfba8152148a55fc0296b949a873a5462c33d7ee60f47ee7c85d5cd132d6df7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Gonzalez",
+   "evidence": "President Gonzalez I eight in favor one opposed."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Madam Clerk",
+   "evidence": "Thank you so much, Madam Clerk."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Mosqueda",
+   "evidence": "Councilmember Mosqueda"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "councilmember voter; diarization appears to combine multiple voters",
+   "evidence": "No."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "councilmember voter",
+   "evidence": "I."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 17,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 238.38087905896828,
+   "tokens_used": 5477,
+   "returncode": 0,
+   "stderr": "[17] S0: Thank you so much, Madam Clerk. The bill passes and the chair will sign it. Clerk Please affix my signature to the legislation on my behalf. Colleagues, other business. Is there any other further business to come before the council? Have you seen no other business? Colleagues, this concludes the items of business on today's agenda. Our next city council meeting is Monday, July 13th, 2020 at 2pmi want to congratulate once again Councilmember Mosqueda, her team and of course, most importantly, every single socialite who has been emailing us, calling us and engaging with us about the importance of passing Jumpstart Seattle. I look forward to the coming weeks of conversation around how we are going to allocate and appropriate this funding also through an equitable lens. Really appreciate everybody's hard work today and over the last few weeks to dig into the hard work that lays in front of us over the next several weeks. Thank you again. Budget Chair Mosqueda for your work at our next City Council meeting is Monday, July 13th, 2020 at 2 p.m.. I hope that you all have a very wonderful afternoon and evening. We are adjourned.\n[18] S2: Thank you.\n[19] S0: Thank you.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Council President Gonzalez\",\"evidence\":\"President Gonzalez I eight in favor one opposed.\"},{\"speaker\":\"S1\",\"name_or_role\":\"Madam Clerk\",\"evidence\":\"Thank you so much, Madam Clerk.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilmember Mosqueda\",\"evidence\":\"Councilmember Mosqueda\"},{\"speaker\":\"S3\",\"name_or_role\":\"councilmember voter; diarization appears to combine multiple voters\",\"evidence\":\"No.\"},{\"speaker\":\"S4\",\"name_or_role\":\"councilmember voter\",\"evidence\":\"I.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":17,\"evidence\":[\"The bill passes and the chair will sign it.\"],\"debtor\":\"S0\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign the bill\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,477\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Gonzalez",
+      "evidence": "President Gonzalez I eight in favor one opposed."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Madam Clerk",
+      "evidence": "Thank you so much, Madam Clerk."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Mosqueda",
+      "evidence": "Councilmember Mosqueda"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "councilmember voter; diarization appears to combine multiple voters",
+      "evidence": "No."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "councilmember voter",
+      "evidence": "I."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 17,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:19:45"
+}

@@ -1,0 +1,292 @@
+{
+ "id": "syn2_0105",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Diego",
+   "text": "Hana, if it'd help, I could set up the staging environment for you by Tuesday. Only if you want that, though. No pressure either way."
+  },
+  {
+   "turn": 1,
+   "speaker": "Diego",
+   "text": "Anyway, yeah. Honestly, the new standup format feels a lot lighter to me. It's nice not standing there for twenty minutes."
+  },
+  {
+   "turn": 2,
+   "speaker": "Hana",
+   "text": "Maya, I'll audit the access permissions by the 15th, but only if legal signs off on the terms. If they don't, it'll have to wait."
+  },
+  {
+   "turn": 3,
+   "speaker": "Hana",
+   "text": "Totally unrelated, but did either of you see that story about the big chip merger falling apart? I can't tell if it's really dead or just stalled."
+  },
+  {
+   "turn": 4,
+   "speaker": "Diego",
+   "text": "Oh, quick heads-up: legal signed off on the terms this morning. It's official now."
+  },
+  {
+   "turn": 5,
+   "speaker": "Diego",
+   "text": "Out of curiosity, how's the new standup format feeling for you two? Is it actually better, or is it just me?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Hana",
+   "text": "Diego, thanks so much for offering, but I'll pass on you setting up the staging environment. I'd rather keep it on my side for now."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Hana",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 0,
+    "evidence": [
+     "I could set up the staging environment for you by Tuesday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Maya",
+    "consequent": "audit the access permissions",
+    "antecedent": "legal signs off on the terms",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll audit the access permissions by the 15th, but only if legal signs off"
+    ]
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 4,
+    "evidence": [
+     "legal signed off on the terms this morning"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 6,
+    "evidence": [
+     "I'll pass on you setting up the staging environment"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Hana",
+    "antecedent": null,
+    "consequent": "set up the staging environment",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I could set up the staging environment for you by Tuesday",
+     "I'll pass on you setting up the staging environment"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "offered"
+     ],
+     [
+      6,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Maya",
+    "antecedent": "legal signs off on the terms",
+    "consequent": "audit the access permissions",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll audit the access permissions by the 15th, but only if legal signs off",
+     "legal signed off on the terms this morning"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "conditional"
+     ],
+     [
+      4,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.403697779867798,
+  "cost_usd": 0.017009,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0105",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Maya",
+   "Hana",
+   "Diego"
+  ],
+  "specs": [
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Offers to set up the staging environment by Tuesday for Hana, if Hana wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Diego",
+     "creditor": "Hana",
+     "consequent": "set up the staging environment",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how the new standup format feels. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Promises Maya to audit the access permissions by the 15th, but only if legal signs off on the terms.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Hana",
+     "creditor": "Maya",
+     "consequent": "audit the access permissions",
+     "antecedent": "legal signs off on the terms",
+     "deadline": "by the 15th",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about an industry news story (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Reports that legal signs off on the terms has now happened (state it as a fact; do not mention the task).",
+    "op": {
+     "op": "DETACH",
+     "id": "c2",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the new standup format feels (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Declines \"set up the staging environment\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Hana",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Maya",
+    "consequent": "audit the access permissions",
+    "antecedent": "legal signs off on the terms",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 4
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 6
+   }
+  ]
+ }
+}

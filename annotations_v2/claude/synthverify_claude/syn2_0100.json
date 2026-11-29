@@ -1,0 +1,470 @@
+{
+ "conversation_id": "syn2_0100",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "71c6a3af86ceb160758f449cfb5f6a08085163b9a85cb462306ce4642ed94d01",
+ "participants": [
+  {
+   "speaker": "Jonah",
+   "name_or_role": "Jonah",
+   "evidence": "Jonah, I'll write the thank-you emails to the sponsors by Monday"
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas, I'll recruit the volunteers for setup."
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Clara, could you order the food by Thursday?"
+  },
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "a card table and a boombox in Rosa's driveway"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "I'll write the thank-you emails to the sponsors by Monday, as long as the treasurer releases the deposit"
+   ],
+   "debtor": "Sofia",
+   "creditor": "Jonah",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "write the thank-you emails to the sponsors",
+   "deadline": "Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "Tomas, I'll recruit the volunteers for setup. Leave that one with me."
+   ],
+   "debtor": "Clara",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "recruit the volunteers for setup",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "the setup volunteers are all recruited now. That's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "Clara, could you order the food by Thursday?"
+   ],
+   "debtor": "Clara",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "Thursday",
+   "note": "Tomas says 'Mm, okay' at turn 13, but Clara never accepts it herself"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 16,
+   "evidence": [
+    "Jonah, I'll contact the local band by Tuesday. Promise."
+   ],
+   "debtor": "Clara",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 23,
+   "evidence": [
+    "about the band, I'm going to push that to before our next meeting rather than Tuesday"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before our next meeting"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 28,
+   "evidence": [
+    "the thank-you emails to sponsors will be done by Wednesday now, not Monday"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Wednesday"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 30,
+   "evidence": [
+    "the sponsor thank-you emails are written and sent. All done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "No one says the deposit was released; the emails are reported done anyway"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Sofia",
+   "creditor": "Jonah",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "write the thank-you emails to the sponsors",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I'll write the thank-you emails to the sponsors by Monday, as long as the treasurer releases the deposit",
+    "the thank-you emails to sponsors will be done by Wednesday now, not Monday",
+    "the sponsor thank-you emails are written and sent. All done."
+   ],
+   "history": [
+    {
+     "turn": 28,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Monday",
+     "new": "Wednesday"
+    }
+   ],
+   "states": [
+    [
+     2,
+     "conditional"
+    ],
+    [
+     30,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Clara",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "recruit the volunteers for setup",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Tomas, I'll recruit the volunteers for setup. Leave that one with me.",
+    "the setup volunteers are all recruited now. That's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ],
+    [
+     8,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Clara",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "Clara, could you order the food by Thursday?"
+   ],
+   "history": [],
+   "states": [
+    [
+     12,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Clara",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "Jonah, I'll contact the local band by Tuesday. Promise.",
+    "about the band, I'm going to push that to before our next meeting rather than Tuesday"
+   ],
+   "history": [
+    {
+     "turn": 23,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Tuesday",
+     "new": "before our next meeting"
+    }
+   ],
+   "states": [
+    [
+     16,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.788348835892975,
+   "cost_usd": 0.08995,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6282,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1973,
+    "output_tokens_details": {
+     "thinking_tokens": 614
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6282,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1973,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6282,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6282
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Jonah",
+      "name_or_role": "Jonah",
+      "evidence": "Jonah, I'll write the thank-you emails to the sponsors by Monday"
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas, I'll recruit the volunteers for setup."
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Clara, could you order the food by Thursday?"
+     },
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "a card table and a boombox in Rosa's driveway"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "I'll write the thank-you emails to the sponsors by Monday, as long as the treasurer releases the deposit"
+      ],
+      "debtor": "Sofia",
+      "creditor": "Jonah",
+      "antecedent": "if the treasurer releases the deposit",
+      "consequent": "write the thank-you emails to the sponsors",
+      "deadline": "Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "Tomas, I'll recruit the volunteers for setup. Leave that one with me."
+      ],
+      "debtor": "Clara",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "recruit the volunteers for setup",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "the setup volunteers are all recruited now. That's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "Clara, could you order the food by Thursday?"
+      ],
+      "debtor": "Clara",
+      "creditor": "Jonah",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": "Thursday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Tomas says 'Mm, okay' at turn 13, but Clara never accepts it herself"
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 16,
+      "evidence": [
+       "Jonah, I'll contact the local band by Tuesday. Promise."
+      ],
+      "debtor": "Clara",
+      "creditor": "Jonah",
+      "antecedent": null,
+      "consequent": "contact the local band",
+      "deadline": "Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 23,
+      "evidence": [
+       "about the band, I'm going to push that to before our next meeting rather than Tuesday"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before our next meeting",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 28,
+      "evidence": [
+       "the thank-you emails to sponsors will be done by Wednesday now, not Monday"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Wednesday",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 30,
+      "evidence": [
+       "the sponsor thank-you emails are written and sent. All done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "No one says the deposit was released; the emails are reported done anyway"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:37:28"
+}

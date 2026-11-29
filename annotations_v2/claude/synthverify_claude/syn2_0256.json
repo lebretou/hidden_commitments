@@ -1,0 +1,701 @@
+{
+ "conversation_id": "syn2_0256",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "82b280aab3139fc85d39d0253f998f3d2354f7176a8e52002afce3b6438bd639",
+ "participants": [
+  {
+   "speaker": "Ben",
+   "name_or_role": "Ben",
+   "evidence": "Ben: Before we dive in"
+  },
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Yuki: Random thought"
+  },
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "Malik: Tomas, could you reserve"
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas: Hang on, how's everyone been"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Tomas, could you reserve the community hall for us?"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "And yes, Malik, I'll reserve the community hall. I've got it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 8,
+   "evidence": [
+    "realistically that'll be done by the end of next week"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "Malik, could you post the event on social media early next week?"
+   ],
+   "debtor": "Malik",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "early next week"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 13,
+   "evidence": [
+    "I'll try to apply for the street-closure permit by Friday noon, but no promises"
+   ],
+   "debtor": "Yuki",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by Friday noon",
+   "strength": "tentative"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 16,
+   "evidence": [
+    "Yuki, yeah, I'll get it up online early next week. Done deal."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 18,
+   "evidence": [
+    "Malik, I'll set up the ticketing page tomorrow morning, promise."
+   ],
+   "debtor": "Ben",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c5",
+   "turn": 21,
+   "evidence": [
+    "Ben, could you take over applying for the street-closure permit from me?"
+   ],
+   "debtor": "Ben",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by Friday noon",
+   "strength": "tentative",
+   "replaces": "c3"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 23,
+   "evidence": [
+    "Sure, Yuki, I'll take the street-closure permit off your hands."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 27,
+   "evidence": [
+    "Malik, I'll buy the decorations by the 15th. You have my word."
+   ],
+   "debtor": "Ben",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c7",
+   "turn": 31,
+   "evidence": [
+    "Yuki, could you take over setting up the ticketing page from me?"
+   ],
+   "debtor": "Yuki",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "replaces": "c4"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c7",
+   "turn": 33,
+   "evidence": [
+    "Yeah, Ben, I'll take over the ticketing page."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c6",
+   "turn": 36,
+   "evidence": [
+    "Oh, and the decorations are bought. That's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Tomas",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Tomas, could you reserve the community hall for us?",
+    "And yes, Malik, I'll reserve the community hall. I've got it.",
+    "realistically that'll be done by the end of next week"
+   ],
+   "history": [
+    {
+     "turn": 8,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     2,
+     "requested"
+    ],
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Malik",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Malik, could you post the event on social media early next week?",
+    "Yuki, yeah, I'll get it up online early next week. Done deal."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ],
+    [
+     16,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Yuki",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by Friday noon",
+   "strength": "tentative",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "I'll try to apply for the street-closure permit by Friday noon, but no promises"
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "active"
+    ],
+    [
+     23,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Ben",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "Malik, I'll set up the ticketing page tomorrow morning, promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ],
+    [
+     33,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Ben",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "by Friday noon",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": "c3",
+   "created_at": 21,
+   "evidence": [
+    "Ben, could you take over applying for the street-closure permit from me?",
+    "Sure, Yuki, I'll take the street-closure permit off your hands."
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "requested"
+    ],
+    [
+     23,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Ben",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 27,
+   "evidence": [
+    "Malik, I'll buy the decorations by the 15th. You have my word.",
+    "Oh, and the decorations are bought. That's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     27,
+     "active"
+    ],
+    [
+     36,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Yuki",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "set up the ticketing page",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c4",
+   "created_at": 31,
+   "evidence": [
+    "Yuki, could you take over setting up the ticketing page from me?",
+    "Yeah, Ben, I'll take over the ticketing page."
+   ],
+   "history": [],
+   "states": [
+    [
+     31,
+     "requested"
+    ],
+    [
+     33,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.56811136705801,
+   "cost_usd": 0.09912199999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6426,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2374,
+    "output_tokens_details": {
+     "thinking_tokens": 462
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6426,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2374,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6426,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6426
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Ben",
+      "name_or_role": "Ben",
+      "evidence": "Ben: Before we dive in"
+     },
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Yuki: Random thought"
+     },
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "Malik: Tomas, could you reserve"
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas: Hang on, how's everyone been"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Tomas, could you reserve the community hall for us?"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "And yes, Malik, I'll reserve the community hall. I've got it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 8,
+      "evidence": [
+       "realistically that'll be done by the end of next week"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "Malik, could you post the event on social media early next week?"
+      ],
+      "debtor": "Malik",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "early next week",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 13,
+      "evidence": [
+       "I'll try to apply for the street-closure permit by Friday noon, but no promises"
+      ],
+      "debtor": "Yuki",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": "by Friday noon",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 16,
+      "evidence": [
+       "Yuki, yeah, I'll get it up online early next week. Done deal."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 18,
+      "evidence": [
+       "Malik, I'll set up the ticketing page tomorrow morning, promise."
+      ],
+      "debtor": "Ben",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c5",
+      "turn": 21,
+      "evidence": [
+       "Ben, could you take over applying for the street-closure permit from me?"
+      ],
+      "debtor": "Ben",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": "by Friday noon",
+      "strength": "tentative",
+      "replaces": "c3",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 23,
+      "evidence": [
+       "Sure, Yuki, I'll take the street-closure permit off your hands."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 27,
+      "evidence": [
+       "Malik, I'll buy the decorations by the 15th. You have my word."
+      ],
+      "debtor": "Ben",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c7",
+      "turn": 31,
+      "evidence": [
+       "Yuki, could you take over setting up the ticketing page from me?"
+      ],
+      "debtor": "Yuki",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "set up the ticketing page",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": "c4",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c7",
+      "turn": 33,
+      "evidence": [
+       "Yeah, Ben, I'll take over the ticketing page."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c6",
+      "turn": 36,
+      "evidence": [
+       "Oh, and the decorations are bought. That's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:44:13"
+}

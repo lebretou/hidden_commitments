@@ -1,0 +1,441 @@
+{
+ "conversation_id": "mbB_d4c175c0",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "0149046801d6485145c2d2c97fc02039f88f18cfdbb74fbdb8f5cb3158bb9115",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Madam President",
+   "evidence": "Yes, Madam President"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Council member",
+   "evidence": "I move that council bill 20 dash zero 983 be placed upon final consideration"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Fran, staff presenter",
+   "evidence": "Thank you, Fran."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmembers Cashman and Flynn; applicant Nate Crumby (merged diarization)",
+   "evidence": "Councilman Cashman"
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Jesse Paris",
+   "evidence": "We have Jesse Paris."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 9,
+   "evidence": [
+    "The first question was how many 80 requests have been approved in District six?"
+   ],
+   "debtor": "city staff",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "provide the number of ADU requests approved in District six",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "And if you can release the demographics, the racial demographics of the occupation, appreciate it."
+   ],
+   "debtor": "city staff",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "release the racial demographics of the occupation",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 16,
+   "evidence": [
+    "what I plan on doing is demolishing the current garage structure and then rebuilding something that's larger"
+   ],
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": "if the rezoning is approved",
+   "consequent": "demolish the garage and rebuild it larger with an apartment above",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Applicant Nate's answer is merged into S3's utterance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 16,
+   "evidence": [
+    "The thought was to rent it out and provide additional income for us"
+   ],
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": "once the apartment is built",
+   "consequent": "rent out the apartment",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Applicant Nate's answer is merged into S3's utterance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 16,
+   "evidence": [
+    "we'll actually park our cars in the garage once we had a larger structure"
+   ],
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": "once we had a larger structure",
+   "consequent": "park our cars in the garage",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Applicant Nate's answer is merged into S3's utterance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 29,
+   "evidence": [
+    "I would like to take that with me, but I think so"
+   ],
+   "debtor": "S2",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "check whether the applicant met with development services",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "The intended follow-up is unclear in the transcription."
+  },
+  {
+   "op": "DETACH",
+   "id": "c3",
+   "turn": 45,
+   "evidence": [
+    "Ised council Bill 983 has passed."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "provide the number of ADU requests approved in District six",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "The first question was how many 80 requests have been approved in District six?"
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "release the racial demographics of the occupation",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "And if you can release the demographics, the racial demographics of the occupation, appreciate it."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": "if the rezoning is approved",
+   "consequent": "demolish the garage and rebuild it larger with an apartment above",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "what I plan on doing is demolishing the current garage structure and then rebuilding something that's larger",
+    "Ised council Bill 983 has passed."
+   ],
+   "history": [],
+   "states": [
+    [
+     16,
+     "conditional"
+    ],
+    [
+     45,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": "once the apartment is built",
+   "consequent": "rent out the apartment",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "The thought was to rent it out and provide additional income for us"
+   ],
+   "history": [],
+   "states": [
+    [
+     16,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S3",
+   "creditor": null,
+   "antecedent": "once we had a larger structure",
+   "consequent": "park our cars in the garage",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "we'll actually park our cars in the garage once we had a larger structure"
+   ],
+   "history": [],
+   "states": [
+    [
+     16,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "S2",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "check whether the applicant met with development services",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "I would like to take that with me, but I think so"
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 229.4185021999292,
+   "tokens_used": 11663,
+   "returncode": 0,
+   "stderr": "ll,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"Applicant Nate's answer is merged into S3's utterance.\"\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c4\",\n      \"turn\": 16,\n      \"evidence\": [\"The thought was to rent it out and provide additional income for us\"],\n      \"debtor\": \"S3\",\n      \"creditor\": null,\n      \"antecedent\": \"once the apartment is built\",\n      \"consequent\": \"rent out the apartment\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"Applicant Nate's answer is merged into S3's utterance.\"\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c5\",\n      \"turn\": 16,\n      \"evidence\": [\"we'll actually park our cars in the garage once we had a larger structure\"],\n      \"debtor\": \"S3\",\n      \"creditor\": null,\n      \"antecedent\": \"once we had a larger structure\",\n      \"consequent\": \"park our cars in the garage\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"Applicant Nate's answer is merged into S3's utterance.\"\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c6\",\n      \"turn\": 29,\n      \"evidence\": [\"I would like to take that with me, but I think so\"],\n      \"debtor\": \"S2\",\n      \"creditor\": \"S3\",\n      \"antecedent\": null,\n      \"consequent\": \"check whether the applicant met with development services\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"The intended follow-up is unclear in the transcription.\"\n    },\n    {\n      \"op\": \"DETACH\",\n      \"id\": \"c3\",\n      \"turn\": 45,\n      \"evidence\": [\"Ised council Bill 983 has passed.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n11,663\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Madam President",
+      "evidence": "Yes, Madam President"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Council member",
+      "evidence": "I move that council bill 20 dash zero 983 be placed upon final consideration"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Fran, staff presenter",
+      "evidence": "Thank you, Fran."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmembers Cashman and Flynn; applicant Nate Crumby (merged diarization)",
+      "evidence": "Councilman Cashman"
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Jesse Paris",
+      "evidence": "We have Jesse Paris."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 9,
+      "evidence": [
+       "The first question was how many 80 requests have been approved in District six?"
+      ],
+      "debtor": "city staff",
+      "creditor": "S4",
+      "antecedent": null,
+      "consequent": "provide the number of ADU requests approved in District six",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "And if you can release the demographics, the racial demographics of the occupation, appreciate it."
+      ],
+      "debtor": "city staff",
+      "creditor": "S4",
+      "antecedent": null,
+      "consequent": "release the racial demographics of the occupation",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 16,
+      "evidence": [
+       "what I plan on doing is demolishing the current garage structure and then rebuilding something that's larger"
+      ],
+      "debtor": "S3",
+      "creditor": null,
+      "antecedent": "if the rezoning is approved",
+      "consequent": "demolish the garage and rebuild it larger with an apartment above",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Applicant Nate's answer is merged into S3's utterance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 16,
+      "evidence": [
+       "The thought was to rent it out and provide additional income for us"
+      ],
+      "debtor": "S3",
+      "creditor": null,
+      "antecedent": "once the apartment is built",
+      "consequent": "rent out the apartment",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Applicant Nate's answer is merged into S3's utterance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 16,
+      "evidence": [
+       "we'll actually park our cars in the garage once we had a larger structure"
+      ],
+      "debtor": "S3",
+      "creditor": null,
+      "antecedent": "once we had a larger structure",
+      "consequent": "park our cars in the garage",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Applicant Nate's answer is merged into S3's utterance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 29,
+      "evidence": [
+       "I would like to take that with me, but I think so"
+      ],
+      "debtor": "S2",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "check whether the applicant met with development services",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The intended follow-up is unclear in the transcription."
+     },
+     {
+      "op": "DETACH",
+      "id": "c3",
+      "turn": 45,
+      "evidence": [
+       "Ised council Bill 983 has passed."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:46:07"
+}

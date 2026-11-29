@@ -1,0 +1,169 @@
+{
+ "conversation_id": "mbB_4c133a9f",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "e2c49c3b507c3ecf0732f1381689e8e8e901aae2320187bebe52dafd601d72ff",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "President Clark",
+   "evidence": "Thank you. President Clark"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, roll call on 1468."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilwoman Gilmore",
+   "evidence": "Thank you, Councilwoman Gilmore."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 13,
+   "evidence": [
+    "Other bills for introduction are ordered published, and we are now ready for the block vote"
+   ],
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "publish the other bills for introduction",
+   "deadline": null,
+   "note": "The publication order does not name the responsible staff member."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 21,
+   "evidence": [
+    "On Monday, February 25th, 2019. Council will hold a required public hearing on Council Bill 1541"
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold a public hearing on Council Bill 1541",
+   "deadline": "Monday, February 25th, 2019",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "publish the other bills for introduction",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "Other bills for introduction are ordered published, and we are now ready for the block vote"
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hold a public hearing on Council Bill 1541",
+   "deadline": "Monday, February 25th, 2019",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "On Monday, February 25th, 2019. Council will hold a required public hearing on Council Bill 1541"
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 121.5655660983175,
+   "tokens_used": 5423,
+   "returncode": 0,
+   "stderr": "1: Black eye. I Gillmor I heard it. Cashmere Kimmich. I knew Ortega assessment. All right, Mr. President.\n[19] S0: And Councilman Lopez is here, so let's grab him. Lopez All right. And now I'll say I am. Madam Secretary. Please close the voting, announce results.\n[20] S1: We have, uh, 11 eyes. You should have 11 eyes on that one.\n[21] S0: 11 eyes? The resolutions have been adopted, and bills have been placed upon final consideration and passed since there are no public hearings. And if there are no objections from members of council, we will not take a recess. On Monday, February 25th, 2019. Council will hold a required public hearing on Council Bill 1541, changing the zoning classification for 3411 Albion Street in Northeast Park Hill. Any protest against Constable 1541 must be filed with the council offices no later than noon on Tuesday, February 19th, 2019.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"President Clark\",\"evidence\":\"Thank you. President Clark\"},{\"speaker\":\"S1\",\"name_or_role\":\"Madam Secretary\",\"evidence\":\"Madam Secretary, roll call on 1468.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilwoman Gilmore\",\"evidence\":\"Thank you, Councilwoman Gilmore.\"}],\"ops\":[{\"op\":\"REQUEST\",\"id\":\"c1\",\"turn\":13,\"evidence\":[\"Other bills for introduction are ordered published, and we are now ready for the block vote\"],\"debtor\":\"city staff\",\"creditor\":\"S0\",\"antecedent\":null,\"consequent\":\"publish the other bills for introduction\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The publication order does not name the responsible staff member.\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":21,\"evidence\":[\"On Monday, February 25th, 2019. Council will hold a required public hearing on Council Bill 1541\"],\"debtor\":\"council\",\"creditor\":\"the public\",\"antecedent\":null,\"consequent\":\"hold a public hearing on Council Bill 1541\",\"deadline\":\"Monday, February 25th, 2019\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,423\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "President Clark",
+      "evidence": "Thank you. President Clark"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, roll call on 1468."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilwoman Gilmore",
+      "evidence": "Thank you, Councilwoman Gilmore."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 13,
+      "evidence": [
+       "Other bills for introduction are ordered published, and we are now ready for the block vote"
+      ],
+      "debtor": "city staff",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "publish the other bills for introduction",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The publication order does not name the responsible staff member."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 21,
+      "evidence": [
+       "On Monday, February 25th, 2019. Council will hold a required public hearing on Council Bill 1541"
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "hold a public hearing on Council Bill 1541",
+      "deadline": "Monday, February 25th, 2019",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:54:27"
+}

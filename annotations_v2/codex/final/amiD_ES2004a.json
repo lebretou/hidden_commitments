@@ -1,0 +1,243 @@
+{
+ "conversation_id": "amiD_ES2004a",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "940d12a91095a3ae289bd7bcab7eb02b91841c2d916ee20f45ccc2f10019f698",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "Sarah, the Project Manager",
+   "evidence": "I'm Sarah, the Project Manager"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 14,
+   "evidence": [
+    "this is where we all go off and do our individual work"
+   ],
+   "debtor": "project team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "do individual functional design work",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 182,
+   "evidence": [
+    "we've got half an hour before the next meeting, so we're all gonna go off and do our individual things"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before the next meeting"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 182,
+   "evidence": [
+    "then we'll come back and liaise again"
+   ],
+   "debtor": "project team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "come back and liaise again",
+   "deadline": "the next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 182,
+   "evidence": [
+    "I get to do another fantastic PowerPoint presentation"
+   ],
+   "debtor": "PM",
+   "creditor": "project team",
+   "antecedent": null,
+   "consequent": "give another PowerPoint presentation",
+   "deadline": "the next meeting",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "project team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "do individual functional design work",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "this is where we all go off and do our individual work",
+    "we've got half an hour before the next meeting, so we're all gonna go off and do our individual things"
+   ],
+   "history": [
+    {
+     "turn": 182,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "before the next meeting"
+    }
+   ],
+   "states": [
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "project team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "come back and liaise again",
+   "deadline": "the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 182,
+   "evidence": [
+    "then we'll come back and liaise again"
+   ],
+   "history": [],
+   "states": [
+    [
+     182,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "PM",
+   "creditor": "project team",
+   "antecedent": null,
+   "consequent": "give another PowerPoint presentation",
+   "deadline": "the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 182,
+   "evidence": [
+    "I get to do another fantastic PowerPoint presentation"
+   ],
+   "history": [],
+   "states": [
+    [
+     182,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 70.8005131459795,
+   "tokens_used": 12301,
+   "returncode": 0,
+   "stderr": " does make it cheaper, I presume it would. Yeah, yeah, yeah.\n[189] ID: Yeah.\n[190] PM: Mm.\n[191] ID: Yeah. Yeah.\n[192] PM: I would it would probably. I mean there's Sky remote controls and everything. They're kind of moulded and look a bit different, and the Telewest remote controls are silver plastic, which looks a bit smarter, so yeah I guess that's stuff we can think about. Okay, so let's break it up there.\n[193] ME: Right. Okay. 'Kay.\n[194] PM: Okay? So, see you in half an hour.\n[195] ID: Okay.\n[196] ME: Do we go back to our room? Yep?\n[197] PM: I think so, yeah.\n[198] UI: Mm, yeah.\n\ncodex\n{\"participants\":[{\"speaker\":\"PM\",\"name_or_role\":\"Sarah, the Project Manager\",\"evidence\":\"I'm Sarah, the Project Manager\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":14,\"evidence\":[\"this is where we all go off and do our individual work\"],\"debtor\":\"project team\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"do individual functional design work\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REVISE\",\"id\":\"c1\",\"turn\":182,\"evidence\":[\"we've got half an hour before the next meeting, so we're all gonna go off and do our individual things\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"before the next meeting\",\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":182,\"evidence\":[\"then we'll come back and liaise again\"],\"debtor\":\"project team\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"come back and liaise again\",\"deadline\":\"the next meeting\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":182,\"evidence\":[\"I get to do another fantastic PowerPoint presentation\"],\"debtor\":\"PM\",\"creditor\":\"project team\",\"antecedent\":null,\"consequent\":\"give another PowerPoint presentation\",\"deadline\":\"the next meeting\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n12,301\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "Sarah, the Project Manager",
+      "evidence": "I'm Sarah, the Project Manager"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 14,
+      "evidence": [
+       "this is where we all go off and do our individual work"
+      ],
+      "debtor": "project team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "do individual functional design work",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 182,
+      "evidence": [
+       "we've got half an hour before the next meeting, so we're all gonna go off and do our individual things"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before the next meeting",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 182,
+      "evidence": [
+       "then we'll come back and liaise again"
+      ],
+      "debtor": "project team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "come back and liaise again",
+      "deadline": "the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 182,
+      "evidence": [
+       "I get to do another fantastic PowerPoint presentation"
+      ],
+      "debtor": "PM",
+      "creditor": "project team",
+      "antecedent": null,
+      "consequent": "give another PowerPoint presentation",
+      "deadline": "the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:46:49"
+}

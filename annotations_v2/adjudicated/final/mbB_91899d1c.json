@@ -1,0 +1,371 @@
+{
+ "conversation_id": "mbB_91899d1c",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "the committee chair (Councilmember McDermott)",
+   "evidence": "Councilor McDermott, I just wanted to chime in"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Leah Krekel, council staff (diarization also merges Jennifer Meissner, appointees, and the clerk)",
+   "evidence": "Leah crackles off the council staff"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Dean Priors, appointee (diarization also merges other speakers)",
+   "evidence": "My name is Dean Priors."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 15,
+   "evidence": [
+    "we are getting ready to basically review those nominations and have they come back before the Landmarks Commission"
+   ],
+   "debtor": "the historic preservation program",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "review older landmark nominations and bring them back before the Landmarks Commission",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Speaker is Jennifer Meissner (diarized as S1). Reviewing and bringing back is one undertaking (rule 8). 'help to spread the word' is ambiguous (it may be a request to council), so it is not recorded."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 37,
+   "evidence": [
+    "we will send regular schedule to full council in place is not consent"
+   ],
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "send motion 2020-108 to full council on the regular agenda, not consent",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 59,
+   "evidence": [
+    "Yes, please."
+   ],
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "place motion 2021-09 on the full council consent agenda",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The chair confirms the clerk's question at turn 58. 'We will do the same' at turn 37 is too unclear to treat as a conditional commitment."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 69,
+   "evidence": [
+    "we'll place that on the consent agenda for Council on regular schedule"
+   ],
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "place motion 2021-11 as amended on the council consent agenda",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c5",
+   "turn": 69,
+   "evidence": [
+    "you're welcome to give me a call this afternoon and I will share the history of the Smith Tower"
+   ],
+   "debtor": "S0",
+   "creditor": "colleagues",
+   "antecedent": null,
+   "consequent": "share the history of the Smith Tower with colleagues who call",
+   "deadline": "this afternoon",
+   "strength": "firm",
+   "note": "A lighthearted offer; nobody accepts it in the transcript."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the historic preservation program",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "review older landmark nominations and bring them back before the Landmarks Commission",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "we are getting ready to basically review those nominations and have they come back before the Landmarks Commission"
+   ],
+   "history": [],
+   "states": [
+    [
+     15,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "send motion 2020-108 to full council on the regular agenda, not consent",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 37,
+   "evidence": [
+    "we will send regular schedule to full council in place is not consent"
+   ],
+   "history": [],
+   "states": [
+    [
+     37,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "place motion 2021-09 on the full council consent agenda",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 59,
+   "evidence": [
+    "Yes, please."
+   ],
+   "history": [],
+   "states": [
+    [
+     59,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "the committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "place motion 2021-11 as amended on the council consent agenda",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 69,
+   "evidence": [
+    "we'll place that on the consent agenda for Council on regular schedule"
+   ],
+   "history": [],
+   "states": [
+    [
+     69,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S0",
+   "creditor": "colleagues",
+   "antecedent": null,
+   "consequent": "share the history of the Smith Tower with colleagues who call",
+   "deadline": "this afternoon",
+   "strength": "firm",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 69,
+   "evidence": [
+    "you're welcome to give me a call this afternoon and I will share the history of the Smith Tower"
+   ],
+   "history": [],
+   "states": [
+    [
+     69,
+     "offered"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.607205998152494,
+   "cost_usd": 0.14740599999999998,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13364,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2013,
+    "output_tokens_details": {
+     "thinking_tokens": 854
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 13364,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2013,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 13364,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 13364
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "the committee chair (Councilmember McDermott)",
+      "evidence": "Councilor McDermott, I just wanted to chime in"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Leah Krekel, council staff (diarization also merges Jennifer Meissner, appointees, and the clerk)",
+      "evidence": "Leah crackles off the council staff"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Dean Priors, appointee (diarization also merges other speakers)",
+      "evidence": "My name is Dean Priors."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 15,
+      "evidence": [
+       "we are getting ready to basically review those nominations and have they come back before the Landmarks Commission"
+      ],
+      "debtor": "the historic preservation program",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "review older landmark nominations and bring them back before the Landmarks Commission",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker is Jennifer Meissner (diarized as S1). Reviewing and bringing back is one undertaking (rule 8). 'help to spread the word' is ambiguous (it may be a request to council), so it is not recorded."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 37,
+      "evidence": [
+       "we will send regular schedule to full council in place is not consent"
+      ],
+      "debtor": "the committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "send motion 2020-108 to full council on the regular agenda, not consent",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 59,
+      "evidence": [
+       "Yes, please."
+      ],
+      "debtor": "the committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "place motion 2021-09 on the full council consent agenda",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The chair confirms the clerk's question at turn 58. 'We will do the same' at turn 37 is too unclear to treat as a conditional commitment."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 69,
+      "evidence": [
+       "we'll place that on the consent agenda for Council on regular schedule"
+      ],
+      "debtor": "the committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "place motion 2021-11 as amended on the council consent agenda",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c5",
+      "turn": 69,
+      "evidence": [
+       "you're welcome to give me a call this afternoon and I will share the history of the Smith Tower"
+      ],
+      "debtor": "S0",
+      "creditor": "colleagues",
+      "antecedent": null,
+      "consequent": "share the history of the Smith Tower with colleagues who call",
+      "deadline": "this afternoon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "A lighthearted offer; nobody accepts it in the transcript."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:46:59"
+}

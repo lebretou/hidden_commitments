@@ -1,0 +1,16 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{MeetingBank B (n = 214)} & \multicolumn{3}{c}{Synthetic C (n = 2417)} \\
+ & Q & M & G & Q & M & G \\
+\midrule
+Transcript & 0.808 & 0.794 & 0.743 & 0.861 & 0.868 & 0.902 \\
++ tracker labels (json) & 0.743$^{*}$ & 0.762 & 0.640$^{**}$ & 0.901$^{**}$ & 0.911$^{**}$ & 0.906 \\
++ tracker labels (framed) & 0.748$^{*}$ & 0.729$^{*}$ & 0.673$^{*}$ & 0.873$^{*}$ & 0.900$^{**}$ & 0.911 \\
++ recall-pass labels & 0.748$^{*}$ & 0.715$^{**}$ & 0.678$^{*}$ & 0.875$^{**}$ & 0.900$^{**}$ & 0.914$^{*}$ \\
+Tracker labels only & 0.491$^{**}$ & 0.336$^{**}$ & 0.500$^{**}$ & 0.892$^{**}$ & 0.908$^{**}$ & 0.879$^{*}$ \\
++ gold labels, paraphrased & 0.976$^{**}$ & 0.976$^{**}$ & 0.972$^{**}$ & 0.914$^{**}$ & 0.921$^{**}$ & 0.925$^{**}$ \\
+\midrule
+\multicolumn{7}{l}{\footnotesize Questions about a record revised, cancelled, declined, released, delegated or expired before the checkpoint.}\\
+\multicolumn{7}{l}{\footnotesize McNemar vs.\ transcript, Benjamini--Hochberg within this table: $^{*}q<.05$, $^{**}q<.01$.}\\
+\bottomrule
+\end{tabular}

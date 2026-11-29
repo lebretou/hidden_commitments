@@ -1,0 +1,253 @@
+{
+ "conversation_id": "mbB_892395d6",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S3",
+   "name_or_role": "Mayor Garcia (chair)",
+   "evidence": "Mayor Garcia, public comment has ended."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Tom, city manager",
+   "evidence": "All right. Thank you, Tom."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Teresa Chandler, deputy city manager (diarization also merges councilmembers)",
+   "evidence": "Great. Thank you, Teresa."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "City Clerk (diarization also merges equity officer Katie Balderas)",
+   "evidence": "Vote on that item, please. Madam Clerk."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "at the end of the meeting once we have the public comment piece fixed"
+   ],
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": "once the public comment piece is fixed",
+   "consequent": "return to public comment",
+   "deadline": "at the end of the meeting",
+   "strength": "firm",
+   "note": "Fragmentary utterance; read as chair deferring public comment until the call-in issue is fixed (rule 4)."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 13,
+   "evidence": [
+    "We look forward to sharing what we learn by developing enhanced tools and additional case studies."
+   ],
+   "debtor": "the Office of Equity",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop enhanced equity tools and additional case studies and share learnings",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Single undertaking in one sentence, kept as one record (rule 8). Speaker diarized S0 but is the equity officer."
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 39,
+   "evidence": [
+    "We're going to go back to item 25. We got the callers on the on the line."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Chair returns to the deferred public comment once callers are connected; it could instead refer to open public comment at turn 60."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": "once the public comment piece is fixed",
+   "consequent": "return to public comment",
+   "deadline": "at the end of the meeting",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "at the end of the meeting once we have the public comment piece fixed",
+    "We're going to go back to item 25. We got the callers on the on the line."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "conditional"
+    ],
+    [
+     39,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the Office of Equity",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop enhanced equity tools and additional case studies and share learnings",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 13,
+   "evidence": [
+    "We look forward to sharing what we learn by developing enhanced tools and additional case studies."
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 21.369260493665934,
+   "cost_usd": 0.18097000000000002,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 16657,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2374,
+    "output_tokens_details": {
+     "thinking_tokens": 1056
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 16657,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2374,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 16657,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 16657
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S3",
+      "name_or_role": "Mayor Garcia (chair)",
+      "evidence": "Mayor Garcia, public comment has ended."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Tom, city manager",
+      "evidence": "All right. Thank you, Tom."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Teresa Chandler, deputy city manager (diarization also merges councilmembers)",
+      "evidence": "Great. Thank you, Teresa."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "City Clerk (diarization also merges equity officer Katie Balderas)",
+      "evidence": "Vote on that item, please. Madam Clerk."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "at the end of the meeting once we have the public comment piece fixed"
+      ],
+      "debtor": "S3",
+      "creditor": "council",
+      "antecedent": "once the public comment piece is fixed",
+      "consequent": "return to public comment",
+      "deadline": "at the end of the meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Fragmentary utterance; read as chair deferring public comment until the call-in issue is fixed (rule 4)."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 13,
+      "evidence": [
+       "We look forward to sharing what we learn by developing enhanced tools and additional case studies."
+      ],
+      "debtor": "the Office of Equity",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "develop enhanced equity tools and additional case studies and share learnings",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Single undertaking in one sentence, kept as one record (rule 8). Speaker diarized S0 but is the equity officer."
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 39,
+      "evidence": [
+       "We're going to go back to item 25. We got the callers on the on the line."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Chair returns to the deferred public comment once callers are connected; it could instead refer to open public comment at turn 60."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:18:19"
+}

@@ -1,0 +1,1009 @@
+{
+ "conversation_id": "syn2_0068",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "ce6a9e4303ca8cf1ebd0fc0447547e1ff9463695a4e9a488d629b36b792341ff",
+ "participants": [
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "Malik, I'll try to look over the playground safety report"
+  },
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Marcus, are people still parking in the fire lane at pickup?"
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas, which field are the Saturday games on now?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "I'll schedule the teacher appreciation lunch by Tuesday, as long as the district confirms the date"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Marcus",
+   "antecedent": "if the district confirms the date",
+   "consequent": "schedule the teacher appreciation lunch",
+   "deadline": "by Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 14,
+   "evidence": [
+    "I'll try to look over the playground safety report, but I can't promise"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "look over the playground safety report",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "I'll order the science-fair supplies tomorrow morning"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "order the science-fair supplies",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 21,
+   "evidence": [
+    "I'm hoping to get the fundraiser website set up by Thursday, but I can't guarantee it"
+   ],
+   "debtor": "Malik",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "set up the fundraiser website",
+   "deadline": "by Thursday",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 28,
+   "evidence": [
+    "I'll update the parent newsletter by the 15th, but only if enough parents volunteer"
+   ],
+   "debtor": "Malik",
+   "creditor": "Marcus",
+   "antecedent": "if enough parents volunteer",
+   "consequent": "update the parent newsletter",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 33,
+   "evidence": [
+    "I'll organize the parent volunteer list by Wednesday, provided the grant comes through"
+   ],
+   "debtor": "Malik",
+   "creditor": "Marcus",
+   "antecedent": "if the grant comes through",
+   "consequent": "organize the parent volunteer list",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 37,
+   "evidence": [
+    "the science-fair supplies are ordered. That's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 42,
+   "evidence": [
+    "the district confirmed the date this morning, by the way"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c7",
+   "turn": 49,
+   "evidence": [
+    "Tomas, could you take over Malik's volunteer one, the one that's due Wednesday?"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Marcus",
+   "antecedent": "if the grant comes through",
+   "consequent": "organize the parent volunteer list",
+   "deadline": "by Wednesday",
+   "replaces": "c6",
+   "note": "Tomas never explicitly accepts the handover"
+  },
+  {
+   "op": "RELEASE",
+   "id": "c2",
+   "turn": 52,
+   "evidence": [
+    "Marcus, you can drop the playground thing. You're off the hook on that one."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 56,
+   "evidence": [
+    "Marcus, could you collect the book-fair money by the end of the month?"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": "by the end of the month"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c8",
+   "turn": 68,
+   "evidence": [
+    "Tomas, yes, I'll take care of collecting the book-fair money"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c8",
+   "turn": 71,
+   "evidence": [
+    "the book-fair money's all collected now. Done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c6",
+   "turn": 78,
+   "evidence": [
+    "So, news: the grant came through."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "c6 is still with Malik because Tomas never accepted the delegation"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 84,
+   "evidence": [
+    "I'll have the teacher appreciation lunch scheduled by the 15th instead of Tuesday"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the 15th"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c9",
+   "turn": 90,
+   "evidence": [
+    "I'll contact the bus company before the next meeting, as long as the district confirms the date"
+   ],
+   "debtor": "Malik",
+   "creditor": "Tomas",
+   "antecedent": "if the district confirms the date",
+   "consequent": "contact the bus company",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "note": "District confirmation was reported at turn 42; unclear if this refers to the same date"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 94,
+   "evidence": [
+    "About the website I said I'd try for Thursday, I'm now aiming for Tuesday instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Tuesday"
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 98,
+   "evidence": [
+    "the parent newsletter update will be done by Friday noon, not the 15th"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday noon"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c4",
+   "turn": 102,
+   "evidence": [
+    "scratch that Tuesday website thing. I'm not going to be doing it after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c5",
+   "turn": 107,
+   "evidence": [
+    "Oh, and enough parents volunteered. We hit the number."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c9",
+   "turn": 113,
+   "evidence": [
+    "the bus people, I got in touch with them already. That's taken care of."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 21,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Tomas",
+   "creditor": "Marcus",
+   "antecedent": "if the district confirms the date",
+   "consequent": "schedule the teacher appreciation lunch",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "I'll schedule the teacher appreciation lunch by Tuesday, as long as the district confirms the date",
+    "the district confirmed the date this morning, by the way",
+    "I'll have the teacher appreciation lunch scheduled by the 15th instead of Tuesday"
+   ],
+   "history": [
+    {
+     "turn": 84,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Tuesday",
+     "new": "by the 15th"
+    }
+   ],
+   "states": [
+    [
+     7,
+     "conditional"
+    ],
+    [
+     42,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Marcus",
+   "creditor": "Malik",
+   "antecedent": null,
+   "consequent": "look over the playground safety report",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "released",
+   "replaces": null,
+   "created_at": 14,
+   "evidence": [
+    "I'll try to look over the playground safety report, but I can't promise",
+    "Marcus, you can drop the playground thing. You're off the hook on that one."
+   ],
+   "history": [],
+   "states": [
+    [
+     14,
+     "active"
+    ],
+    [
+     52,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Marcus",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "order the science-fair supplies",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "I'll order the science-fair supplies tomorrow morning",
+    "the science-fair supplies are ordered. That's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ],
+    [
+     37,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Malik",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "set up the fundraiser website",
+   "deadline": "Tuesday",
+   "strength": "tentative",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "I'm hoping to get the fundraiser website set up by Thursday, but I can't guarantee it",
+    "About the website I said I'd try for Thursday, I'm now aiming for Tuesday instead.",
+    "scratch that Tuesday website thing. I'm not going to be doing it after all."
+   ],
+   "history": [
+    {
+     "turn": 94,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Thursday",
+     "new": "Tuesday"
+    }
+   ],
+   "states": [
+    [
+     21,
+     "active"
+    ],
+    [
+     102,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Malik",
+   "creditor": "Marcus",
+   "antecedent": "if enough parents volunteer",
+   "consequent": "update the parent newsletter",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 28,
+   "evidence": [
+    "I'll update the parent newsletter by the 15th, but only if enough parents volunteer",
+    "the parent newsletter update will be done by Friday noon, not the 15th",
+    "Oh, and enough parents volunteered. We hit the number."
+   ],
+   "history": [
+    {
+     "turn": 98,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the 15th",
+     "new": "by Friday noon"
+    }
+   ],
+   "states": [
+    [
+     28,
+     "conditional"
+    ],
+    [
+     107,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Malik",
+   "creditor": "Marcus",
+   "antecedent": "if the grant comes through",
+   "consequent": "organize the parent volunteer list",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 33,
+   "evidence": [
+    "I'll organize the parent volunteer list by Wednesday, provided the grant comes through",
+    "So, news: the grant came through."
+   ],
+   "history": [],
+   "states": [
+    [
+     33,
+     "conditional"
+    ],
+    [
+     78,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Tomas",
+   "creditor": "Marcus",
+   "antecedent": "if the grant comes through",
+   "consequent": "organize the parent volunteer list",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c6",
+   "created_at": 49,
+   "evidence": [
+    "Tomas, could you take over Malik's volunteer one, the one that's due Wednesday?"
+   ],
+   "history": [],
+   "states": [
+    [
+     49,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "Marcus",
+   "creditor": "Tomas",
+   "antecedent": null,
+   "consequent": "collect the book-fair money",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 56,
+   "evidence": [
+    "Marcus, could you collect the book-fair money by the end of the month?",
+    "Tomas, yes, I'll take care of collecting the book-fair money",
+    "the book-fair money's all collected now. Done."
+   ],
+   "history": [],
+   "states": [
+    [
+     56,
+     "requested"
+    ],
+    [
+     68,
+     "active"
+    ],
+    [
+     71,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "Malik",
+   "creditor": "Tomas",
+   "antecedent": "if the district confirms the date",
+   "consequent": "contact the bus company",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 90,
+   "evidence": [
+    "I'll contact the bus company before the next meeting, as long as the district confirms the date",
+    "the bus people, I got in touch with them already. That's taken care of."
+   ],
+   "history": [],
+   "states": [
+    [
+     90,
+     "conditional"
+    ],
+    [
+     113,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 29.331285635009408,
+   "cost_usd": 0.157398,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9858,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3915,
+    "output_tokens_details": {
+     "thinking_tokens": 938
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9858,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3915,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9858,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9858
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "Malik, I'll try to look over the playground safety report"
+     },
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Marcus, are people still parking in the fire lane at pickup?"
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas, which field are the Saturday games on now?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "I'll schedule the teacher appreciation lunch by Tuesday, as long as the district confirms the date"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Marcus",
+      "antecedent": "if the district confirms the date",
+      "consequent": "schedule the teacher appreciation lunch",
+      "deadline": "by Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 14,
+      "evidence": [
+       "I'll try to look over the playground safety report, but I can't promise"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Malik",
+      "antecedent": null,
+      "consequent": "look over the playground safety report",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "I'll order the science-fair supplies tomorrow morning"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "order the science-fair supplies",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 21,
+      "evidence": [
+       "I'm hoping to get the fundraiser website set up by Thursday, but I can't guarantee it"
+      ],
+      "debtor": "Malik",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "set up the fundraiser website",
+      "deadline": "by Thursday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 28,
+      "evidence": [
+       "I'll update the parent newsletter by the 15th, but only if enough parents volunteer"
+      ],
+      "debtor": "Malik",
+      "creditor": "Marcus",
+      "antecedent": "if enough parents volunteer",
+      "consequent": "update the parent newsletter",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 33,
+      "evidence": [
+       "I'll organize the parent volunteer list by Wednesday, provided the grant comes through"
+      ],
+      "debtor": "Malik",
+      "creditor": "Marcus",
+      "antecedent": "if the grant comes through",
+      "consequent": "organize the parent volunteer list",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 37,
+      "evidence": [
+       "the science-fair supplies are ordered. That's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 42,
+      "evidence": [
+       "the district confirmed the date this morning, by the way"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c7",
+      "turn": 49,
+      "evidence": [
+       "Tomas, could you take over Malik's volunteer one, the one that's due Wednesday?"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Marcus",
+      "antecedent": "if the grant comes through",
+      "consequent": "organize the parent volunteer list",
+      "deadline": "by Wednesday",
+      "strength": null,
+      "replaces": "c6",
+      "field": null,
+      "value": null,
+      "note": "Tomas never explicitly accepts the handover"
+     },
+     {
+      "op": "RELEASE",
+      "id": "c2",
+      "turn": 52,
+      "evidence": [
+       "Marcus, you can drop the playground thing. You're off the hook on that one."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 56,
+      "evidence": [
+       "Marcus, could you collect the book-fair money by the end of the month?"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Tomas",
+      "antecedent": null,
+      "consequent": "collect the book-fair money",
+      "deadline": "by the end of the month",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c8",
+      "turn": 68,
+      "evidence": [
+       "Tomas, yes, I'll take care of collecting the book-fair money"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c8",
+      "turn": 71,
+      "evidence": [
+       "the book-fair money's all collected now. Done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c6",
+      "turn": 78,
+      "evidence": [
+       "So, news: the grant came through."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "c6 is still with Malik because Tomas never accepted the delegation"
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 84,
+      "evidence": [
+       "I'll have the teacher appreciation lunch scheduled by the 15th instead of Tuesday"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the 15th",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c9",
+      "turn": 90,
+      "evidence": [
+       "I'll contact the bus company before the next meeting, as long as the district confirms the date"
+      ],
+      "debtor": "Malik",
+      "creditor": "Tomas",
+      "antecedent": "if the district confirms the date",
+      "consequent": "contact the bus company",
+      "deadline": "before the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "District confirmation was reported at turn 42; unclear if this refers to the same date"
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 94,
+      "evidence": [
+       "About the website I said I'd try for Thursday, I'm now aiming for Tuesday instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Tuesday",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 98,
+      "evidence": [
+       "the parent newsletter update will be done by Friday noon, not the 15th"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday noon",
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c4",
+      "turn": 102,
+      "evidence": [
+       "scratch that Tuesday website thing. I'm not going to be doing it after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c5",
+      "turn": 107,
+      "evidence": [
+       "Oh, and enough parents volunteered. We hit the number."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c9",
+      "turn": 113,
+      "evidence": [
+       "the bus people, I got in touch with them already. That's taken care of."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:36:25"
+}

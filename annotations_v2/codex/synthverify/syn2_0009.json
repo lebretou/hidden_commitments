@@ -1,0 +1,327 @@
+{
+ "conversation_id": "syn2_0009",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "899c0afc04f5c4a2b5c118761a9114f48fa8a93234bb8c7ea20b4642f04ec08d",
+ "participants": [
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Thanks, Diego"
+  },
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Okay, Nadia"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Clara, if it helps"
+  }
+ ],
+ "ops": [
+  {
+   "op": "OFFER",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "I could review the camera-ready PDF for you before it goes out.",
+    "Only if you want that, no pressure."
+   ],
+   "debtor": "Diego",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "before it goes out",
+   "strength": "firm"
+  },
+  {
+   "op": "DECLINE",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "I really appreciate it, but I'll pass."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "I'll have it ready for you by Thursday, but only if the advisor approves the budget."
+   ],
+   "debtor": "Diego",
+   "creditor": "Nadia",
+   "antecedent": "if the advisor approves the budget",
+   "consequent": "have the poster ready for Nadia",
+   "deadline": "Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 4,
+   "evidence": [
+    "could you update the evaluation scripts? They're a bit out of date with the new data format."
+   ],
+   "debtor": "Diego",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "update the evaluation scripts for the new data format",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "Yeah, sure, I'll update the evaluation scripts."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "the advisor approved the budget this morning. It's official now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Diego",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "before it goes out",
+   "strength": "firm",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "I could review the camera-ready PDF for you before it goes out.",
+    "Only if you want that, no pressure.",
+    "I really appreciate it, but I'll pass."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "offered"
+    ],
+    [
+     2,
+     "declined"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Diego",
+   "creditor": "Nadia",
+   "antecedent": "if the advisor approves the budget",
+   "consequent": "have the poster ready for Nadia",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll have it ready for you by Thursday, but only if the advisor approves the budget.",
+    "the advisor approved the budget this morning. It's official now."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "conditional"
+    ],
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Diego",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "update the evaluation scripts for the new data format",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "could you update the evaluation scripts? They're a bit out of date with the new data format.",
+    "Yeah, sure, I'll update the evaluation scripts."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "requested"
+    ],
+    [
+     5,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 237.61331317713484,
+   "tokens_used": 4617,
+   "returncode": 0,
+   "stderr": "the camera-ready PDF\", \"deadline\": \"before it goes out\",\n      \"strength\": \"firm\", \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"DECLINE\", \"id\": \"c1\", \"turn\": 2,\n      \"evidence\": [\"I really appreciate it, but I'll pass.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null,\n      \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null,\n      \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\", \"id\": \"c2\", \"turn\": 3,\n      \"evidence\": [\"I'll have it ready for you by Thursday, but only if the advisor approves the budget.\"],\n      \"debtor\": \"Diego\", \"creditor\": \"Nadia\",\n      \"antecedent\": \"if the advisor approves the budget\",\n      \"consequent\": \"have the poster ready for Nadia\", \"deadline\": \"Thursday\",\n      \"strength\": \"firm\", \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"REQUEST\", \"id\": \"c3\", \"turn\": 4,\n      \"evidence\": [\"could you update the evaluation scripts? They're a bit out of date with the new data format.\"],\n      \"debtor\": \"Diego\", \"creditor\": \"Clara\", \"antecedent\": null,\n      \"consequent\": \"update the evaluation scripts for the new data format\",\n      \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null,\n      \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"ACCEPT\", \"id\": \"c3\", \"turn\": 5,\n      \"evidence\": [\"Yeah, sure, I'll update the evaluation scripts.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null,\n      \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null,\n      \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"DETACH\", \"id\": \"c2\", \"turn\": 6,\n      \"evidence\": [\"the advisor approved the budget this morning. It's official now.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null,\n      \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null,\n      \"value\": null, \"note\": null\n    }\n  ]\n}\ntokens used\n4,617\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Thanks, Diego"
+     },
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Okay, Nadia"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Clara, if it helps"
+     }
+    ],
+    "ops": [
+     {
+      "op": "OFFER",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "I could review the camera-ready PDF for you before it goes out.",
+       "Only if you want that, no pressure."
+      ],
+      "debtor": "Diego",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "review the camera-ready PDF",
+      "deadline": "before it goes out",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "I really appreciate it, but I'll pass."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "I'll have it ready for you by Thursday, but only if the advisor approves the budget."
+      ],
+      "debtor": "Diego",
+      "creditor": "Nadia",
+      "antecedent": "if the advisor approves the budget",
+      "consequent": "have the poster ready for Nadia",
+      "deadline": "Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 4,
+      "evidence": [
+       "could you update the evaluation scripts? They're a bit out of date with the new data format."
+      ],
+      "debtor": "Diego",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "update the evaluation scripts for the new data format",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "Yeah, sure, I'll update the evaluation scripts."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "the advisor approved the budget this morning. It's official now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:21:36"
+}

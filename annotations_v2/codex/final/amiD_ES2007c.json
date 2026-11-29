@@ -1,0 +1,582 @@
+{
+ "conversation_id": "amiD_ES2007c",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "047b4269495c63444e5840d51424404796167fa0d425a6a5d4ca8e7ef3cf33d9",
+ "participants": [
+  {
+   "speaker": "PM",
+   "name_or_role": "meeting lead",
+   "evidence": "Right. Hello everybody. Back again for another wonderful meeting."
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "Catherine",
+   "evidence": "from uh Catherine actually first."
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "Gabriel",
+   "evidence": "Okay, Gabriel. Let's um let's let's hear from you about the um it's the interface."
+  },
+  {
+   "speaker": "ME",
+   "name_or_role": "marketing presenter",
+   "evidence": "I'm just basically letting you know what's happening in the markets"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 332,
+   "evidence": [
+    "you're gonna be working on the the look and feel design."
+   ],
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "develop the look and feel design",
+   "deadline": "by the next meeting"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 333,
+   "evidence": [
+    "Yep."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 334,
+   "evidence": [
+    "Gabriel, you're gonna be working on, you know come up with the the user interface design."
+   ],
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "develop the user interface design",
+   "deadline": "by the next meeting"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 334,
+   "evidence": [
+    "Then basically, you two are gonna be working together on this."
+   ],
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work together on the designs",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 336,
+   "evidence": [
+    "Okay."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 336,
+   "evidence": [
+    "Okay."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "ID also acknowledges at turn 335."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 339,
+   "evidence": [
+    "for the next meeting be able to come in and show us some some i some physical ideas."
+   ],
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "bring physical design ideas to show the team",
+   "deadline": "for the next meeting"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 344,
+   "evidence": [
+    "That sounds good."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "ID also responds positively at turn 340."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 345,
+   "evidence": [
+    "Um and you're gonna be working on the product evaluation."
+   ],
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on the product evaluation",
+   "deadline": "by the next meeting"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 347,
+   "evidence": [
+    "And I will be uh talking to the bosses, basically"
+   ],
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "talk to the bosses",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 352,
+   "evidence": [
+    "We'll look into this lock key"
+   ],
+   "debtor": "the team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "look into a lock key facility",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 11,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "develop the look and feel design",
+   "deadline": "by the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 332,
+   "evidence": [
+    "you're gonna be working on the the look and feel design.",
+    "Yep."
+   ],
+   "history": [],
+   "states": [
+    [
+     332,
+     "requested"
+    ],
+    [
+     333,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "develop the user interface design",
+   "deadline": "by the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 334,
+   "evidence": [
+    "Gabriel, you're gonna be working on, you know come up with the the user interface design.",
+    "Okay."
+   ],
+   "history": [],
+   "states": [
+    [
+     334,
+     "requested"
+    ],
+    [
+     336,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work together on the designs",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 334,
+   "evidence": [
+    "Then basically, you two are gonna be working together on this.",
+    "Okay."
+   ],
+   "history": [],
+   "states": [
+    [
+     334,
+     "requested"
+    ],
+    [
+     336,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "ID and UI",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "bring physical design ideas to show the team",
+   "deadline": "for the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 339,
+   "evidence": [
+    "for the next meeting be able to come in and show us some some i some physical ideas.",
+    "That sounds good."
+   ],
+   "history": [],
+   "states": [
+    [
+     339,
+     "requested"
+    ],
+    [
+     344,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "work on the product evaluation",
+   "deadline": "by the next meeting",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 345,
+   "evidence": [
+    "Um and you're gonna be working on the product evaluation."
+   ],
+   "history": [],
+   "states": [
+    [
+     345,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "PM",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "talk to the bosses",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 347,
+   "evidence": [
+    "And I will be uh talking to the bosses, basically"
+   ],
+   "history": [],
+   "states": [
+    [
+     347,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "the team",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "look into a lock key facility",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 352,
+   "evidence": [
+    "We'll look into this lock key"
+   ],
+   "history": [],
+   "states": [
+    [
+     352,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 74.7964531602338,
+   "tokens_used": 16668,
+   "returncode": 0,
+   "stderr": "eeting be able to come in and show us some some i some physical ideas.\"],\n      \"debtor\": \"ID and UI\",\n      \"creditor\": \"PM\",\n      \"antecedent\": null,\n      \"consequent\": \"bring physical design ideas to show the team\",\n      \"deadline\": \"for the next meeting\",\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"ACCEPT\",\n      \"id\": \"c4\",\n      \"turn\": 344,\n      \"evidence\": [\"That sounds good.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"ID also responds positively at turn 340.\"\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c5\",\n      \"turn\": 345,\n      \"evidence\": [\"Um and you're gonna be working on the product evaluation.\"],\n      \"debtor\": \"ME\",\n      \"creditor\": \"PM\",\n      \"antecedent\": null,\n      \"consequent\": \"work on the product evaluation\",\n      \"deadline\": \"by the next meeting\",\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c6\",\n      \"turn\": 347,\n      \"evidence\": [\"And I will be uh talking to the bosses, basically\"],\n      \"debtor\": \"PM\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"talk to the bosses\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c7\",\n      \"turn\": 352,\n      \"evidence\": [\"We'll look into this lock key\"],\n      \"debtor\": \"the team\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"look into a lock key facility\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n16,668\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "PM",
+      "name_or_role": "meeting lead",
+      "evidence": "Right. Hello everybody. Back again for another wonderful meeting."
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Catherine",
+      "evidence": "from uh Catherine actually first."
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "Gabriel",
+      "evidence": "Okay, Gabriel. Let's um let's let's hear from you about the um it's the interface."
+     },
+     {
+      "speaker": "ME",
+      "name_or_role": "marketing presenter",
+      "evidence": "I'm just basically letting you know what's happening in the markets"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 332,
+      "evidence": [
+       "you're gonna be working on the the look and feel design."
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "develop the look and feel design",
+      "deadline": "by the next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 333,
+      "evidence": [
+       "Yep."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 334,
+      "evidence": [
+       "Gabriel, you're gonna be working on, you know come up with the the user interface design."
+      ],
+      "debtor": "UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "develop the user interface design",
+      "deadline": "by the next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 334,
+      "evidence": [
+       "Then basically, you two are gonna be working together on this."
+      ],
+      "debtor": "ID and UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work together on the designs",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 336,
+      "evidence": [
+       "Okay."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 336,
+      "evidence": [
+       "Okay."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "ID also acknowledges at turn 335."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 339,
+      "evidence": [
+       "for the next meeting be able to come in and show us some some i some physical ideas."
+      ],
+      "debtor": "ID and UI",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "bring physical design ideas to show the team",
+      "deadline": "for the next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 344,
+      "evidence": [
+       "That sounds good."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "ID also responds positively at turn 340."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 345,
+      "evidence": [
+       "Um and you're gonna be working on the product evaluation."
+      ],
+      "debtor": "ME",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "work on the product evaluation",
+      "deadline": "by the next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 347,
+      "evidence": [
+       "And I will be uh talking to the bosses, basically"
+      ],
+      "debtor": "PM",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "talk to the bosses",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 352,
+      "evidence": [
+       "We'll look into this lock key"
+      ],
+      "debtor": "the team",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "look into a lock key facility",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:47:10"
+}

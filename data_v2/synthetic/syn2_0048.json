@@ -1,0 +1,403 @@
+{
+ "id": "syn2_0048",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Marcus",
+   "text": "Okay, before we dive in, I just want to say it's been a crazy couple of weeks for all of us. Between work and everything else, I feel like nobody's had a minute to breathe."
+  },
+  {
+   "turn": 1,
+   "speaker": "Marcus",
+   "text": "Kenji, I'll get in touch with the local band by Monday, I promise. You can cross that off your worry list."
+  },
+  {
+   "turn": 2,
+   "speaker": "Marcus",
+   "text": "Actually, wait, scratch that. I'm not going to be able to contact the local band after all, so I'm taking that off my plate."
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Priya, I'll post the event on social media for you, but only if the weather forecast comes back clear. No point hyping it if it's going to pour."
+  },
+  {
+   "turn": 4,
+   "speaker": "Priya",
+   "text": "Yeah, fair enough. Honestly, everyone's been stretched so thin lately, it's kind of amazing we're all on this call at the same time."
+  },
+  {
+   "turn": 5,
+   "speaker": "Kenji",
+   "text": "Oh, I just checked, and the forecast is clear for the whole weekend. Sunshine all the way."
+  },
+  {
+   "turn": 6,
+   "speaker": "Kenji",
+   "text": "And Marcus, I'll apply for the street-closure permit tomorrow morning. First thing, I promise."
+  },
+  {
+   "turn": 7,
+   "speaker": "Kenji",
+   "text": "Hmm, actually, my morning's just filled up. Let's say I'll get the street-closure permit application in by Thursday instead of tomorrow morning."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Kenji",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll get in touch with the local band by Monday"
+    ]
+   },
+   {
+    "op": "CANCEL",
+    "id": "c2",
+    "turn": 2,
+    "evidence": [
+     "I'm not going to be able to contact the local band"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Kenji",
+    "creditor": "Priya",
+    "consequent": "post the event on social media",
+    "antecedent": "the weather forecast is clear",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll post the event on social media for you, but only if"
+    ]
+   },
+   {
+    "op": "DETACH",
+    "id": "c3",
+    "turn": 5,
+    "evidence": [
+     "the forecast is clear for the whole weekend"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Marcus",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 6,
+    "evidence": [
+     "I'll apply for the street-closure permit tomorrow morning"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Thursday",
+    "turn": 7,
+    "evidence": [
+     "by Thursday instead of tomorrow morning"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Marcus",
+    "antecedent": null,
+    "consequent": "apply for the street-closure permit",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "I'll apply for the street-closure permit tomorrow morning",
+     "by Thursday instead of tomorrow morning"
+    ],
+    "history": [
+     {
+      "turn": 7,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "tomorrow morning",
+      "new": "by Thursday"
+     }
+    ],
+    "states": [
+     [
+      6,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by Monday",
+    "strength": "firm",
+    "state": "cancelled",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll get in touch with the local band by Monday",
+     "I'm not going to be able to contact the local band"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ],
+     [
+      2,
+      "cancelled"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Kenji",
+    "creditor": "Priya",
+    "antecedent": "the weather forecast is clear",
+    "consequent": "post the event on social media",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll post the event on social media for you, but only if",
+     "the forecast is clear for the whole weekend"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "conditional"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.075854986906052,
+  "cost_usd": 0.0173526,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0048",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Felix",
+   "Kenji",
+   "Marcus",
+   "Priya"
+  ],
+  "specs": [
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Talks about how busy everyone has been. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Clearly promises Kenji to contact the local band by Monday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Marcus",
+     "creditor": "Kenji",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by Monday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Withdraws: says they will no longer do \"contact the local band\".",
+    "op": {
+     "op": "CANCEL",
+     "id": "c2",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Promises Priya to post the event on social media, but only if the weather forecast is clear.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Kenji",
+     "creditor": "Priya",
+     "consequent": "post the event on social media",
+     "antecedent": "the weather forecast is clear",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how busy everyone has been. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Reports that the weather forecast is clear has now happened (state it as a fact; do not mention the task).",
+    "op": {
+     "op": "DETACH",
+     "id": "c3",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Clearly promises Marcus to apply for the street-closure permit tomorrow morning.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Kenji",
+     "creditor": "Marcus",
+     "consequent": "apply for the street-closure permit",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Says \"apply for the street-closure permit\" will now be done by Thursday instead of tomorrow morning.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by Thursday",
+     "turn": 7
+    },
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Kenji",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "CANCEL",
+    "id": "c2",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Kenji",
+    "creditor": "Priya",
+    "consequent": "post the event on social media",
+    "antecedent": "the weather forecast is clear",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "DETACH",
+    "id": "c3",
+    "turn": 5
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Marcus",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 6
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Thursday",
+    "turn": 7
+   }
+  ]
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "conversation_id": "mbB_a11fd4b4",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "c014ef6ce46e03cec4c1615f951400ad9f4271c36f73e1c2be4d7236a211c791",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Juarez",
+   "evidence": "Councilperson Juarez"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Sawant",
+   "evidence": "Thank you, Councilmember Sawant."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "clerk",
+   "evidence": "Madam Clerk, can we go back on the record?"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Peterson, by roll-call context",
+   "evidence": "Peterson."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Mosquito; diarization also includes other roles",
+   "evidence": "Go ahead, Customer Mosquito."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember Peterson; diarization also includes other councilmembers",
+   "evidence": "Councilmember Peterson."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "And I will follow up on that later during the summer."
+   ],
+   "debtor": "S1",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "follow up on the Starbucks workers' union effort",
+   "deadline": "later during the summer",
+   "strength": "firm",
+   "note": "The referent of “that” is unclear."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 61,
+   "evidence": [
+    "And I look forward to working with our Council President and colleagues to refine it again."
+   ],
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with colleagues to refine the abstention rule",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "S5 is attributed to multiple councilmembers in the diarization."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 66,
+   "evidence": [
+    "We do want to revisit what it means to abstain.",
+    "that will be in my committee probably in a month."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the abstention rule to committee for review",
+   "deadline": "probably in a month",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 92,
+   "evidence": [
+    "The resolution is adopted and the chair will sign it."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the adopted resolution",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S1",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "follow up on the Starbucks workers' union effort",
+   "deadline": "later during the summer",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "And I will follow up on that later during the summer."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with colleagues to refine the abstention rule",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 61,
+   "evidence": [
+    "And I look forward to working with our Council President and colleagues to refine it again."
+   ],
+   "history": [],
+   "states": [
+    [
+     61,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "bring the abstention rule to committee for review",
+   "deadline": "probably in a month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 66,
+   "evidence": [
+    "We do want to revisit what it means to abstain.",
+    "that will be in my committee probably in a month."
+   ],
+   "history": [],
+   "states": [
+    [
+     66,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the adopted resolution",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 92,
+   "evidence": [
+    "The resolution is adopted and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     92,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 327.5230359886773,
+   "tokens_used": 15538,
+   "returncode": 0,
+   "stderr": "dence\": \"Councilmember Peterson.\"}\n  ],\n  \"ops\": [\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c1\",\n      \"turn\": 2,\n      \"evidence\": [\"And I will follow up on that later during the summer.\"],\n      \"debtor\": \"S1\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"follow up on the Starbucks workers' union effort\",\n      \"deadline\": \"later during the summer\",\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"The referent of “that” is unclear.\"\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c2\",\n      \"turn\": 61,\n      \"evidence\": [\"And I look forward to working with our Council President and colleagues to refine it again.\"],\n      \"debtor\": \"S5\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"work with colleagues to refine the abstention rule\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"S5 is attributed to multiple councilmembers in the diarization.\"\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c3\",\n      \"turn\": 66,\n      \"evidence\": [\"We do want to revisit what it means to abstain.\", \"that will be in my committee probably in a month.\"],\n      \"debtor\": \"S0\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"bring the abstention rule to committee for review\",\n      \"deadline\": \"probably in a month\",\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c4\",\n      \"turn\": 92,\n      \"evidence\": [\"The resolution is adopted and the chair will sign it.\"],\n      \"debtor\": \"S0\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"sign the adopted resolution\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n15,538\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Juarez",
+      "evidence": "Councilperson Juarez"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Sawant",
+      "evidence": "Thank you, Councilmember Sawant."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "clerk",
+      "evidence": "Madam Clerk, can we go back on the record?"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Peterson, by roll-call context",
+      "evidence": "Peterson."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Mosquito; diarization also includes other roles",
+      "evidence": "Go ahead, Customer Mosquito."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember Peterson; diarization also includes other councilmembers",
+      "evidence": "Councilmember Peterson."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "And I will follow up on that later during the summer."
+      ],
+      "debtor": "S1",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "follow up on the Starbucks workers' union effort",
+      "deadline": "later during the summer",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The referent of “that” is unclear."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 61,
+      "evidence": [
+       "And I look forward to working with our Council President and colleagues to refine it again."
+      ],
+      "debtor": "S5",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work with colleagues to refine the abstention rule",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S5 is attributed to multiple councilmembers in the diarization."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 66,
+      "evidence": [
+       "We do want to revisit what it means to abstain.",
+       "that will be in my committee probably in a month."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "bring the abstention rule to committee for review",
+      "deadline": "probably in a month",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 92,
+      "evidence": [
+       "The resolution is adopted and the chair will sign it."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the adopted resolution",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:00"
+}

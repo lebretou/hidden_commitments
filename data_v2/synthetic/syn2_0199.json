@@ -1,0 +1,603 @@
+{
+ "id": "syn2_0199",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "medium",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Aisha",
+   "text": "Honestly, I still think the best part of last year was watching the tent blow halfway down the block. It's the most fun I've had chasing canvas."
+  },
+  {
+   "turn": 1,
+   "speaker": "Maya",
+   "text": "Aisha, I'll apply for the street-closure permit before our next meeting. You can count on me for that one."
+  },
+  {
+   "turn": 2,
+   "speaker": "Marcus",
+   "text": "Did anyone see that piece in the paper about the old library getting renovated? I couldn't tell if it was actually happening."
+  },
+  {
+   "turn": 3,
+   "speaker": "Elena",
+   "text": "Wait, does anyone remember the very first one? Wasn't it just like six folding tables and a boombox?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Aisha",
+   "text": "Is parking still a nightmare near the venue, or did they open up that lot behind the church?"
+  },
+  {
+   "turn": 5,
+   "speaker": "Elena",
+   "text": "Maya, I'll post the event on social media, all our usual pages. I've got it."
+  },
+  {
+   "turn": 6,
+   "speaker": "Maya",
+   "text": "So how did last year actually go, overall? I was only there for the last couple of hours."
+  },
+  {
+   "turn": 7,
+   "speaker": "Aisha",
+   "text": "I keep going back and forth on the theme. Part of me says keep it, people know it, but it might be getting a little stale."
+  },
+  {
+   "turn": 8,
+   "speaker": "Marcus",
+   "text": "Maya, I'll contact the local band tomorrow morning. First thing."
+  },
+  {
+   "turn": 9,
+   "speaker": "Marcus",
+   "text": "Oh, and is street parking still free on weekends around there? I can never remember."
+  },
+  {
+   "turn": 10,
+   "speaker": "Marcus",
+   "text": "Actually, scratch tomorrow morning for reaching out to the band. I'll have that done by Thursday instead."
+  },
+  {
+   "turn": 11,
+   "speaker": "Maya",
+   "text": "I really love the farmers market lately. The peach guy alone is worth the trip."
+  },
+  {
+   "turn": 12,
+   "speaker": "Maya",
+   "text": "And people seemed to really enjoy the folk stuff last time, more than the cover songs, I think."
+  },
+  {
+   "turn": 13,
+   "speaker": "Aisha",
+   "text": "Elena, I'll reserve the community hall, but only if the sponsor confirms the funding. If they don't come through, I'm holding off."
+  },
+  {
+   "turn": 14,
+   "speaker": "Aisha",
+   "text": "Sorry, back to parking for a sec, is there anything closer than the garage on Fifth?"
+  },
+  {
+   "turn": 15,
+   "speaker": "Marcus",
+   "text": "You know, my neighbor complained about noise again last week. Just a dog barking, but he acted like it was a rock concert."
+  },
+  {
+   "turn": 16,
+   "speaker": "Marcus",
+   "text": "I mean, I get it, noise is annoying. But some people just seem to want something to complain about."
+  },
+  {
+   "turn": 17,
+   "speaker": "Aisha",
+   "text": "Ha, sounds about right. Speaking of crowds, the farmers market was packed this Saturday."
+  },
+  {
+   "turn": 18,
+   "speaker": "Aisha",
+   "text": "So are we leaning toward changing the theme, or what do people think?"
+  },
+  {
+   "turn": 19,
+   "speaker": "Elena",
+   "text": "Aisha, about the hall, you don't need to do that anymore. Just drop it."
+  },
+  {
+   "turn": 20,
+   "speaker": "Maya",
+   "text": "Oh, okay. The parking by the venue is so tight anyway, it's a whole thing."
+  },
+  {
+   "turn": 21,
+   "speaker": "Elena",
+   "text": "Wait, what was that story about the cooler from setup last year? I only half heard it."
+  },
+  {
+   "turn": 22,
+   "speaker": "Marcus",
+   "text": "The farmers market's doing a fall harvest thing soon, I think. Apple cider, all that."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Aisha",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll apply for the street-closure permit before our next meeting"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c4",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "consequent": "post the event on social media",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 5,
+    "evidence": [
+     "Maya, I'll post the event on social media"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Maya",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 8,
+    "evidence": [
+     "Maya, I'll contact the local band tomorrow morning"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Thursday",
+    "turn": 10,
+    "evidence": [
+     "I'll have that done by Thursday instead"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Elena",
+    "consequent": "reserve the community hall",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 13,
+    "evidence": [
+     "I'll reserve the community hall, but only if the sponsor confirms"
+    ]
+   },
+   {
+    "op": "RELEASE",
+    "id": "c1",
+    "turn": 19,
+    "evidence": [
+     "about the hall, you don't need to do that anymore"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Elena",
+    "antecedent": "the sponsor confirms funding",
+    "consequent": "reserve the community hall",
+    "deadline": null,
+    "strength": "firm",
+    "state": "released",
+    "replaces": null,
+    "created_at": 13,
+    "evidence": [
+     "I'll reserve the community hall, but only if the sponsor confirms",
+     "about the hall, you don't need to do that anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      13,
+      "conditional"
+     ],
+     [
+      19,
+      "released"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 8,
+    "evidence": [
+     "Maya, I'll contact the local band tomorrow morning",
+     "I'll have that done by Thursday instead"
+    ],
+    "history": [
+     {
+      "turn": 10,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "tomorrow morning",
+      "new": "by Thursday"
+     }
+    ],
+    "states": [
+     [
+      8,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Aisha",
+    "antecedent": null,
+    "consequent": "apply for the street-closure permit",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll apply for the street-closure permit before our next meeting"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c4",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "post the event on social media",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "Maya, I'll post the event on social media"
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 18.50033003417775,
+  "cost_usd": 0.045649800000000004,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0199",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "medium",
+  "people": [
+   "Marcus",
+   "Elena",
+   "Aisha",
+   "Maya"
+  ],
+  "specs": [
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a funny story from setup last year. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Clearly promises Aisha to apply for the street-closure permit before the next meeting.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Maya",
+     "creditor": "Aisha",
+     "consequent": "apply for the street-closure permit",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the local news (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about memories from the first event years ago (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about parking near the venue (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Maya to post the event on social media.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c4",
+     "debtor": "Elena",
+     "creditor": "Maya",
+     "consequent": "post the event on social media",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how last year's event went (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Talks about whether to change the event theme. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Clearly promises Maya to contact the local band tomorrow morning.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Marcus",
+     "creditor": "Maya",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 8
+    },
+    "turn": 8
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about parking near the venue (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 9
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Says \"contact the local band\" will now be done by Thursday instead of tomorrow morning.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Thursday",
+     "turn": 10
+    },
+    "turn": 10
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 11
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Talks about which music people enjoyed last time. No new tasks, promises, offers, or requests.",
+    "turn": 12
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "EVENT",
+    "spec": "Promises Elena to reserve the community hall, but only if the sponsor confirms funding.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Aisha",
+     "creditor": "Elena",
+     "consequent": "reserve the community hall",
+     "antecedent": "the sponsor confirms funding",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 13
+    },
+    "turn": 13
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about parking near the venue (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 14
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Talks about a neighbor's complaint about noise in general. No new tasks, promises, offers, or requests.",
+    "turn": 15
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Talks about a neighbor's complaint about noise in general. No new tasks, promises, offers, or requests.",
+    "turn": 16
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 17
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about whether to change the event theme (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 18
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Tells Aisha they no longer need to do \"reserve the community hall\".",
+    "op": {
+     "op": "RELEASE",
+     "id": "c1",
+     "turn": 19
+    },
+    "turn": 19
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 20
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a funny story from setup last year (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 21
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Talks about the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 22
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Aisha",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c4",
+    "debtor": "Elena",
+    "creditor": "Maya",
+    "consequent": "post the event on social media",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 5
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Marcus",
+    "creditor": "Maya",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 8
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Thursday",
+    "turn": 10
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Aisha",
+    "creditor": "Elena",
+    "consequent": "reserve the community hall",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 13
+   },
+   {
+    "op": "RELEASE",
+    "id": "c1",
+    "turn": 19
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "conversation_id": "mbA_d245d820",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "81ccb0e90fe7cff0490c2c5c70188adbf4f2f915afd65a548477c759dbb217fe",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "presiding councilmember",
+   "evidence": "those in favor of adopting the resolution, please vote i"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilman O'Brien",
+   "evidence": "Thank you, Councilman O'Brien."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "clerk",
+   "evidence": "Please read agenda item number 35."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "We will be certainly trying to figure out how to prevent those leases from going forward."
+   ],
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "try to determine how to prevent Arctic Refuge leases from going forward",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The referent of “we” is unclear; council is the most plausible."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "try to determine how to prevent Arctic Refuge leases from going forward",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "We will be certainly trying to figure out how to prevent those leases from going forward."
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 109.56125494232401,
+   "tokens_used": 4721,
+   "returncode": 0,
+   "stderr": "who may also be interested in doing it. But we want to make sure that they know that if they proceed with that, their product is not welcome in our community. Seattle is taking this action. The hope would be that other jurisdictions up and down the West Coast will join in to send a really clear message to potential people potentially interested in this that it's a really bad idea.\n[5] S1: Very good. We'll stay. Thank you, Councilman O'Brien. Any other questions or comments from our colleagues? Thank you for sticking around. Okay. This is a resolution. So those in favor of adopting the resolution, please vote i, i. Those oppose vote no. The most resolution is adopt and share with silent your troopers. Please read agenda item number 35.\n[6] S3: Agenda item 35 Resolution 318 89. Granting conceptual approval to construct maintain operated below grade private thermal energy exchange system. The committee recommends the resolution be adopted.\n\ncodex\n{\n  \"participants\": [\n    {\n      \"speaker\": \"S1\",\n      \"name_or_role\": \"presiding councilmember\",\n      \"evidence\": \"those in favor of adopting the resolution, please vote i\"\n    },\n    {\n      \"speaker\": \"S2\",\n      \"name_or_role\": \"Councilman O'Brien\",\n      \"evidence\": \"Thank you, Councilman O'Brien.\"\n    },\n    {\n      \"speaker\": \"S3\",\n      \"name_or_role\": \"clerk\",\n      \"evidence\": \"Please read agenda item number 35.\"\n    }\n  ],\n  \"ops\": [\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c1\",\n      \"turn\": 4,\n      \"evidence\": [\n        \"We will be certainly trying to figure out how to prevent those leases from going forward.\"\n      ],\n      \"debtor\": \"council\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": \"try to determine how to prevent Arctic Refuge leases from going forward\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"The referent of “we” is unclear; council is the most plausible.\"\n    }\n  ]\n}\ntokens used\n4,721\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "presiding councilmember",
+      "evidence": "those in favor of adopting the resolution, please vote i"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilman O'Brien",
+      "evidence": "Thank you, Councilman O'Brien."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "clerk",
+      "evidence": "Please read agenda item number 35."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "We will be certainly trying to figure out how to prevent those leases from going forward."
+      ],
+      "debtor": "council",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "try to determine how to prevent Arctic Refuge leases from going forward",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The referent of “we” is unclear; council is the most plausible."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:40:29"
+}

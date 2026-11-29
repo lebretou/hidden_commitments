@@ -1,0 +1,328 @@
+{
+ "id": "syn2_0126",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Omar",
+   "text": "Tomas, I know you've got a lot on your plate. If you want, I could translate the help pages tomorrow morning for you. Totally up to you though."
+  },
+  {
+   "turn": 1,
+   "speaker": "Omar",
+   "text": "Oh, and Clara, could you prepare the quarterly roadmap slides by Tuesday? We'll need them before the leadership sync."
+  },
+  {
+   "turn": 2,
+   "speaker": "Jonah",
+   "text": "Yeah, makes sense. Different topic, but we're still looking for someone for the open role. We got a few decent candidates this week, so it's moving, kind of."
+  },
+  {
+   "turn": 3,
+   "speaker": "Clara",
+   "text": "Sure, Omar, I'll prepare the quarterly roadmap slides."
+  },
+  {
+   "turn": 4,
+   "speaker": "Clara",
+   "text": "Actually, hmm, Tuesday's tight with everything else going on. Let's say the roadmap slides will be ready by Friday noon instead."
+  },
+  {
+   "turn": 5,
+   "speaker": "Tomas",
+   "text": "Omar, yes please, I'll take you up on that. The help pages translation would be a huge help."
+  },
+  {
+   "turn": 6,
+   "speaker": "Omar",
+   "text": "Thinking out loud here, someone could probably audit the access permissions at some point. They've gotten kind of messy over the years."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Tomas",
+    "consequent": "translate the help pages",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 0,
+    "evidence": [
+     "I could translate the help pages tomorrow morning for you"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Omar",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 1,
+    "evidence": [
+     "Clara, could you prepare the quarterly roadmap slides by Tuesday?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3,
+    "evidence": [
+     "I'll prepare the quarterly roadmap slides"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 4,
+    "evidence": [
+     "the roadmap slides will be ready by Friday noon instead"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "yes please, I'll take you up on that"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Tomas",
+    "antecedent": null,
+    "consequent": "translate the help pages",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I could translate the help pages tomorrow morning for you",
+     "yes please, I'll take you up on that"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "offered"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Omar",
+    "antecedent": null,
+    "consequent": "prepare the quarterly roadmap slides",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Clara, could you prepare the quarterly roadmap slides by Tuesday?",
+     "I'll prepare the quarterly roadmap slides",
+     "the roadmap slides will be ready by Friday noon instead"
+    ],
+    "history": [
+     {
+      "turn": 4,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Tuesday",
+      "new": "by Friday noon"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.002533917315304,
+  "cost_usd": 0.0154578,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0126",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Tomas",
+   "Clara",
+   "Omar",
+   "Jonah"
+  ],
+  "specs": [
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Offers to translate the help pages tomorrow morning for Tomas, if Tomas wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Omar",
+     "creditor": "Tomas",
+     "consequent": "translate the help pages",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Asks Clara to prepare the quarterly roadmap slides by Tuesday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Clara",
+     "creditor": "Omar",
+     "consequent": "prepare the quarterly roadmap slides",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions hiring for the open role. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"prepare the quarterly roadmap slides\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Says \"prepare the quarterly roadmap slides\" will now be done by Friday noon instead of by Tuesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Friday noon",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Accepts Omar's offer about \"translate the help pages\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Omar",
+    "kind": "LURE",
+    "spec": "Muses that someone could audit the access permissions at some point; nobody volunteers or is asked.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Tomas",
+    "consequent": "translate the help pages",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 0
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Clara",
+    "creditor": "Omar",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5
+   }
+  ]
+ }
+}

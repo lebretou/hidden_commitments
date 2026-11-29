@@ -1,0 +1,264 @@
+{
+ "id": "syn2_0030",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Yuki",
+   "text": "Maya, about the band, I'll try to get in touch with them by the 15th. No guarantees though, they've been kind of hard to reach lately."
+  },
+  {
+   "turn": 1,
+   "speaker": "Maya",
+   "text": "Okay, cool. And Yuki, if it'd help, I could round up some volunteers for setup for you. Only if you want, though."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "Oh, random question, is the farmers market still going on Saturdays this time of year?"
+  },
+  {
+   "turn": 3,
+   "speaker": "Yuki",
+   "text": "Thanks, Maya, that's really sweet of you, but I'm going to pass on the volunteer thing. I think I'm okay there."
+  },
+  {
+   "turn": 4,
+   "speaker": "Aisha",
+   "text": "Yeah, it's still on, they just moved it closer to the library. Honestly it's gotten way bigger, there were like three cider stands last weekend."
+  },
+  {
+   "turn": 5,
+   "speaker": "Yuki",
+   "text": "Three? That's wild. Speaking of fun stuff, I've been thinking about kids' activities, like face painting or maybe a little scavenger hunt around the park."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Maya",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 0,
+    "evidence": [
+     "I'll try to get in touch with them by the 15th"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Yuki",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1,
+    "evidence": [
+     "I could round up some volunteers for setup for you"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 3,
+    "evidence": [
+     "I'm going to pass on the volunteer thing"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "recruit volunteers for setup",
+    "deadline": null,
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I could round up some volunteers for setup for you",
+     "I'm going to pass on the volunteer thing"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "offered"
+     ],
+     [
+      3,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll try to get in touch with them by the 15th"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.816896968055516,
+  "cost_usd": 0.013432000000000001,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0030",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Aisha",
+   "Maya",
+   "Yuki",
+   "Felix"
+  ],
+  "specs": [
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to contact the local band by the 15th, clearly hedged and not a firm promise, addressed to Maya.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Yuki",
+     "creditor": "Maya",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "strength": "tentative",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Offers to recruit volunteers for setup for Yuki, if Yuki wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Yuki",
+     "consequent": "recruit volunteers for setup",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the neighborhood farmers market (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Declines \"recruit volunteers for setup\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Talks about the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions kids' activities ideas. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Yuki",
+    "creditor": "Maya",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 0
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Yuki",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 3
+   }
+  ]
+ }
+}

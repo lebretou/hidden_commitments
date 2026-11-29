@@ -1,0 +1,367 @@
+{
+ "id": "syn2_0222",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Diego",
+   "text": "Sofia, I'll try to pick up the decorations if I can find the time, but honestly no guarantees. This week's looking pretty packed."
+  },
+  {
+   "turn": 1,
+   "speaker": "Diego",
+   "text": "On the theme thing, I'd lean toward keeping what we have. People seemed to like it last year, and switching now feels like a lot of churn."
+  },
+  {
+   "turn": 2,
+   "speaker": "Ines",
+   "text": "Sofia, could you order the food early next week? I'd rather we not leave that to the last minute."
+  },
+  {
+   "turn": 3,
+   "speaker": "Grace",
+   "text": "Yeah, fair point. And about the theme, I'm kind of on the fence, I don't know that changing it would really make a difference."
+  },
+  {
+   "turn": 4,
+   "speaker": "Sofia",
+   "text": "Sure, Ines, I'll order the food. Early next week works for me."
+  },
+  {
+   "turn": 5,
+   "speaker": "Sofia",
+   "text": "Tomas, since Diego's not sure he'll have time, would you take over buying the decorations from him?"
+  },
+  {
+   "turn": 6,
+   "speaker": "Tomas",
+   "text": "Yeah, okay, I'll take the decorations off Diego's plate. No problem."
+  },
+  {
+   "turn": 7,
+   "speaker": "Sofia",
+   "text": "For the kids' activities, I really think simple stuff works best, like face painting or a little craft table. They don't need anything elaborate to have fun."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Sofia",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 0,
+    "evidence": [
+     "I'll try to pick up the decorations if I can find the time"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Ines",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 2,
+    "evidence": [
+     "Sofia, could you order the food early next week?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 4,
+    "evidence": [
+     "Sure, Ines, I'll order the food."
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Tomas",
+    "turn": 5,
+    "evidence": [
+     "Tomas, since Diego's not sure he'll have time, would you take over buying the decorations from him?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 6,
+    "evidence": [
+     "I'll take the decorations off Diego's plate."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Sofia",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll try to pick up the decorations if I can find the time"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ],
+     [
+      6,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Ines",
+    "antecedent": null,
+    "consequent": "order the food",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "Sofia, could you order the food early next week?",
+     "Sure, Ines, I'll order the food."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "requested"
+     ],
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Tomas",
+    "creditor": "Sofia",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": null,
+    "strength": "tentative",
+    "state": "active",
+    "replaces": "c1",
+    "created_at": 5,
+    "evidence": [
+     "Tomas, since Diego's not sure he'll have time, would you take over buying the decorations from him?",
+     "I'll take the decorations off Diego's plate."
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "requested"
+     ],
+     [
+      6,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.457995493896306,
+  "cost_usd": 0.022573799999999998,
+  "problems": [
+   "turn 5: evidence not exact"
+  ]
+ },
+ "script": {
+  "id": "syn2_0222",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Tomas",
+   "Diego",
+   "Ines",
+   "Sofia",
+   "Grace"
+  ],
+  "specs": [
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to buy the decorations, clearly hedged and not a firm promise, addressed to Sofia.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Diego",
+     "creditor": "Sofia",
+     "consequent": "buy the decorations",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "tentative",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on whether to change the event theme. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Asks Sofia to order the food early next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Sofia",
+     "creditor": "Ines",
+     "consequent": "order the food",
+     "antecedent": null,
+     "deadline": "early next week",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions whether to change the event theme. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"order the food\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Asks Tomas to take over \"buy the decorations\" from Diego. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c1",
+     "debtor": "Tomas",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"buy the decorations\" from Diego.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on kids' activities ideas. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Sofia",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "tentative",
+    "turn": 0
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Sofia",
+    "creditor": "Ines",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "early next week",
+    "turn": 2
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 4
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Tomas",
+    "turn": 5
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 6
+   }
+  ]
+ }
+}

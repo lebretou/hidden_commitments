@@ -1,0 +1,140 @@
+{
+ "conversation_id": "mbB_c603db37",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "d7227d0d2c3225edf8eb42bf2f1141b1f4a6e8566f1bc3ee00ab2fe03852c986",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Thank you so much, Madam President."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Peterson, chair of the Transportation and Utilities Committee",
+   "evidence": "Thank you so much, Councilmember Peterson."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 8,
+   "evidence": [
+    "bill passes and the chair will sign it"
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 120115",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S0 is the presiding chair (council president), so the speaker ID is used as debtor. Turn 5 is attributed to S1 but is Councilmember Lewis speaking (a diarization error)."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 120115",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "bill passes and the chair will sign it"
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 8.514985025394708,
+   "cost_usd": 0.068294,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6580,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 771,
+    "output_tokens_details": {
+     "thinking_tokens": 407
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6580,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 771,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6580,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6580
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Thank you so much, Madam President."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Peterson, chair of the Transportation and Utilities Committee",
+      "evidence": "Thank you so much, Councilmember Peterson."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 8,
+      "evidence": [
+       "bill passes and the chair will sign it"
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Council Bill 120115",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S0 is the presiding chair (council president), so the speaker ID is used as debtor. Turn 5 is attributed to S1 but is Councilmember Lewis speaking (a diarization error)."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:46:37"
+}

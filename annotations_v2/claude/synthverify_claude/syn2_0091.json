@@ -1,0 +1,598 @@
+{
+ "conversation_id": "syn2_0091",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "ceb9ac04dfb1784aad21a370708f6273a219656b3bacd8b6e9b9e3a08c96105c",
+ "participants": [
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Ugh, same here, Rosa."
+  },
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "Actually Aisha, forget about the support tickets."
+  },
+  {
+   "speaker": "Lena",
+   "name_or_role": "Lena",
+   "evidence": "Lena, I'll ship the login fix by the 15th."
+  },
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Diego, could you write the release notes by Thursday?"
+  },
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "was that Yuki's camera?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Diego, could you write the release notes by Thursday?"
+   ],
+   "debtor": "Diego",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "Thursday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "if the customer renews, I'll triage the open support tickets"
+   ],
+   "debtor": "Aisha",
+   "creditor": "Lena",
+   "antecedent": "if the customer renews",
+   "consequent": "triage the open support tickets",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "RELEASE",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "forget about the support tickets. You don't need to triage them anymore."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 10,
+   "evidence": [
+    "Lena, I'll ship the login fix by the 15th."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "Quick update, the login fix is shipped. It's done and live."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 17,
+   "evidence": [
+    "And Lena, about the release notes, yes, I'll write them."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "RELEASE",
+   "id": "c1",
+   "turn": 21,
+   "evidence": [
+    "scratch the release notes. You don't need to do those anymore."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 25,
+   "evidence": [
+    "Rosa, I'll run the load test. I've got it."
+   ],
+   "debtor": "Lena",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 28,
+   "evidence": [
+    "on the load test, I'll have it done by Friday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c5",
+   "turn": 30,
+   "evidence": [
+    "Diego, could you take over the load test from Lena?"
+   ],
+   "debtor": "Diego",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": "by Friday",
+   "replaces": "c4"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 32,
+   "evidence": [
+    "Sure, Rosa, I'll take the load test over from Lena."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 11,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Diego",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "Thursday",
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Diego, could you write the release notes by Thursday?",
+    "And Lena, about the release notes, yes, I'll write them.",
+    "scratch the release notes. You don't need to do those anymore."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "requested"
+    ],
+    [
+     17,
+     "active"
+    ],
+    [
+     21,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Aisha",
+   "creditor": "Lena",
+   "antecedent": "if the customer renews",
+   "consequent": "triage the open support tickets",
+   "deadline": null,
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "if the customer renews, I'll triage the open support tickets",
+    "forget about the support tickets. You don't need to triage them anymore."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "conditional"
+    ],
+    [
+     7,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Aisha",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "Lena, I'll ship the login fix by the 15th.",
+    "Quick update, the login fix is shipped. It's done and live."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ],
+    [
+     12,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Lena",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "Rosa, I'll run the load test. I've got it.",
+    "on the load test, I'll have it done by Friday."
+   ],
+   "history": [
+    {
+     "turn": 28,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Friday"
+    }
+   ],
+   "states": [
+    [
+     25,
+     "active"
+    ],
+    [
+     32,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Diego",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "run the load test",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c4",
+   "created_at": 30,
+   "evidence": [
+    "Diego, could you take over the load test from Lena?",
+    "Sure, Rosa, I'll take the load test over from Lena."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "requested"
+    ],
+    [
+     32,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 14.85496074007824,
+   "cost_usd": 0.088086,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6114,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1947,
+    "output_tokens_details": {
+     "thinking_tokens": 340
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6114,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1947,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6114,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6114
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Ugh, same here, Rosa."
+     },
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "Actually Aisha, forget about the support tickets."
+     },
+     {
+      "speaker": "Lena",
+      "name_or_role": "Lena",
+      "evidence": "Lena, I'll ship the login fix by the 15th."
+     },
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Diego, could you write the release notes by Thursday?"
+     },
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "was that Yuki's camera?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Diego, could you write the release notes by Thursday?"
+      ],
+      "debtor": "Diego",
+      "creditor": "Lena",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": "Thursday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "if the customer renews, I'll triage the open support tickets"
+      ],
+      "debtor": "Aisha",
+      "creditor": "Lena",
+      "antecedent": "if the customer renews",
+      "consequent": "triage the open support tickets",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "forget about the support tickets. You don't need to triage them anymore."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 10,
+      "evidence": [
+       "Lena, I'll ship the login fix by the 15th."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Lena",
+      "antecedent": null,
+      "consequent": "ship the login fix",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "Quick update, the login fix is shipped. It's done and live."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 17,
+      "evidence": [
+       "And Lena, about the release notes, yes, I'll write them."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c1",
+      "turn": 21,
+      "evidence": [
+       "scratch the release notes. You don't need to do those anymore."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 25,
+      "evidence": [
+       "Rosa, I'll run the load test. I've got it."
+      ],
+      "debtor": "Lena",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "run the load test",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 28,
+      "evidence": [
+       "on the load test, I'll have it done by Friday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday",
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c5",
+      "turn": 30,
+      "evidence": [
+       "Diego, could you take over the load test from Lena?"
+      ],
+      "debtor": "Diego",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "run the load test",
+      "deadline": "by Friday",
+      "strength": null,
+      "replaces": "c4",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 32,
+      "evidence": [
+       "Sure, Rosa, I'll take the load test over from Lena."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:37:05"
+}

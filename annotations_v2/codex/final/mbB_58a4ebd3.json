@@ -1,0 +1,145 @@
+{
+ "conversation_id": "mbB_58a4ebd3",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "d359d9874d9b20f8e53aaba98c376b1771c31efa04a829fa279c1a9c9e63272e",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Council president",
+   "evidence": "Mr. President"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Multiple community speakers, including Andrea Fuller, Joyce Neufeld, and Neva Martinez Ortega",
+   "evidence": "My agency, Community Ministry of Southwest Denver"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Andrea Fuller (apparent diarization fragment)",
+   "evidence": "Tonight we have Andrea Fuller here to talk for a moment about her experience with this issue."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Council secretary",
+   "evidence": "Madam Secretary."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Ortega",
+   "evidence": "Thank you, Councilman Ortega."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Multiple community speakers, including Vincent Marnell, Larry Martinez, and Rudy Gonzalez",
+   "evidence": "My name's Larry Martinez with Denver, inner city Paris."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 34,
+   "evidence": [
+    "our holiday events where we'll be providing 900 food boxes to the community."
+   ],
+   "debtor": "Servicios de la Raza",
+   "creditor": "the community",
+   "antecedent": null,
+   "consequent": "provide 900 food boxes to the community",
+   "deadline": "holiday events",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Servicios de la Raza",
+   "creditor": "the community",
+   "antecedent": null,
+   "consequent": "provide 900 food boxes to the community",
+   "deadline": "holiday events",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 34,
+   "evidence": [
+    "our holiday events where we'll be providing 900 food boxes to the community."
+   ],
+   "history": [],
+   "states": [
+    [
+     34,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 132.0417369827628,
+   "tokens_used": 8584,
+   "returncode": 0,
+   "stderr": " our basic emergency services program, Food Pantry, is completely unfunded. But we are still working with our community partners and relying on our community to still make our holiday season and our everyday food bank happen. So I brought you all a little gift in bringing up this proclamation of a reusable grocery bag with our information, but also an opportunity to participate in our holiday events where we'll be providing 900 food boxes to the community. So I don't know who to give this to to give to you all. Thank you. But but with that is an opportunity to to help our organization and helping our community provide those food boxes.\n[35] S1: Thank you and thank you, Councilwoman Ortega. Right. Councilwoman Black Last Proclamation, 1291, please.\n\ncodex\n{\"participants\":[{\"speaker\":\"S1\",\"name_or_role\":\"Council president\",\"evidence\":\"Mr. President\"},{\"speaker\":\"S2\",\"name_or_role\":\"Multiple community speakers, including Andrea Fuller, Joyce Neufeld, and Neva Martinez Ortega\",\"evidence\":\"My agency, Community Ministry of Southwest Denver\"},{\"speaker\":\"S3\",\"name_or_role\":\"Andrea Fuller (apparent diarization fragment)\",\"evidence\":\"Tonight we have Andrea Fuller here to talk for a moment about her experience with this issue.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Council secretary\",\"evidence\":\"Madam Secretary.\"},{\"speaker\":\"S6\",\"name_or_role\":\"Councilmember Ortega\",\"evidence\":\"Thank you, Councilman Ortega.\"},{\"speaker\":\"S7\",\"name_or_role\":\"Multiple community speakers, including Vincent Marnell, Larry Martinez, and Rudy Gonzalez\",\"evidence\":\"My name's Larry Martinez with Denver, inner city Paris.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":34,\"evidence\":[\"our holiday events where we'll be providing 900 food boxes to the community.\"],\"debtor\":\"Servicios de la Raza\",\"creditor\":\"the community\",\"antecedent\":null,\"consequent\":\"provide 900 food boxes to the community\",\"deadline\":\"holiday events\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n8,584\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Council president",
+      "evidence": "Mr. President"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Multiple community speakers, including Andrea Fuller, Joyce Neufeld, and Neva Martinez Ortega",
+      "evidence": "My agency, Community Ministry of Southwest Denver"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Andrea Fuller (apparent diarization fragment)",
+      "evidence": "Tonight we have Andrea Fuller here to talk for a moment about her experience with this issue."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Council secretary",
+      "evidence": "Madam Secretary."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Ortega",
+      "evidence": "Thank you, Councilman Ortega."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Multiple community speakers, including Vincent Marnell, Larry Martinez, and Rudy Gonzalez",
+      "evidence": "My name's Larry Martinez with Denver, inner city Paris."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 34,
+      "evidence": [
+       "our holiday events where we'll be providing 900 food boxes to the community."
+      ],
+      "debtor": "Servicios de la Raza",
+      "creditor": "the community",
+      "antecedent": null,
+      "consequent": "provide 900 food boxes to the community",
+      "deadline": "holiday events",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:50"
+}

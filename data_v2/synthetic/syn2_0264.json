@@ -1,0 +1,283 @@
+{
+ "id": "syn2_0264",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Grace",
+   "text": "Ha, yeah, fair point. Also, has anyone noticed the coffee machine is making that grinding noise again? I swear it sounded like a jet engine this morning."
+  },
+  {
+   "turn": 1,
+   "speaker": "Hana",
+   "text": "Lena, I'll draft the related-work section for you. I've got most of the references in my head already, so I can get it going."
+  },
+  {
+   "turn": 2,
+   "speaker": "Hana",
+   "text": "Oh, and the reimbursement forms from the conference are still floating around somewhere. It'd be nice if they got sent off at some point, I guess."
+  },
+  {
+   "turn": 3,
+   "speaker": "Lena",
+   "text": "Thanks, Hana. And Grace, I'll review the camera-ready PDF for you early next week, I promise."
+  },
+  {
+   "turn": 4,
+   "speaker": "Lena",
+   "text": "Actually, scratch that timing. I'll review the camera-ready PDF by Friday noon instead of early next week."
+  },
+  {
+   "turn": 5,
+   "speaker": "Yuki",
+   "text": "Totally unrelated, but did anyone see that new preprint on sparse attention scaling? Is it actually as good as people on Twitter are saying?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Hana",
+    "creditor": "Lena",
+    "consequent": "draft the related-work section",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "Lena, I'll draft the related-work section for you."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Grace",
+    "consequent": "review the camera-ready PDF",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "Grace, I'll review the camera-ready PDF for you early next week"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 4,
+    "evidence": [
+     "I'll review the camera-ready PDF by Friday noon instead of early next week"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Hana",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "draft the related-work section",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Lena, I'll draft the related-work section for you."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Grace",
+    "antecedent": null,
+    "consequent": "review the camera-ready PDF",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "Grace, I'll review the camera-ready PDF for you early next week",
+     "I'll review the camera-ready PDF by Friday noon instead of early next week"
+    ],
+    "history": [
+     {
+      "turn": 4,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "early next week",
+      "new": "by Friday noon"
+     }
+    ],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 5.916325484868139,
+  "cost_usd": 0.0200498,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0264",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Grace",
+   "Lena",
+   "Hana",
+   "Yuki",
+   "Malik"
+  ],
+  "specs": [
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Clearly promises Lena to draft the related-work section.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Hana",
+     "creditor": "Lena",
+     "consequent": "draft the related-work section",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Hana",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could send the reimbursement forms someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Grace to review the camera-ready PDF early next week.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Lena",
+     "creditor": "Grace",
+     "consequent": "review the camera-ready PDF",
+     "antecedent": null,
+     "deadline": "early next week",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Says \"review the camera-ready PDF\" will now be done by Friday noon instead of early next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Friday noon",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about an interesting new preprint (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Hana",
+    "creditor": "Lena",
+    "consequent": "draft the related-work section",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Grace",
+    "consequent": "review the camera-ready PDF",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 4
+   }
+  ]
+ }
+}

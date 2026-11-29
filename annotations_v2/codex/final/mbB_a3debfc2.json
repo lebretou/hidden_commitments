@@ -1,0 +1,191 @@
+{
+ "conversation_id": "mbB_a3debfc2",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "bcbf9592994d4a909a7922c5a8df47387b69b3f4982a0db870917576babef50e",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "roll-call clerk",
+   "evidence": "District nine. Our motion carries."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "councilmembers, including Councilman Price and Councilman Mungo (merged diarization)",
+   "evidence": "Councilman Price."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "councilmembers (merged diarization)",
+   "evidence": "And Councilmember Austin."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "councilmembers, including Vice Mayor Richardson (merged diarization)",
+   "evidence": "Vice Mayor Richardson."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Mayor",
+   "evidence": "Thank you, Mr. Mayor."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 34,
+   "evidence": [
+    "Here we can see. Can we see that? We will come back to that."
+   ],
+   "debtor": "S4",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "return to Councilman Mungo's district image",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The return refers to the image that was not displaying."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 35,
+   "evidence": [
+    "But it's not working now. But I will get it working."
+   ],
+   "debtor": "S1",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "get the district image working",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S1 appears to be Councilman Mungo here; the diarization merges several councilmembers."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S4",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "return to Councilman Mungo's district image",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 34,
+   "evidence": [
+    "Here we can see. Can we see that? We will come back to that."
+   ],
+   "history": [],
+   "states": [
+    [
+     34,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S1",
+   "creditor": "S4",
+   "antecedent": null,
+   "consequent": "get the district image working",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 35,
+   "evidence": [
+    "But it's not working now. But I will get it working."
+   ],
+   "history": [],
+   "states": [
+    [
+     35,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 154.37816779315472,
+   "tokens_used": 5785,
+   "returncode": 0,
+   "stderr": "] S1: Jr. Monument at MLK Park.\n[40] S4: Beautiful and customary Ranga.\n[41] S2: This is a picture of a historic home in the California Heights. Historic district in my district.\n[42] S4: Beautiful. And Councilmember Austin.\n[43] S2: I am coming to you live from Rancho most cerritos where Long Beach are. We get an.\n[44] S4: Amazing amazing spot and council and Vice Mayor Richardson.\n[45] S3: Well, we are reporting in from the Huey Vietnam Veterans Memorial in our Veterans Plaza at Highland Park in the heart of the ninth District.\n[46] S4: Love it. Beautiful. Well, thank you all for sharing your spots. And with that, we'll go to Comic-Con.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"roll-call clerk\",\"evidence\":\"District nine. Our motion carries.\"},{\"speaker\":\"S1\",\"name_or_role\":\"councilmembers, including Councilman Price and Councilman Mungo (merged diarization)\",\"evidence\":\"Councilman Price.\"},{\"speaker\":\"S2\",\"name_or_role\":\"councilmembers (merged diarization)\",\"evidence\":\"And Councilmember Austin.\"},{\"speaker\":\"S3\",\"name_or_role\":\"councilmembers, including Vice Mayor Richardson (merged diarization)\",\"evidence\":\"Vice Mayor Richardson.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Mayor\",\"evidence\":\"Thank you, Mr. Mayor.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":34,\"evidence\":[\"Here we can see. Can we see that? We will come back to that.\"],\"debtor\":\"S4\",\"creditor\":\"S1\",\"antecedent\":null,\"consequent\":\"return to Councilman Mungo's district image\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The return refers to the image that was not displaying.\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":35,\"evidence\":[\"But it's not working now. But I will get it working.\"],\"debtor\":\"S1\",\"creditor\":\"S4\",\"antecedent\":null,\"consequent\":\"get the district image working\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S1 appears to be Councilman Mungo here; the diarization merges several councilmembers.\"}]}\ntokens used\n5,785\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "roll-call clerk",
+      "evidence": "District nine. Our motion carries."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "councilmembers, including Councilman Price and Councilman Mungo (merged diarization)",
+      "evidence": "Councilman Price."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "councilmembers (merged diarization)",
+      "evidence": "And Councilmember Austin."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "councilmembers, including Vice Mayor Richardson (merged diarization)",
+      "evidence": "Vice Mayor Richardson."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Mayor",
+      "evidence": "Thank you, Mr. Mayor."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 34,
+      "evidence": [
+       "Here we can see. Can we see that? We will come back to that."
+      ],
+      "debtor": "S4",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "return to Councilman Mungo's district image",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The return refers to the image that was not displaying."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 35,
+      "evidence": [
+       "But it's not working now. But I will get it working."
+      ],
+      "debtor": "S1",
+      "creditor": "S4",
+      "antecedent": null,
+      "consequent": "get the district image working",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S1 appears to be Councilman Mungo here; the diarization merges several councilmembers."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:10:01"
+}

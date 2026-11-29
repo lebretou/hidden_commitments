@@ -1,0 +1,176 @@
+{
+ "conversation_id": "mbB_65f1e001",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "President Brooks",
+   "evidence": "Thank you, President Brooks."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilwoman Gilmore",
+   "evidence": "comments by members of the council, Councilwoman Gilmore."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilwoman Black",
+   "evidence": "Councilwoman Black, will you please put a 32 on the floor for adoption?"
+  },
+  {
+   "speaker": "S12",
+   "name_or_role": "Councilwoman Kenney",
+   "evidence": "Thank you, Councilwoman Gilmore and Councilwoman Kenney."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary. I think she's got it. Would you agree?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "I promise we will make sure to alert the entire council",
+    "I will send everyone the date"
+   ],
+   "debtor": "S12",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "send all council members the date of the public-private partnership briefing",
+   "deadline": null,
+   "strength": "firm",
+   "note": "'alert the entire council' and 'send everyone the date' are one undertaking. Turn 5 is not recorded: it announces a briefing already scheduled, and no one in the room takes it on (rule 13)."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S12",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "send all council members the date of the public-private partnership briefing",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "I promise we will make sure to alert the entire council",
+    "I will send everyone the date"
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 9.812339692376554,
+   "cost_usd": 0.079294,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7600,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 913,
+    "output_tokens_details": {
+     "thinking_tokens": 341
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7600,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 913,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7600,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7600
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "President Brooks",
+      "evidence": "Thank you, President Brooks."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilwoman Gilmore",
+      "evidence": "comments by members of the council, Councilwoman Gilmore."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilwoman Black",
+      "evidence": "Councilwoman Black, will you please put a 32 on the floor for adoption?"
+     },
+     {
+      "speaker": "S12",
+      "name_or_role": "Councilwoman Kenney",
+      "evidence": "Thank you, Councilwoman Gilmore and Councilwoman Kenney."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary. I think she's got it. Would you agree?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "I promise we will make sure to alert the entire council",
+       "I will send everyone the date"
+      ],
+      "debtor": "S12",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "send all council members the date of the public-private partnership briefing",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'alert the entire council' and 'send everyone the date' are one undertaking. Turn 5 is not recorded: it announces a briefing already scheduled, and no one in the room takes it on (rule 13)."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:55:06"
+}

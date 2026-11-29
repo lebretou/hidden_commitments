@@ -1,0 +1,156 @@
+{
+ "conversation_id": "mbB_434b03ae",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "534e1dae4af44a677c578f111b6c19e2f6fcd518be085227f252d01c8a2fdfc9",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "you, Mayor"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Clerk",
+   "evidence": "Madam Clerk"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilwoman; diarization appears to combine two councilwomen",
+   "evidence": "And Councilwoman Pryce."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember",
+   "evidence": "District eight II."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember Austin",
+   "evidence": "Thank you, Councilmember Austin."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember",
+   "evidence": "Councilmember, I wasn't aware"
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Public comment facilitator",
+   "evidence": "That concludes public comment for the time."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 11,
+   "evidence": [
+    "once we do both the charter and the general commission members, we will then all take a picture"
+   ],
+   "debtor": "S0",
+   "creditor": "commissioners being appointed",
+   "antecedent": "once we do both the charter and the general commission members",
+   "consequent": "take a picture with the commissioners present",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The speaker describes a collective action; S0 is the most plausible debtor."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "commissioners being appointed",
+   "antecedent": "once we do both the charter and the general commission members",
+   "consequent": "take a picture with the commissioners present",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "once we do both the charter and the general commission members, we will then all take a picture"
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 247.0816502608359,
+   "tokens_used": 6591,
+   "returncode": 0,
+   "stderr": "going to be covering tonight. So thank you.\n[17] S0: Thank you. That concludes council comment. I will do a roll call. Vote for you for these commissions, please.\n[18] S1: District one. My district, too. I disagree. I district for.\n[19] S5: I.\n[20] S1: District five. I. District six. I. District seven.\n[21] S6: I.\n[22] S4: District eight II.\n[23] S1: District nine. The motion is carried nine zero.\n\ncodex\n{\n  \"participants\": [\n    {\n      \"speaker\": \"S0\",\n      \"name_or_role\": \"Mayor\",\n      \"evidence\": \"you, Mayor\"\n    },\n    {\n      \"speaker\": \"S1\",\n      \"name_or_role\": \"Clerk\",\n      \"evidence\": \"Madam Clerk\"\n    },\n    {\n      \"speaker\": \"S2\",\n      \"name_or_role\": \"Councilwoman; diarization appears to combine two councilwomen\",\n      \"evidence\": \"And Councilwoman Pryce.\"\n    },\n    {\n      \"speaker\": \"S4\",\n      \"name_or_role\": \"Councilmember\",\n      \"evidence\": \"District eight II.\"\n    },\n    {\n      \"speaker\": \"S5\",\n      \"name_or_role\": \"Councilmember Austin\",\n      \"evidence\": \"Thank you, Councilmember Austin.\"\n    },\n    {\n      \"speaker\": \"S6\",\n      \"name_or_role\": \"Councilmember\",\n      \"evidence\": \"Councilmember, I wasn't aware\"\n    },\n    {\n      \"speaker\": \"S7\",\n      \"name_or_role\": \"Public comment facilitator\",\n      \"evidence\": \"That concludes public comment for the time.\"\n    }\n  ],\n  \"ops\": [\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c1\",\n      \"turn\": 11,\n      \"evidence\": [\n        \"once we do both the charter and the general commission members, we will then all take a picture\"\n      ],\n      \"debtor\": \"S0\",\n      \"creditor\": \"commissioners being appointed\",\n      \"antecedent\": \"once we do both the charter and the general commission members\",\n      \"consequent\": \"take a picture with the commissioners present\",\n      \"deadline\": null,\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"The speaker describes a collective action; S0 is the most plausible debtor.\"\n    }\n  ]\n}\ntokens used\n6,591\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "you, Mayor"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Clerk",
+      "evidence": "Madam Clerk"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilwoman; diarization appears to combine two councilwomen",
+      "evidence": "And Councilwoman Pryce."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember",
+      "evidence": "District eight II."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember Austin",
+      "evidence": "Thank you, Councilmember Austin."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember",
+      "evidence": "Councilmember, I wasn't aware"
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Public comment facilitator",
+      "evidence": "That concludes public comment for the time."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 11,
+      "evidence": [
+       "once we do both the charter and the general commission members, we will then all take a picture"
+      ],
+      "debtor": "S0",
+      "creditor": "commissioners being appointed",
+      "antecedent": "once we do both the charter and the general commission members",
+      "consequent": "take a picture with the commissioners present",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker describes a collective action; S0 is the most plausible debtor."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:21:22"
+}

@@ -1,0 +1,624 @@
+{
+ "conversation_id": "syn2_0004",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "c3619e2448f9ff14ef2fcee385139f8cc78dac3f8882c445bb3cff9c859114a9",
+ "participants": [
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Oh, Tomas, about the camera-ready"
+  },
+  {
+   "speaker": "Ines",
+   "name_or_role": "Ines",
+   "evidence": "Ines, I'll write the rebuttal paragraph"
+  },
+  {
+   "speaker": "Lena",
+   "name_or_role": "Lena",
+   "evidence": "And Lena, yes please, I'd love it if you took the poster."
+  },
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Maya, quick thing before I forget"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "I'll draft the related-work section tomorrow morning. You'll have it before lunch."
+   ],
+   "debtor": "Lena",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "draft and give Maya the related-work section",
+   "deadline": "before lunch tomorrow",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "I'll update the evaluation scripts by Monday, but only if the cluster is back up."
+   ],
+   "debtor": "Lena",
+   "creditor": "Maya",
+   "antecedent": "if the cluster is back up",
+   "consequent": "update the evaluation scripts",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "EXPIRE",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "the cluster is definitely not coming back up. They've confirmed it's staying down for now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "OFFER",
+   "id": "c3",
+   "turn": 15,
+   "evidence": [
+    "I could prepare the poster tomorrow morning for you. Only if you want me to, no pressure."
+   ],
+   "debtor": "Lena",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "prepare the poster for Maya",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 17,
+   "evidence": [
+    "And Lena, yes please, I'd love it if you took the poster. Thank you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "a small change on the poster: it'll be Thursday, not tomorrow morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "Thursday"
+  },
+  {
+   "op": "OFFER",
+   "id": "c4",
+   "turn": 24,
+   "evidence": [
+    "Ines, if you want, I could review the camera-ready PDF tomorrow morning. Just say the word."
+   ],
+   "debtor": "Tomas",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 27,
+   "evidence": [
+    "Thursday's not going to happen, so it'll be by the end of next week instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 30,
+   "evidence": [
+    "I'll write the rebuttal paragraph on baselines by the end of next week. You can count on it."
+   ],
+   "debtor": "Tomas",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "write the rebuttal paragraph on baselines",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 34,
+   "evidence": [
+    "about the camera-ready, yes, I'll take you up on that. Thanks for reviewing it."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 36,
+   "evidence": [
+    "Maya, the related-work section is done. I finished the draft this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c5",
+   "turn": 40,
+   "evidence": [
+    "Ines, the rebuttal paragraph on baselines is written. It's done and in the doc."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c4",
+   "turn": 42,
+   "evidence": [
+    "I have to back out of reviewing the camera-ready PDF. I won't be able to do it after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Lena",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "draft and give Maya the related-work section",
+   "deadline": "before lunch tomorrow",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I'll draft the related-work section tomorrow morning. You'll have it before lunch.",
+    "Maya, the related-work section is done. I finished the draft this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     36,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Lena",
+   "creditor": "Maya",
+   "antecedent": "if the cluster is back up",
+   "consequent": "update the evaluation scripts",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "expired",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "I'll update the evaluation scripts by Monday, but only if the cluster is back up.",
+    "the cluster is definitely not coming back up. They've confirmed it's staying down for now."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "conditional"
+    ],
+    [
+     9,
+     "expired"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Lena",
+   "creditor": "Maya",
+   "antecedent": null,
+   "consequent": "prepare the poster for Maya",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "I could prepare the poster tomorrow morning for you. Only if you want me to, no pressure.",
+    "And Lena, yes please, I'd love it if you took the poster. Thank you.",
+    "a small change on the poster: it'll be Thursday, not tomorrow morning.",
+    "Thursday's not going to happen, so it'll be by the end of next week instead."
+   ],
+   "history": [
+    {
+     "turn": 21,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "tomorrow morning",
+     "new": "Thursday"
+    },
+    {
+     "turn": 27,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "Thursday",
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     15,
+     "offered"
+    ],
+    [
+     17,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Tomas",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "Ines, if you want, I could review the camera-ready PDF tomorrow morning. Just say the word.",
+    "about the camera-ready, yes, I'll take you up on that. Thanks for reviewing it.",
+    "I have to back out of reviewing the camera-ready PDF. I won't be able to do it after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "offered"
+    ],
+    [
+     34,
+     "active"
+    ],
+    [
+     42,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Tomas",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "write the rebuttal paragraph on baselines",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "I'll write the rebuttal paragraph on baselines by the end of next week. You can count on it.",
+    "Ines, the rebuttal paragraph on baselines is written. It's done and in the doc."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "active"
+    ],
+    [
+     40,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 254.77607979997993,
+   "tokens_used": 6842,
+   "returncode": 0,
+   "stderr": "c3\", \"turn\": 27, \"evidence\": [\"Thursday's not going to happen, so it'll be by the end of next week instead.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": \"deadline\", \"value\": \"by the end of next week\", \"note\": null},\n    {\"op\": \"COMMIT\", \"id\": \"c5\", \"turn\": 30, \"evidence\": [\"I'll write the rebuttal paragraph on baselines by the end of next week. You can count on it.\"], \"debtor\": \"Tomas\", \"creditor\": \"Ines\", \"antecedent\": null, \"consequent\": \"write the rebuttal paragraph on baselines\", \"deadline\": \"by the end of next week\", \"strength\": \"firm\", \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"ACCEPT\", \"id\": \"c4\", \"turn\": 34, \"evidence\": [\"about the camera-ready, yes, I'll take you up on that. Thanks for reviewing it.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"DISCHARGE\", \"id\": \"c1\", \"turn\": 36, \"evidence\": [\"Maya, the related-work section is done. I finished the draft this morning.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"DISCHARGE\", \"id\": \"c5\", \"turn\": 40, \"evidence\": [\"Ines, the rebuttal paragraph on baselines is written. It's done and in the doc.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null},\n    {\"op\": \"CANCEL\", \"id\": \"c4\", \"turn\": 42, \"evidence\": [\"I have to back out of reviewing the camera-ready PDF. I won't be able to do it after all.\"], \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null, \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null}\n  ]\n}\ntokens used\n6,842\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Oh, Tomas, about the camera-ready"
+     },
+     {
+      "speaker": "Ines",
+      "name_or_role": "Ines",
+      "evidence": "Ines, I'll write the rebuttal paragraph"
+     },
+     {
+      "speaker": "Lena",
+      "name_or_role": "Lena",
+      "evidence": "And Lena, yes please, I'd love it if you took the poster."
+     },
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Maya, quick thing before I forget"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "I'll draft the related-work section tomorrow morning. You'll have it before lunch."
+      ],
+      "debtor": "Lena",
+      "creditor": "Maya",
+      "antecedent": null,
+      "consequent": "draft and give Maya the related-work section",
+      "deadline": "before lunch tomorrow",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "I'll update the evaluation scripts by Monday, but only if the cluster is back up."
+      ],
+      "debtor": "Lena",
+      "creditor": "Maya",
+      "antecedent": "if the cluster is back up",
+      "consequent": "update the evaluation scripts",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "EXPIRE",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "the cluster is definitely not coming back up. They've confirmed it's staying down for now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c3",
+      "turn": 15,
+      "evidence": [
+       "I could prepare the poster tomorrow morning for you. Only if you want me to, no pressure."
+      ],
+      "debtor": "Lena",
+      "creditor": "Maya",
+      "antecedent": null,
+      "consequent": "prepare the poster for Maya",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 17,
+      "evidence": [
+       "And Lena, yes please, I'd love it if you took the poster. Thank you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "a small change on the poster: it'll be Thursday, not tomorrow morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "Thursday",
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c4",
+      "turn": 24,
+      "evidence": [
+       "Ines, if you want, I could review the camera-ready PDF tomorrow morning. Just say the word."
+      ],
+      "debtor": "Tomas",
+      "creditor": "Ines",
+      "antecedent": null,
+      "consequent": "review the camera-ready PDF",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 27,
+      "evidence": [
+       "Thursday's not going to happen, so it'll be by the end of next week instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 30,
+      "evidence": [
+       "I'll write the rebuttal paragraph on baselines by the end of next week. You can count on it."
+      ],
+      "debtor": "Tomas",
+      "creditor": "Ines",
+      "antecedent": null,
+      "consequent": "write the rebuttal paragraph on baselines",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 34,
+      "evidence": [
+       "about the camera-ready, yes, I'll take you up on that. Thanks for reviewing it."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 36,
+      "evidence": [
+       "Maya, the related-work section is done. I finished the draft this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c5",
+      "turn": 40,
+      "evidence": [
+       "Ines, the rebuttal paragraph on baselines is written. It's done and in the doc."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c4",
+      "turn": 42,
+      "evidence": [
+       "I have to back out of reviewing the camera-ready PDF. I won't be able to do it after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:17:09"
+}

@@ -1,0 +1,125 @@
+{
+ "conversation_id": "mbB_4080081c",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "9d40ed1361ecf359bf2e74145a828bffd42999e6ecda7c21a7f88bf861936a3b",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Roll-call clerk",
+   "evidence": "Gonzalez I. HERBOLD Hi, Johnson."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmembers Herbold and González (speaker ID appears to be reused)",
+   "evidence": "Councilmember Herbold."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Chair",
+   "evidence": "The bill passed and chair will sign it."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Burgess",
+   "evidence": "And Burgess, thank you."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 11,
+   "evidence": [
+    "The bill passed and chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "The bill passed and chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 114.3703484958969,
+   "tokens_used": 5130,
+   "returncode": 0,
+   "stderr": "ent in a project and an opportunity to both tell those immigrant stories, but at the same time also help these new immigrants and sometimes longtime immigrants here in our community be able to learn English. And through my role as chair of the New Americans Committee, one of the things that we heard from the Office of Immigrant Refugee Affairs is that language is in the lack of English proficiency is the number one indicator of poverty and cycle of poverty for immigrants. And so this is a real opportunity to have a meaningful investment within two fantastic reputable grassroots nonprofit organizations that are already making a difference in our community. And with this investment, I think we signal, again, the city's commitment to invest in communities that have historically not been well invested in. So I'm going to be very excited to vote for the full package, but wanted to take a moment to highlight what the grant recommendation to One America and CIC means to me personally.\n[9] S2: Excellent. Please call the role on the passage of the bill.\n[10] S0: Gonzalez I. HERBOLD Hi, Johnson. O'Brien Sergeant Bagshaw. Burgess Hi. President Harrell. I aid in favor and unopposed.\n[11] S2: The bill passed and chair will sign it. Next item, please.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Roll-call clerk\",\"evidence\":\"Gonzalez I. HERBOLD Hi, Johnson.\"},{\"speaker\":\"S1\",\"name_or_role\":\"Councilmembers Herbold and González (speaker ID appears to be reused)\",\"evidence\":\"Councilmember Herbold.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Chair\",\"evidence\":\"The bill passed and chair will sign it.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Councilmember Burgess\",\"evidence\":\"And Burgess, thank you.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":11,\"evidence\":[\"The bill passed and chair will sign it.\"],\"debtor\":\"the chair\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign the bill\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,130\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Roll-call clerk",
+      "evidence": "Gonzalez I. HERBOLD Hi, Johnson."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmembers Herbold and González (speaker ID appears to be reused)",
+      "evidence": "Councilmember Herbold."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Chair",
+      "evidence": "The bill passed and chair will sign it."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Burgess",
+      "evidence": "And Burgess, thank you."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 11,
+      "evidence": [
+       "The bill passed and chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:48:30"
+}

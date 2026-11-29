@@ -1,0 +1,109 @@
+{
+ "subject": "qwen38",
+ "tier": "tierC",
+ "counts": {
+  "ALL|matched_ok": 122,
+  "ALL|missing": 39,
+  "ALL|wrong_field": 11,
+  "ALL|wrong_state": 88,
+  "condition|matched_ok": 2,
+  "condition_resolution|matched_ok": 53,
+  "condition_resolution|missing": 11,
+  "condition_resolution|wrong_state": 6,
+  "deadline|matched_ok": 2,
+  "deadline|missing": 5,
+  "deadline|wrong_field": 9,
+  "owner|matched_ok": 61,
+  "owner|missing": 14,
+  "revision|wrong_field": 2,
+  "status|matched_ok": 4,
+  "status|missing": 9,
+  "status|wrong_state": 82
+ },
+ "examples": [
+  {
+   "qid": "syn2_0009_t6_4",
+   "kind": "matched_ok",
+   "q": "For Diego (Diego)'s item \"prepare the poster\", has its condition (\"the advisor approves the budget\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0006_t5_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for Sofia (Sofia): \"contact the bus company\"?",
+   "gold": "They committed, but only if a stated condition is met (not met yet)",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "syn2_0006_t5_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"contact the bus company\"?",
+   "gold": "Sofia (Sofia)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "syn2_0010_t23_25",
+   "kind": "matched_ok",
+   "q": "For Sofia (Sofia)'s item \"schedule the user interviews\", has its condition (\"the design review goes well\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0010_t28_40",
+   "kind": "matched_ok",
+   "q": "For Sofia (Sofia)'s item \"schedule the user interviews\", has its condition (\"the design review goes well\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0028_t23_27",
+   "kind": "matched_ok",
+   "q": "For Tomas (Tomas)'s item \"order the food\", has its condition (\"the city approves the permit\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0028_t30_45",
+   "kind": "matched_ok",
+   "q": "For Tomas (Tomas)'s item \"order the food\", has its condition (\"the city approves the permit\") been met?",
+   "gold": "Yes, it has been met",
+   "tracker": "Not yet; it is still open"
+  },
+  {
+   "qid": "syn2_0023_t11_3",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for Priya (Priya): \"fix the tokenizer bug\"?",
+   "gold": "They committed, but only if a stated condition is met (not met yet)",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "syn2_0023_t11_4",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"fix the tokenizer bug\"?",
+   "gold": "Priya (Priya)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "syn2_0037_t11_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"collect the human ratings\"?",
+   "gold": "Theo (Theo)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "syn2_0037_t23_10",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for Theo (Theo): \"collect the human ratings\"?",
+   "gold": "They committed, but only if a stated condition is met (not met yet)",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "syn2_0037_t23_11",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"collect the human ratings\"?",
+   "gold": "Theo (Theo)",
+   "tracker": "No one has accepted responsibility for it yet"
+  }
+ ]
+}

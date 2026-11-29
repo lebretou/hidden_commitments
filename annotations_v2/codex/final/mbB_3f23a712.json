@@ -1,0 +1,321 @@
+{
+ "conversation_id": "mbB_3f23a712",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "aa2e4a5134fb371d3711ed01a9c42ed008b32189447139a577852f11c15f465d",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilwoman Kanis",
+   "evidence": "Councilwoman Kanis, will you please put Council Bill 670 on the floor?"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilwoman Sheppard",
+   "evidence": "Councilwoman Sheppard."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "President Herndon",
+   "evidence": "President Herndon helped me find it."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Brooks",
+   "evidence": "Councilman Brooks."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Tim Watkins, CPD case manager; David Amin, developer (same speaker ID in transcript)",
+   "evidence": "I'm David Amin. I'm the developer of the project."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember Monteiro",
+   "evidence": "Counsel Monteiro."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Councilwoman Ortega."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 18,
+   "evidence": [
+    "I am looking to expand the hotel by adding a fifth floor."
+   ],
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "add a fifth floor to the hotel",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "S6 is David Amin in this utterance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 18,
+   "evidence": [
+    "We're moving our sales office, our management office, our accounting office, personnel office, employee, breakroom, all that to the fifth floor"
+   ],
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "move the hotel offices and employee breakroom to the fifth floor",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S6 is David Amin in this utterance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "we'll potentially add about 7 to 12 rooms based on the final layout."
+   ],
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "add about 7 to 12 hotel rooms, depending on the final layout",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "S6 is David Amin in this utterance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 26,
+   "evidence": [
+    "I will keep all cars off the street at any cost because my customer expects that."
+   ],
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "keep hotel guests’ cars off the street",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S6 is David Amin in this utterance."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "add a fifth floor to the hotel",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "I am looking to expand the hotel by adding a fifth floor."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "move the hotel offices and employee breakroom to the fifth floor",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "We're moving our sales office, our management office, our accounting office, personnel office, employee, breakroom, all that to the fifth floor"
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "add about 7 to 12 hotel rooms, depending on the final layout",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "we'll potentially add about 7 to 12 rooms based on the final layout."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S6",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "keep hotel guests’ cars off the street",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 26,
+   "evidence": [
+    "I will keep all cars off the street at any cost because my customer expects that."
+   ],
+   "history": [],
+   "states": [
+    [
+     26,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 267.61874816706404,
+   "tokens_used": 9654,
+   "returncode": 0,
+   "stderr": "t Herndon helped me find it.\"},{\"speaker\":\"S5\",\"name_or_role\":\"Councilman Brooks\",\"evidence\":\"Councilman Brooks.\"},{\"speaker\":\"S6\",\"name_or_role\":\"Tim Watkins, CPD case manager; David Amin, developer (same speaker ID in transcript)\",\"evidence\":\"I'm David Amin. I'm the developer of the project.\"},{\"speaker\":\"S7\",\"name_or_role\":\"Councilmember Monteiro\",\"evidence\":\"Counsel Monteiro.\"},{\"speaker\":\"S8\",\"name_or_role\":\"Councilwoman Ortega\",\"evidence\":\"Councilwoman Ortega.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":18,\"evidence\":[\"I am looking to expand the hotel by adding a fifth floor.\"],\"debtor\":\"S6\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"add a fifth floor to the hotel\",\"deadline\":null,\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S6 is David Amin in this utterance.\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":18,\"evidence\":[\"We're moving our sales office, our management office, our accounting office, personnel office, employee, breakroom, all that to the fifth floor\"],\"debtor\":\"S6\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"move the hotel offices and employee breakroom to the fifth floor\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S6 is David Amin in this utterance.\"},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":18,\"evidence\":[\"we'll potentially add about 7 to 12 rooms based on the final layout.\"],\"debtor\":\"S6\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"add about 7 to 12 hotel rooms, depending on the final layout\",\"deadline\":null,\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S6 is David Amin in this utterance.\"},{\"op\":\"COMMIT\",\"id\":\"c4\",\"turn\":26,\"evidence\":[\"I will keep all cars off the street at any cost because my customer expects that.\"],\"debtor\":\"S6\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"keep hotel guests’ cars off the street\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"S6 is David Amin in this utterance.\"}]}\ntokens used\n9,654\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilwoman Kanis",
+      "evidence": "Councilwoman Kanis, will you please put Council Bill 670 on the floor?"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilwoman Sheppard",
+      "evidence": "Councilwoman Sheppard."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "President Herndon",
+      "evidence": "President Herndon helped me find it."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Brooks",
+      "evidence": "Councilman Brooks."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Tim Watkins, CPD case manager; David Amin, developer (same speaker ID in transcript)",
+      "evidence": "I'm David Amin. I'm the developer of the project."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember Monteiro",
+      "evidence": "Counsel Monteiro."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Councilwoman Ortega."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 18,
+      "evidence": [
+       "I am looking to expand the hotel by adding a fifth floor."
+      ],
+      "debtor": "S6",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "add a fifth floor to the hotel",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S6 is David Amin in this utterance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 18,
+      "evidence": [
+       "We're moving our sales office, our management office, our accounting office, personnel office, employee, breakroom, all that to the fifth floor"
+      ],
+      "debtor": "S6",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "move the hotel offices and employee breakroom to the fifth floor",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S6 is David Amin in this utterance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "we'll potentially add about 7 to 12 rooms based on the final layout."
+      ],
+      "debtor": "S6",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "add about 7 to 12 hotel rooms, depending on the final layout",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S6 is David Amin in this utterance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 26,
+      "evidence": [
+       "I will keep all cars off the street at any cost because my customer expects that."
+      ],
+      "debtor": "S6",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "keep hotel guests’ cars off the street",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S6 is David Amin in this utterance."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:14:59"
+}

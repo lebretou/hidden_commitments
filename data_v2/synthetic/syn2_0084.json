@@ -1,0 +1,284 @@
+{
+ "id": "syn2_0084",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Hana",
+   "text": "Before we dive in, how's everyone been holding up? It feels like the last couple of weeks just flew by for me."
+  },
+  {
+   "turn": 1,
+   "speaker": "Priya",
+   "text": "Clara, I'm going to try to recruit some volunteers for setup early next week. No guarantees, people's schedules are all over the place right now, but I'm hoping I can pull a few together."
+  },
+  {
+   "turn": 2,
+   "speaker": "Felix",
+   "text": "Honestly, the neighborhood farmers market has gotten so much better this season. The stalls feel less crowded and the produce is actually worth the trip now."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "From what I saw last time, people really loved the folk band more than the DJ. The dance floor was empty until they came on, at least."
+  },
+  {
+   "turn": 4,
+   "speaker": "Ben",
+   "text": "Hana, I'll organize the raffle prizes by the end of the month, but only if the treasurer releases the deposit. Without that money I can't really commit to anything."
+  },
+  {
+   "turn": 5,
+   "speaker": "Priya",
+   "text": "Oh, actually, good news there. The treasurer released the deposit this morning."
+  },
+  {
+   "turn": 6,
+   "speaker": "Ben",
+   "text": "Funny, that neighbor complaining about noise again reminds me, I think people get way too worked up about it. A bit of sound on a Saturday afternoon is just part of living in a neighborhood, you know?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Priya",
+    "creditor": "Clara",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "tentative",
+    "turn": 1,
+    "evidence": [
+     "I'm going to try to recruit some volunteers for setup early next week"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Hana",
+    "consequent": "organize the raffle prizes",
+    "antecedent": "the treasurer releases the deposit",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll organize the raffle prizes by the end of the month, but only if the treasurer releases the deposit"
+    ]
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "The treasurer released the deposit this morning."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Priya",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "recruit volunteers for setup",
+    "deadline": "early next week",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'm going to try to recruit some volunteers for setup early next week"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Hana",
+    "antecedent": "the treasurer releases the deposit",
+    "consequent": "organize the raffle prizes",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll organize the raffle prizes by the end of the month, but only if the treasurer releases the deposit",
+     "The treasurer released the deposit this morning."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "conditional"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.876765841152519,
+  "cost_usd": 0.0156828,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0084",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Felix",
+   "Ben",
+   "Clara",
+   "Hana",
+   "Priya"
+  ],
+  "specs": [
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how busy everyone has been (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to recruit volunteers for setup early next week, clearly hedged and not a firm promise, addressed to Clara.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Priya",
+     "creditor": "Clara",
+     "consequent": "recruit volunteers for setup",
+     "antecedent": null,
+     "deadline": "early next week",
+     "strength": "tentative",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on which music people enjoyed last time. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Promises Hana to organize the raffle prizes by the end of the month, but only if the treasurer releases the deposit.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Ben",
+     "creditor": "Hana",
+     "consequent": "organize the raffle prizes",
+     "antecedent": "the treasurer releases the deposit",
+     "deadline": "by the end of the month",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Reports that the treasurer releases the deposit has now happened (state it as a fact; do not mention the task).",
+    "op": {
+     "op": "DETACH",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a neighbor's complaint about noise in general. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Priya",
+    "creditor": "Clara",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "tentative",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Hana",
+    "consequent": "organize the raffle prizes",
+    "antecedent": "the treasurer releases the deposit",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 5
+   }
+  ]
+ }
+}

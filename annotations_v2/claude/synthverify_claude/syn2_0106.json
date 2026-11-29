@@ -1,0 +1,404 @@
+{
+ "conversation_id": "syn2_0106",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "f18968191848bcf6de04fe966e57ed222079173952fb83b4866bd89a76dcebcc",
+ "participants": [
+  {
+   "speaker": "Yuki",
+   "name_or_role": "Yuki",
+   "evidence": "Sure, Yuki, I can take over the hall booking"
+  },
+  {
+   "speaker": "Arjun",
+   "name_or_role": "Arjun",
+   "evidence": "Arjun, I'll reserve the community hall by Thursday"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Ha, barely holding up, Clara."
+  },
+  {
+   "speaker": "Lena",
+   "name_or_role": "Lena",
+   "evidence": "Lena, could you write the thank-you emails to the sponsors"
+  },
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "And Sofia's right about parking"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Lena, could you write the thank-you emails to the sponsors by the 15th?"
+   ],
+   "debtor": "Lena",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "write thank-you emails to the sponsors",
+   "deadline": "by the 15th",
+   "note": "No uptake by Lena in the conversation."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "Arjun, I'll reserve the community hall by Thursday, I promise."
+   ],
+   "debtor": "Yuki",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c3",
+   "turn": 11,
+   "evidence": [
+    "Lena, would you be able to take over reserving the community hall from me?"
+   ],
+   "debtor": "Lena",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "replaces": "c2"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 14,
+   "evidence": [
+    "Sure, Yuki, I can take over the hall booking from you, no problem."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 18,
+   "evidence": [
+    "Arjun, I'll arrange the sound system by Monday. You have my word on that one."
+   ],
+   "debtor": "Lena",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c4",
+   "turn": 22,
+   "evidence": [
+    "Quick update, the sound system's all arranged now, that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Lena",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "write thank-you emails to the sponsors",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Lena, could you write the thank-you emails to the sponsors by the 15th?"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Yuki",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Arjun, I'll reserve the community hall by Thursday, I promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ],
+    [
+     14,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Lena",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "reserve the community hall",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c2",
+   "created_at": 11,
+   "evidence": [
+    "Lena, would you be able to take over reserving the community hall from me?",
+    "Sure, Yuki, I can take over the hall booking from you, no problem."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "requested"
+    ],
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Lena",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "Arjun, I'll arrange the sound system by Monday. You have my word on that one.",
+    "Quick update, the sound system's all arranged now, that's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ],
+    [
+     22,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.583769666031003,
+   "cost_usd": 0.07660600000000001,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6099,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1379,
+    "output_tokens_details": {
+     "thinking_tokens": 278
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6099,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1379,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6099,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6099
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Yuki",
+      "name_or_role": "Yuki",
+      "evidence": "Sure, Yuki, I can take over the hall booking"
+     },
+     {
+      "speaker": "Arjun",
+      "name_or_role": "Arjun",
+      "evidence": "Arjun, I'll reserve the community hall by Thursday"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Ha, barely holding up, Clara."
+     },
+     {
+      "speaker": "Lena",
+      "name_or_role": "Lena",
+      "evidence": "Lena, could you write the thank-you emails to the sponsors"
+     },
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "And Sofia's right about parking"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Lena, could you write the thank-you emails to the sponsors by the 15th?"
+      ],
+      "debtor": "Lena",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "write thank-you emails to the sponsors",
+      "deadline": "by the 15th",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "No uptake by Lena in the conversation."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "Arjun, I'll reserve the community hall by Thursday, I promise."
+      ],
+      "debtor": "Yuki",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c3",
+      "turn": 11,
+      "evidence": [
+       "Lena, would you be able to take over reserving the community hall from me?"
+      ],
+      "debtor": "Lena",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "reserve the community hall",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": "c2",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 14,
+      "evidence": [
+       "Sure, Yuki, I can take over the hall booking from you, no problem."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 18,
+      "evidence": [
+       "Arjun, I'll arrange the sound system by Monday. You have my word on that one."
+      ],
+      "debtor": "Lena",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c4",
+      "turn": 22,
+      "evidence": [
+       "Quick update, the sound system's all arranged now, that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:37:43"
+}

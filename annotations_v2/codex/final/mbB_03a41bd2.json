@@ -1,0 +1,135 @@
+{
+ "conversation_id": "mbB_03a41bd2",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "b370fbc208a679b72c4446583e1e085e10963d498f2228fff5df16cdcb079908",
+ "participants": [
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilman Cashman",
+   "evidence": "Councilman Cashman."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Mr. President",
+   "evidence": "Mr. President."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Madam Secretary / Josephine (speaker ID reused)",
+   "evidence": "Hi. My name is Josephine"
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Denver Afterschool Alliance representative",
+   "evidence": "Reagans who hailed from the Denver after school alliance."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilman Clark",
+   "evidence": "Thank you, Councilman Clark."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 28,
+   "evidence": [
+    "I better double check my head count before I leave the building."
+   ],
+   "debtor": "S5",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "double check my head count",
+   "deadline": "before I leave the building",
+   "strength": "tentative"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S5",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "double check my head count",
+   "deadline": "before I leave the building",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 28,
+   "evidence": [
+    "I better double check my head count before I leave the building."
+   ],
+   "history": [],
+   "states": [
+    [
+     28,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 247.37972880108282,
+   "tokens_used": 6928,
+   "returncode": 0,
+   "stderr": "or torch club. People really feel like they belong in the program. I really like that. They can help me with my homework. They also allow me to learn new things and get to know new people every day. There are always a lot of fun activities. It's really fun for me to make new friends. We also get to go on many field trips. It is really nice to have the opportunity to go places we have never been before. My favorite field trips have been a Broncos game, bike building competitions and a mid air adventures where we went ziplining and also the Denver Museum of Nature and Science. I have really enjoyed the Boys and Girls Club and I feel like this after school program has given me and my school many opportunities. Thank you.\n[30] S6: I think we found the future councilwoman of Lucky District seven. Josephine, you did a great job. Thank you guys all for coming.\n[31] S3: I'm sorry. I want to hear from more that. Okay. All right. Thank you, guys. You did an excellent job. Well done. All right. We have another proclamation this evening. Councilwoman Ortega, will you please read 11, seven, nine?\n\ncodex\n{\"participants\":[{\"speaker\":\"S2\",\"name_or_role\":\"Councilman Cashman\",\"evidence\":\"Councilman Cashman.\"},{\"speaker\":\"S3\",\"name_or_role\":\"Mr. President\",\"evidence\":\"Mr. President.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Madam Secretary / Josephine (speaker ID reused)\",\"evidence\":\"Hi. My name is Josephine\"},{\"speaker\":\"S5\",\"name_or_role\":\"Denver Afterschool Alliance representative\",\"evidence\":\"Reagans who hailed from the Denver after school alliance.\"},{\"speaker\":\"S6\",\"name_or_role\":\"Councilman Clark\",\"evidence\":\"Thank you, Councilman Clark.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":28,\"evidence\":[\"I better double check my head count before I leave the building.\"],\"debtor\":\"S5\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"double check my head count\",\"deadline\":\"before I leave the building\",\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n6,928\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilman Cashman",
+      "evidence": "Councilman Cashman."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Mr. President",
+      "evidence": "Mr. President."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Madam Secretary / Josephine (speaker ID reused)",
+      "evidence": "Hi. My name is Josephine"
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Denver Afterschool Alliance representative",
+      "evidence": "Reagans who hailed from the Denver after school alliance."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilman Clark",
+      "evidence": "Thank you, Councilman Clark."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 28,
+      "evidence": [
+       "I better double check my head count before I leave the building."
+      ],
+      "debtor": "S5",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "double check my head count",
+      "deadline": "before I leave the building",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:27:13"
+}

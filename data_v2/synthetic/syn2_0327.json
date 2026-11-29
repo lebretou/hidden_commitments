@@ -1,0 +1,284 @@
+{
+ "id": "syn2_0327",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Maya",
+   "text": "Before we dig in, has everyone seen the offsite photos yet? Somebody got a shot of the whole team on the dock right as the rain hit, and honestly it's the best picture we've ever taken."
+  },
+  {
+   "turn": 1,
+   "speaker": "Maya",
+   "text": "Okay, Ben, about the user interviews. I'll get them scheduled before our next meeting, but only if QA passes the regression suite. If it fails we've got bigger problems to deal with first."
+  },
+  {
+   "turn": 2,
+   "speaker": "Ben",
+   "text": "Honestly, the new standup format is growing on me. It felt rushed the first couple of days, but now it's kind of nice being done in ten minutes."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "And Maya, I'll take the open support tickets. I'll triage them early next week, you have my word on that."
+  },
+  {
+   "turn": 4,
+   "speaker": "Ines",
+   "text": "Unrelated, but it'd be nice if the billing database got migrated someday. That old setup isn't going to last forever. Just putting it out there, not for now."
+  },
+  {
+   "turn": 5,
+   "speaker": "Maya",
+   "text": "Oh, Ben, actually, scratch the ticket triage. You don't need to do that anymore."
+  },
+  {
+   "turn": 6,
+   "speaker": "Ben",
+   "text": "Did anyone read about that big chip merger falling through? I think regulators got it right this time, though I'm sure the analysts will be arguing about it for weeks."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Ben",
+    "consequent": "schedule the user interviews",
+    "antecedent": "QA passes the regression suite",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll get them scheduled before our next meeting, but only if QA passes"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Maya",
+    "consequent": "triage the open support tickets",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll triage them early next week, you have my word"
+    ]
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "scratch the ticket triage. You don't need to do that anymore"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Ben",
+    "antecedent": "QA passes the regression suite",
+    "consequent": "schedule the user interviews",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll get them scheduled before our next meeting, but only if QA passes"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "triage the open support tickets",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "released",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll triage them early next week, you have my word",
+     "scratch the ticket triage. You don't need to do that anymore"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ],
+     [
+      5,
+      "released"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.644984250888228,
+  "cost_usd": 0.022181799999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0327",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Ben",
+   "Grace",
+   "Malik",
+   "Maya",
+   "Ines"
+  ],
+  "specs": [
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Talks about the team offsite photos. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Promises Ben to schedule the user interviews before the next meeting, but only if QA passes the regression suite.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Ben",
+     "consequent": "schedule the user interviews",
+     "antecedent": "QA passes the regression suite",
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Talks about how the new standup format feels. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Clearly promises Maya to triage the open support tickets early next week.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Ben",
+     "creditor": "Maya",
+     "consequent": "triage the open support tickets",
+     "antecedent": null,
+     "deadline": "early next week",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Ines",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could migrate the billing database someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 4
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Tells Ben they no longer need to do \"triage the open support tickets\".",
+    "op": {
+     "op": "RELEASE",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on an industry news story. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Ben",
+    "consequent": "schedule the user interviews",
+    "antecedent": "QA passes the regression suite",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Maya",
+    "consequent": "triage the open support tickets",
+    "antecedent": null,
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "RELEASE",
+    "id": "c2",
+    "turn": 5
+   }
+  ]
+ }
+}

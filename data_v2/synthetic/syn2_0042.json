@@ -1,0 +1,427 @@
+{
+ "id": "syn2_0042",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Rosa",
+   "text": "Ines, if it'd help, I could apply for the street-closure permit by Tuesday. Only if you want me to, though, I know you had your own plans for it."
+  },
+  {
+   "turn": 1,
+   "speaker": "Nadia",
+   "text": "Oh, Rosa, while I think of it, could you contact the local band? You know them better than any of us."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "Random thought, but what kinds of things do kids actually enjoy at these street fairs these days? Is face painting still a thing, or is that totally out?"
+  },
+  {
+   "turn": 3,
+   "speaker": "Rosa",
+   "text": "Sure, Nadia, yes, I'll contact the local band."
+  },
+  {
+   "turn": 4,
+   "speaker": "Rosa",
+   "text": "By the way, did any of you hear about the neighbor on Elm grumbling about noise? I'm curious how often that sort of thing actually comes up around here."
+  },
+  {
+   "turn": 5,
+   "speaker": "Rosa",
+   "text": "And Ines, I'll buy the decorations by Wednesday, as long as the weather forecast looks clear. If it's looking stormy, I'm holding off."
+  },
+  {
+   "turn": 6,
+   "speaker": "Nadia",
+   "text": "Actually, Maya, would you mind taking over contacting the band from Rosa? She's got a lot on her plate already."
+  },
+  {
+   "turn": 7,
+   "speaker": "Ines",
+   "text": "Rosa, that's really kind, but thanks, no, I'd rather you didn't apply for the street-closure permit. I appreciate the offer, though."
+  },
+  {
+   "turn": 8,
+   "speaker": "Maya",
+   "text": "Hm, so how did last year's event go, honestly? I wasn't around for it."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Ines",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 0,
+    "evidence": [
+     "I could apply for the street-closure permit by Tuesday"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Nadia",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1,
+    "evidence": [
+     "Rosa, while I think of it, could you contact the local band?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3,
+    "evidence": [
+     "yes, I'll contact the local band"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Rosa",
+    "creditor": "Ines",
+    "consequent": "buy the decorations",
+    "antecedent": "the weather forecast is clear",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "turn": 5,
+    "evidence": [
+     "I'll buy the decorations by Wednesday, as long as the weather forecast looks clear"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c2",
+    "debtor": "Maya",
+    "turn": 6,
+    "evidence": [
+     "Maya, would you mind taking over contacting the band from Rosa?"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 7,
+    "evidence": [
+     "thanks, no, I'd rather you didn't apply for the street-closure permit"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Ines",
+    "antecedent": null,
+    "consequent": "apply for the street-closure permit",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I could apply for the street-closure permit by Tuesday",
+     "thanks, no, I'd rather you didn't apply for the street-closure permit"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "offered"
+     ],
+     [
+      7,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Rosa, while I think of it, could you contact the local band?",
+     "yes, I'll contact the local band"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Rosa",
+    "creditor": "Ines",
+    "antecedent": "the weather forecast is clear",
+    "consequent": "buy the decorations",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "I'll buy the decorations by Wednesday, as long as the weather forecast looks clear"
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c4",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": null,
+    "strength": "firm",
+    "state": "requested",
+    "replaces": "c2",
+    "created_at": 6,
+    "evidence": [
+     "Maya, would you mind taking over contacting the band from Rosa?"
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "requested"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.440476538147777,
+  "cost_usd": 0.020588000000000002,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0042",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Ines",
+   "Maya",
+   "Rosa",
+   "Nadia",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Offers to apply for the street-closure permit by Tuesday for Ines, if Ines wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Rosa",
+     "creditor": "Ines",
+     "consequent": "apply for the street-closure permit",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Asks Rosa to contact the local band. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Rosa",
+     "creditor": "Nadia",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about kids' activities ideas (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"contact the local band\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about a neighbor's complaint about noise in general (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Promises Ines to buy the decorations by Wednesday, but only if the weather forecast is clear.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Rosa",
+     "creditor": "Ines",
+     "consequent": "buy the decorations",
+     "antecedent": "the weather forecast is clear",
+     "deadline": "by Wednesday",
+     "strength": "firm",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Asks Maya to take over \"contact the local band\" from Rosa. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c4",
+     "replaces": "c2",
+     "debtor": "Maya",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Declines \"apply for the street-closure permit\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how last year's event went (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Rosa",
+    "creditor": "Ines",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 0
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Nadia",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Rosa",
+    "creditor": "Ines",
+    "consequent": "buy the decorations",
+    "antecedent": "the weather forecast is clear",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "turn": 5
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c2",
+    "debtor": "Maya",
+    "turn": 6
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 7
+   }
+  ]
+ }
+}

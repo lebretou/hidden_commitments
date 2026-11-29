@@ -1,0 +1,251 @@
+{
+ "id": "syn2_0159",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Kenji",
+   "text": "Jonah, about the sign-up spreadsheet — I'll try to get it fixed by Tuesday. No guarantees, though, my week's kind of a mess, but I'm hoping I can get to it."
+  },
+  {
+   "turn": 1,
+   "speaker": "Nadia",
+   "text": "Kenji, if the PTA vote passes, I promise I'll have the welcome packets ready by the end of the month. If it doesn't pass, though, that's off."
+  },
+  {
+   "turn": 2,
+   "speaker": "Kenji",
+   "text": "Oh, actually, quick update: the sign-up spreadsheet's fixed. I got to it faster than I expected, so it's done."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "Ha, well that was fast, Kenji. Totally different topic, but I keep thinking about spirit week. Pajama day and a decades day always seem to go over well with the kids."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Jonah",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "tentative",
+    "turn": 0,
+    "evidence": [
+     "I'll try to get it fixed by Tuesday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Kenji",
+    "consequent": "prepare the welcome packets",
+    "antecedent": "the PTA vote passes",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "if the PTA vote passes, I promise I'll have the welcome packets ready"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 2,
+    "evidence": [
+     "the sign-up spreadsheet's fixed"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Kenji",
+    "antecedent": "the PTA vote passes",
+    "consequent": "prepare the welcome packets",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "if the PTA vote passes, I promise I'll have the welcome packets ready"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "fix the sign-up spreadsheet",
+    "deadline": "by Tuesday",
+    "strength": "tentative",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll try to get it fixed by Tuesday",
+     "the sign-up spreadsheet's fixed"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ],
+     [
+      2,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.520011746324599,
+  "cost_usd": 0.0173378,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0159",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Omar",
+   "Nadia",
+   "Ben",
+   "Jonah",
+   "Kenji"
+  ],
+  "specs": [
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to fix the sign-up spreadsheet by Tuesday, clearly hedged and not a firm promise, addressed to Jonah.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Kenji",
+     "creditor": "Jonah",
+     "consequent": "fix the sign-up spreadsheet",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "strength": "tentative",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Promises Kenji to prepare the welcome packets by the end of the month, but only if the PTA vote passes.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Nadia",
+     "creditor": "Kenji",
+     "consequent": "prepare the welcome packets",
+     "antecedent": "the PTA vote passes",
+     "deadline": "by the end of the month",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Reports that \"fix the sign-up spreadsheet\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions school spirit week ideas. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Kenji",
+    "creditor": "Jonah",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "tentative",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Nadia",
+    "creditor": "Kenji",
+    "consequent": "prepare the welcome packets",
+    "antecedent": "the PTA vote passes",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 2
+   }
+  ]
+ }
+}

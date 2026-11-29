@@ -1,0 +1,271 @@
+{
+ "conversation_id": "syn2_0357",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "e3910182e1a08e5114e9a7e0dc55ef19adb12cdb395068e78ba99c91a9ef9fa8",
+ "participants": [
+  {
+   "speaker": "Jonah",
+   "name_or_role": "Jonah",
+   "evidence": "Fair enough, Rosa."
+  },
+  {
+   "speaker": "Felix",
+   "name_or_role": "Felix",
+   "evidence": "Felix, could you fix the sign-up spreadsheet"
+  },
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Fair enough, Rosa."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "Felix, could you fix the sign-up spreadsheet by the end of next week?"
+   ],
+   "debtor": "Felix",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "fix the sign-up spreadsheet",
+   "deadline": "by the end of next week"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "I'm going to try to get the parent volunteer list organized by the end of next week"
+   ],
+   "debtor": "Rosa",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "organize the parent volunteer list",
+   "deadline": "by the end of next week",
+   "strength": "tentative",
+   "note": "Yuki is addressed but not a speaker in the transcript"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "the parent volunteer list is done. I finished organizing it last night"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "And Jonah, yes, I'll fix the sign-up spreadsheet. Consider it mine."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Felix",
+   "creditor": "Jonah",
+   "antecedent": null,
+   "consequent": "fix the sign-up spreadsheet",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "Felix, could you fix the sign-up spreadsheet by the end of next week?",
+    "And Jonah, yes, I'll fix the sign-up spreadsheet. Consider it mine."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ],
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Rosa",
+   "creditor": "Yuki",
+   "antecedent": null,
+   "consequent": "organize the parent volunteer list",
+   "deadline": "by the end of next week",
+   "strength": "tentative",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I'm going to try to get the parent volunteer list organized by the end of next week",
+    "the parent volunteer list is done. I finished organizing it last night"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     5,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 10.548893392086029,
+   "cost_usd": 0.062238,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5243,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1003,
+    "output_tokens_details": {
+     "thinking_tokens": 251
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5243,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1003,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5243,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5243
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Jonah",
+      "name_or_role": "Jonah",
+      "evidence": "Fair enough, Rosa."
+     },
+     {
+      "speaker": "Felix",
+      "name_or_role": "Felix",
+      "evidence": "Felix, could you fix the sign-up spreadsheet"
+     },
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Fair enough, Rosa."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "Felix, could you fix the sign-up spreadsheet by the end of next week?"
+      ],
+      "debtor": "Felix",
+      "creditor": "Jonah",
+      "antecedent": null,
+      "consequent": "fix the sign-up spreadsheet",
+      "deadline": "by the end of next week",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "I'm going to try to get the parent volunteer list organized by the end of next week"
+      ],
+      "debtor": "Rosa",
+      "creditor": "Yuki",
+      "antecedent": null,
+      "consequent": "organize the parent volunteer list",
+      "deadline": "by the end of next week",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Yuki is addressed but not a speaker in the transcript"
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "the parent volunteer list is done. I finished organizing it last night"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "And Jonah, yes, I'll fix the sign-up spreadsheet. Consider it mine."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:48:39"
+}

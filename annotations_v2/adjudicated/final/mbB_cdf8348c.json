@@ -1,0 +1,206 @@
+{
+ "conversation_id": "mbB_cdf8348c",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Pro Tem (chair)",
+   "evidence": "Thank you, Mr. President. Pro Tem Council members."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilwoman Sussman",
+   "evidence": "Councilman Susman, will you please put Council Bill to update on the floor?"
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Andrew Webb, Community Planning and Development",
+   "evidence": "I'm Andrew Webb from Community Planning and Development."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "Jesse Paris",
+   "evidence": "My name is Jesse Paris with Black Star Action Movement for Self-defense"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Chairman Sekou",
+   "evidence": "My name is Chairman Sekou Flex."
+  },
+  {
+   "speaker": "S11",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Are there any questions from members of council? Councilman Ortega."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Espinosa",
+   "evidence": "Thank you, Councilwoman. Councilman Espinosa."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, roll call."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 48,
+   "evidence": [
+    "So I will continue to be working on that so that we have the confidence",
+    "I look forward to hopefully one day bringing forward a different tool"
+   ],
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop and bring forward a new zoning tool with an affordability component",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "'Continue working on that' and 'bringing forward a different tool' read as one undertaking (rule 8); hedged 'hopefully one day', so tentative; 'one day' is not a real deadline."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "develop and bring forward a new zoning tool with an affordability component",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 48,
+   "evidence": [
+    "So I will continue to be working on that so that we have the confidence",
+    "I look forward to hopefully one day bringing forward a different tool"
+   ],
+   "history": [],
+   "states": [
+    [
+     48,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 12.562376475892961,
+   "cost_usd": 0.12125,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12017,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1244,
+    "output_tokens_details": {
+     "thinking_tokens": 482
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 12017,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1244,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 12017,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 12017
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Pro Tem (chair)",
+      "evidence": "Thank you, Mr. President. Pro Tem Council members."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilwoman Sussman",
+      "evidence": "Councilman Susman, will you please put Council Bill to update on the floor?"
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Andrew Webb, Community Planning and Development",
+      "evidence": "I'm Andrew Webb from Community Planning and Development."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "Jesse Paris",
+      "evidence": "My name is Jesse Paris with Black Star Action Movement for Self-defense"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Chairman Sekou",
+      "evidence": "My name is Chairman Sekou Flex."
+     },
+     {
+      "speaker": "S11",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Are there any questions from members of council? Councilman Ortega."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Espinosa",
+      "evidence": "Thank you, Councilwoman. Councilman Espinosa."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, roll call."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 48,
+      "evidence": [
+       "So I will continue to be working on that so that we have the confidence",
+       "I look forward to hopefully one day bringing forward a different tool"
+      ],
+      "debtor": "S5",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "develop and bring forward a new zoning tool with an affordability component",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'Continue working on that' and 'bringing forward a different tool' read as one undertaking (rule 8); hedged 'hopefully one day', so tentative; 'one day' is not a real deadline."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T04:03:44"
+}

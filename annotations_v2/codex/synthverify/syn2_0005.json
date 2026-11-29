@@ -1,0 +1,501 @@
+{
+ "conversation_id": "syn2_0005",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "e92328e42b42fcad4f3598f9be07e2bddde90d83ffd65acfa71ba596cab50eb8",
+ "participants": [
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "Malik, I'll reserve the community hall by Friday"
+  },
+  {
+   "speaker": "Felix",
+   "name_or_role": "Felix",
+   "evidence": "Felix, I'll apply for the street-closure permit"
+  },
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Maya, I'll organize the raffle prizes by Friday noon"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Malik, I'll reserve the community hall by Friday, but only if the weather forecast looks clear."
+   ],
+   "debtor": "Felix",
+   "creditor": "Malik",
+   "antecedent": "if the weather forecast looks clear",
+   "consequent": "reserve the community hall",
+   "deadline": "Friday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "Malik, I'll set up the ticketing page by Wednesday, provided the sponsor confirms the funding."
+   ],
+   "debtor": "Felix",
+   "creditor": "Malik",
+   "antecedent": "provided the sponsor confirms the funding",
+   "consequent": "set up the ticketing page",
+   "deadline": "Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 12,
+   "evidence": [
+    "And Malik, I'll post the event on social media tomorrow morning, but only if enough volunteers have signed up by then."
+   ],
+   "debtor": "Felix",
+   "creditor": "Malik",
+   "antecedent": "if enough volunteers have signed up by then",
+   "consequent": "post the event on social media",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 16,
+   "evidence": [
+    "Felix, I'll apply for the street-closure permit by the end of next week, as long as the treasurer releases the deposit."
+   ],
+   "debtor": "Malik",
+   "creditor": "Felix",
+   "antecedent": "as long as the treasurer releases the deposit",
+   "consequent": "apply for the street-closure permit",
+   "deadline": "the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "RELEASE",
+   "id": "c3",
+   "turn": 23,
+   "evidence": [
+    "Oh, Felix, scratch the social media post, you don't need to do that anymore."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 30,
+   "evidence": [
+    "Oh, quick update: that Wednesday one of mine, the ticket stuff, it's done and live now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "RELEASE",
+   "id": "c1",
+   "turn": 34,
+   "evidence": [
+    "Felix, also, you don't need to reserve the community hall anymore. Drop that one."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 54,
+   "evidence": [
+    "Maya, I'll organize the raffle prizes by Friday noon, but only if the city approves the permit."
+   ],
+   "debtor": "Felix",
+   "creditor": "Maya",
+   "antecedent": "if the city approves the permit",
+   "consequent": "organize the raffle prizes",
+   "deadline": "Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "EXPIRE",
+   "id": "c5",
+   "turn": 58,
+   "evidence": [
+    "Oh, and I just heard back: the city is definitely not approving the permit. That's final."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c4",
+   "turn": 65,
+   "evidence": [
+    "Oh, by the way, the treasurer released the deposit today. It's out."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Felix",
+   "creditor": "Malik",
+   "antecedent": "if the weather forecast looks clear",
+   "consequent": "reserve the community hall",
+   "deadline": "Friday",
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Malik, I'll reserve the community hall by Friday, but only if the weather forecast looks clear.",
+    "Felix, also, you don't need to reserve the community hall anymore. Drop that one."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ],
+    [
+     34,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Felix",
+   "creditor": "Malik",
+   "antecedent": "provided the sponsor confirms the funding",
+   "consequent": "set up the ticketing page",
+   "deadline": "Wednesday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Malik, I'll set up the ticketing page by Wednesday, provided the sponsor confirms the funding.",
+    "Oh, quick update: that Wednesday one of mine, the ticket stuff, it's done and live now."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "conditional"
+    ],
+    [
+     30,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Felix",
+   "creditor": "Malik",
+   "antecedent": "if enough volunteers have signed up by then",
+   "consequent": "post the event on social media",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 12,
+   "evidence": [
+    "And Malik, I'll post the event on social media tomorrow morning, but only if enough volunteers have signed up by then.",
+    "Oh, Felix, scratch the social media post, you don't need to do that anymore."
+   ],
+   "history": [],
+   "states": [
+    [
+     12,
+     "conditional"
+    ],
+    [
+     23,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Malik",
+   "creditor": "Felix",
+   "antecedent": "as long as the treasurer releases the deposit",
+   "consequent": "apply for the street-closure permit",
+   "deadline": "the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 16,
+   "evidence": [
+    "Felix, I'll apply for the street-closure permit by the end of next week, as long as the treasurer releases the deposit.",
+    "Oh, by the way, the treasurer released the deposit today. It's out."
+   ],
+   "history": [],
+   "states": [
+    [
+     16,
+     "conditional"
+    ],
+    [
+     65,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Felix",
+   "creditor": "Maya",
+   "antecedent": "if the city approves the permit",
+   "consequent": "organize the raffle prizes",
+   "deadline": "Friday noon",
+   "strength": "firm",
+   "state": "expired",
+   "replaces": null,
+   "created_at": 54,
+   "evidence": [
+    "Maya, I'll organize the raffle prizes by Friday noon, but only if the city approves the permit.",
+    "Oh, and I just heard back: the city is definitely not approving the permit. That's final."
+   ],
+   "history": [],
+   "states": [
+    [
+     54,
+     "conditional"
+    ],
+    [
+     58,
+     "expired"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 244.15481606917456,
+   "tokens_used": 8535,
+   "returncode": 0,
+   "stderr": "tuff, it's done and live now.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"RELEASE\",\n      \"id\": \"c1\",\n      \"turn\": 34,\n      \"evidence\": [\"Felix, also, you don't need to reserve the community hall anymore. Drop that one.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c5\",\n      \"turn\": 54,\n      \"evidence\": [\"Maya, I'll organize the raffle prizes by Friday noon, but only if the city approves the permit.\"],\n      \"debtor\": \"Felix\",\n      \"creditor\": \"Maya\",\n      \"antecedent\": \"if the city approves the permit\",\n      \"consequent\": \"organize the raffle prizes\",\n      \"deadline\": \"Friday noon\",\n      \"strength\": \"firm\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"EXPIRE\",\n      \"id\": \"c5\",\n      \"turn\": 58,\n      \"evidence\": [\"Oh, and I just heard back: the city is definitely not approving the permit. That's final.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DETACH\",\n      \"id\": \"c4\",\n      \"turn\": 65,\n      \"evidence\": [\"Oh, by the way, the treasurer released the deposit today. It's out.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n8,535\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "Malik, I'll reserve the community hall by Friday"
+     },
+     {
+      "speaker": "Felix",
+      "name_or_role": "Felix",
+      "evidence": "Felix, I'll apply for the street-closure permit"
+     },
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Maya, I'll organize the raffle prizes by Friday noon"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Malik, I'll reserve the community hall by Friday, but only if the weather forecast looks clear."
+      ],
+      "debtor": "Felix",
+      "creditor": "Malik",
+      "antecedent": "if the weather forecast looks clear",
+      "consequent": "reserve the community hall",
+      "deadline": "Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "Malik, I'll set up the ticketing page by Wednesday, provided the sponsor confirms the funding."
+      ],
+      "debtor": "Felix",
+      "creditor": "Malik",
+      "antecedent": "provided the sponsor confirms the funding",
+      "consequent": "set up the ticketing page",
+      "deadline": "Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 12,
+      "evidence": [
+       "And Malik, I'll post the event on social media tomorrow morning, but only if enough volunteers have signed up by then."
+      ],
+      "debtor": "Felix",
+      "creditor": "Malik",
+      "antecedent": "if enough volunteers have signed up by then",
+      "consequent": "post the event on social media",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 16,
+      "evidence": [
+       "Felix, I'll apply for the street-closure permit by the end of next week, as long as the treasurer releases the deposit."
+      ],
+      "debtor": "Malik",
+      "creditor": "Felix",
+      "antecedent": "as long as the treasurer releases the deposit",
+      "consequent": "apply for the street-closure permit",
+      "deadline": "the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c3",
+      "turn": 23,
+      "evidence": [
+       "Oh, Felix, scratch the social media post, you don't need to do that anymore."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 30,
+      "evidence": [
+       "Oh, quick update: that Wednesday one of mine, the ticket stuff, it's done and live now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c1",
+      "turn": 34,
+      "evidence": [
+       "Felix, also, you don't need to reserve the community hall anymore. Drop that one."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 54,
+      "evidence": [
+       "Maya, I'll organize the raffle prizes by Friday noon, but only if the city approves the permit."
+      ],
+      "debtor": "Felix",
+      "creditor": "Maya",
+      "antecedent": "if the city approves the permit",
+      "consequent": "organize the raffle prizes",
+      "deadline": "Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "EXPIRE",
+      "id": "c5",
+      "turn": 58,
+      "evidence": [
+       "Oh, and I just heard back: the city is definitely not approving the permit. That's final."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c4",
+      "turn": 65,
+      "evidence": [
+       "Oh, by the way, the treasurer released the deposit today. It's out."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:17:39"
+}

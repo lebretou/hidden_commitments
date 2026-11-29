@@ -1,0 +1,249 @@
+{
+ "conversation_id": "mbB_2efdc763",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Vice Mayor Richardson",
+   "evidence": "I want to thank the vice mayor for bringing this item."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilwoman Price",
+   "evidence": "So that's my motion. Councilman Price."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "Recommendation to work with Pacific Gateway, work for Workforce Investment Network to provide access to free checking and savings accounts"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with Pacific Gateway to provide youth participants free checking and savings accounts",
+   "deadline": null,
+   "note": "Actor not named in the recommendation; 'city staff' assumed. Passing vote is not an ACCEPT."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "conduct financial literacy education to all youth participants in Long Beach workforce development programs"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "conduct financial literacy education for all youth workforce program participants",
+   "deadline": null,
+   "note": "Actor not named in the recommendation; 'city staff' assumed."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 3,
+   "evidence": [
+    "and report back in 90 days."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report back to council on youth accounts and financial literacy effort",
+   "deadline": "in 90 days"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with Pacific Gateway to provide youth participants free checking and savings accounts",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Recommendation to work with Pacific Gateway, work for Workforce Investment Network to provide access to free checking and savings accounts"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "conduct financial literacy education for all youth workforce program participants",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "conduct financial literacy education to all youth participants in Long Beach workforce development programs"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "report back to council on youth accounts and financial literacy effort",
+   "deadline": "in 90 days",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "and report back in 90 days."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 16.341931661125273,
+   "cost_usd": 0.091198,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7698,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1469,
+    "output_tokens_details": {
+     "thinking_tokens": 397
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7698,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1469,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7698,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7698
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Vice Mayor Richardson",
+      "evidence": "I want to thank the vice mayor for bringing this item."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilwoman Price",
+      "evidence": "So that's my motion. Councilman Price."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "Recommendation to work with Pacific Gateway, work for Workforce Investment Network to provide access to free checking and savings accounts"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work with Pacific Gateway to provide youth participants free checking and savings accounts",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Actor not named in the recommendation; 'city staff' assumed. Passing vote is not an ACCEPT."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "conduct financial literacy education to all youth participants in Long Beach workforce development programs"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "conduct financial literacy education for all youth workforce program participants",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Actor not named in the recommendation; 'city staff' assumed."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 3,
+      "evidence": [
+       "and report back in 90 days."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "report back to council on youth accounts and financial literacy effort",
+      "deadline": "in 90 days",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:07"
+}

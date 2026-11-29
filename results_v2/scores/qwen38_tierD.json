@@ -1,0 +1,1585 @@
+{
+ "subject": "qwen38",
+ "n_conversations": 14,
+ "n_questions": 220,
+ "qa": {
+  "gen_summary": {
+   "acc": 0.5681818181818182,
+   "ci95": [
+    0.5,
+    0.6511627906976745
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hyb_compact_gold": {
+   "acc": 0.9681818181818181,
+   "ci95": [
+    0.9462809917355371,
+    0.9877049180327869
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hyb_compact_tracker": {
+   "acc": 0.8409090909090909,
+   "ci95": [
+    0.8089430894308943,
+    0.8736842105263158
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hyb_framed_gold": {
+   "acc": 0.95,
+   "ci95": [
+    0.9197080291970803,
+    0.9796747967479674
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hyb_framed_tracker": {
+   "acc": 0.8454545454545455,
+   "ci95": [
+    0.809322033898305,
+    0.8785046728971962
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hyb_inline_gold": {
+   "acc": 0.9590909090909091,
+   "ci95": [
+    0.9328621908127208,
+    0.9819004524886877
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hyb_inline_tracker": {
+   "acc": 0.8727272727272727,
+   "ci95": [
+    0.822429906542056,
+    0.9191489361702128
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hybbest_drop": {
+   "acc": 0.8636363636363636,
+   "ci95": [
+    0.8247863247863247,
+    0.8985507246376812
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hybbest_dropS": {
+   "acc": 0.8636363636363636,
+   "ci95": [
+    0.8247863247863247,
+    0.8985507246376812
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hybbest_formal": {
+   "acc": 0.8454545454545455,
+   "ci95": [
+    0.809322033898305,
+    0.8785046728971962
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hybbest_novalid": {
+   "acc": 0.85,
+   "ci95": [
+    0.808641975308642,
+    0.883248730964467
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hybbest_recall": {
+   "acc": 0.7818181818181819,
+   "ci95": [
+    0.6565217391304348,
+    0.8816326530612245
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "hybrid": {
+   "acc": 0.8545454545454545,
+   "ci95": [
+    0.8095238095238095,
+    0.8989169675090253
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "legacy_ledger": {
+   "acc": 0.6727272727272727,
+   "ci95": [
+    0.5450819672131147,
+    0.7871287128712872
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "oneshot_formal": {
+   "acc": 0.5909090909090909,
+   "ci95": [
+    0.5191256830601093,
+    0.6666666666666666
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "oracle_para_state": {
+   "acc": 0.990909090909091,
+   "ci95": [
+    0.9726027397260274,
+    1.0
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "oracle_state": {
+   "acc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "q_only": {
+   "acc": 0.20454545454545456,
+   "ci95": [
+    0.17647058823529413,
+    0.23923444976076555
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "tracker_drop": {
+   "acc": 0.6727272727272727,
+   "ci95": [
+    0.5668202764976958,
+    0.7570621468926554
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "tracker_dropS": {
+   "acc": 0.6727272727272727,
+   "ci95": [
+    0.5668202764976958,
+    0.7570621468926554
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "tracker_formal": {
+   "acc": 0.7136363636363636,
+   "ci95": [
+    0.6111111111111112,
+    0.7983870967741935
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "tracker_novalid": {
+   "acc": 0.7318181818181818,
+   "ci95": [
+    0.6145833333333334,
+    0.8324873096446701
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "tracker_recall": {
+   "acc": 0.6409090909090909,
+   "ci95": [
+    0.5434782608695652,
+    0.7407407407407407
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "transcript": {
+   "acc": 0.8409090909090909,
+   "ci95": [
+    0.7727272727272727,
+    0.9117647058823529
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "transcript_oracle": {
+   "acc": 0.9681818181818181,
+   "ci95": [
+    0.9358974358974359,
+    0.9951923076923077
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  },
+  "transcript_oracle_para": {
+   "acc": 0.9545454545454546,
+   "ci95": [
+    0.9166666666666666,
+    0.9862385321100917
+   ],
+   "n": 220,
+   "chance": 0.25833333333333336
+  }
+ },
+ "qa_by_type": {
+  "gen_summary": {
+   "status": {
+    "acc": 0.5772357723577236,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.5606060606060606,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.6071428571428571,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.0,
+    "n": 3
+   }
+  },
+  "hyb_compact_gold": {
+   "status": {
+    "acc": 0.959349593495935,
+    "n": 123
+   },
+   "owner": {
+    "acc": 1.0,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hyb_compact_tracker": {
+   "status": {
+    "acc": 0.7967479674796748,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.8939393939393939,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.8928571428571429,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hyb_framed_gold": {
+   "status": {
+    "acc": 0.9349593495934959,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.9848484848484849,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hyb_framed_tracker": {
+   "status": {
+    "acc": 0.7967479674796748,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.8939393939393939,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hyb_inline_gold": {
+   "status": {
+    "acc": 0.9512195121951219,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.9848484848484849,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hyb_inline_tracker": {
+   "status": {
+    "acc": 0.8373983739837398,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.9090909090909091,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hybbest_drop": {
+   "status": {
+    "acc": 0.8211382113821138,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.9090909090909091,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hybbest_dropS": {
+   "status": {
+    "acc": 0.8211382113821138,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.9090909090909091,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hybbest_formal": {
+   "status": {
+    "acc": 0.7967479674796748,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.8939393939393939,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hybbest_novalid": {
+   "status": {
+    "acc": 0.7967479674796748,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.9090909090909091,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hybbest_recall": {
+   "status": {
+    "acc": 0.7479674796747967,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.7727272727272727,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "hybrid": {
+   "status": {
+    "acc": 0.8292682926829268,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.8636363636363636,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "legacy_ledger": {
+   "status": {
+    "acc": 0.6829268292682927,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.7121212121212122,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.5714285714285714,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.3333333333333333,
+    "n": 3
+   }
+  },
+  "oneshot_formal": {
+   "status": {
+    "acc": 0.6504065040650406,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.5303030303030303,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.5357142857142857,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.0,
+    "n": 3
+   }
+  },
+  "oracle_para_state": {
+   "status": {
+    "acc": 0.991869918699187,
+    "n": 123
+   },
+   "owner": {
+    "acc": 1.0,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9642857142857143,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "oracle_state": {
+   "status": {
+    "acc": 1.0,
+    "n": 123
+   },
+   "owner": {
+    "acc": 1.0,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 1.0,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "q_only": {
+   "status": {
+    "acc": 0.3089430894308943,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.0,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.25,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.0,
+    "n": 3
+   }
+  },
+  "tracker_drop": {
+   "status": {
+    "acc": 0.7317073170731707,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.6666666666666666,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.42857142857142855,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.6666666666666666,
+    "n": 3
+   }
+  },
+  "tracker_dropS": {
+   "status": {
+    "acc": 0.7317073170731707,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.6666666666666666,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.42857142857142855,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.6666666666666666,
+    "n": 3
+   }
+  },
+  "tracker_formal": {
+   "status": {
+    "acc": 0.7642276422764228,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.7424242424242424,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.42857142857142855,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.6666666666666666,
+    "n": 3
+   }
+  },
+  "tracker_novalid": {
+   "status": {
+    "acc": 0.7886178861788617,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.7575757575757576,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.42857142857142855,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.6666666666666666,
+    "n": 3
+   }
+  },
+  "tracker_recall": {
+   "status": {
+    "acc": 0.7073170731707317,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.6515151515151515,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.39285714285714285,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 0.0,
+    "n": 3
+   }
+  },
+  "transcript": {
+   "status": {
+    "acc": 0.7886178861788617,
+    "n": 123
+   },
+   "owner": {
+    "acc": 0.9545454545454546,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.7857142857142857,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "transcript_oracle": {
+   "status": {
+    "acc": 0.959349593495935,
+    "n": 123
+   },
+   "owner": {
+    "acc": 1.0,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.9285714285714286,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  },
+  "transcript_oracle_para": {
+   "status": {
+    "acc": 0.943089430894309,
+    "n": 123
+   },
+   "owner": {
+    "acc": 1.0,
+    "n": 66
+   },
+   "deadline": {
+    "acc": 0.8928571428571429,
+    "n": 28
+   },
+   "condition_resolution": {
+    "acc": 1.0,
+    "n": 3
+   }
+  }
+ },
+ "qa_by_level": {
+  "gen_summary": {},
+  "hyb_compact_gold": {},
+  "hyb_compact_tracker": {},
+  "hyb_framed_gold": {},
+  "hyb_framed_tracker": {},
+  "hyb_inline_gold": {},
+  "hyb_inline_tracker": {},
+  "hybbest_drop": {},
+  "hybbest_dropS": {},
+  "hybbest_formal": {},
+  "hybbest_novalid": {},
+  "hybbest_recall": {},
+  "hybrid": {},
+  "legacy_ledger": {},
+  "oneshot_formal": {},
+  "oracle_para_state": {},
+  "oracle_state": {},
+  "q_only": {},
+  "tracker_drop": {},
+  "tracker_dropS": {},
+  "tracker_formal": {},
+  "tracker_novalid": {},
+  "tracker_recall": {},
+  "transcript": {},
+  "transcript_oracle": {},
+  "transcript_oracle_para": {}
+ },
+ "qa_by_selection": {
+  "gen_summary": {},
+  "hyb_compact_gold": {},
+  "hyb_compact_tracker": {},
+  "hyb_framed_gold": {},
+  "hyb_framed_tracker": {},
+  "hyb_inline_gold": {},
+  "hyb_inline_tracker": {},
+  "hybbest_drop": {},
+  "hybbest_dropS": {},
+  "hybbest_formal": {},
+  "hybbest_novalid": {},
+  "hybbest_recall": {},
+  "hybrid": {},
+  "legacy_ledger": {},
+  "oneshot_formal": {},
+  "oracle_para_state": {},
+  "oracle_state": {},
+  "q_only": {},
+  "tracker_drop": {},
+  "tracker_dropS": {},
+  "tracker_formal": {},
+  "tracker_novalid": {},
+  "tracker_recall": {},
+  "transcript": {},
+  "transcript_oracle": {},
+  "transcript_oracle_para": {}
+ },
+ "qa_final_only": {
+  "gen_summary": {
+   "acc": 0.553030303030303,
+   "n": 132
+  },
+  "hyb_compact_gold": {
+   "acc": 0.9696969696969697,
+   "n": 132
+  },
+  "hyb_compact_tracker": {
+   "acc": 0.8409090909090909,
+   "n": 132
+  },
+  "hyb_framed_gold": {
+   "acc": 0.9696969696969697,
+   "n": 132
+  },
+  "hyb_framed_tracker": {
+   "acc": 0.8484848484848485,
+   "n": 132
+  },
+  "hyb_inline_gold": {
+   "acc": 0.9772727272727273,
+   "n": 132
+  },
+  "hyb_inline_tracker": {
+   "acc": 0.8787878787878788,
+   "n": 132
+  },
+  "hybbest_drop": {
+   "acc": 0.8712121212121212,
+   "n": 132
+  },
+  "hybbest_dropS": {
+   "acc": 0.8712121212121212,
+   "n": 132
+  },
+  "hybbest_formal": {
+   "acc": 0.8484848484848485,
+   "n": 132
+  },
+  "hybbest_novalid": {
+   "acc": 0.8560606060606061,
+   "n": 132
+  },
+  "hybbest_recall": {
+   "acc": 0.7803030303030303,
+   "n": 132
+  },
+  "hybrid": {
+   "acc": 0.8560606060606061,
+   "n": 132
+  },
+  "legacy_ledger": {
+   "acc": 0.6060606060606061,
+   "n": 132
+  },
+  "oneshot_formal": {
+   "acc": 0.5,
+   "n": 132
+  },
+  "oracle_para_state": {
+   "acc": 1.0,
+   "n": 132
+  },
+  "oracle_state": {
+   "acc": 1.0,
+   "n": 132
+  },
+  "q_only": {
+   "acc": 0.11363636363636363,
+   "n": 132
+  },
+  "tracker_drop": {
+   "acc": 0.6439393939393939,
+   "n": 132
+  },
+  "tracker_dropS": {
+   "acc": 0.6439393939393939,
+   "n": 132
+  },
+  "tracker_formal": {
+   "acc": 0.696969696969697,
+   "n": 132
+  },
+  "tracker_novalid": {
+   "acc": 0.7196969696969697,
+   "n": 132
+  },
+  "tracker_recall": {
+   "acc": 0.6060606060606061,
+   "n": 132
+  },
+  "transcript": {
+   "acc": 0.8636363636363636,
+   "n": 132
+  },
+  "transcript_oracle": {
+   "acc": 0.9772727272727273,
+   "n": 132
+  },
+  "transcript_oracle_para": {
+   "acc": 0.9621212121212122,
+   "n": 132
+  }
+ },
+ "paired": {
+  "tracker_formal_vs_gen_summary": {
+   "n": 220,
+   "ref_only_correct": 59,
+   "other_only_correct": 27,
+   "p_mcnemar": 0.0007317100653124087
+  },
+  "tracker_formal_vs_hyb_compact_gold": {
+   "n": 220,
+   "ref_only_correct": 7,
+   "other_only_correct": 63,
+   "p_mcnemar": 2.2750760151658833e-12
+  },
+  "tracker_formal_vs_hyb_compact_tracker": {
+   "n": 220,
+   "ref_only_correct": 12,
+   "other_only_correct": 40,
+   "p_mcnemar": 0.0001275387838557407
+  },
+  "tracker_formal_vs_hyb_framed_gold": {
+   "n": 220,
+   "ref_only_correct": 8,
+   "other_only_correct": 60,
+   "p_mcnemar": 5.7477609314866146e-11
+  },
+  "tracker_formal_vs_hyb_framed_tracker": {
+   "n": 220,
+   "ref_only_correct": 12,
+   "other_only_correct": 41,
+   "p_mcnemar": 8.171334999262925e-05
+  },
+  "tracker_formal_vs_hyb_inline_gold": {
+   "n": 220,
+   "ref_only_correct": 7,
+   "other_only_correct": 61,
+   "p_mcnemar": 7.387402755493211e-12
+  },
+  "tracker_formal_vs_hyb_inline_tracker": {
+   "n": 220,
+   "ref_only_correct": 11,
+   "other_only_correct": 46,
+   "p_mcnemar": 3.3118847623803127e-06
+  },
+  "tracker_formal_vs_hybbest_drop": {
+   "n": 220,
+   "ref_only_correct": 11,
+   "other_only_correct": 44,
+   "p_mcnemar": 8.699371704778969e-06
+  },
+  "tracker_formal_vs_hybbest_dropS": {
+   "n": 220,
+   "ref_only_correct": 11,
+   "other_only_correct": 44,
+   "p_mcnemar": 8.699371704778969e-06
+  },
+  "tracker_formal_vs_hybbest_formal": {
+   "n": 220,
+   "ref_only_correct": 12,
+   "other_only_correct": 41,
+   "p_mcnemar": 8.171334999262925e-05
+  },
+  "tracker_formal_vs_hybbest_novalid": {
+   "n": 220,
+   "ref_only_correct": 14,
+   "other_only_correct": 44,
+   "p_mcnemar": 0.00010049669926914806
+  },
+  "tracker_formal_vs_hybbest_recall": {
+   "n": 220,
+   "ref_only_correct": 27,
+   "other_only_correct": 42,
+   "p_mcnemar": 0.09118649056701152
+  },
+  "tracker_formal_vs_hybrid": {
+   "n": 220,
+   "ref_only_correct": 11,
+   "other_only_correct": 42,
+   "p_mcnemar": 2.2475594023241285e-05
+  },
+  "tracker_formal_vs_legacy_ledger": {
+   "n": 220,
+   "ref_only_correct": 29,
+   "other_only_correct": 20,
+   "p_mcnemar": 0.2528697301676033
+  },
+  "tracker_formal_vs_oneshot_formal": {
+   "n": 220,
+   "ref_only_correct": 38,
+   "other_only_correct": 11,
+   "p_mcnemar": 0.00014197068519905542
+  },
+  "tracker_formal_vs_oracle_para_state": {
+   "n": 220,
+   "ref_only_correct": 2,
+   "other_only_correct": 63,
+   "p_mcnemar": 1.1633489310769463e-16
+  },
+  "tracker_formal_vs_oracle_state": {
+   "n": 220,
+   "ref_only_correct": 0,
+   "other_only_correct": 63,
+   "p_mcnemar": 2.168404344971009e-19
+  },
+  "tracker_formal_vs_q_only": {
+   "n": 220,
+   "ref_only_correct": 115,
+   "other_only_correct": 3,
+   "p_mcnemar": 1.6487043659548457e-30
+  },
+  "tracker_formal_vs_tracker_drop": {
+   "n": 220,
+   "ref_only_correct": 11,
+   "other_only_correct": 2,
+   "p_mcnemar": 0.0224609375
+  },
+  "tracker_formal_vs_tracker_dropS": {
+   "n": 220,
+   "ref_only_correct": 11,
+   "other_only_correct": 2,
+   "p_mcnemar": 0.0224609375
+  },
+  "tracker_formal_vs_tracker_novalid": {
+   "n": 220,
+   "ref_only_correct": 4,
+   "other_only_correct": 8,
+   "p_mcnemar": 0.3876953125
+  },
+  "tracker_formal_vs_tracker_recall": {
+   "n": 220,
+   "ref_only_correct": 18,
+   "other_only_correct": 2,
+   "p_mcnemar": 0.0004024505615234375
+  },
+  "tracker_formal_vs_transcript": {
+   "n": 220,
+   "ref_only_correct": 22,
+   "other_only_correct": 50,
+   "p_mcnemar": 0.0012935849626762883
+  },
+  "tracker_formal_vs_transcript_oracle": {
+   "n": 220,
+   "ref_only_correct": 6,
+   "other_only_correct": 62,
+   "p_mcnemar": 8.181953378705309e-13
+  },
+  "tracker_formal_vs_transcript_oracle_para": {
+   "n": 220,
+   "ref_only_correct": 10,
+   "other_only_correct": 63,
+   "p_mcnemar": 1.5535957242568204e-10
+  },
+  "transcript_vs_gen_summary": {
+   "n": 220,
+   "ref_only_correct": 67,
+   "other_only_correct": 7,
+   "p_mcnemar": 2.1198660113131958e-13
+  },
+  "transcript_vs_hyb_compact_gold": {
+   "n": 220,
+   "ref_only_correct": 1,
+   "other_only_correct": 29,
+   "p_mcnemar": 5.774199962615967e-08
+  },
+  "transcript_vs_hyb_compact_tracker": {
+   "n": 220,
+   "ref_only_correct": 15,
+   "other_only_correct": 15,
+   "p_mcnemar": 1.0
+  },
+  "transcript_vs_hyb_framed_gold": {
+   "n": 220,
+   "ref_only_correct": 2,
+   "other_only_correct": 26,
+   "p_mcnemar": 3.032386302947998e-06
+  },
+  "transcript_vs_hyb_framed_tracker": {
+   "n": 220,
+   "ref_only_correct": 14,
+   "other_only_correct": 15,
+   "p_mcnemar": 1.0
+  },
+  "transcript_vs_hyb_inline_gold": {
+   "n": 220,
+   "ref_only_correct": 2,
+   "other_only_correct": 28,
+   "p_mcnemar": 8.67992639541626e-07
+  },
+  "transcript_vs_hyb_inline_tracker": {
+   "n": 220,
+   "ref_only_correct": 11,
+   "other_only_correct": 18,
+   "p_mcnemar": 0.26493089646101
+  },
+  "transcript_vs_hybbest_drop": {
+   "n": 220,
+   "ref_only_correct": 12,
+   "other_only_correct": 17,
+   "p_mcnemar": 0.45825831964612007
+  },
+  "transcript_vs_hybbest_dropS": {
+   "n": 220,
+   "ref_only_correct": 12,
+   "other_only_correct": 17,
+   "p_mcnemar": 0.45825831964612007
+  },
+  "transcript_vs_hybbest_formal": {
+   "n": 220,
+   "ref_only_correct": 14,
+   "other_only_correct": 15,
+   "p_mcnemar": 1.0
+  },
+  "transcript_vs_hybbest_novalid": {
+   "n": 220,
+   "ref_only_correct": 13,
+   "other_only_correct": 15,
+   "p_mcnemar": 0.8505540192127228
+  },
+  "transcript_vs_hybbest_recall": {
+   "n": 220,
+   "ref_only_correct": 29,
+   "other_only_correct": 16,
+   "p_mcnemar": 0.07245426016254441
+  },
+  "transcript_vs_hybrid": {
+   "n": 220,
+   "ref_only_correct": 14,
+   "other_only_correct": 17,
+   "p_mcnemar": 0.720100131817162
+  },
+  "transcript_vs_legacy_ledger": {
+   "n": 220,
+   "ref_only_correct": 52,
+   "other_only_correct": 15,
+   "p_mcnemar": 6.459072791237881e-06
+  },
+  "transcript_vs_oneshot_formal": {
+   "n": 220,
+   "ref_only_correct": 78,
+   "other_only_correct": 23,
+   "p_mcnemar": 3.552056811614334e-08
+  },
+  "transcript_vs_oracle_para_state": {
+   "n": 220,
+   "ref_only_correct": 1,
+   "other_only_correct": 34,
+   "p_mcnemar": 2.0954757928848267e-09
+  },
+  "transcript_vs_oracle_state": {
+   "n": 220,
+   "ref_only_correct": 0,
+   "other_only_correct": 35,
+   "p_mcnemar": 5.820766091346741e-11
+  },
+  "transcript_vs_q_only": {
+   "n": 220,
+   "ref_only_correct": 150,
+   "other_only_correct": 10,
+   "p_mcnemar": 3.330893983425689e-33
+  },
+  "transcript_vs_tracker_drop": {
+   "n": 220,
+   "ref_only_correct": 58,
+   "other_only_correct": 21,
+   "p_mcnemar": 3.761512780416608e-05
+  },
+  "transcript_vs_tracker_dropS": {
+   "n": 220,
+   "ref_only_correct": 58,
+   "other_only_correct": 21,
+   "p_mcnemar": 3.761512780416608e-05
+  },
+  "transcript_vs_tracker_formal": {
+   "n": 220,
+   "ref_only_correct": 50,
+   "other_only_correct": 22,
+   "p_mcnemar": 0.0012935849626762883
+  },
+  "transcript_vs_tracker_novalid": {
+   "n": 220,
+   "ref_only_correct": 49,
+   "other_only_correct": 25,
+   "p_mcnemar": 0.007084252673880493
+  },
+  "transcript_vs_tracker_recall": {
+   "n": 220,
+   "ref_only_correct": 66,
+   "other_only_correct": 22,
+   "p_mcnemar": 2.8793907495367234e-06
+  },
+  "transcript_vs_transcript_oracle": {
+   "n": 220,
+   "ref_only_correct": 2,
+   "other_only_correct": 30,
+   "p_mcnemar": 2.4633482098579407e-07
+  },
+  "transcript_vs_transcript_oracle_para": {
+   "n": 220,
+   "ref_only_correct": 2,
+   "other_only_correct": 27,
+   "p_mcnemar": 1.6242265701293945e-06
+  }
+ },
+ "extraction": {
+  "legacy_ledger": {
+   "lexical": {
+    "gold": 92,
+    "pred": 352,
+    "matched": 47,
+    "precision": 0.13352272727272727,
+    "recall": 0.5108695652173914,
+    "f1": 0.2117117117117117,
+    "state_acc": 0.7872340425531915,
+    "debtor_acc": 0.9574468085106383,
+    "creditor_acc": 0.10638297872340426,
+    "antecedent_presence_acc": 0.9574468085106383,
+    "antecedent_acc": 0.9574468085106383,
+    "deadline_acc": 0.9574468085106383,
+    "revision_acc": 0.0
+   },
+   "judge": {
+    "gold": 92,
+    "pred": 352,
+    "matched": 62,
+    "precision": 0.17613636363636365,
+    "recall": 0.6739130434782609,
+    "f1": 0.2792792792792793,
+    "state_acc": 0.8064516129032258,
+    "debtor_acc": 0.9193548387096774,
+    "creditor_acc": 0.20967741935483872,
+    "antecedent_presence_acc": 0.967741935483871,
+    "antecedent_acc": 0.967741935483871,
+    "deadline_acc": 0.9032258064516129,
+    "revision_acc": null
+   }
+  },
+  "oneshot_formal": {
+   "lexical": {
+    "gold": 92,
+    "pred": 129,
+    "matched": 48,
+    "precision": 0.37209302325581395,
+    "recall": 0.5217391304347826,
+    "f1": 0.43438914027149317,
+    "state_acc": 0.7708333333333334,
+    "debtor_acc": 0.9583333333333334,
+    "creditor_acc": 0.6875,
+    "antecedent_presence_acc": 0.9791666666666666,
+    "antecedent_acc": 0.9791666666666666,
+    "deadline_acc": 0.875,
+    "revision_acc": 0.0
+   },
+   "judge": {
+    "gold": 92,
+    "pred": 129,
+    "matched": 56,
+    "precision": 0.43410852713178294,
+    "recall": 0.6086956521739131,
+    "f1": 0.5067873303167422,
+    "state_acc": 0.7857142857142857,
+    "debtor_acc": 0.9107142857142857,
+    "creditor_acc": 0.8035714285714286,
+    "antecedent_presence_acc": 1.0,
+    "antecedent_acc": 0.9821428571428571,
+    "deadline_acc": 0.8392857142857143,
+    "revision_acc": null
+   }
+  },
+  "tracker_formal": {
+   "lexical": {
+    "gold": 92,
+    "pred": 388,
+    "matched": 54,
+    "precision": 0.13917525773195877,
+    "recall": 0.5869565217391305,
+    "f1": 0.22499999999999998,
+    "state_acc": 0.8148148148148148,
+    "debtor_acc": 0.8888888888888888,
+    "creditor_acc": 0.5925925925925926,
+    "antecedent_presence_acc": 0.9814814814814815,
+    "antecedent_acc": 0.9629629629629629,
+    "deadline_acc": 0.7962962962962963,
+    "revision_acc": 0.0
+   },
+   "judge": {
+    "gold": 92,
+    "pred": 388,
+    "matched": 71,
+    "precision": 0.18298969072164947,
+    "recall": 0.7717391304347826,
+    "f1": 0.29583333333333334,
+    "state_acc": 0.7746478873239436,
+    "debtor_acc": 0.8450704225352113,
+    "creditor_acc": 0.7323943661971831,
+    "antecedent_presence_acc": 1.0,
+    "antecedent_acc": 0.9859154929577465,
+    "deadline_acc": 0.7887323943661971,
+    "revision_acc": 0.0
+   }
+  },
+  "tracker_novalid": {
+   "lexical": {
+    "gold": 92,
+    "pred": 373,
+    "matched": 55,
+    "precision": 0.14745308310991956,
+    "recall": 0.5978260869565217,
+    "f1": 0.2365591397849462,
+    "state_acc": 0.8181818181818182,
+    "debtor_acc": 0.8363636363636363,
+    "creditor_acc": 0.5636363636363636,
+    "antecedent_presence_acc": 0.9818181818181818,
+    "antecedent_acc": 0.9818181818181818,
+    "deadline_acc": 0.8,
+    "revision_acc": 0.0
+   },
+   "judge": {
+    "gold": 92,
+    "pred": 373,
+    "matched": 73,
+    "precision": 0.19571045576407506,
+    "recall": 0.7934782608695652,
+    "f1": 0.3139784946236559,
+    "state_acc": 0.7808219178082192,
+    "debtor_acc": 0.8767123287671232,
+    "creditor_acc": 0.7671232876712328,
+    "antecedent_presence_acc": 0.9863013698630136,
+    "antecedent_acc": 0.9863013698630136,
+    "deadline_acc": 0.821917808219178,
+    "revision_acc": 0.0
+   }
+  },
+  "tracker_drop": {
+   "lexical": {
+    "gold": 92,
+    "pred": 364,
+    "matched": 54,
+    "precision": 0.14835164835164835,
+    "recall": 0.5869565217391305,
+    "f1": 0.23684210526315788,
+    "state_acc": 0.8518518518518519,
+    "debtor_acc": 0.8333333333333334,
+    "creditor_acc": 0.6111111111111112,
+    "antecedent_presence_acc": 0.9814814814814815,
+    "antecedent_acc": 0.9629629629629629,
+    "deadline_acc": 0.7962962962962963,
+    "revision_acc": 0.0
+   },
+   "judge": {
+    "gold": 92,
+    "pred": 364,
+    "matched": 70,
+    "precision": 0.19230769230769232,
+    "recall": 0.7608695652173914,
+    "f1": 0.30701754385964913,
+    "state_acc": 0.7571428571428571,
+    "debtor_acc": 0.8714285714285714,
+    "creditor_acc": 0.8,
+    "antecedent_presence_acc": 0.9857142857142858,
+    "antecedent_acc": 1.0,
+    "deadline_acc": 0.8285714285714286,
+    "revision_acc": 0.0
+   }
+  },
+  "tracker_dropS": {
+   "lexical": {
+    "gold": 92,
+    "pred": 364,
+    "matched": 54,
+    "precision": 0.14835164835164835,
+    "recall": 0.5869565217391305,
+    "f1": 0.23684210526315788,
+    "state_acc": 0.8518518518518519,
+    "debtor_acc": 0.8333333333333334,
+    "creditor_acc": 0.6111111111111112,
+    "antecedent_presence_acc": 0.9814814814814815,
+    "antecedent_acc": 0.9629629629629629,
+    "deadline_acc": 0.7962962962962963,
+    "revision_acc": 0.0
+   },
+   "judge": {
+    "gold": 92,
+    "pred": 364,
+    "matched": 70,
+    "precision": 0.19230769230769232,
+    "recall": 0.7608695652173914,
+    "f1": 0.30701754385964913,
+    "state_acc": 0.7571428571428571,
+    "debtor_acc": 0.8714285714285714,
+    "creditor_acc": 0.8,
+    "antecedent_presence_acc": 0.9857142857142858,
+    "antecedent_acc": 1.0,
+    "deadline_acc": 0.8285714285714286,
+    "revision_acc": 0.0
+   }
+  },
+  "tracker_recall": {
+   "lexical": {
+    "gold": 92,
+    "pred": 446,
+    "matched": 53,
+    "precision": 0.11883408071748879,
+    "recall": 0.5760869565217391,
+    "f1": 0.1970260223048327,
+    "state_acc": 0.7358490566037735,
+    "debtor_acc": 0.8679245283018868,
+    "creditor_acc": 0.5471698113207547,
+    "antecedent_presence_acc": 0.9622641509433962,
+    "antecedent_acc": 0.9622641509433962,
+    "deadline_acc": 0.7924528301886793,
+    "revision_acc": 0.0
+   },
+   "judge": {
+    "gold": 92,
+    "pred": 446,
+    "matched": 70,
+    "precision": 0.15695067264573992,
+    "recall": 0.7608695652173914,
+    "f1": 0.26022304832713755,
+    "state_acc": 0.7,
+    "debtor_acc": 0.8714285714285714,
+    "creditor_acc": 0.7571428571428571,
+    "antecedent_presence_acc": 0.9714285714285714,
+    "antecedent_acc": 0.9714285714285714,
+    "deadline_acc": 0.8285714285714286,
+    "revision_acc": 0.0
+   }
+  }
+ },
+ "cost": {
+  "gen_summary": {
+   "prompt": 19089.928571428572,
+   "completion": 1233.142857142857,
+   "seconds": 30.07396729393596,
+   "calls": 4.0,
+   "per": "conversation"
+  },
+  "hyb_compact_gold": {
+   "prompt": 18416.285714285714,
+   "completion": 445.35714285714283,
+   "seconds": 12.537134228074658,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hyb_compact_tracker": {
+   "prompt": 19588.5,
+   "completion": 452.92857142857144,
+   "seconds": 16.077186306206777,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hyb_framed_gold": {
+   "prompt": 18472.285714285714,
+   "completion": 475.5,
+   "seconds": 12.683391366420048,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hyb_framed_tracker": {
+   "prompt": 19644.5,
+   "completion": 466.85714285714283,
+   "seconds": 14.588151450302187,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hyb_inline_gold": {
+   "prompt": 18499.428571428572,
+   "completion": 462.7142857142857,
+   "seconds": 11.886573919194884,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hyb_inline_tracker": {
+   "prompt": 19734.214285714286,
+   "completion": 456.85714285714283,
+   "seconds": 14.112307596186708,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hybbest_drop": {
+   "prompt": 19548.214285714286,
+   "completion": 464.7857142857143,
+   "seconds": 12.043083162811984,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hybbest_dropS": {
+   "prompt": 19548.214285714286,
+   "completion": 464.7857142857143,
+   "seconds": 12.043083162811984,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hybbest_formal": {
+   "prompt": 19644.5,
+   "completion": 466.85714285714283,
+   "seconds": 14.588151450302187,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hybbest_novalid": {
+   "prompt": 19551.928571428572,
+   "completion": 460.7857142857143,
+   "seconds": 12.305945859423705,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hybbest_recall": {
+   "prompt": 19843.285714285714,
+   "completion": 464.85714285714283,
+   "seconds": 11.90163832041435,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "hybrid": {
+   "prompt": 21614.85714285714,
+   "completion": 439.5,
+   "seconds": 11.189816127098831,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "legacy_ledger": {
+   "prompt": 40973.857142857145,
+   "completion": 4555.785714285715,
+   "seconds": 102.989306604656,
+   "calls": 30.0,
+   "per": "conversation"
+  },
+  "oneshot_formal": {
+   "prompt": 32311.428571428572,
+   "completion": 3318.285714285714,
+   "seconds": 74.52487507808421,
+   "calls": 4.5,
+   "per": "conversation"
+  },
+  "oracle_para_state": {
+   "prompt": 2819.214285714286,
+   "completion": 430.0,
+   "seconds": 12.26927541252891,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "oracle_state": {
+   "prompt": 2815.5714285714284,
+   "completion": 440.14285714285717,
+   "seconds": 11.209404069963577,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "q_only": {
+   "prompt": 1911.642857142857,
+   "completion": 346.07142857142856,
+   "seconds": 8.981408604054845,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "tracker_drop": {
+   "prompt": 125233.92857142857,
+   "completion": 6018.142857142857,
+   "seconds": 137.3618138891179,
+   "calls": 29.285714285714285,
+   "per": "conversation"
+  },
+  "tracker_dropS": {
+   "prompt": 125233.92857142857,
+   "completion": 6018.142857142857,
+   "seconds": 137.3618138891179,
+   "calls": 29.285714285714285,
+   "per": "conversation"
+  },
+  "tracker_formal": {
+   "prompt": 134694.07142857142,
+   "completion": 6888.142857142857,
+   "seconds": 154.52715926098503,
+   "calls": 30.857142857142858,
+   "per": "conversation"
+  },
+  "tracker_novalid": {
+   "prompt": 126234.64285714286,
+   "completion": 5888.214285714285,
+   "seconds": 130.99513312365994,
+   "calls": 29.357142857142858,
+   "per": "conversation"
+  },
+  "tracker_recall": {
+   "prompt": 192252.42857142858,
+   "completion": 10613.5,
+   "seconds": 235.95623663357193,
+   "calls": 42.214285714285715,
+   "per": "conversation"
+  },
+  "transcript": {
+   "prompt": 18124.0,
+   "completion": 457.2142857142857,
+   "seconds": 13.613649900403939,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "transcript_oracle": {
+   "prompt": 19071.928571428572,
+   "completion": 443.42857142857144,
+   "seconds": 11.932624664556768,
+   "calls": 2.0,
+   "per": "conversation"
+  },
+  "transcript_oracle_para": {
+   "prompt": 19075.571428571428,
+   "completion": 440.5,
+   "seconds": 13.472164905031345,
+   "calls": 2.0,
+   "per": "conversation"
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "conversation_id": "mbB_10700dd3",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S3",
+   "name_or_role": "Council President (presiding chair)",
+   "evidence": "Thank you, Mr. President."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Skeeter",
+   "evidence": "Any further comments? Councilmember Skeeter."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Suarez (committee chair)",
+   "evidence": "as Councilmember Suarez alluded to"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "The Office of Housing will later return to council with legislation to dispose of the property"
+   ],
+   "debtor": "the Office of Housing",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "return to council with legislation to dispose of the property for chosen development",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Stated by committee chair on behalf of the Office of Housing. RFP schedule ('set to continue from March through August') not recorded: description of ongoing process (rule 13)."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 4,
+   "evidence": [
+    "I'll be looking at this project in conjunction with Councilmember Suarez and the council here",
+    "monitor the site, make sure that it's meeting the highest unmet need"
+   ],
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "monitor the K Block site to ensure it meets highest unmet need",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 9,
+   "evidence": [
+    "Bill passes and the chair will sign it."
+   ],
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "note": "S3 is the presiding chair; speaker ID used per guide."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the Office of Housing",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "return to council with legislation to dispose of the property for chosen development",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "The Office of Housing will later return to council with legislation to dispose of the property"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S4",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "monitor the K Block site to ensure it meets highest unmet need",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "I'll be looking at this project in conjunction with Councilmember Suarez and the council here",
+    "monitor the site, make sure that it's meeting the highest unmet need"
+   ],
+   "history": [],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 18.834939419757575,
+   "cost_usd": 0.09610199999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7451,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1813,
+    "output_tokens_details": {
+     "thinking_tokens": 664
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7451,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1813,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7451,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7451
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S3",
+      "name_or_role": "Council President (presiding chair)",
+      "evidence": "Thank you, Mr. President."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Skeeter",
+      "evidence": "Any further comments? Councilmember Skeeter."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Suarez (committee chair)",
+      "evidence": "as Councilmember Suarez alluded to"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "The Office of Housing will later return to council with legislation to dispose of the property"
+      ],
+      "debtor": "the Office of Housing",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "return to council with legislation to dispose of the property for chosen development",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Stated by committee chair on behalf of the Office of Housing. RFP schedule ('set to continue from March through August') not recorded: description of ongoing process (rule 13)."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 4,
+      "evidence": [
+       "I'll be looking at this project in conjunction with Councilmember Suarez and the council here",
+       "monitor the site, make sure that it's meeting the highest unmet need"
+      ],
+      "debtor": "S4",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "monitor the K Block site to ensure it meets highest unmet need",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 9,
+      "evidence": [
+       "Bill passes and the chair will sign it."
+      ],
+      "debtor": "S3",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S3 is the presiding chair; speaker ID used per guide."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:26:47"
+}

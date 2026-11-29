@@ -1,0 +1,315 @@
+{
+ "id": "syn2_0150",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Honestly, I think the kids had a blast at field day. The sack races were chaos, but the good kind, you know? I heard a few of the fourth graders asking when the next one is."
+  },
+  {
+   "turn": 1,
+   "speaker": "Elena",
+   "text": "Clara, I'll update the parent newsletter by Friday, but only if we get enough parents volunteering. If the sign-ups stay this thin, there's not much to put in it."
+  },
+  {
+   "turn": 2,
+   "speaker": "Clara",
+   "text": "Fair enough, that makes sense. On a different note, I keep hearing from families that the homework load feels heavy this term, especially in the upper grades."
+  },
+  {
+   "turn": 3,
+   "speaker": "Clara",
+   "text": "Jonah, could you contact the bus company by the end of next week? We need to get that sorted before things pile up."
+  },
+  {
+   "turn": 4,
+   "speaker": "Lena",
+   "text": "Yeah, buses are always a headache. Speaking of getting around, the weekend sports games have been packed lately, the parking lot was full by nine on Saturday."
+  },
+  {
+   "turn": 5,
+   "speaker": "Jonah",
+   "text": "Sure, Clara, I'll do it. I'll contact the bus company."
+  },
+  {
+   "turn": 6,
+   "speaker": "Lena",
+   "text": "Has anyone tried the new lunch menu yet? My son actually ate the veggie wrap, which I did not see coming."
+  },
+  {
+   "turn": 7,
+   "speaker": "Jonah",
+   "text": "Oh, quick update, I've already contacted the bus company, so that's done. Got through to them this morning."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Elena",
+    "creditor": "Clara",
+    "consequent": "update the parent newsletter",
+    "antecedent": "enough parents volunteer",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll update the parent newsletter by Friday, but only if we get enough parents volunteering"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Clara",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 3,
+    "evidence": [
+     "Jonah, could you contact the bus company by the end of next week?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "Sure, Clara, I'll do it. I'll contact the bus company."
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 7,
+    "evidence": [
+     "I've already contacted the bus company, so that's done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Elena",
+    "creditor": "Clara",
+    "antecedent": "enough parents volunteer",
+    "consequent": "update the parent newsletter",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll update the parent newsletter by Friday, but only if we get enough parents volunteering"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "contact the bus company",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "Jonah, could you contact the bus company by the end of next week?",
+     "Sure, Clara, I'll do it. I'll contact the bus company.",
+     "I've already contacted the bus company, so that's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ],
+     [
+      7,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.582425146829337,
+  "cost_usd": 0.0169944,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0150",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Jonah",
+   "Sofia",
+   "Elena",
+   "Clara",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Promises Clara to update the parent newsletter by Friday, but only if enough parents volunteer.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Elena",
+     "creditor": "Clara",
+     "consequent": "update the parent newsletter",
+     "antecedent": "enough parents volunteer",
+     "deadline": "by Friday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions homework load in general. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Asks Jonah to contact the bus company by the end of next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Jonah",
+     "creditor": "Clara",
+     "consequent": "contact the bus company",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions weekend sports games. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"contact the bus company\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Talks about the new lunch menu. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Reports that \"contact the bus company\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 7
+    },
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Elena",
+    "creditor": "Clara",
+    "consequent": "update the parent newsletter",
+    "antecedent": "enough parents volunteer",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Clara",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 7
+   }
+  ]
+ }
+}

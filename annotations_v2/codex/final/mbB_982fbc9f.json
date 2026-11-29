@@ -1,0 +1,1054 @@
+{
+ "conversation_id": "mbB_982fbc9f",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "c8eeb68c22612d10158f4edad2c5fd31ba753dcd88ec8c696d1adebffe4881da",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor Ashcroft",
+   "evidence": "Mayor Ashcroft"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "clerk",
+   "evidence": "madam close. Let's go to our public comments, please."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "multiple speakers, including councilmembers and the city manager",
+   "evidence": "And then I guess I would ask our our city manager"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Vice Mayor",
+   "evidence": "Vice Mayor I had one last point."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "staff will present its recommendations to the Council at our next council meeting on May 19th."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "present recommendations for the public private partnership to council",
+   "deadline": "May 19th",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "on the 21st, we will be announcing who won the the grant."
+   ],
+   "debtor": "economic development team",
+   "creditor": "the applicants",
+   "antecedent": null,
+   "consequent": "announce who won the grants",
+   "deadline": "May the 21st",
+   "strength": "firm",
+   "note": "The undertaking appears within a turn containing several voices."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 6,
+   "evidence": [
+    "what we will be doing is checking the business licenses and the I a business improvement assessment"
+   ],
+   "debtor": "economic development team",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "check applicants' business licenses and business improvement assessments",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 6,
+   "evidence": [
+    "they will be entered into the lottery and and then we will go down the line."
+   ],
+   "debtor": "economic development team",
+   "creditor": "council",
+   "antecedent": "if applicants meet the license and assessment requirements",
+   "consequent": "enter applicants into the lottery",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The eligibility condition is partly obscured by transcription errors."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 6,
+   "evidence": [
+    "we will review the application to to make sure that they have reached that that 20% threshold."
+   ],
+   "debtor": "economic development team",
+   "creditor": "council",
+   "antecedent": "once the lottery is lined up",
+   "consequent": "review applications for the 20% income-loss threshold",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c6",
+   "turn": 41,
+   "evidence": [
+    "They are ready to ask our community to donate now.",
+    "to jump on that tomorrow with the folks who are ready to go."
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "work with business leaders on a community fundraising campaign",
+   "deadline": "tomorrow"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 41,
+   "evidence": [
+    "open up a grant program for for folks in the city's kind of three highest language categories",
+    "And I'd like to I'd like to ask staff too to look at that."
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "explore grant outreach for the city's three highest language categories",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 41,
+   "evidence": [
+    "adding the language on that website that says Please do not use Microsoft Edge would go a long way"
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "add a Microsoft Edge warning to the grant application website",
+   "deadline": "tomorrow"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c9",
+   "turn": 48,
+   "evidence": [
+    "have staff consult with the city attorney's office about the legality of that"
+   ],
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "consult the city attorney about promoting and administering the fundraising campaign",
+   "deadline": null,
+   "note": "The councilmember's speech is included in S0's turn."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c10",
+   "turn": 50,
+   "evidence": [
+    "consider looking at businesses that maybe have a couple locations.",
+    "30 employees in Alameda as opposed to 25 but at two different sites"
+   ],
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": "if there is a next round",
+   "consequent": "consider eligibility for businesses with multiple locations and more than 25 employees",
+   "deadline": "the next round",
+   "note": "The councilmember's speech is included in S0's turn."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c11",
+   "turn": 50,
+   "evidence": [
+    "I would also ask that we perhaps look at some of the businesses",
+    "I know that daycare and preschool are very important to that."
+   ],
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": "if there is a next round",
+   "consequent": "consider eligibility for businesses needed for reopening, including daycare and preschools",
+   "deadline": "the next round",
+   "note": "The councilmember's speech is included in S0's turn."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c12",
+   "turn": 59,
+   "evidence": [
+    "And we're going to look at it further."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "evaluate the Great Plates program",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The city manager's speech spans S2 and S3 turns."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c13",
+   "turn": 74,
+   "evidence": [
+    "investigating and reporting back at the next meeting on the steps taken for the great plates"
+   ],
+   "debtor": "the city manager",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "report steps taken on Great Plates",
+   "deadline": "the next meeting"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c14",
+   "turn": 74,
+   "evidence": [
+    "coming back in two weeks with some sort of additional funding that we can consider. I would suggest $300,000"
+   ],
+   "debtor": "the city manager",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "bring an additional grant-funding proposal for council consideration",
+   "deadline": "in two weeks"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c15",
+   "turn": 74,
+   "evidence": [
+    "supporting the public private partnership with obviously the city attorney's input and Mr. Levitt's agreement that it's a safe thing to do."
+   ],
+   "debtor": "the city manager",
+   "creditor": "S3",
+   "antecedent": "if the city attorney provides input and the city manager agrees it is safe",
+   "consequent": "support the public private fundraising partnership",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c16",
+   "turn": 75,
+   "evidence": [
+    "if the city decides that it has the wherewithal to go forward, I was going to reach out to our Congresswoman Barbara Lee's office"
+   ],
+   "debtor": "S0",
+   "creditor": "city staff",
+   "antecedent": "if the city decides that it has the wherewithal to go forward",
+   "consequent": "contact Congresswoman Barbara Lee's office about HUD reimbursement",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c17",
+   "turn": 76,
+   "evidence": [
+    "give people the option to receive less money.",
+    "make that an offer that they can give back through this process"
+   ],
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "offer grant recipients the option to accept less than the full award",
+   "deadline": "as we give the people there notice"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c18",
+   "turn": 82,
+   "evidence": [
+    "I would love to have a staff take a look at that. Looking at the existing instruments that we as a city control"
+   ],
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "investigate city-controlled loan options, including CDBG funds",
+   "deadline": null,
+   "note": "S2 is used for multiple speakers; this request is attributed to the councilmember speaking at turn 82."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 18,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "present recommendations for the public private partnership to council",
+   "deadline": "May 19th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "staff will present its recommendations to the Council at our next council meeting on May 19th."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "economic development team",
+   "creditor": "the applicants",
+   "antecedent": null,
+   "consequent": "announce who won the grants",
+   "deadline": "May the 21st",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "on the 21st, we will be announcing who won the the grant."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "economic development team",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "check applicants' business licenses and business improvement assessments",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "what we will be doing is checking the business licenses and the I a business improvement assessment"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "economic development team",
+   "creditor": "council",
+   "antecedent": "if applicants meet the license and assessment requirements",
+   "consequent": "enter applicants into the lottery",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "they will be entered into the lottery and and then we will go down the line."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "economic development team",
+   "creditor": "council",
+   "antecedent": "once the lottery is lined up",
+   "consequent": "review applications for the 20% income-loss threshold",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "we will review the application to to make sure that they have reached that that 20% threshold."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "work with business leaders on a community fundraising campaign",
+   "deadline": "tomorrow",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 41,
+   "evidence": [
+    "They are ready to ask our community to donate now.",
+    "to jump on that tomorrow with the folks who are ready to go."
+   ],
+   "history": [],
+   "states": [
+    [
+     41,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "explore grant outreach for the city's three highest language categories",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 41,
+   "evidence": [
+    "open up a grant program for for folks in the city's kind of three highest language categories",
+    "And I'd like to I'd like to ask staff too to look at that."
+   ],
+   "history": [],
+   "states": [
+    [
+     41,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "add a Microsoft Edge warning to the grant application website",
+   "deadline": "tomorrow",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 41,
+   "evidence": [
+    "adding the language on that website that says Please do not use Microsoft Edge would go a long way"
+   ],
+   "history": [],
+   "states": [
+    [
+     41,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "consult the city attorney about promoting and administering the fundraising campaign",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 48,
+   "evidence": [
+    "have staff consult with the city attorney's office about the legality of that"
+   ],
+   "history": [],
+   "states": [
+    [
+     48,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c10",
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": "if there is a next round",
+   "consequent": "consider eligibility for businesses with multiple locations and more than 25 employees",
+   "deadline": "the next round",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 50,
+   "evidence": [
+    "consider looking at businesses that maybe have a couple locations.",
+    "30 employees in Alameda as opposed to 25 but at two different sites"
+   ],
+   "history": [],
+   "states": [
+    [
+     50,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "debtor": "city staff",
+   "creditor": "S0",
+   "antecedent": "if there is a next round",
+   "consequent": "consider eligibility for businesses needed for reopening, including daycare and preschools",
+   "deadline": "the next round",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 50,
+   "evidence": [
+    "I would also ask that we perhaps look at some of the businesses",
+    "I know that daycare and preschool are very important to that."
+   ],
+   "history": [],
+   "states": [
+    [
+     50,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "evaluate the Great Plates program",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 59,
+   "evidence": [
+    "And we're going to look at it further."
+   ],
+   "history": [],
+   "states": [
+    [
+     59,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c13",
+   "debtor": "the city manager",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "report steps taken on Great Plates",
+   "deadline": "the next meeting",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 74,
+   "evidence": [
+    "investigating and reporting back at the next meeting on the steps taken for the great plates"
+   ],
+   "history": [],
+   "states": [
+    [
+     74,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c14",
+   "debtor": "the city manager",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "bring an additional grant-funding proposal for council consideration",
+   "deadline": "in two weeks",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 74,
+   "evidence": [
+    "coming back in two weeks with some sort of additional funding that we can consider. I would suggest $300,000"
+   ],
+   "history": [],
+   "states": [
+    [
+     74,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c15",
+   "debtor": "the city manager",
+   "creditor": "S3",
+   "antecedent": "if the city attorney provides input and the city manager agrees it is safe",
+   "consequent": "support the public private fundraising partnership",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 74,
+   "evidence": [
+    "supporting the public private partnership with obviously the city attorney's input and Mr. Levitt's agreement that it's a safe thing to do."
+   ],
+   "history": [],
+   "states": [
+    [
+     74,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c16",
+   "debtor": "S0",
+   "creditor": "city staff",
+   "antecedent": "if the city decides that it has the wherewithal to go forward",
+   "consequent": "contact Congresswoman Barbara Lee's office about HUD reimbursement",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 75,
+   "evidence": [
+    "if the city decides that it has the wherewithal to go forward, I was going to reach out to our Congresswoman Barbara Lee's office"
+   ],
+   "history": [],
+   "states": [
+    [
+     75,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c17",
+   "debtor": "city staff",
+   "creditor": "S3",
+   "antecedent": null,
+   "consequent": "offer grant recipients the option to accept less than the full award",
+   "deadline": "as we give the people there notice",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 76,
+   "evidence": [
+    "give people the option to receive less money.",
+    "make that an offer that they can give back through this process"
+   ],
+   "history": [],
+   "states": [
+    [
+     76,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c18",
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "investigate city-controlled loan options, including CDBG funds",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 82,
+   "evidence": [
+    "I would love to have a staff take a look at that. Looking at the existing instruments that we as a city control"
+   ],
+   "history": [],
+   "states": [
+    [
+     82,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 246.97199100116268,
+   "tokens_used": 21395,
+   "returncode": 0,
+   "stderr": "rivate fundraising partnership\",\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c16\",\n      \"turn\": 75,\n      \"evidence\": [\n        \"if the city decides that it has the wherewithal to go forward, I was going to reach out to our Congresswoman Barbara Lee's office\"\n      ],\n      \"debtor\": \"S0\",\n      \"creditor\": \"city staff\",\n      \"antecedent\": \"if the city decides that it has the wherewithal to go forward\",\n      \"consequent\": \"contact Congresswoman Barbara Lee's office about HUD reimbursement\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c17\",\n      \"turn\": 76,\n      \"evidence\": [\n        \"give people the option to receive less money.\",\n        \"make that an offer that they can give back through this process\"\n      ],\n      \"debtor\": \"city staff\",\n      \"creditor\": \"S3\",\n      \"antecedent\": null,\n      \"consequent\": \"offer grant recipients the option to accept less than the full award\",\n      \"deadline\": \"as we give the people there notice\",\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REQUEST\",\n      \"id\": \"c18\",\n      \"turn\": 82,\n      \"evidence\": [\n        \"I would love to have a staff take a look at that. Looking at the existing instruments that we as a city control\"\n      ],\n      \"debtor\": \"city staff\",\n      \"creditor\": \"S2\",\n      \"antecedent\": null,\n      \"consequent\": \"investigate city-controlled loan options, including CDBG funds\",\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"S2 is used for multiple speakers; this request is attributed to the councilmember speaking at turn 82.\"\n    }\n  ]\n}\ntokens used\n21,395\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor Ashcroft",
+      "evidence": "Mayor Ashcroft"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "clerk",
+      "evidence": "madam close. Let's go to our public comments, please."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "multiple speakers, including councilmembers and the city manager",
+      "evidence": "And then I guess I would ask our our city manager"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Vice Mayor",
+      "evidence": "Vice Mayor I had one last point."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "staff will present its recommendations to the Council at our next council meeting on May 19th."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "present recommendations for the public private partnership to council",
+      "deadline": "May 19th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "on the 21st, we will be announcing who won the the grant."
+      ],
+      "debtor": "economic development team",
+      "creditor": "the applicants",
+      "antecedent": null,
+      "consequent": "announce who won the grants",
+      "deadline": "May the 21st",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The undertaking appears within a turn containing several voices."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 6,
+      "evidence": [
+       "what we will be doing is checking the business licenses and the I a business improvement assessment"
+      ],
+      "debtor": "economic development team",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "check applicants' business licenses and business improvement assessments",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 6,
+      "evidence": [
+       "they will be entered into the lottery and and then we will go down the line."
+      ],
+      "debtor": "economic development team",
+      "creditor": "council",
+      "antecedent": "if applicants meet the license and assessment requirements",
+      "consequent": "enter applicants into the lottery",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The eligibility condition is partly obscured by transcription errors."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 6,
+      "evidence": [
+       "we will review the application to to make sure that they have reached that that 20% threshold."
+      ],
+      "debtor": "economic development team",
+      "creditor": "council",
+      "antecedent": "once the lottery is lined up",
+      "consequent": "review applications for the 20% income-loss threshold",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c6",
+      "turn": 41,
+      "evidence": [
+       "They are ready to ask our community to donate now.",
+       "to jump on that tomorrow with the folks who are ready to go."
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "work with business leaders on a community fundraising campaign",
+      "deadline": "tomorrow",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 41,
+      "evidence": [
+       "open up a grant program for for folks in the city's kind of three highest language categories",
+       "And I'd like to I'd like to ask staff too to look at that."
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "explore grant outreach for the city's three highest language categories",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 41,
+      "evidence": [
+       "adding the language on that website that says Please do not use Microsoft Edge would go a long way"
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "add a Microsoft Edge warning to the grant application website",
+      "deadline": "tomorrow",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c9",
+      "turn": 48,
+      "evidence": [
+       "have staff consult with the city attorney's office about the legality of that"
+      ],
+      "debtor": "city staff",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "consult the city attorney about promoting and administering the fundraising campaign",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The councilmember's speech is included in S0's turn."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c10",
+      "turn": 50,
+      "evidence": [
+       "consider looking at businesses that maybe have a couple locations.",
+       "30 employees in Alameda as opposed to 25 but at two different sites"
+      ],
+      "debtor": "city staff",
+      "creditor": "S0",
+      "antecedent": "if there is a next round",
+      "consequent": "consider eligibility for businesses with multiple locations and more than 25 employees",
+      "deadline": "the next round",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The councilmember's speech is included in S0's turn."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c11",
+      "turn": 50,
+      "evidence": [
+       "I would also ask that we perhaps look at some of the businesses",
+       "I know that daycare and preschool are very important to that."
+      ],
+      "debtor": "city staff",
+      "creditor": "S0",
+      "antecedent": "if there is a next round",
+      "consequent": "consider eligibility for businesses needed for reopening, including daycare and preschools",
+      "deadline": "the next round",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The councilmember's speech is included in S0's turn."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c12",
+      "turn": 59,
+      "evidence": [
+       "And we're going to look at it further."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "evaluate the Great Plates program",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The city manager's speech spans S2 and S3 turns."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c13",
+      "turn": 74,
+      "evidence": [
+       "investigating and reporting back at the next meeting on the steps taken for the great plates"
+      ],
+      "debtor": "the city manager",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "report steps taken on Great Plates",
+      "deadline": "the next meeting",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c14",
+      "turn": 74,
+      "evidence": [
+       "coming back in two weeks with some sort of additional funding that we can consider. I would suggest $300,000"
+      ],
+      "debtor": "the city manager",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "bring an additional grant-funding proposal for council consideration",
+      "deadline": "in two weeks",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c15",
+      "turn": 74,
+      "evidence": [
+       "supporting the public private partnership with obviously the city attorney's input and Mr. Levitt's agreement that it's a safe thing to do."
+      ],
+      "debtor": "the city manager",
+      "creditor": "S3",
+      "antecedent": "if the city attorney provides input and the city manager agrees it is safe",
+      "consequent": "support the public private fundraising partnership",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c16",
+      "turn": 75,
+      "evidence": [
+       "if the city decides that it has the wherewithal to go forward, I was going to reach out to our Congresswoman Barbara Lee's office"
+      ],
+      "debtor": "S0",
+      "creditor": "city staff",
+      "antecedent": "if the city decides that it has the wherewithal to go forward",
+      "consequent": "contact Congresswoman Barbara Lee's office about HUD reimbursement",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c17",
+      "turn": 76,
+      "evidence": [
+       "give people the option to receive less money.",
+       "make that an offer that they can give back through this process"
+      ],
+      "debtor": "city staff",
+      "creditor": "S3",
+      "antecedent": null,
+      "consequent": "offer grant recipients the option to accept less than the full award",
+      "deadline": "as we give the people there notice",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c18",
+      "turn": 82,
+      "evidence": [
+       "I would love to have a staff take a look at that. Looking at the existing instruments that we as a city control"
+      ],
+      "debtor": "city staff",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "investigate city-controlled loan options, including CDBG funds",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S2 is used for multiple speakers; this request is attributed to the councilmember speaking at turn 82."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:10:22"
+}

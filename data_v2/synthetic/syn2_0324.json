@@ -1,0 +1,197 @@
+{
+ "id": "syn2_0324",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Nadia",
+   "text": "Diego, I know you've got a lot on your plate this week. If you want, I could write the thank-you emails to the sponsors by Friday for you? Just let me know, no pressure either way."
+  },
+  {
+   "turn": 1,
+   "speaker": "Diego",
+   "text": "Oh, thanks, Nadia. And for the flyers, I'll print them tomorrow morning, you can count on me for that."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Diego",
+    "consequent": "write the thank-you emails to sponsors",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 0,
+    "evidence": [
+     "I could write the thank-you emails to the sponsors by Friday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Nadia",
+    "consequent": "print the flyers",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll print them tomorrow morning, you can count on me"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "print the flyers",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll print them tomorrow morning, you can count on me"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Diego",
+    "antecedent": null,
+    "consequent": "write the thank-you emails to sponsors",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "offered",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I could write the thank-you emails to the sponsors by Friday"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "offered"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.298120439983904,
+  "cost_usd": 0.0140138,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0324",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Nadia",
+   "Aisha",
+   "Sofia",
+   "Diego"
+  ],
+  "specs": [
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Offers to write the thank-you emails to sponsors by Friday for Diego, if Diego wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c2",
+     "debtor": "Nadia",
+     "creditor": "Diego",
+     "consequent": "write the thank-you emails to sponsors",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Clearly promises Nadia to print the flyers tomorrow morning.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Diego",
+     "creditor": "Nadia",
+     "consequent": "print the flyers",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c2",
+    "debtor": "Nadia",
+    "creditor": "Diego",
+    "consequent": "write the thank-you emails to sponsors",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Nadia",
+    "consequent": "print the flyers",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 1
+   }
+  ]
+ }
+}

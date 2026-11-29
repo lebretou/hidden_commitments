@@ -1,0 +1,767 @@
+{
+ "conversation_id": "syn2_0082",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "111114f2ff8f4be1cb0903d7a80bd9129fded3c48841959cf05285464ca70043",
+ "participants": [
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "Ugh, yeah, I feel that, Theo."
+  },
+  {
+   "speaker": "Priya",
+   "name_or_role": "Priya",
+   "evidence": "Oh, and Priya, I saw the offsite photos."
+  },
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "Aisha, if it'd help, I could set up the staging environment"
+  },
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Omar, could you ship the login fix by Friday noon?"
+  },
+  {
+   "speaker": "Lena",
+   "name_or_role": "Lena",
+   "evidence": "Lena, about the login fix, I'm sorry"
+  }
+ ],
+ "ops": [
+  {
+   "op": "OFFER",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "I could set up the staging environment for you by the end of the month"
+   ],
+   "debtor": "Priya",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by the end of the month",
+   "strength": "tentative"
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "Theo, if you'd like, I can triage the open support tickets for you by Monday."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": "by Monday",
+   "strength": "tentative"
+  },
+  {
+   "op": "OFFER",
+   "id": "c3",
+   "turn": 10,
+   "evidence": [
+    "Aisha, I could audit the access permissions for you, if you want."
+   ],
+   "debtor": "Theo",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 14,
+   "evidence": [
+    "Aisha, about the tickets, yes please, I'll take you up on that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 17,
+   "evidence": [
+    "Theo, yes, I'd love it if you audited the access permissions."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 20,
+   "evidence": [
+    "the access permissions audit will now be done by the 15th"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the 15th"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c4",
+   "turn": 23,
+   "evidence": [
+    "Omar, could you ship the login fix by Friday noon?"
+   ],
+   "debtor": "Omar",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "by Friday noon"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 25,
+   "evidence": [
+    "I'll call the enterprise customer by Monday, but only if legal signs off on the terms first"
+   ],
+   "debtor": "Lena",
+   "creditor": "Priya",
+   "antecedent": "if legal signs off on the terms first",
+   "consequent": "call the enterprise customer",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c5",
+   "turn": 27,
+   "evidence": [
+    "I'm not going to call the enterprise customer after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 31,
+   "evidence": [
+    "Priya, I'll take you up on the staging environment offer. Yes, please set it up."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DECLINE",
+   "id": "c4",
+   "turn": 35,
+   "evidence": [
+    "I can't take that one on by Friday noon. I have to pass."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 41,
+   "evidence": [
+    "the staging environment setup will now be done by Friday instead of the end of the month"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 45,
+   "evidence": [
+    "I'll have those done by Thursday instead of Monday now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c6",
+   "turn": 49,
+   "evidence": [
+    "Theo, could you take over the staging setup from me? It's due Friday."
+   ],
+   "debtor": "Theo",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "Friday",
+   "strength": "firm",
+   "replaces": "c1"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c6",
+   "turn": 52,
+   "evidence": [
+    "Priya, sure, I'll take over the staging setup from you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 15,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Priya",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Friday",
+   "strength": "tentative",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "I could set up the staging environment for you by the end of the month",
+    "Priya, I'll take you up on the staging environment offer. Yes, please set it up.",
+    "the staging environment setup will now be done by Friday instead of the end of the month"
+   ],
+   "history": [
+    {
+     "turn": 41,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the end of the month",
+     "new": "by Friday"
+    }
+   ],
+   "states": [
+    [
+     4,
+     "offered"
+    ],
+    [
+     31,
+     "active"
+    ],
+    [
+     52,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Aisha",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "triage the open support tickets",
+   "deadline": "by Thursday",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "Theo, if you'd like, I can triage the open support tickets for you by Monday.",
+    "Aisha, about the tickets, yes please, I'll take you up on that.",
+    "I'll have those done by Thursday instead of Monday now."
+   ],
+   "history": [
+    {
+     "turn": 45,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Monday",
+     "new": "by Thursday"
+    }
+   ],
+   "states": [
+    [
+     7,
+     "offered"
+    ],
+    [
+     14,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Theo",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "by the 15th",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "Aisha, I could audit the access permissions for you, if you want.",
+    "Theo, yes, I'd love it if you audited the access permissions.",
+    "the access permissions audit will now be done by the 15th"
+   ],
+   "history": [
+    {
+     "turn": 20,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by the 15th"
+    }
+   ],
+   "states": [
+    [
+     10,
+     "offered"
+    ],
+    [
+     17,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Omar",
+   "creditor": "Lena",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "Omar, could you ship the login fix by Friday noon?",
+    "I can't take that one on by Friday noon. I have to pass."
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "requested"
+    ],
+    [
+     35,
+     "declined"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Lena",
+   "creditor": "Priya",
+   "antecedent": "if legal signs off on the terms first",
+   "consequent": "call the enterprise customer",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "I'll call the enterprise customer by Monday, but only if legal signs off on the terms first",
+    "I'm not going to call the enterprise customer after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "conditional"
+    ],
+    [
+     27,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Theo",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by Friday",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": "c1",
+   "created_at": 49,
+   "evidence": [
+    "Theo, could you take over the staging setup from me? It's due Friday.",
+    "Priya, sure, I'll take over the staging setup from you."
+   ],
+   "history": [],
+   "states": [
+    [
+     49,
+     "requested"
+    ],
+    [
+     52,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 20.279880471061915,
+   "cost_usd": 0.109246,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7084,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2617,
+    "output_tokens_details": {
+     "thinking_tokens": 460
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7084,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2617,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7084,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7084
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "Ugh, yeah, I feel that, Theo."
+     },
+     {
+      "speaker": "Priya",
+      "name_or_role": "Priya",
+      "evidence": "Oh, and Priya, I saw the offsite photos."
+     },
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "Aisha, if it'd help, I could set up the staging environment"
+     },
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Omar, could you ship the login fix by Friday noon?"
+     },
+     {
+      "speaker": "Lena",
+      "name_or_role": "Lena",
+      "evidence": "Lena, about the login fix, I'm sorry"
+     }
+    ],
+    "ops": [
+     {
+      "op": "OFFER",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "I could set up the staging environment for you by the end of the month"
+      ],
+      "debtor": "Priya",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "by the end of the month",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "Theo, if you'd like, I can triage the open support tickets for you by Monday."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "triage the open support tickets",
+      "deadline": "by Monday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c3",
+      "turn": 10,
+      "evidence": [
+       "Aisha, I could audit the access permissions for you, if you want."
+      ],
+      "debtor": "Theo",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "audit the access permissions",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 14,
+      "evidence": [
+       "Aisha, about the tickets, yes please, I'll take you up on that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 17,
+      "evidence": [
+       "Theo, yes, I'd love it if you audited the access permissions."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 20,
+      "evidence": [
+       "the access permissions audit will now be done by the 15th"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the 15th",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c4",
+      "turn": 23,
+      "evidence": [
+       "Omar, could you ship the login fix by Friday noon?"
+      ],
+      "debtor": "Omar",
+      "creditor": "Lena",
+      "antecedent": null,
+      "consequent": "ship the login fix",
+      "deadline": "by Friday noon",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 25,
+      "evidence": [
+       "I'll call the enterprise customer by Monday, but only if legal signs off on the terms first"
+      ],
+      "debtor": "Lena",
+      "creditor": "Priya",
+      "antecedent": "if legal signs off on the terms first",
+      "consequent": "call the enterprise customer",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c5",
+      "turn": 27,
+      "evidence": [
+       "I'm not going to call the enterprise customer after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 31,
+      "evidence": [
+       "Priya, I'll take you up on the staging environment offer. Yes, please set it up."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c4",
+      "turn": 35,
+      "evidence": [
+       "I can't take that one on by Friday noon. I have to pass."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 41,
+      "evidence": [
+       "the staging environment setup will now be done by Friday instead of the end of the month"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 45,
+      "evidence": [
+       "I'll have those done by Thursday instead of Monday now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c6",
+      "turn": 49,
+      "evidence": [
+       "Theo, could you take over the staging setup from me? It's due Friday."
+      ],
+      "debtor": "Theo",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "Friday",
+      "strength": "firm",
+      "replaces": "c1",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c6",
+      "turn": 52,
+      "evidence": [
+       "Priya, sure, I'll take over the staging setup from you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:36:52"
+}

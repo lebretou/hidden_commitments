@@ -1,0 +1,291 @@
+{
+ "id": "syn2_0087",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Lena",
+   "text": "Before we dive in, does anyone actually know how yesterday's outage played out? I only caught bits of it in the channel, so I'm a little fuzzy on when it started versus when things came back."
+  },
+  {
+   "turn": 1,
+   "speaker": "Lena",
+   "text": "Oh, and Elena, before I forget, I'll schedule the user interviews by the end of next week. You have my word on that one."
+  },
+  {
+   "turn": 2,
+   "speaker": "Elena",
+   "text": "Thanks, Lena. Honestly, it'd be nice if the open support tickets got triaged at some point, that pile just keeps growing. Anyway, not today's problem, I guess."
+  },
+  {
+   "turn": 3,
+   "speaker": "Lena",
+   "text": "Actually, wait, let me revise what I just said. I'll have the user interviews scheduled by Friday, not the end of next week."
+  },
+  {
+   "turn": 4,
+   "speaker": "Rosa",
+   "text": "Lena, while you're here, could you run the load test by Wednesday? We need numbers before the release review."
+  },
+  {
+   "turn": 5,
+   "speaker": "Lena",
+   "text": "Yeah, sure, I'll run the load test. Happy to."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Elena",
+    "consequent": "schedule the user interviews",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll schedule the user interviews by the end of next week"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 3,
+    "evidence": [
+     "I'll have the user interviews scheduled by Friday"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Rosa",
+    "consequent": "run the load test",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 4,
+    "evidence": [
+     "could you run the load test by Wednesday?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "Yeah, sure, I'll run the load test."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Elena",
+    "antecedent": null,
+    "consequent": "schedule the user interviews",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll schedule the user interviews by the end of next week",
+     "I'll have the user interviews scheduled by Friday"
+    ],
+    "history": [
+     {
+      "turn": 3,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by the end of next week",
+      "new": "by Friday"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Rosa",
+    "antecedent": null,
+    "consequent": "run the load test",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "could you run the load test by Wednesday?",
+     "Yeah, sure, I'll run the load test."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.178902281913906,
+  "cost_usd": 0.01362,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0087",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Elena",
+   "Rosa",
+   "Lena"
+  ],
+  "specs": [
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about yesterday's outage timeline in general terms (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Elena to schedule the user interviews by the end of next week.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Lena",
+     "creditor": "Elena",
+     "consequent": "schedule the user interviews",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Elena",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could triage the open support tickets someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Says \"schedule the user interviews\" will now be done by Friday instead of by the end of next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by Friday",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Asks Lena to run the load test by Wednesday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Lena",
+     "creditor": "Rosa",
+     "consequent": "run the load test",
+     "antecedent": null,
+     "deadline": "by Wednesday",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"run the load test\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Lena",
+    "creditor": "Elena",
+    "consequent": "schedule the user interviews",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 3
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Lena",
+    "creditor": "Rosa",
+    "consequent": "run the load test",
+    "antecedent": null,
+    "deadline": "by Wednesday",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 5
+   }
+  ]
+ }
+}

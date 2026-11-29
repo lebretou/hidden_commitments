@@ -1,0 +1,140 @@
+{
+ "conversation_id": "mbA_4fd3d7b5",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "196c9bfad9673978b40e9cd6316e1460083cda572d1306f4754d41b9098a20ce",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Thank you. Council President."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "the clerk",
+   "evidence": "will the clerk please call the roll on the passage of the bill?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 21,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Speaker IDs look mixed up by diarization in turns 1-7; S0 is most likely the Council President, but that is uncertain."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 7.206852443050593,
+   "cost_usd": 0.060618000000000005,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6053,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 598,
+    "output_tokens_details": {
+     "thinking_tokens": 279
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6053,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 598,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6053,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6053
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Thank you. Council President."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "the clerk",
+      "evidence": "will the clerk please call the roll on the passage of the bill?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 21,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker IDs look mixed up by diarization in turns 1-7; S0 is most likely the Council President, but that is uncertain."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:37:02"
+}

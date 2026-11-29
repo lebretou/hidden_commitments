@@ -1,0 +1,503 @@
+{
+ "id": "syn2_0351",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Felix",
+   "text": "Honestly, that keynote last Thursday was better than I expected. The speaker oversold the scaling results a bit, but the part on evaluation pitfalls was really sharp."
+  },
+  {
+   "turn": 1,
+   "speaker": "Elena",
+   "text": "Felix, about the ablations, I'll rerun the ablation experiments and have them done by Tuesday. You have my word on that."
+  },
+  {
+   "turn": 2,
+   "speaker": "Ines",
+   "text": "Random question, does anyone know if the department seminar is still on Wednesdays this term? I thought I saw it moved."
+  },
+  {
+   "turn": 3,
+   "speaker": "Felix",
+   "text": "Okay, Elena, I'll prepare the poster tomorrow morning, first thing."
+  },
+  {
+   "turn": 4,
+   "speaker": "Hana",
+   "text": "I keep thinking about last week's reading group paper. The idea was neat, but I'm not convinced their baselines were tuned properly."
+  },
+  {
+   "turn": 5,
+   "speaker": "Felix",
+   "text": "Oh, and quick update, the poster is done. I finished preparing it."
+  },
+  {
+   "turn": 6,
+   "speaker": "Elena",
+   "text": "Travel's been a pain. The flights near the conference dates are pricey, and the hotel block filled up faster than I thought it would."
+  },
+  {
+   "turn": 7,
+   "speaker": "Felix",
+   "text": "Ines, could you take over rerunning the ablation experiments from Elena? She's got a lot on her plate right now."
+  },
+  {
+   "turn": 8,
+   "speaker": "Sofia",
+   "text": "Yeah, fair. Totally unrelated, but there's a new preprint out on sparse attention probing that looks really interesting."
+  },
+  {
+   "turn": 9,
+   "speaker": "Ines",
+   "text": "Sure, Felix, I can take over the ablation reruns from Elena. That's fine with me."
+  },
+  {
+   "turn": 10,
+   "speaker": "Hana",
+   "text": "Ines, I'll clean the annotation data for you, but only if the advisor approves the budget. If that doesn't go through, I can't do it."
+  },
+  {
+   "turn": 11,
+   "speaker": "Hana",
+   "text": "Actually, small change on the annotation cleanup: realistically that'll be early next week now."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Felix",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll rerun the ablation experiments and have them done by Tuesday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Elena",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "Elena, I'll prepare the poster tomorrow morning, first thing"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "the poster is done. I finished preparing it"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c3",
+    "debtor": "Ines",
+    "turn": 7,
+    "evidence": [
+     "Ines, could you take over rerunning the ablation experiments from Elena?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 9,
+    "evidence": [
+     "Sure, Felix, I can take over the ablation reruns from Elena"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Ines",
+    "consequent": "clean the annotation data",
+    "antecedent": "the advisor approves the budget",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 10,
+    "evidence": [
+     "I'll clean the annotation data for you, but only if the advisor approves the budget"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 11,
+    "evidence": [
+     "that'll be early next week now"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Elena",
+    "antecedent": null,
+    "consequent": "prepare the poster",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "Elena, I'll prepare the poster tomorrow morning, first thing",
+     "the poster is done. I finished preparing it"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ],
+     [
+      5,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Ines",
+    "antecedent": "the advisor approves the budget",
+    "consequent": "clean the annotation data",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 10,
+    "evidence": [
+     "I'll clean the annotation data for you, but only if the advisor approves the budget",
+     "that'll be early next week now"
+    ],
+    "history": [
+     {
+      "turn": 11,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "early next week"
+     }
+    ],
+    "states": [
+     [
+      10,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Felix",
+    "antecedent": null,
+    "consequent": "rerun the ablation experiments",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll rerun the ablation experiments and have them done by Tuesday"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ],
+     [
+      9,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c4",
+    "debtor": "Ines",
+    "creditor": "Felix",
+    "antecedent": null,
+    "consequent": "rerun the ablation experiments",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c3",
+    "created_at": 7,
+    "evidence": [
+     "Ines, could you take over rerunning the ablation experiments from Elena?",
+     "Sure, Felix, I can take over the ablation reruns from Elena"
+    ],
+    "history": [],
+    "states": [
+     [
+      7,
+      "requested"
+     ],
+     [
+      9,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 12.739173801150173,
+  "cost_usd": 0.030397800000000003,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0351",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Ines",
+   "Elena",
+   "Sofia",
+   "Felix",
+   "Hana"
+  ],
+  "specs": [
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Felix to rerun the ablation experiments by Tuesday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Elena",
+     "creditor": "Felix",
+     "consequent": "rerun the ablation experiments",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Ines",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the department seminar schedule (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Clearly promises Elena to prepare the poster tomorrow morning.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Felix",
+     "creditor": "Elena",
+     "consequent": "prepare the poster",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last week's reading group paper. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Reports that \"prepare the poster\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Talks about conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Asks Ines to take over \"rerun the ablation experiments\" from Elena. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c4",
+     "replaces": "c3",
+     "debtor": "Ines",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an interesting new preprint. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   },
+   {
+    "speaker": "Ines",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"rerun the ablation experiments\" from Elena.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c4",
+     "turn": 9
+    },
+    "turn": 9
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Promises Ines to clean the annotation data, but only if the advisor approves the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Hana",
+     "creditor": "Ines",
+     "consequent": "clean the annotation data",
+     "antecedent": "the advisor approves the budget",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 10
+    },
+    "turn": 10
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Says \"clean the annotation data\" will now be done early next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "early next week",
+     "turn": 11
+    },
+    "turn": 11
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Felix",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Elena",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c3",
+    "debtor": "Ines",
+    "turn": 7
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 9
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Hana",
+    "creditor": "Ines",
+    "consequent": "clean the annotation data",
+    "antecedent": "the advisor approves the budget",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 10
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 11
+   }
+  ]
+ }
+}

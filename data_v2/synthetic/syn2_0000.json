@@ -1,0 +1,277 @@
+{
+ "id": "syn2_0000",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Nadia",
+   "text": "Before we get going, did anyone make it out to the games on Saturday? I heard the under-tens had a pretty wild finish."
+  },
+  {
+   "turn": 1,
+   "speaker": "Maya",
+   "text": "Oh, that reminds me, the sign-up spreadsheet is kind of a mess. It'd be nice if someone got around to cleaning it up someday, you know? Anyway, just a thought."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "Nadia, about the budget questions you raised: I'll meet with the principal about the budget. You have my word on that."
+  },
+  {
+   "turn": 3,
+   "speaker": "Tomas",
+   "text": "And Kenji, I know you've been waiting on this. I'll organize the parent volunteer list, I promise."
+  },
+  {
+   "turn": 4,
+   "speaker": "Maya",
+   "text": "Actually, one update on mine. The meeting with the principal about the budget will now happen before the next meeting."
+  },
+  {
+   "turn": 5,
+   "speaker": "Tomas",
+   "text": "Oh, and the kids really loved field day. My daughter hasn't stopped talking about the sack race, honestly."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll meet with the principal about the budget"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll organize the parent volunteer list, I promise"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "before the next meeting",
+    "turn": 4,
+    "evidence": [
+     "will now happen before the next meeting"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "organize the parent volunteer list",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll organize the parent volunteer list, I promise"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "meet with the principal about the budget",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll meet with the principal about the budget",
+     "will now happen before the next meeting"
+    ],
+    "history": [
+     {
+      "turn": 4,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "before the next meeting"
+     }
+    ],
+    "states": [
+     [
+      2,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.762771326582879,
+  "cost_usd": 0.014212399999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0000",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Tomas",
+   "Maya",
+   "Kenji",
+   "Nadia"
+  ],
+  "specs": [
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about weekend sports games (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Maya",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could fix the sign-up spreadsheet someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Clearly promises Nadia to meet with the principal about the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Maya",
+     "creditor": "Nadia",
+     "consequent": "meet with the principal about the budget",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Clearly promises Kenji to organize the parent volunteer list.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Tomas",
+     "creditor": "Kenji",
+     "consequent": "organize the parent volunteer list",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Says \"meet with the principal about the budget\" will now be done before the next meeting.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "before the next meeting",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Talks about how the kids liked the field day. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Maya",
+    "creditor": "Nadia",
+    "consequent": "meet with the principal about the budget",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "before the next meeting",
+    "turn": 4
+   }
+  ]
+ }
+}

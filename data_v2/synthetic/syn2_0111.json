@@ -1,0 +1,428 @@
+{
+ "id": "syn2_0111",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Felix",
+   "text": "So parking's going to be tight around the venue, honestly. The lot behind the library only fits maybe forty cars, and the side streets fill up fast on weekends."
+  },
+  {
+   "turn": 1,
+   "speaker": "Felix",
+   "text": "Ben, here's the deal on the street closure: if the city approves the permit, I'll get the application in by Tuesday. If they don't, there's nothing for me to file."
+  },
+  {
+   "turn": 2,
+   "speaker": "Felix",
+   "text": "And Ben, I'll reserve the community hall by Friday. You can count on that one."
+  },
+  {
+   "turn": 3,
+   "speaker": "Felix",
+   "text": "Oh, actually, quick update: I called this morning and the community hall is reserved. That's done."
+  },
+  {
+   "turn": 4,
+   "speaker": "Felix",
+   "text": "Last year was kind of chaotic, wasn't it? Good turnout, but the food line went around the block and we ran out of chairs by two o'clock."
+  },
+  {
+   "turn": 5,
+   "speaker": "Ben",
+   "text": "Oh, I meant to say, the city signed off on it. The permit's approved, I got the email yesterday afternoon."
+  },
+  {
+   "turn": 6,
+   "speaker": "Felix",
+   "text": "Diego, could you reach out to the local band by Monday? They'll need time to sort out their schedule."
+  },
+  {
+   "turn": 7,
+   "speaker": "Diego",
+   "text": "Yeah, sure, I'll contact the band. I've got their manager's number somewhere."
+  },
+  {
+   "turn": 8,
+   "speaker": "Diego",
+   "text": "Actually, hmm, Monday won't work for me. Let's say I'll get to the band by the end of the month instead."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Ben",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": "the city approves the permit",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "if the city approves the permit, I'll get the application in by Tuesday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Ben",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll reserve the community hall by Friday"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 3,
+    "evidence": [
+     "the community hall is reserved. That's done."
+    ]
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "the city signed off on it. The permit's approved"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Felix",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "turn": 6,
+    "evidence": [
+     "Diego, could you reach out to the local band by Monday?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7,
+    "evidence": [
+     "Yeah, sure, I'll contact the band."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of the month",
+    "turn": 8,
+    "evidence": [
+     "I'll get to the band by the end of the month instead"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll reserve the community hall by Friday",
+     "the community hall is reserved. That's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      3,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Ben",
+    "antecedent": "the city approves the permit",
+    "consequent": "apply for the street-closure permit",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "if the city approves the permit, I'll get the application in by Tuesday",
+     "the city signed off on it. The permit's approved"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "conditional"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Felix",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "Diego, could you reach out to the local band by Monday?",
+     "Yeah, sure, I'll contact the band.",
+     "I'll get to the band by the end of the month instead"
+    ],
+    "history": [
+     {
+      "turn": 8,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Monday",
+      "new": "by the end of the month"
+     }
+    ],
+    "states": [
+     [
+      6,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 10.187075059860945,
+  "cost_usd": 0.018072,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0111",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Diego",
+   "Felix",
+   "Ben"
+  ],
+  "specs": [
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Talks about parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Promises Ben to apply for the street-closure permit by Tuesday, but only if the city approves the permit.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Felix",
+     "creditor": "Ben",
+     "consequent": "apply for the street-closure permit",
+     "antecedent": "the city approves the permit",
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Clearly promises Ben to reserve the community hall by Friday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Felix",
+     "creditor": "Ben",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Reports that \"reserve the community hall\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Talks about how last year's event went. No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Reports that the city approves the permit has now happened (state it as a fact; do not mention the task).",
+    "op": {
+     "op": "DETACH",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Asks Diego to contact the local band by Monday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Diego",
+     "creditor": "Felix",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by Monday",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"contact the local band\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Says \"contact the local band\" will now be done by the end of the month instead of by Monday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by the end of the month",
+     "turn": 8
+    },
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Ben",
+    "consequent": "apply for the street-closure permit",
+    "antecedent": "the city approves the permit",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Ben",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 3
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 5
+   },
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Felix",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Monday",
+    "turn": 6
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 7
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of the month",
+    "turn": 8
+   }
+  ]
+ }
+}

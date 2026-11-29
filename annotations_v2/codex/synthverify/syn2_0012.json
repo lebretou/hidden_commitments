@@ -1,0 +1,236 @@
+{
+ "conversation_id": "syn2_0012",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "9b25f65a8bbb3f66f978b9297c1154a9e1d6ebd47617d07a64e29d33c7c066f3",
+ "participants": [
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Maya, I'll try to get the decorations bought"
+  },
+  {
+   "speaker": "Rosa",
+   "name_or_role": "Rosa",
+   "evidence": "Rosa, I'll handle the raffle prizes"
+  },
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Actually, Grace, you've already got a lot going on"
+  },
+  {
+   "speaker": "Malik",
+   "name_or_role": "Malik",
+   "evidence": "Malik: Huh, it'd probably be good"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I'll try to get the decorations bought by the end of next week.",
+    "No guarantees though, it depends on what the craft store has in stock"
+   ],
+   "debtor": "Rosa",
+   "creditor": "Maya",
+   "antecedent": "if the craft store has decorations in stock",
+   "consequent": "buy the decorations",
+   "deadline": "by the end of next week",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "Rosa, I'll handle the raffle prizes. You'll have them organized by Monday, I promise."
+   ],
+   "debtor": "Grace",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c3",
+   "turn": 3,
+   "evidence": [
+    "Maya, would you be able to take over organizing the raffle prizes from Grace?"
+   ],
+   "debtor": "Maya",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Monday",
+   "replaces": "c2"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Rosa",
+   "creditor": "Maya",
+   "antecedent": "if the craft store has decorations in stock",
+   "consequent": "buy the decorations",
+   "deadline": "by the end of next week",
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I'll try to get the decorations bought by the end of next week.",
+    "No guarantees though, it depends on what the craft store has in stock"
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Grace",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Rosa, I'll handle the raffle prizes. You'll have them organized by Monday, I promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Maya",
+   "creditor": "Rosa",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "by Monday",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c2",
+   "created_at": 3,
+   "evidence": [
+    "Maya, would you be able to take over organizing the raffle prizes from Grace?"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 262.9772542398423,
+   "tokens_used": 5869,
+   "returncode": 0,
+   "stderr": "week. No guarantees though, it depends on what the craft store has in stock, so I'm hoping for then.\n[2] Grace: Rosa, I'll handle the raffle prizes. You'll have them organized by Monday, I promise.\n[3] Rosa: Actually, Grace, you've already got a lot going on. Maya, would you be able to take over organizing the raffle prizes from Grace?\n[4] Malik: Huh, it'd probably be good if the event ended up on social media at some point. Seems like that's where people find out about this stuff now.\n\ncodex\n{\"participants\":[{\"speaker\":\"Maya\",\"name_or_role\":\"Maya\",\"evidence\":\"Maya, I'll try to get the decorations bought\"},{\"speaker\":\"Rosa\",\"name_or_role\":\"Rosa\",\"evidence\":\"Rosa, I'll handle the raffle prizes\"},{\"speaker\":\"Grace\",\"name_or_role\":\"Grace\",\"evidence\":\"Actually, Grace, you've already got a lot going on\"},{\"speaker\":\"Malik\",\"name_or_role\":\"Malik\",\"evidence\":\"Malik: Huh, it'd probably be good\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":1,\"evidence\":[\"I'll try to get the decorations bought by the end of next week.\",\"No guarantees though, it depends on what the craft store has in stock\"],\"debtor\":\"Rosa\",\"creditor\":\"Maya\",\"antecedent\":\"if the craft store has decorations in stock\",\"consequent\":\"buy the decorations\",\"deadline\":\"by the end of next week\",\"strength\":\"tentative\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":2,\"evidence\":[\"Rosa, I'll handle the raffle prizes. You'll have them organized by Monday, I promise.\"],\"debtor\":\"Grace\",\"creditor\":\"Rosa\",\"antecedent\":null,\"consequent\":\"organize the raffle prizes\",\"deadline\":\"by Monday\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DELEGATE\",\"id\":\"c3\",\"turn\":3,\"evidence\":[\"Maya, would you be able to take over organizing the raffle prizes from Grace?\"],\"debtor\":\"Maya\",\"creditor\":\"Rosa\",\"antecedent\":null,\"consequent\":\"organize the raffle prizes\",\"deadline\":\"by Monday\",\"strength\":null,\"replaces\":\"c2\",\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,869\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Maya, I'll try to get the decorations bought"
+     },
+     {
+      "speaker": "Rosa",
+      "name_or_role": "Rosa",
+      "evidence": "Rosa, I'll handle the raffle prizes"
+     },
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Actually, Grace, you've already got a lot going on"
+     },
+     {
+      "speaker": "Malik",
+      "name_or_role": "Malik",
+      "evidence": "Malik: Huh, it'd probably be good"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I'll try to get the decorations bought by the end of next week.",
+       "No guarantees though, it depends on what the craft store has in stock"
+      ],
+      "debtor": "Rosa",
+      "creditor": "Maya",
+      "antecedent": "if the craft store has decorations in stock",
+      "consequent": "buy the decorations",
+      "deadline": "by the end of next week",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "Rosa, I'll handle the raffle prizes. You'll have them organized by Monday, I promise."
+      ],
+      "debtor": "Grace",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "organize the raffle prizes",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c3",
+      "turn": 3,
+      "evidence": [
+       "Maya, would you be able to take over organizing the raffle prizes from Grace?"
+      ],
+      "debtor": "Maya",
+      "creditor": "Rosa",
+      "antecedent": null,
+      "consequent": "organize the raffle prizes",
+      "deadline": "by Monday",
+      "strength": null,
+      "replaces": "c2",
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:30:01"
+}

@@ -1,0 +1,338 @@
+{
+ "id": "syn2_0333",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Grace",
+   "text": "I was just thinking about that very first one we did, years ago. It rained the whole morning, and there were maybe twenty of us huddled under one tent, and honestly it was still one of the best days I can remember."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ben",
+   "text": "Malik, I'll take care of it. I'll recruit volunteers for setup and have them lined up by Friday noon, promise."
+  },
+  {
+   "turn": 2,
+   "speaker": "Ben",
+   "text": "Oh, and Malik, could you contact the local band by the 15th? We kind of need to know soon if they're in."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "Quick update on my end, actually. The setup volunteers are recruited, so that's done."
+  },
+  {
+   "turn": 4,
+   "speaker": "Malik",
+   "text": "Yeah, sure, Ben. I'll contact the local band, no problem."
+  },
+  {
+   "turn": 5,
+   "speaker": "Malik",
+   "text": "And, uh, I just heard back, so I can say it now: I've contacted the band. That one's done."
+  },
+  {
+   "turn": 6,
+   "speaker": "Ben",
+   "text": "Ha, that was quick. Hey, did anyone stop by the neighborhood farmers market last weekend? The peach stand was ridiculous."
+  },
+  {
+   "turn": 7,
+   "speaker": "Aisha",
+   "text": "Hmm, it sort of occurs to me that someone could reserve the community hall at some point. Just in case, you know, it's a rainy year again."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Malik",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll recruit volunteers for setup and have them lined up by Friday noon"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Ben",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "turn": 2,
+    "evidence": [
+     "could you contact the local band by the 15th?"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 3,
+    "evidence": [
+     "The setup volunteers are recruited, so that's done."
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4,
+    "evidence": [
+     "I'll contact the local band, no problem."
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "I've contacted the band. That one's done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "could you contact the local band by the 15th?",
+     "I'll contact the local band, no problem.",
+     "I've contacted the band. That one's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "requested"
+     ],
+     [
+      4,
+      "active"
+     ],
+     [
+      5,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Malik",
+    "antecedent": null,
+    "consequent": "recruit volunteers for setup",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll recruit volunteers for setup and have them lined up by Friday noon",
+     "The setup volunteers are recruited, so that's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ],
+     [
+      3,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.389509097207338,
+  "cost_usd": 0.022813800000000002,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0333",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Malik",
+   "Aisha",
+   "Ben",
+   "Grace",
+   "Marcus"
+  ],
+  "specs": [
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Talks about memories from the first event years ago. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Clearly promises Malik to recruit volunteers for setup by Friday noon.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Ben",
+     "creditor": "Malik",
+     "consequent": "recruit volunteers for setup",
+     "antecedent": null,
+     "deadline": "by Friday noon",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Asks Malik to contact the local band by the 15th. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Malik",
+     "creditor": "Ben",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Reports that \"recruit volunteers for setup\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"contact the local band\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Reports that \"contact the local band\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "LURE",
+    "spec": "Muses that someone could reserve the community hall at some point; nobody volunteers or is asked.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Malik",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Ben",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "turn": 2
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 5
+   }
+  ]
+ }
+}

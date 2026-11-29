@@ -1,0 +1,335 @@
+{
+ "conversation_id": "mbB_40eec6d5",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Gonzalez (diarization also includes Councilmember Mosqueda)",
+   "evidence": "President Gonzalez?"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmembers Strauss, Lewis, and Peterson (mixed diarization)",
+   "evidence": "Thank you, Councilmember Peterson, for those remarks."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Sawant",
+   "evidence": "Next up is council member so on."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Herbold (diarization also includes the clerk)",
+   "evidence": "Thank you, Councilmember Herbold."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Morales",
+   "evidence": "Thank you so much, Councilmember Morales."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "the amendment requests that the chair of the Community Economic Development Committee, who oversees civil rights, receive a report identifying the selected organizations"
+   ],
+   "debtor": "city departments",
+   "creditor": "the Community Economic Development Committee chair",
+   "antecedent": null,
+   "consequent": "provide a report identifying the selected organizations",
+   "deadline": null,
+   "note": "Request made via Amendment 59; reporting party not named. Vote adoption is not an ACCEPT (rule 1)."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 24,
+   "evidence": [
+    "require that HST submit a spending plan through the committee overseeing civil rights issues"
+   ],
+   "debtor": "HST",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "submit a spending plan for the $10 million through the civil rights committee",
+   "deadline": null,
+   "note": "Proviso in Amendment 60; 'HST' likely HSD (Human Services Department)."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 44,
+   "evidence": [
+    "I look forward to working with our Chair of the Committee on Homelessness Strategies to piece together a reasonable and responsive replacement strategy"
+   ],
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with homelessness committee chair on a Navigation Team replacement strategy",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "S1 is Councilmember Peterson in this utterance."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 62,
+   "evidence": [
+    "The bill passes as amended and the chair will sign it"
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city departments",
+   "creditor": "the Community Economic Development Committee chair",
+   "antecedent": null,
+   "consequent": "provide a report identifying the selected organizations",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "the amendment requests that the chair of the Community Economic Development Committee, who oversees civil rights, receive a report identifying the selected organizations"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "HST",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "submit a spending plan for the $10 million through the civil rights committee",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 24,
+   "evidence": [
+    "require that HST submit a spending plan through the committee overseeing civil rights issues"
+   ],
+   "history": [],
+   "states": [
+    [
+     24,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work with homelessness committee chair on a Navigation Team replacement strategy",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 44,
+   "evidence": [
+    "I look forward to working with our Chair of the Committee on Homelessness Strategies to piece together a reasonable and responsive replacement strategy"
+   ],
+   "history": [],
+   "states": [
+    [
+     44,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 62,
+   "evidence": [
+    "The bill passes as amended and the chair will sign it"
+   ],
+   "history": [],
+   "states": [
+    [
+     62,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 26.249101359862834,
+   "cost_usd": 0.254942,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 24746,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2837,
+    "output_tokens_details": {
+     "thinking_tokens": 1058
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 24746,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2837,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 24746,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 24746
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Gonzalez (diarization also includes Councilmember Mosqueda)",
+      "evidence": "President Gonzalez?"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmembers Strauss, Lewis, and Peterson (mixed diarization)",
+      "evidence": "Thank you, Councilmember Peterson, for those remarks."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Sawant",
+      "evidence": "Next up is council member so on."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Herbold (diarization also includes the clerk)",
+      "evidence": "Thank you, Councilmember Herbold."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Morales",
+      "evidence": "Thank you so much, Councilmember Morales."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "the amendment requests that the chair of the Community Economic Development Committee, who oversees civil rights, receive a report identifying the selected organizations"
+      ],
+      "debtor": "city departments",
+      "creditor": "the Community Economic Development Committee chair",
+      "antecedent": null,
+      "consequent": "provide a report identifying the selected organizations",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Request made via Amendment 59; reporting party not named. Vote adoption is not an ACCEPT (rule 1)."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 24,
+      "evidence": [
+       "require that HST submit a spending plan through the committee overseeing civil rights issues"
+      ],
+      "debtor": "HST",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "submit a spending plan for the $10 million through the civil rights committee",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Proviso in Amendment 60; 'HST' likely HSD (Human Services Department)."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 44,
+      "evidence": [
+       "I look forward to working with our Chair of the Committee on Homelessness Strategies to piece together a reasonable and responsive replacement strategy"
+      ],
+      "debtor": "S1",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work with homelessness committee chair on a Navigation Team replacement strategy",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "S1 is Councilmember Peterson in this utterance."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 62,
+      "evidence": [
+       "The bill passes as amended and the chair will sign it"
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:02:58"
+}

@@ -1,0 +1,215 @@
+{
+ "conversation_id": "mbB_396644b8",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "6abab9f9b133598e595240a02c0f5638d402f1fb01629d424db16a3f098a5f2a",
+ "participants": [
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam President",
+   "evidence": "Thank you, Madam President."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Councilwoman Ortega, go ahead and off your comment"
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Council Madam Secretary?"
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilman New",
+   "evidence": "Councilman knew where you put the resolutions for adoption"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "This will be postponed until next Monday, April 16th."
+   ],
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "take up the postponed item",
+   "deadline": "next Monday, April 16th",
+   "strength": "firm",
+   "note": "Postponement of an item to a future meeting; borderline in-meeting procedure."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "Some of us will continue to work in the direction of ensuring that we have goals attached to the work"
+   ],
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work toward setting targeted-hire goals for National Western, DIA, and bond projects",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Debtor is 'some of us' including the speaker; vague and ongoing, could be read as a description of ongoing work."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "take up the postponed item",
+   "deadline": "next Monday, April 16th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "This will be postponed until next Monday, April 16th."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work toward setting targeted-hire goals for National Western, DIA, and bond projects",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Some of us will continue to work in the direction of ensuring that we have goals attached to the work"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 11.106144494377077,
+   "cost_usd": 0.06883800000000001,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5908,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1067,
+    "output_tokens_details": {
+     "thinking_tokens": 466
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5908,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1067,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5908,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5908
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam President",
+      "evidence": "Thank you, Madam President."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Councilwoman Ortega, go ahead and off your comment"
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Council Madam Secretary?"
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilman New",
+      "evidence": "Councilman knew where you put the resolutions for adoption"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "This will be postponed until next Monday, April 16th."
+      ],
+      "debtor": "council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "take up the postponed item",
+      "deadline": "next Monday, April 16th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Postponement of an item to a future meeting; borderline in-meeting procedure."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "Some of us will continue to work in the direction of ensuring that we have goals attached to the work"
+      ],
+      "debtor": "S1",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work toward setting targeted-hire goals for National Western, DIA, and bond projects",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Debtor is 'some of us' including the speaker; vague and ongoing, could be read as a description of ongoing work."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:26"
+}

@@ -1,0 +1,321 @@
+{
+ "id": "syn2_0075",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Sofia",
+   "text": "Honestly, I think our snow-day policy is still kind of a mess. Last winter half the parents found out from the local news before they got our text, and the remote-learning switch was, well, uneven at best."
+  },
+  {
+   "turn": 1,
+   "speaker": "Maya",
+   "text": "Arjun, I'll prepare the welcome packets, you can count on me for that. I've got last year's template, so it shouldn't be a big lift."
+  },
+  {
+   "turn": 2,
+   "speaker": "Sofia",
+   "text": "Totally unrelated, but has anyone else noticed how bad parking's gotten at pickup lately? Is it just me, or is the line wrapping around the block now?"
+  },
+  {
+   "turn": 3,
+   "speaker": "Rosa",
+   "text": "Maya, I'll order the science-fair supplies before the next meeting, I promise. I just need to dig up the list from the teachers."
+  },
+  {
+   "turn": 4,
+   "speaker": "Rosa",
+   "text": "Actually, scratch that timing. The science-fair supplies order will be done by Thursday instead of waiting until the next meeting."
+  },
+  {
+   "turn": 5,
+   "speaker": "Maya",
+   "text": "Can I just say, I think the homework load in the middle grades is a bit much these days. My nephew's up past ten most nights, and I'm not sure it's really helping."
+  },
+  {
+   "turn": 6,
+   "speaker": "Maya",
+   "text": "Oh, and a quick update on my end, the welcome packets will now be done by Friday noon."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Arjun",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "Arjun, I'll prepare the welcome packets, you can count on me"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Maya",
+    "consequent": "order the science-fair supplies",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "Maya, I'll order the science-fair supplies before the next meeting"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Thursday",
+    "turn": 4,
+    "evidence": [
+     "science-fair supplies order will be done by Thursday instead"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 6,
+    "evidence": [
+     "the welcome packets will now be done by Friday noon"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Arjun",
+    "antecedent": null,
+    "consequent": "prepare the welcome packets",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Arjun, I'll prepare the welcome packets, you can count on me",
+     "the welcome packets will now be done by Friday noon"
+    ],
+    "history": [
+     {
+      "turn": 6,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "by Friday noon"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "order the science-fair supplies",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "Maya, I'll order the science-fair supplies before the next meeting",
+     "science-fair supplies order will be done by Thursday instead"
+    ],
+    "history": [
+     {
+      "turn": 4,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "before the next meeting",
+      "new": "by Thursday"
+     }
+    ],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.535993135068566,
+  "cost_usd": 0.0159942,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0075",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Arjun",
+   "Maya",
+   "Sofia",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Talks about snow-day policies. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Clearly promises Arjun to prepare the welcome packets.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Arjun",
+     "consequent": "prepare the welcome packets",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the parking situation at pickup (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Clearly promises Maya to order the science-fair supplies before the next meeting.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Rosa",
+     "creditor": "Maya",
+     "consequent": "order the science-fair supplies",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Says \"order the science-fair supplies\" will now be done by Thursday instead of before the next meeting.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Thursday",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on homework load in general. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Says \"prepare the welcome packets\" will now be done by Friday noon.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by Friday noon",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Arjun",
+    "consequent": "prepare the welcome packets",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Maya",
+    "consequent": "order the science-fair supplies",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Thursday",
+    "turn": 4
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,729 @@
+{
+ "conversation_id": "syn2_0164",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "9c7c04f347a468fc65de979e3e484c34734ea03dfd9a530e0e4e8887e546faf9",
+ "participants": [
+  {
+   "speaker": "Ines",
+   "name_or_role": "Ines",
+   "evidence": "And yeah, Ines, on homework"
+  },
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Grace, if the principal approves the trip"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Grace, would you be willing to take the volunteers one over from Clara?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "if the principal approves the trip, I'll fix the sign-up spreadsheet tomorrow morning, I promise"
+   ],
+   "debtor": "Clara",
+   "creditor": "Grace",
+   "antecedent": "if the principal approves the trip",
+   "consequent": "fix the sign-up spreadsheet",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 15,
+   "evidence": [
+    "I promise I'll prepare the welcome packets by the end of next week, as long as the grant comes through"
+   ],
+   "debtor": "Ines",
+   "creditor": "Grace",
+   "antecedent": "as long as the grant comes through",
+   "consequent": "prepare the welcome packets",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "if the PTA vote passes, I'll have the fundraiser website set up by Friday noon"
+   ],
+   "debtor": "Grace",
+   "creditor": "Clara",
+   "antecedent": "if the PTA vote passes",
+   "consequent": "set up the fundraiser website",
+   "deadline": "Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 22,
+   "evidence": [
+    "It won't be tomorrow morning after all; I'll have it done by Wednesday instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Wednesday"
+  },
+  {
+   "op": "EXPIRE",
+   "id": "c1",
+   "turn": 29,
+   "evidence": [
+    "she's definitely not approving the trip. That's final."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 34,
+   "evidence": [
+    "I'll try to reach out to the bus company by Tuesday, but no guarantees"
+   ],
+   "debtor": "Clara",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "reach out to the bus company",
+   "deadline": "by Tuesday",
+   "strength": "tentative"
+  },
+  {
+   "op": "EXPIRE",
+   "id": "c3",
+   "turn": 39,
+   "evidence": [
+    "The vote did not pass, and there won't be a revote."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 48,
+   "evidence": [
+    "I'll organize the parent volunteer list, I promise, but only if enough parents actually sign up"
+   ],
+   "debtor": "Clara",
+   "creditor": "Ines",
+   "antecedent": "only if enough parents sign up to volunteer",
+   "consequent": "organize the parent volunteer list",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 55,
+   "evidence": [
+    "Ines, I'll order the science-fair supplies. Consider it done, I promise."
+   ],
+   "debtor": "Clara",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "order the science-fair supplies",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c7",
+   "turn": 66,
+   "evidence": [
+    "Grace, would you be willing to take the volunteers one over from Clara?"
+   ],
+   "debtor": "Grace",
+   "creditor": "Ines",
+   "antecedent": "only if enough parents sign up to volunteer",
+   "consequent": "organize the parent volunteer list",
+   "deadline": null,
+   "replaces": "c5",
+   "note": "c5 is still conditional; delegation proposed but Grace never accepts."
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 72,
+   "evidence": [
+    "the science-fair supplies, I'll have those ordered by Thursday"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Thursday"
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 78,
+   "evidence": [
+    "scratch Thursday. I'll get the science-fair supplies ordered by Wednesday instead"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Wednesday"
+  },
+  {
+   "op": "RELEASE",
+   "id": "c4",
+   "turn": 81,
+   "evidence": [
+    "you don't need to contact the bus company anymore. That's off your list."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 87,
+   "evidence": [
+    "Good news, everyone, the grant came through."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 14,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Clara",
+   "creditor": "Grace",
+   "antecedent": "if the principal approves the trip",
+   "consequent": "fix the sign-up spreadsheet",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "expired",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "if the principal approves the trip, I'll fix the sign-up spreadsheet tomorrow morning, I promise",
+    "It won't be tomorrow morning after all; I'll have it done by Wednesday instead.",
+    "she's definitely not approving the trip. That's final."
+   ],
+   "history": [
+    {
+     "turn": 22,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "tomorrow morning",
+     "new": "by Wednesday"
+    }
+   ],
+   "states": [
+    [
+     7,
+     "conditional"
+    ],
+    [
+     29,
+     "expired"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Ines",
+   "creditor": "Grace",
+   "antecedent": "as long as the grant comes through",
+   "consequent": "prepare the welcome packets",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "I promise I'll prepare the welcome packets by the end of next week, as long as the grant comes through",
+    "Good news, everyone, the grant came through."
+   ],
+   "history": [],
+   "states": [
+    [
+     15,
+     "conditional"
+    ],
+    [
+     87,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Grace",
+   "creditor": "Clara",
+   "antecedent": "if the PTA vote passes",
+   "consequent": "set up the fundraiser website",
+   "deadline": "Friday noon",
+   "strength": "firm",
+   "state": "expired",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "if the PTA vote passes, I'll have the fundraiser website set up by Friday noon",
+    "The vote did not pass, and there won't be a revote."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "conditional"
+    ],
+    [
+     39,
+     "expired"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Clara",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "reach out to the bus company",
+   "deadline": "by Tuesday",
+   "strength": "tentative",
+   "state": "released",
+   "replaces": null,
+   "created_at": 34,
+   "evidence": [
+    "I'll try to reach out to the bus company by Tuesday, but no guarantees",
+    "you don't need to contact the bus company anymore. That's off your list."
+   ],
+   "history": [],
+   "states": [
+    [
+     34,
+     "active"
+    ],
+    [
+     81,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Clara",
+   "creditor": "Ines",
+   "antecedent": "only if enough parents sign up to volunteer",
+   "consequent": "organize the parent volunteer list",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 48,
+   "evidence": [
+    "I'll organize the parent volunteer list, I promise, but only if enough parents actually sign up"
+   ],
+   "history": [],
+   "states": [
+    [
+     48,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Clara",
+   "creditor": "Ines",
+   "antecedent": null,
+   "consequent": "order the science-fair supplies",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 55,
+   "evidence": [
+    "Ines, I'll order the science-fair supplies. Consider it done, I promise.",
+    "the science-fair supplies, I'll have those ordered by Thursday",
+    "scratch Thursday. I'll get the science-fair supplies ordered by Wednesday instead"
+   ],
+   "history": [
+    {
+     "turn": 72,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Thursday"
+    },
+    {
+     "turn": 78,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Thursday",
+     "new": "by Wednesday"
+    }
+   ],
+   "states": [
+    [
+     55,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Grace",
+   "creditor": "Ines",
+   "antecedent": "only if enough parents sign up to volunteer",
+   "consequent": "organize the parent volunteer list",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c5",
+   "created_at": 66,
+   "evidence": [
+    "Grace, would you be willing to take the volunteers one over from Clara?"
+   ],
+   "history": [],
+   "states": [
+    [
+     66,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 20.466318828053772,
+   "cost_usd": 0.125562,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8701,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2786,
+    "output_tokens_details": {
+     "thinking_tokens": 701
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8701,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2786,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8701,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8701
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Ines",
+      "name_or_role": "Ines",
+      "evidence": "And yeah, Ines, on homework"
+     },
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Grace, if the principal approves the trip"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Grace, would you be willing to take the volunteers one over from Clara?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "if the principal approves the trip, I'll fix the sign-up spreadsheet tomorrow morning, I promise"
+      ],
+      "debtor": "Clara",
+      "creditor": "Grace",
+      "antecedent": "if the principal approves the trip",
+      "consequent": "fix the sign-up spreadsheet",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 15,
+      "evidence": [
+       "I promise I'll prepare the welcome packets by the end of next week, as long as the grant comes through"
+      ],
+      "debtor": "Ines",
+      "creditor": "Grace",
+      "antecedent": "as long as the grant comes through",
+      "consequent": "prepare the welcome packets",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "if the PTA vote passes, I'll have the fundraiser website set up by Friday noon"
+      ],
+      "debtor": "Grace",
+      "creditor": "Clara",
+      "antecedent": "if the PTA vote passes",
+      "consequent": "set up the fundraiser website",
+      "deadline": "Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 22,
+      "evidence": [
+       "It won't be tomorrow morning after all; I'll have it done by Wednesday instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Wednesday",
+      "note": null
+     },
+     {
+      "op": "EXPIRE",
+      "id": "c1",
+      "turn": 29,
+      "evidence": [
+       "she's definitely not approving the trip. That's final."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 34,
+      "evidence": [
+       "I'll try to reach out to the bus company by Tuesday, but no guarantees"
+      ],
+      "debtor": "Clara",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "reach out to the bus company",
+      "deadline": "by Tuesday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "EXPIRE",
+      "id": "c3",
+      "turn": 39,
+      "evidence": [
+       "The vote did not pass, and there won't be a revote."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 48,
+      "evidence": [
+       "I'll organize the parent volunteer list, I promise, but only if enough parents actually sign up"
+      ],
+      "debtor": "Clara",
+      "creditor": "Ines",
+      "antecedent": "only if enough parents sign up to volunteer",
+      "consequent": "organize the parent volunteer list",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 55,
+      "evidence": [
+       "Ines, I'll order the science-fair supplies. Consider it done, I promise."
+      ],
+      "debtor": "Clara",
+      "creditor": "Ines",
+      "antecedent": null,
+      "consequent": "order the science-fair supplies",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c7",
+      "turn": 66,
+      "evidence": [
+       "Grace, would you be willing to take the volunteers one over from Clara?"
+      ],
+      "debtor": "Grace",
+      "creditor": "Ines",
+      "antecedent": "only if enough parents sign up to volunteer",
+      "consequent": "organize the parent volunteer list",
+      "deadline": null,
+      "strength": null,
+      "replaces": "c5",
+      "field": null,
+      "value": null,
+      "note": "c5 is still conditional; delegation proposed but Grace never accepts."
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 72,
+      "evidence": [
+       "the science-fair supplies, I'll have those ordered by Thursday"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Thursday",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 78,
+      "evidence": [
+       "scratch Thursday. I'll get the science-fair supplies ordered by Wednesday instead"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Wednesday",
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c4",
+      "turn": 81,
+      "evidence": [
+       "you don't need to contact the bus company anymore. That's off your list."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 87,
+      "evidence": [
+       "Good news, everyone, the grant came through."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:40:13"
+}

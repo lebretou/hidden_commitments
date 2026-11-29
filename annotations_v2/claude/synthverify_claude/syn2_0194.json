@@ -1,0 +1,767 @@
+{
+ "conversation_id": "syn2_0194",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "ecb11cb31de48949a91271a4d3aa343eb0bb568bf4ca469ac0978dd43a388973",
+ "participants": [
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Okay Kenji, yes — I'll take care of the speakers and mics"
+  },
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, could you arrange the sound system by Friday noon?"
+  },
+  {
+   "speaker": "Clara",
+   "name_or_role": "Clara",
+   "evidence": "Clara, I'll order the food by Tuesday."
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas, thanks for the permit offer"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "Clara, I'll order the food by Tuesday. You can count on me for that."
+   ],
+   "debtor": "Tomas",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "by Tuesday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "I'll try to round up some volunteers for setup, but I can't promise anything"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "round up volunteers for setup",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "OFFER",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "Hana, if you'd like, I could apply for the street-closure permit before the next meeting."
+   ],
+   "debtor": "Tomas",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "before the next meeting",
+   "strength": "tentative"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 25,
+   "evidence": [
+    "Oh, and the setup helpers? That's done now — we've got enough people."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 31,
+   "evidence": [
+    "Hana, I'll organize the raffle prizes — but only if the hall is still available."
+   ],
+   "debtor": "Clara",
+   "creditor": "Hana",
+   "antecedent": "if the hall is still available",
+   "consequent": "organize the raffle prizes",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 35,
+   "evidence": [
+    "Hana, could you arrange the sound system by Friday noon?"
+   ],
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "by Friday noon"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 41,
+   "evidence": [
+    "Okay Kenji, yes — I'll take care of the speakers and mics by Friday noon."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c5",
+   "turn": 46,
+   "evidence": [
+    "I'll have those sorted by the end of next week instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 49,
+   "evidence": [
+    "By the way, the food's ordered — that one's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DECLINE",
+   "id": "c3",
+   "turn": 60,
+   "evidence": [
+    "Tomas, thanks for the permit offer, but I'm going to say no to that one"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 63,
+   "evidence": [
+    "Kenji, I'll contact the local band — but only if the sponsor confirms funding."
+   ],
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": "if the sponsor confirms funding",
+   "consequent": "contact the local band",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 69,
+   "evidence": [
+    "Update on the raffle — I'll now have that done before the next meeting."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before the next meeting"
+  },
+  {
+   "op": "DETACH",
+   "id": "c6",
+   "turn": 79,
+   "evidence": [
+    "Oh, good news — the sponsor confirmed the funding this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c6",
+   "turn": 84,
+   "evidence": [
+    "I'm going to back out of that. I won't be reaching out to them after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c7",
+   "turn": 99,
+   "evidence": [
+    "Kenji, could you take over the raffle from Clara, for before the next meeting?"
+   ],
+   "debtor": "Kenji",
+   "creditor": "Hana",
+   "antecedent": "if the hall is still available",
+   "consequent": "organize the raffle prizes",
+   "deadline": "before the next meeting",
+   "replaces": "c4",
+   "note": "c4 is still conditional (hall availability never confirmed), so the validator may reject DELEGATE here; the event clearly happens."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 15,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Tomas",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "order the food",
+   "deadline": "by Tuesday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Clara, I'll order the food by Tuesday. You can count on me for that.",
+    "By the way, the food's ordered — that one's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ],
+    [
+     49,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Tomas",
+   "creditor": "Clara",
+   "antecedent": null,
+   "consequent": "round up volunteers for setup",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "I'll try to round up some volunteers for setup, but I can't promise anything",
+    "Oh, and the setup helpers? That's done now — we've got enough people."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "active"
+    ],
+    [
+     25,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Tomas",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "apply for the street-closure permit",
+   "deadline": "before the next meeting",
+   "strength": "tentative",
+   "state": "declined",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "Hana, if you'd like, I could apply for the street-closure permit before the next meeting.",
+    "Tomas, thanks for the permit offer, but I'm going to say no to that one"
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "offered"
+    ],
+    [
+     60,
+     "declined"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Clara",
+   "creditor": "Hana",
+   "antecedent": "if the hall is still available",
+   "consequent": "organize the raffle prizes",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 31,
+   "evidence": [
+    "Hana, I'll organize the raffle prizes — but only if the hall is still available.",
+    "Update on the raffle — I'll now have that done before the next meeting."
+   ],
+   "history": [
+    {
+     "turn": 69,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "before the next meeting"
+    }
+   ],
+   "states": [
+    [
+     31,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 35,
+   "evidence": [
+    "Hana, could you arrange the sound system by Friday noon?",
+    "Okay Kenji, yes — I'll take care of the speakers and mics by Friday noon.",
+    "I'll have those sorted by the end of next week instead."
+   ],
+   "history": [
+    {
+     "turn": 46,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Friday noon",
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     35,
+     "requested"
+    ],
+    [
+     41,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Hana",
+   "creditor": "Kenji",
+   "antecedent": "if the sponsor confirms funding",
+   "consequent": "contact the local band",
+   "deadline": null,
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 63,
+   "evidence": [
+    "Kenji, I'll contact the local band — but only if the sponsor confirms funding.",
+    "Oh, good news — the sponsor confirmed the funding this morning.",
+    "I'm going to back out of that. I won't be reaching out to them after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     63,
+     "conditional"
+    ],
+    [
+     79,
+     "active"
+    ],
+    [
+     84,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Kenji",
+   "creditor": "Hana",
+   "antecedent": "if the hall is still available",
+   "consequent": "organize the raffle prizes",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": "c4",
+   "created_at": 99,
+   "evidence": [
+    "Kenji, could you take over the raffle from Clara, for before the next meeting?"
+   ],
+   "history": [],
+   "states": [
+    [
+     99,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 22.40876454906538,
+   "cost_usd": 0.12699,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8677,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2867,
+    "output_tokens_details": {
+     "thinking_tokens": 649
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8677,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2867,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8677,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8677
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Okay Kenji, yes — I'll take care of the speakers and mics"
+     },
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, could you arrange the sound system by Friday noon?"
+     },
+     {
+      "speaker": "Clara",
+      "name_or_role": "Clara",
+      "evidence": "Clara, I'll order the food by Tuesday."
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas, thanks for the permit offer"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "Clara, I'll order the food by Tuesday. You can count on me for that."
+      ],
+      "debtor": "Tomas",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "order the food",
+      "deadline": "by Tuesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "I'll try to round up some volunteers for setup, but I can't promise anything"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Clara",
+      "antecedent": null,
+      "consequent": "round up volunteers for setup",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "Hana, if you'd like, I could apply for the street-closure permit before the next meeting."
+      ],
+      "debtor": "Tomas",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "apply for the street-closure permit",
+      "deadline": "before the next meeting",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 25,
+      "evidence": [
+       "Oh, and the setup helpers? That's done now — we've got enough people."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 31,
+      "evidence": [
+       "Hana, I'll organize the raffle prizes — but only if the hall is still available."
+      ],
+      "debtor": "Clara",
+      "creditor": "Hana",
+      "antecedent": "if the hall is still available",
+      "consequent": "organize the raffle prizes",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 35,
+      "evidence": [
+       "Hana, could you arrange the sound system by Friday noon?"
+      ],
+      "debtor": "Hana",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": "by Friday noon",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 41,
+      "evidence": [
+       "Okay Kenji, yes — I'll take care of the speakers and mics by Friday noon."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c5",
+      "turn": 46,
+      "evidence": [
+       "I'll have those sorted by the end of next week instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 49,
+      "evidence": [
+       "By the way, the food's ordered — that one's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DECLINE",
+      "id": "c3",
+      "turn": 60,
+      "evidence": [
+       "Tomas, thanks for the permit offer, but I'm going to say no to that one"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 63,
+      "evidence": [
+       "Kenji, I'll contact the local band — but only if the sponsor confirms funding."
+      ],
+      "debtor": "Hana",
+      "creditor": "Kenji",
+      "antecedent": "if the sponsor confirms funding",
+      "consequent": "contact the local band",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 69,
+      "evidence": [
+       "Update on the raffle — I'll now have that done before the next meeting."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before the next meeting",
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c6",
+      "turn": 79,
+      "evidence": [
+       "Oh, good news — the sponsor confirmed the funding this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c6",
+      "turn": 84,
+      "evidence": [
+       "I'm going to back out of that. I won't be reaching out to them after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c7",
+      "turn": 99,
+      "evidence": [
+       "Kenji, could you take over the raffle from Clara, for before the next meeting?"
+      ],
+      "debtor": "Kenji",
+      "creditor": "Hana",
+      "antecedent": "if the hall is still available",
+      "consequent": "organize the raffle prizes",
+      "deadline": "before the next meeting",
+      "strength": null,
+      "replaces": "c4",
+      "field": null,
+      "value": null,
+      "note": "c4 is still conditional (hall availability never confirmed), so the validator may reject DELEGATE here; the event clearly happens."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:41:31"
+}

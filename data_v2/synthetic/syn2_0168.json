@@ -1,0 +1,430 @@
+{
+ "id": "syn2_0168",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Maya",
+   "text": "Before I forget, Hana, could you send the reimbursement forms by the end of next week? Finance keeps pinging me about them."
+  },
+  {
+   "turn": 1,
+   "speaker": "Lena",
+   "text": "Unrelated, but the new interns seem to be finding their feet. I saw two of them eating lunch with the systems group yesterday, which is a good sign."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "Oh, and Hana, about the rebuttal: I'll write the paragraph on baselines by Thursday, but only if the new dataset actually arrives. Without it I don't have anything new to say."
+  },
+  {
+   "turn": 3,
+   "speaker": "Hana",
+   "text": "Yeah, about that. I heard back this morning, and the new dataset definitely isn't coming. They pulled the release completely."
+  },
+  {
+   "turn": 4,
+   "speaker": "Hana",
+   "text": "Lena, how are the interns doing overall? Is anyone struggling with the cluster setup?"
+  },
+  {
+   "turn": 5,
+   "speaker": "Hana",
+   "text": "And Maya, sorry, but I can't take on the reimbursement forms. My plate's too full right now, so I'll have to pass on that one."
+  },
+  {
+   "turn": 6,
+   "speaker": "Lena",
+   "text": "Rosa, could you rerun the ablation experiments by Tuesday? I'd like fresh numbers before we finalize the tables."
+  },
+  {
+   "turn": 7,
+   "speaker": "Lena",
+   "text": "Hmm, fair enough, Hana. Oh, did anyone see that preprint on sparse attention routing that went up last night? Their results looked surprisingly strong."
+  },
+  {
+   "turn": 8,
+   "speaker": "Lena",
+   "text": "Honestly, I think the interns are settling in faster than last year's group. They ask good questions and they don't wait too long before speaking up."
+  },
+  {
+   "turn": 9,
+   "speaker": "Rosa",
+   "text": "About the ablations, Tuesday won't work, so I'll have the reruns done by the end of next week instead."
+  },
+  {
+   "turn": 10,
+   "speaker": "Rosa",
+   "text": "Speaking of the interns, do they like the desk spots by the window, or is it too cold over there?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Maya",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 0,
+    "evidence": [
+     "could you send the reimbursement forms by the end of next week"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Hana",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll write the paragraph on baselines by Thursday, but only if the new dataset actually arrives"
+    ]
+   },
+   {
+    "op": "EXPIRE",
+    "id": "c1",
+    "turn": 3,
+    "evidence": [
+     "the new dataset definitely isn't coming"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c3",
+    "turn": 5,
+    "evidence": [
+     "I can't take on the reimbursement forms"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Lena",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 6,
+    "evidence": [
+     "Rosa, could you rerun the ablation experiments by Tuesday?"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 9,
+    "evidence": [
+     "I'll have the reruns done by the end of next week instead"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Hana",
+    "antecedent": "the new dataset arrives",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "expired",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll write the paragraph on baselines by Thursday, but only if the new dataset actually arrives",
+     "the new dataset definitely isn't coming"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "conditional"
+     ],
+     [
+      3,
+      "expired"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "rerun the ablation experiments",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "requested",
+    "replaces": null,
+    "created_at": 6,
+    "evidence": [
+     "Rosa, could you rerun the ablation experiments by Tuesday?",
+     "I'll have the reruns done by the end of next week instead"
+    ],
+    "history": [
+     {
+      "turn": 9,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Tuesday",
+      "new": "by the end of next week"
+     }
+    ],
+    "states": [
+     [
+      6,
+      "requested"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "send the reimbursement forms",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "could you send the reimbursement forms by the end of next week",
+     "I can't take on the reimbursement forms"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      5,
+      "declined"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.79180529806763,
+  "cost_usd": 0.0299858,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0168",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Hana",
+   "Lena",
+   "Maya",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Asks Hana to send the reimbursement forms by the end of next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c3",
+     "debtor": "Hana",
+     "creditor": "Maya",
+     "consequent": "send the reimbursement forms",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Talks about how the new interns are settling in. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Promises Hana to write the rebuttal paragraph on baselines by Thursday, but only if the new dataset arrives.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Hana",
+     "consequent": "write the rebuttal paragraph on baselines",
+     "antecedent": "the new dataset arrives",
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Reports that it is now certain that it will NOT be the case that the new dataset arrives (do not mention the task).",
+    "op": {
+     "op": "EXPIRE",
+     "id": "c1",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the new interns are settling in (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Declines \"send the reimbursement forms\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c3",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Lena",
+    "kind": "EVENT",
+    "spec": "Asks Rosa to rerun the ablation experiments by Tuesday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Rosa",
+     "creditor": "Lena",
+     "consequent": "rerun the ablation experiments",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an interesting new preprint. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Lena",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on how the new interns are settling in. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Says \"rerun the ablation experiments\" will now be done by the end of next week instead of by Tuesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by the end of next week",
+     "turn": 9
+    },
+    "turn": 9
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the new interns are settling in (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 10
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Maya",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Hana",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": "the new dataset arrives",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "EXPIRE",
+    "id": "c1",
+    "turn": 3
+   },
+   {
+    "op": "DECLINE",
+    "id": "c3",
+    "turn": 5
+   },
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Lena",
+    "consequent": "rerun the ablation experiments",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 6
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 9
+   }
+  ]
+ }
+}

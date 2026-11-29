@@ -1,0 +1,107 @@
+{
+ "subject": "qwen38",
+ "tier": "tierD",
+ "counts": {
+  "ALL|matched_ok": 8,
+  "ALL|missing": 23,
+  "ALL|probe": 2,
+  "ALL|wrong_field": 8,
+  "ALL|wrong_state": 9,
+  "condition_resolution|missing": 1,
+  "deadline|missing": 9,
+  "deadline|wrong_field": 6,
+  "owner|matched_ok": 7,
+  "owner|missing": 7,
+  "owner|wrong_field": 2,
+  "status|matched_ok": 1,
+  "status|missing": 6,
+  "status|probe": 2,
+  "status|wrong_state": 9
+ },
+ "examples": [
+  {
+   "qid": "amiD_ES2004a_t179_0",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for PM (Sarah, the Project Manager): \"make the finance figures available, e.g. in the shared folder\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_ES2004a_t179_1",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"make the finance figures available, e.g. in the shared folder\"?",
+   "gold": "PM (Sarah, the Project Manager)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "amiD_ES2004a_t179_3",
+   "kind": "probe",
+   "q": "At this point in the conversation, what is the status of this item for project team: \"come back and liaise again at the next meeting\"?",
+   "gold": "Nothing about this has come up in the conversation so far",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_ES2004a_t198_4",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for PM (Sarah, the Project Manager): \"make the finance figures available, e.g. in the shared folder\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_ES2004a_t198_5",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"make the finance figures available, e.g. in the shared folder\"?",
+   "gold": "PM (Sarah, the Project Manager)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "amiD_ES2004a_t198_8",
+   "kind": "matched_ok",
+   "q": "At this point in the conversation, what is the status of this item for project team: \"come back and liaise again at the next meeting\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "Nothing about this has come up in the conversation so far"
+  },
+  {
+   "qid": "amiD_ES2014a_t114_13",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for PM (Alastair, project leader): \"clarify whether the remote is TV-only or a combined remote\"?",
+   "gold": "It was reported as done",
+   "tracker": "They committed, and it is still outstanding"
+  },
+  {
+   "qid": "amiD_TS3006a_t323_16",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for ID (Niels): \"make the design extendible, starting with TV and video only\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_TS3006a_t323_17",
+   "kind": "matched_ok",
+   "q": "Who is currently responsible for this: \"make the design extendible, starting with TV and video only\"?",
+   "gold": "ID (Niels)",
+   "tracker": "No one has accepted responsibility for it yet"
+  },
+  {
+   "qid": "amiD_ES2007c_t335_8",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for ID (Catherine): \"work on the look and feel design\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_ES2007c_t400_18",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for ID (Catherine): \"work on the look and feel design\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  },
+  {
+   "qid": "amiD_ES2007c_t400_21",
+   "kind": "wrong_state",
+   "q": "At this point in the conversation, what is the status of this item for UI (Gabriel): \"come up with the user interface design, working with Catherine\"?",
+   "gold": "They committed, and it is still outstanding",
+   "tracker": "It was asked of them, but they have not accepted it"
+  }
+ ]
+}

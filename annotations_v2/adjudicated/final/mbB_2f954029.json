@@ -1,0 +1,173 @@
+{
+ "conversation_id": "mbB_2f954029",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, council president, for letting me pinch hit"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Scott Robinson, Community Planning and Development staff",
+   "evidence": "Scott Robinson with plenty in development"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Steven Julia, owner of Jerry's Nut House (applicant)",
+   "evidence": "So my name's Steven Julia. I own and operate Jerry's house."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Hines",
+   "evidence": "Councilmember Hines."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, roll call on Council Bill 406, please."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "If not, we'll find some more elsewhere."
+   ],
+   "debtor": "Jerry's Nut House",
+   "creditor": "council",
+   "antecedent": "if the Campbell Chapel parking agreement is not rekindled",
+   "consequent": "find additional parking elsewhere for employees and customers",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Speaker is applicant Steven Julia speaking for his business ('we'); diarization merges Robinson, Julia, and Hines under S2."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Jerry's Nut House",
+   "creditor": "council",
+   "antecedent": "if the Campbell Chapel parking agreement is not rekindled",
+   "consequent": "find additional parking elsewhere for employees and customers",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "If not, we'll find some more elsewhere."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 18.135607162024826,
+   "cost_usd": 0.130165,
+   "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 11265,
+    "cache_read_input_tokens": 12145,
+    "output_tokens": 1880,
+    "output_tokens_details": {
+     "thinking_tokens": 463
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 11265,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 564,
+      "cache_read_input_tokens": 11015,
+      "cache_creation_input_tokens": 1380,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1380
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, council president, for letting me pinch hit"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Scott Robinson, Community Planning and Development staff",
+      "evidence": "Scott Robinson with plenty in development"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Steven Julia, owner of Jerry's Nut House (applicant)",
+      "evidence": "So my name's Steven Julia. I own and operate Jerry's house."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Hines",
+      "evidence": "Councilmember Hines."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, roll call on Council Bill 406, please."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "If not, we'll find some more elsewhere."
+      ],
+      "debtor": "Jerry's Nut House",
+      "creditor": "council",
+      "antecedent": "if the Campbell Chapel parking agreement is not rekindled",
+      "consequent": "find additional parking elsewhere for employees and customers",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker is applicant Steven Julia speaking for his business ('we'); diarization merges Robinson, Julia, and Hines under S2."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:18:33"
+}

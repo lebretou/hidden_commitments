@@ -1,0 +1,359 @@
+{
+ "id": "syn2_0177",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Before we start, did anyone see that story about the big chip merger falling through? I honestly can't tell if it's a huge deal or just headline noise."
+  },
+  {
+   "turn": 1,
+   "speaker": "Nadia",
+   "text": "Ha, no idea, Jonah. Okay, let's get going. Omar, could you triage the open support tickets? The queue's been piling up."
+  },
+  {
+   "turn": 2,
+   "speaker": "Marcus",
+   "text": "Side thought, it'd be nice if the load test got run at some point. Not urgent, just something that's been floating around in my head."
+  },
+  {
+   "turn": 3,
+   "speaker": "Omar",
+   "text": "Jonah, I know you were worried about who can get into what. I'll audit the access permissions for you, I promise."
+  },
+  {
+   "turn": 4,
+   "speaker": "Omar",
+   "text": "And Nadia, yes, I'll take the support tickets too. I'll triage them."
+  },
+  {
+   "turn": 5,
+   "speaker": "Omar",
+   "text": "Funny thing, actually. One customer last week wrote in three times about the same button, and every time the message got nicer. Last one ended with a smiley face."
+  },
+  {
+   "turn": 6,
+   "speaker": "Omar",
+   "text": "Quick update on the permissions audit: realistically I'll have it done by the end of the month, not sooner."
+  },
+  {
+   "turn": 7,
+   "speaker": "Jonah",
+   "text": "Ha, that's a pretty patient customer. On last sprint, we closed twenty-three story points, and cycle time came down to about four days, which is a nice improvement."
+  },
+  {
+   "turn": 8,
+   "speaker": "Omar",
+   "text": "Oh, and before I forget, the support tickets are all triaged now. That's done."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   },
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Nadia",
+    "consequent": "triage the open support tickets",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1,
+    "evidence": [
+     "Omar, could you triage the open support tickets?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "consequent": "audit the access permissions",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll audit the access permissions for you, I promise."
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4,
+    "evidence": [
+     "yes, I'll take the support tickets too. I'll triage them"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of the month",
+    "turn": 6,
+    "evidence": [
+     "permissions audit: realistically I'll have it done by the end of the month"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 8,
+    "evidence": [
+     "the support tickets are all triaged now. That's done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Nadia",
+    "antecedent": null,
+    "consequent": "triage the open support tickets",
+    "deadline": null,
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Omar, could you triage the open support tickets?",
+     "yes, I'll take the support tickets too. I'll triage them",
+     "the support tickets are all triaged now. That's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      4,
+      "active"
+     ],
+     [
+      8,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "audit the access permissions",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll audit the access permissions for you, I promise.",
+     "permissions audit: realistically I'll have it done by the end of the month"
+    ],
+    "history": [
+     {
+      "turn": 6,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "by the end of the month"
+     }
+    ],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.06682941922918,
+  "cost_usd": 0.024901799999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0177",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Nadia",
+   "Arjun",
+   "Marcus",
+   "Omar",
+   "Jonah"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about an industry news story (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Asks Omar to triage the open support tickets. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Omar",
+     "creditor": "Nadia",
+     "consequent": "triage the open support tickets",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could run the load test someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Clearly promises Jonah to audit the access permissions.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Omar",
+     "creditor": "Jonah",
+     "consequent": "audit the access permissions",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"triage the open support tickets\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Omar",
+    "kind": "FILLER",
+    "spec": "Talks about a customer anecdote. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Says \"audit the access permissions\" will now be done by the end of the month.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by the end of the month",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions metrics from the last sprint. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Reports that \"triage the open support tickets\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c1",
+     "turn": 8
+    },
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Omar",
+    "creditor": "Nadia",
+    "consequent": "triage the open support tickets",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Jonah",
+    "consequent": "audit the access permissions",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 4
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by the end of the month",
+    "turn": 6
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c1",
+    "turn": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "conversation_id": "mbB_f3a6fd6f",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Madam President (council president)",
+   "evidence": "Yes, Madam President, I move that council resolution 21.0386 be adopted."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Herndon",
+   "evidence": "Councilmember Herndon. Would you please put Council Resolution 386 on the floor for adoption?"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember CdeBaca",
+   "evidence": "Thank you, Councilmember CdeBaca."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam Secretary, roll call."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 26,
+   "evidence": [
+    "I'll save comments for final consideration."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "give comments on Council Bill 21-351 at final consideration",
+   "deadline": "final consideration",
+   "strength": "firm",
+   "note": "Spoken by Councilmember Torres; diarization merged into S0's turn."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 26,
+   "evidence": [
+    "next week we will have staff from Denver Parks and Recreation, as well as Jerry Smith",
+    "available for any questions that you might have."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "have Parks and Recreation staff and Jerry Smith available for questions on Bill 351",
+   "deadline": "next week",
+   "strength": "firm",
+   "note": "Spoken by Councilmember Torres; diarization merged into S0's turn. X's 'ordered published' REQUEST dropped as in-meeting procedure."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "give comments on Council Bill 21-351 at final consideration",
+   "deadline": "final consideration",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 26,
+   "evidence": [
+    "I'll save comments for final consideration."
+   ],
+   "history": [],
+   "states": [
+    [
+     26,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "have Parks and Recreation staff and Jerry Smith available for questions on Bill 351",
+   "deadline": "next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 26,
+   "evidence": [
+    "next week we will have staff from Denver Parks and Recreation, as well as Jerry Smith",
+    "available for any questions that you might have."
+   ],
+   "history": [],
+   "states": [
+    [
+     26,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 14.46065642638132,
+   "cost_usd": 0.09145,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7697,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1482,
+    "output_tokens_details": {
+     "thinking_tokens": 446
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7697,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1482,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 7697,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7697
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Madam President (council president)",
+      "evidence": "Yes, Madam President, I move that council resolution 21.0386 be adopted."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Herndon",
+      "evidence": "Councilmember Herndon. Would you please put Council Resolution 386 on the floor for adoption?"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember CdeBaca",
+      "evidence": "Thank you, Councilmember CdeBaca."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam Secretary, roll call."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 26,
+      "evidence": [
+       "I'll save comments for final consideration."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "give comments on Council Bill 21-351 at final consideration",
+      "deadline": "final consideration",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Spoken by Councilmember Torres; diarization merged into S0's turn."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 26,
+      "evidence": [
+       "next week we will have staff from Denver Parks and Recreation, as well as Jerry Smith",
+       "available for any questions that you might have."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "have Parks and Recreation staff and Jerry Smith available for questions on Bill 351",
+      "deadline": "next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Spoken by Councilmember Torres; diarization merged into S0's turn. X's 'ordered published' REQUEST dropped as in-meeting procedure."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:20"
+}

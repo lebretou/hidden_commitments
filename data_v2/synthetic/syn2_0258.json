@@ -1,0 +1,398 @@
+{
+ "id": "syn2_0258",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Yuki",
+   "text": "Malik, could you fix the tokenizer bug by the end of the month? It's starting to mess with a couple of the downstream evals."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ben",
+   "text": "Oh, and Yuki, I'll write the rebuttal paragraph on baselines. You'll have it from me by Thursday, promise."
+  },
+  {
+   "turn": 2,
+   "speaker": "Malik",
+   "text": "Yeah, sure, I'll fix the tokenizer bug. I think I already have a rough idea where it's coming from."
+  },
+  {
+   "turn": 3,
+   "speaker": "Marcus",
+   "text": "Totally unrelated, but has anyone looked at flights for the conference yet? Prices to Vancouver seem to jump every time I refresh, and the hotel block is apparently pretty far from the venue."
+  },
+  {
+   "turn": 4,
+   "speaker": "Ben",
+   "text": "Actually, hang on. Marcus, would you be able to take over the rebuttal paragraph on baselines from me? My week just got a lot more crowded than I thought."
+  },
+  {
+   "turn": 5,
+   "speaker": "Marcus",
+   "text": "Yeah, okay, I can take over the rebuttal paragraph on baselines from you, Ben. No problem."
+  },
+  {
+   "turn": 6,
+   "speaker": "Yuki",
+   "text": "By the way, I kept thinking about last week's reading group paper. I liked the idea, but honestly the ablations felt kind of thin to me, especially for how strong the claims were."
+  },
+  {
+   "turn": 7,
+   "speaker": "Malik",
+   "text": "Quick update on the tokenizer bug: rather than the end of the month, I'll now have it fixed early next week."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Yuki",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 0,
+    "evidence": [
+     "could you fix the tokenizer bug by the end of the month?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Yuki",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll write the rebuttal paragraph on baselines. You'll have it from me by Thursday"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 2,
+    "evidence": [
+     "Yeah, sure, I'll fix the tokenizer bug."
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Marcus",
+    "turn": 4,
+    "evidence": [
+     "Marcus, would you be able to take over the rebuttal paragraph on baselines from me?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 5,
+    "evidence": [
+     "I can take over the rebuttal paragraph on baselines from you, Ben."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 7,
+    "evidence": [
+     "rather than the end of the month, I'll now have it fixed early next week"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": "early next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "could you fix the tokenizer bug by the end of the month?",
+     "Yeah, sure, I'll fix the tokenizer bug.",
+     "rather than the end of the month, I'll now have it fixed early next week"
+    ],
+    "history": [
+     {
+      "turn": 7,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by the end of the month",
+      "new": "early next week"
+     }
+    ],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      2,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "write the rebuttal paragraph on baselines",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll write the rebuttal paragraph on baselines. You'll have it from me by Thursday"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ],
+     [
+      5,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Marcus",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "write the rebuttal paragraph on baselines",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c2",
+    "created_at": 4,
+    "evidence": [
+     "Marcus, would you be able to take over the rebuttal paragraph on baselines from me?",
+     "I can take over the rebuttal paragraph on baselines from you, Ben."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.425358777865767,
+  "cost_usd": 0.0256658,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0258",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Rosa",
+   "Malik",
+   "Marcus",
+   "Yuki",
+   "Ben"
+  ],
+  "specs": [
+   {
+    "speaker": "Yuki",
+    "kind": "EVENT",
+    "spec": "Asks Malik to fix the tokenizer bug by the end of the month. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Malik",
+     "creditor": "Yuki",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Clearly promises Yuki to write the rebuttal paragraph on baselines by Thursday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Ben",
+     "creditor": "Yuki",
+     "consequent": "write the rebuttal paragraph on baselines",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"fix the tokenizer bug\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Talks about conference travel logistics. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Asks Marcus to take over \"write the rebuttal paragraph on baselines\" from Ben. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c2",
+     "debtor": "Marcus",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"write the rebuttal paragraph on baselines\" from Ben.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Yuki",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on last week's reading group paper. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Says \"fix the tokenizer bug\" will now be done early next week instead of by the end of the month.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "early next week",
+     "turn": 7
+    },
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Malik",
+    "creditor": "Yuki",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Ben",
+    "creditor": "Yuki",
+    "consequent": "write the rebuttal paragraph on baselines",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 2
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c2",
+    "debtor": "Marcus",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 5
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "early next week",
+    "turn": 7
+   }
+  ]
+ }
+}

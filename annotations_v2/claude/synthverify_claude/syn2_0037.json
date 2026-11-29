@@ -1,0 +1,425 @@
+{
+ "conversation_id": "syn2_0037",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "d5f0bd978a2cbf1af3cab71d388fdaa61f5135af49aa1691fd0180cb2fb861dd",
+ "participants": [
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "Theo, before I forget"
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Kenji, I'll collect the human ratings for you"
+  },
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "Marcus, could you review the camera-ready PDF"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "I'll send you the reimbursement forms by the 15th"
+   ],
+   "debtor": "Kenji",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "send Theo the reimbursement forms",
+   "deadline": "by the 15th",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "I'll collect the human ratings for you, but only if the new dataset actually arrives"
+   ],
+   "debtor": "Theo",
+   "creditor": "Kenji",
+   "antecedent": "if the new dataset arrives",
+   "consequent": "collect the human ratings",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 9,
+   "evidence": [
+    "Marcus, could you review the camera-ready PDF by Wednesday?"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "by Wednesday",
+   "note": "No uptake by Marcus in the transcript."
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 12,
+   "evidence": [
+    "collecting the human ratings will now be done by the end of next week"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week"
+  },
+  {
+   "op": "RELEASE",
+   "id": "c1",
+   "turn": 19,
+   "evidence": [
+    "the paperwork you were going to get me by the 15th, you don't need to do that anymore"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 23,
+   "evidence": [
+    "Theo, I'll email the dataset authors by Friday noon."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "email the dataset authors",
+   "deadline": "by Friday noon",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c4",
+   "turn": 25,
+   "evidence": [
+    "The email to the dataset authors will be done by the end of the month"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of the month"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Kenji",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "send Theo the reimbursement forms",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I'll send you the reimbursement forms by the 15th",
+    "the paperwork you were going to get me by the 15th, you don't need to do that anymore"
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ],
+    [
+     19,
+     "released"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Theo",
+   "creditor": "Kenji",
+   "antecedent": "if the new dataset arrives",
+   "consequent": "collect the human ratings",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "I'll collect the human ratings for you, but only if the new dataset actually arrives",
+    "collecting the human ratings will now be done by the end of next week"
+   ],
+   "history": [
+    {
+     "turn": 12,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     6,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Marcus",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "review the camera-ready PDF",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Marcus, could you review the camera-ready PDF by Wednesday?"
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Aisha",
+   "creditor": "Theo",
+   "antecedent": null,
+   "consequent": "email the dataset authors",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "Theo, I'll email the dataset authors by Friday noon.",
+    "The email to the dataset authors will be done by the end of the month"
+   ],
+   "history": [
+    {
+     "turn": 25,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Friday noon",
+     "new": "by the end of the month"
+    }
+   ],
+   "states": [
+    [
+     23,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 13.224896723870188,
+   "cost_usd": 0.080154,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6205,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1514,
+    "output_tokens_details": {
+     "thinking_tokens": 390
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6205,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1514,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6205,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6205
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "Theo, before I forget"
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Kenji, I'll collect the human ratings for you"
+     },
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "Marcus, could you review the camera-ready PDF"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "I'll send you the reimbursement forms by the 15th"
+      ],
+      "debtor": "Kenji",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "send Theo the reimbursement forms",
+      "deadline": "by the 15th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "I'll collect the human ratings for you, but only if the new dataset actually arrives"
+      ],
+      "debtor": "Theo",
+      "creditor": "Kenji",
+      "antecedent": "if the new dataset arrives",
+      "consequent": "collect the human ratings",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 9,
+      "evidence": [
+       "Marcus, could you review the camera-ready PDF by Wednesday?"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "review the camera-ready PDF",
+      "deadline": "by Wednesday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "No uptake by Marcus in the transcript."
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 12,
+      "evidence": [
+       "collecting the human ratings will now be done by the end of next week"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c1",
+      "turn": 19,
+      "evidence": [
+       "the paperwork you were going to get me by the 15th, you don't need to do that anymore"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 23,
+      "evidence": [
+       "Theo, I'll email the dataset authors by Friday noon."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Theo",
+      "antecedent": null,
+      "consequent": "email the dataset authors",
+      "deadline": "by Friday noon",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c4",
+      "turn": 25,
+      "evidence": [
+       "The email to the dataset authors will be done by the end of the month"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of the month",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:34:42"
+}

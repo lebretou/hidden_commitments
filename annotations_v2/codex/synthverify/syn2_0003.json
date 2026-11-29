@@ -1,0 +1,424 @@
+{
+ "conversation_id": "syn2_0003",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "synthverify",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "9577017e5587adaf77638097362d44068396018d4b9cfbefe4a06158f5a6477a",
+ "participants": [
+  {
+   "speaker": "Maya",
+   "name_or_role": "Maya",
+   "evidence": "Sure, Maya, I'll take the onboarding flow mockups off your hands."
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "Kenji, if you want, I could audit the access permissions tomorrow morning for you."
+  },
+  {
+   "speaker": "Theo",
+   "name_or_role": "Theo",
+   "evidence": "Theo, could you set up the staging environment by the end of the month?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "Theo, could you set up the staging environment by the end of the month?"
+   ],
+   "debtor": "Theo",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by the end of the month"
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "Kenji, if you want, I could audit the access permissions tomorrow morning for you."
+   ],
+   "debtor": "Maya",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 3,
+   "evidence": [
+    "Kenji, I'll try to update the onboarding flow mockups by the 15th.",
+    "No guarantees though, it kind of depends on how the research notes come together."
+   ],
+   "debtor": "Maya",
+   "creditor": "Kenji",
+   "antecedent": "if the research notes come together",
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by the 15th",
+   "strength": "tentative"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "Yeah, sure, I'll set up the staging environment. That works for me."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c4",
+   "turn": 6,
+   "evidence": [
+    "Theo, would you be able to take over updating the onboarding flow mockups from me?"
+   ],
+   "debtor": "Theo",
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "replaces": "c3"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 7,
+   "evidence": [
+    "Sure, Maya, I'll take the onboarding flow mockups off your hands."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 9,
+   "evidence": [
+    "Maya, yes please on the access permissions audit. I'll take you up on that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "the access permissions audit will land by the end of next week now, not tomorrow morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of next week"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Theo",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "Theo, could you set up the staging environment by the end of the month?",
+    "Yeah, sure, I'll set up the staging environment. That works for me."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "requested"
+    ],
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Maya",
+   "creditor": "Kenji",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "Kenji, if you want, I could audit the access permissions tomorrow morning for you.",
+    "Maya, yes please on the access permissions audit. I'll take you up on that.",
+    "the access permissions audit will land by the end of next week now, not tomorrow morning."
+   ],
+   "history": [
+    {
+     "turn": 10,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "tomorrow morning",
+     "new": "by the end of next week"
+    }
+   ],
+   "states": [
+    [
+     2,
+     "offered"
+    ],
+    [
+     9,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Maya",
+   "creditor": "Kenji",
+   "antecedent": "if the research notes come together",
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by the 15th",
+   "strength": "tentative",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Kenji, I'll try to update the onboarding flow mockups by the 15th.",
+    "No guarantees though, it kind of depends on how the research notes come together."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "conditional"
+    ],
+    [
+     7,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Theo",
+   "creditor": "Kenji",
+   "antecedent": "if the research notes come together",
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by the 15th",
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": "c3",
+   "created_at": 6,
+   "evidence": [
+    "Theo, would you be able to take over updating the onboarding flow mockups from me?",
+    "Sure, Maya, I'll take the onboarding flow mockups off your hands."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "requested"
+    ],
+    [
+     7,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 224.92451178329065,
+   "tokens_used": 7398,
+   "returncode": 0,
+   "stderr": ": 4,\n      \"evidence\": [\"Yeah, sure, I'll set up the staging environment. That works for me.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DELEGATE\",\n      \"id\": \"c4\",\n      \"turn\": 6,\n      \"evidence\": [\"Theo, would you be able to take over updating the onboarding flow mockups from me?\"],\n      \"debtor\": \"Theo\",\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": \"c3\",\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"ACCEPT\",\n      \"id\": \"c4\",\n      \"turn\": 7,\n      \"evidence\": [\"Sure, Maya, I'll take the onboarding flow mockups off your hands.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"ACCEPT\",\n      \"id\": \"c2\",\n      \"turn\": 9,\n      \"evidence\": [\"Maya, yes please on the access permissions audit. I'll take you up on that.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"REVISE\",\n      \"id\": \"c2\",\n      \"turn\": 10,\n      \"evidence\": [\"the access permissions audit will land by the end of next week now, not tomorrow morning.\"],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": \"deadline\",\n      \"value\": \"by the end of next week\",\n      \"note\": null\n    }\n  ]\n}\ntokens used\n7,398\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Maya",
+      "name_or_role": "Maya",
+      "evidence": "Sure, Maya, I'll take the onboarding flow mockups off your hands."
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "Kenji, if you want, I could audit the access permissions tomorrow morning for you."
+     },
+     {
+      "speaker": "Theo",
+      "name_or_role": "Theo",
+      "evidence": "Theo, could you set up the staging environment by the end of the month?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "Theo, could you set up the staging environment by the end of the month?"
+      ],
+      "debtor": "Theo",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": "by the end of the month",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "Kenji, if you want, I could audit the access permissions tomorrow morning for you."
+      ],
+      "debtor": "Maya",
+      "creditor": "Kenji",
+      "antecedent": null,
+      "consequent": "audit the access permissions",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 3,
+      "evidence": [
+       "Kenji, I'll try to update the onboarding flow mockups by the 15th.",
+       "No guarantees though, it kind of depends on how the research notes come together."
+      ],
+      "debtor": "Maya",
+      "creditor": "Kenji",
+      "antecedent": "if the research notes come together",
+      "consequent": "update the onboarding flow mockups",
+      "deadline": "by the 15th",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "Yeah, sure, I'll set up the staging environment. That works for me."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c4",
+      "turn": 6,
+      "evidence": [
+       "Theo, would you be able to take over updating the onboarding flow mockups from me?"
+      ],
+      "debtor": "Theo",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": "c3",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 7,
+      "evidence": [
+       "Sure, Maya, I'll take the onboarding flow mockups off your hands."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 9,
+      "evidence": [
+       "Maya, yes please on the access permissions audit. I'll take you up on that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "the access permissions audit will land by the end of next week now, not tomorrow morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of next week",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:13:56"
+}

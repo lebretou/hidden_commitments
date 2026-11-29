@@ -1,0 +1,335 @@
+{
+ "conversation_id": "mbA_1e952edc",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Vice Mayor (presiding officer)",
+   "evidence": "Thank you, Vice Mayor."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "clerk / agenda reader",
+   "evidence": "Report from Financial Management Recommendation to adopt resolution"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Richard Suarez, International Association of Machinists and Aerospace Workers (ID later also used for Councilman Andrews)",
+   "evidence": "My name is Richard Suarez."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilman Richardson",
+   "evidence": "Thank you, Councilman Richardson."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Councilman Austin",
+   "evidence": "So let me go to Councilman Austin, who was up first."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilman Ringa",
+   "evidence": "Thank you, Councilman. You're Ringa."
+  },
+  {
+   "speaker": "S10",
+   "name_or_role": "city staff",
+   "evidence": "Dan Berlin will handle that item."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "I just want to make sure that you get the council back to response on the on this rubber glove issue."
+   ],
+   "debtor": "Mr. West",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "get back to council with a response on the rubber glove issue",
+   "deadline": null,
+   "note": "Asked by the Vice Mayor (S0) for the council."
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "Certainly. Okay. I've heard it twice."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "'Certainly' is probably Mr. West answering inside a merged S0 turn."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "I would like to ask for a request of a memo from the city manager"
+   ],
+   "debtor": "the city manager",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "provide memo on current employee safety efforts and how to improve them",
+   "deadline": null,
+   "note": "Speaker was called on as Councilman Andrews, but diarization gives S2 (Suarez)."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "I'd like to see some new trucks in that area"
+   ],
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": null,
+   "consequent": "deploy some new refuse trucks in the West Miami community",
+   "deadline": null,
+   "note": "A soft wish. Staff answered that the trucks are used citywide and did not take it on."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Mr. West",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "get back to council with a response on the rubber glove issue",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "I just want to make sure that you get the council back to response on the on this rubber glove issue.",
+    "Certainly. Okay. I've heard it twice."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "requested"
+    ],
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the city manager",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "provide memo on current employee safety efforts and how to improve them",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "I would like to ask for a request of a memo from the city manager"
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "S9",
+   "antecedent": null,
+   "consequent": "deploy some new refuse trucks in the West Miami community",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "I'd like to see some new trucks in that area"
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 15.913835030980408,
+   "cost_usd": 0.107626,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9044,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1752,
+    "output_tokens_details": {
+     "thinking_tokens": 690
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9044,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1752,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9044,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9044
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Vice Mayor (presiding officer)",
+      "evidence": "Thank you, Vice Mayor."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "clerk / agenda reader",
+      "evidence": "Report from Financial Management Recommendation to adopt resolution"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Richard Suarez, International Association of Machinists and Aerospace Workers (ID later also used for Councilman Andrews)",
+      "evidence": "My name is Richard Suarez."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilman Richardson",
+      "evidence": "Thank you, Councilman Richardson."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Councilman Austin",
+      "evidence": "So let me go to Councilman Austin, who was up first."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilman Ringa",
+      "evidence": "Thank you, Councilman. You're Ringa."
+     },
+     {
+      "speaker": "S10",
+      "name_or_role": "city staff",
+      "evidence": "Dan Berlin will handle that item."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "I just want to make sure that you get the council back to response on the on this rubber glove issue."
+      ],
+      "debtor": "Mr. West",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "get back to council with a response on the rubber glove issue",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Asked by the Vice Mayor (S0) for the council."
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "Certainly. Okay. I've heard it twice."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'Certainly' is probably Mr. West answering inside a merged S0 turn."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "I would like to ask for a request of a memo from the city manager"
+      ],
+      "debtor": "the city manager",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "provide memo on current employee safety efforts and how to improve them",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker was called on as Councilman Andrews, but diarization gives S2 (Suarez)."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "I'd like to see some new trucks in that area"
+      ],
+      "debtor": "city staff",
+      "creditor": "S9",
+      "antecedent": null,
+      "consequent": "deploy some new refuse trucks in the West Miami community",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "A soft wish. Staff answered that the trucks are used citywide and did not take it on."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:54:15"
+}

@@ -1,0 +1,539 @@
+{
+ "id": "syn2_0190",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "medium",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Arjun",
+   "text": "Yeah, fair point. Honestly, parking near the venue was a mess last year. Half the side streets were full by noon."
+  },
+  {
+   "turn": 1,
+   "speaker": "Malik",
+   "text": "Priya, could you contact the local band by Friday? I'd like to know where we stand with them."
+  },
+  {
+   "turn": 2,
+   "speaker": "Priya",
+   "text": "Hmm. That reminds me, one of my neighbors was grumbling about noise in general the other day. Leaf blowers, dogs, whatever. People are just touchy about it lately."
+  },
+  {
+   "turn": 3,
+   "speaker": "Diego",
+   "text": "You know, it'd be nice if the street-closure permit got applied for at some point. Just floating it, I'm not saying it has to happen now."
+  },
+  {
+   "turn": 4,
+   "speaker": "Malik",
+   "text": "Arjun, I'll order the food, I promise. You don't need to think about that part."
+  },
+  {
+   "turn": 5,
+   "speaker": "Diego",
+   "text": "Last time people really liked the older stuff, the classic soul and funk. The dance floor got way busier once that started."
+  },
+  {
+   "turn": 6,
+   "speaker": "Arjun",
+   "text": "Oh man, I remember the very first one years ago. We had like thirty people and one folding table, and it rained halfway through."
+  },
+  {
+   "turn": 7,
+   "speaker": "Arjun",
+   "text": "Do you guys think we should change the theme this year, or is it fine as it is?"
+  },
+  {
+   "turn": 8,
+   "speaker": "Malik",
+   "text": "Ha, good question. I mean, everyone's been so swamped lately, it's hard to even think that far."
+  },
+  {
+   "turn": 9,
+   "speaker": "Malik",
+   "text": "It'd be nice if a ticketing page existed someday, I guess. Just a thought, nothing urgent."
+  },
+  {
+   "turn": 10,
+   "speaker": "Arjun",
+   "text": "Malik, if you want, I could reserve the community hall tomorrow morning for you. Just let me know."
+  },
+  {
+   "turn": 11,
+   "speaker": "Arjun",
+   "text": "How's everyone holding up, by the way? Has it been as crazy for you all as for me?"
+  },
+  {
+   "turn": 12,
+   "speaker": "Priya",
+   "text": "Pretty crazy, yeah. I did manage to hit the farmers market Saturday, though. They had the peach guy back."
+  },
+  {
+   "turn": 13,
+   "speaker": "Priya",
+   "text": "And Arjun, that first event, wow. I remember the rain too, we were all huddled under that one canopy."
+  },
+  {
+   "turn": 14,
+   "speaker": "Priya",
+   "text": "Honestly, I think the farmers market is the best thing about this neighborhood. It's the one place you actually run into everyone."
+  },
+  {
+   "turn": 15,
+   "speaker": "Priya",
+   "text": "Oh, and Malik, sure, I'll contact the local band. Count me in on that."
+  },
+  {
+   "turn": 16,
+   "speaker": "Diego",
+   "text": "Wait, what was the song everyone went nuts for last time? Was that the Motown one?"
+  },
+  {
+   "turn": 17,
+   "speaker": "Arjun",
+   "text": "Oh, quick change on the hall, Malik. I'll get that sorted before our next meeting rather than tomorrow morning."
+  },
+  {
+   "turn": 18,
+   "speaker": "Diego",
+   "text": "I think the kids' stuff should be simple. Chalk, a bubble station, maybe a ring toss. They don't need anything fancy."
+  },
+  {
+   "turn": 19,
+   "speaker": "Arjun",
+   "text": "Parking-wise, I feel like the church lot is the best bet. It's close and nobody uses it on Saturdays."
+  },
+  {
+   "turn": 20,
+   "speaker": "Priya",
+   "text": "Is street parking even allowed on Elm that day, or is it restricted?"
+  },
+  {
+   "turn": 21,
+   "speaker": "Arjun",
+   "text": "Not sure. Anyway, the farmers market's gotten a bit pricey if you ask me, but the bread's still worth it."
+  },
+  {
+   "turn": 22,
+   "speaker": "Malik",
+   "text": "Someone could post the event on social media at some point, I suppose. Anyway."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   },
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Priya",
+    "creditor": "Malik",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 1,
+    "evidence": [
+     "Priya, could you contact the local band by Friday?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Arjun",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "Arjun, I'll order the food, I promise."
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Arjun",
+    "creditor": "Malik",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 10,
+    "evidence": [
+     "I could reserve the community hall tomorrow morning for you"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 15,
+    "evidence": [
+     "sure, I'll contact the local band"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "before the next meeting",
+    "turn": 17,
+    "evidence": [
+     "on the hall, Malik. I'll get that sorted before our next meeting"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Priya",
+    "creditor": "Malik",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Priya, could you contact the local band by Friday?",
+     "sure, I'll contact the local band"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      15,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Arjun",
+    "antecedent": null,
+    "consequent": "order the food",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "Arjun, I'll order the food, I promise."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Arjun",
+    "creditor": "Malik",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "offered",
+    "replaces": null,
+    "created_at": 10,
+    "evidence": [
+     "I could reserve the community hall tomorrow morning for you",
+     "on the hall, Malik. I'll get that sorted before our next meeting"
+    ],
+    "history": [
+     {
+      "turn": 17,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "tomorrow morning",
+      "new": "before the next meeting"
+     }
+    ],
+    "states": [
+     [
+      10,
+      "offered"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 18.635339790023863,
+  "cost_usd": 0.052857799999999996,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0190",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "medium",
+  "people": [
+   "Priya",
+   "Arjun",
+   "Diego",
+   "Malik"
+  ],
+  "specs": [
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Asks Priya to contact the local band by Friday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Priya",
+     "creditor": "Malik",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Talks about a neighbor's complaint about noise in general. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Diego",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could apply for the street-closure permit someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 3
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Clearly promises Arjun to order the food.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Malik",
+     "creditor": "Arjun",
+     "consequent": "order the food",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Talks about which music people enjoyed last time. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Talks about memories from the first event years ago. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about whether to change the event theme (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 7
+   },
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions how busy everyone has been. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   },
+   {
+    "speaker": "Malik",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could set up the ticketing page someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 9
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Offers to reserve the community hall tomorrow morning for Malik, if Malik wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c3",
+     "debtor": "Arjun",
+     "creditor": "Malik",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "turn": 10
+    },
+    "turn": 10
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how busy everyone has been (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 11
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Talks about the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 12
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions memories from the first event years ago. No new tasks, promises, offers, or requests.",
+    "turn": 13
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 14
+   },
+   {
+    "speaker": "Priya",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"contact the local band\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 15
+    },
+    "turn": 15
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about which music people enjoyed last time (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 16
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Says the task \"reserve the community hall\" (current deadline: tomorrow morning) [IN THE UTTERANCE refer to this task indirectly, without restating its wording, but unambiguously for listeners, e.g. by one distinctive object word or its current deadline; never mention a different deadline] will now be done before the next meeting instead of tomorrow morning.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "before the next meeting",
+     "turn": 17
+    },
+    "turn": 17
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on kids' activities ideas. No new tasks, promises, offers, or requests.",
+    "turn": 18
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 19
+   },
+   {
+    "speaker": "Priya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about parking near the venue (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 20
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 21
+   },
+   {
+    "speaker": "Malik",
+    "kind": "LURE",
+    "spec": "Muses that someone could post the event on social media at some point; nobody volunteers or is asked.",
+    "turn": 22
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Priya",
+    "creditor": "Malik",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Arjun",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Arjun",
+    "creditor": "Malik",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 10
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 15
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "before the next meeting",
+    "turn": 17
+   }
+  ]
+ }
+}

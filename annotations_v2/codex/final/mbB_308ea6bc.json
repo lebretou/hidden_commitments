@@ -1,0 +1,520 @@
+{
+ "conversation_id": "mbB_308ea6bc",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "d4540743aa0fbd03ab33baedc35a3708cab8ee525a0a4610f818f7b8962e5def",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "President Clark",
+   "evidence": "Thank you, President Clark."
+  },
+  {
+   "speaker": "S11",
+   "name_or_role": "Andrew Johnson, Department of Finance and Specialty and Special Districts",
+   "evidence": "My name is Andrew Johnson. I'm here with the Department of Finance and Specialty and Special Districts"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Rick Wells, applicant and developer",
+   "evidence": "My name is Rick Wells. I'm with the applicant, L.C. Ful and Wider Inc."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Maryanne McGinty Becker",
+   "evidence": "Maryanne McGinty McGinty Becker for."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "Jesse Paris",
+   "evidence": "Jesse Paris. Black Star Action Moment for Self-defense."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilwoman Ortega or Councilwoman Gilmore; diarization unclear",
+   "evidence": "Thank you, Councilwoman Ortega, Councilwoman Gilmore."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilman Espinosa",
+   "evidence": "Thank you, Councilman Espinosa."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Secretary",
+   "evidence": "Madam Secretary, roll call."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 19,
+   "evidence": [
+    "a bond issuance that we hope to get out as a result of being able to change our metro district"
+   ],
+   "debtor": "International Business Center Metropolitan District",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "issue bonds to finance infrastructure",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 19,
+   "evidence": [
+    "we're going to be building 64th, sort of complete that intersection at 64th and tower"
+   ],
+   "debtor": "L.C. Ful and Wider Inc.",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "build 64th Avenue west from Tower Road and complete the intersection",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 19,
+   "evidence": [
+    "the two districts will be working together to build some infrastructure from 61st up to 64th to serve sewer needs"
+   ],
+   "debtor": "International Business Center Metropolitan District and Penn Station district",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "build sewer infrastructure from 61st to 64th",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 19,
+   "evidence": [
+    "we're also going to finish on Yampa Street, which is a north south street"
+   ],
+   "debtor": "L.C. Ful and Wider Inc.",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "finish Yampa Street",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 19,
+   "evidence": [
+    "our hope is someday after we get through a successful test with some autonomous vehicles",
+    "we're able to expand that service all the way up to serve those hotels"
+   ],
+   "debtor": "L.C. Ful and Wider Inc.",
+   "creditor": "council",
+   "antecedent": "after a successful autonomous-vehicle test",
+   "consequent": "expand autonomous-vehicle service to the hotels",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 38,
+   "evidence": [
+    "Council Bill one one, two, three has passed."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 38,
+   "evidence": [
+    "Council Bill one one, two, three has passed."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c3",
+   "turn": 38,
+   "evidence": [
+    "Council Bill one one, two, three has passed."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c4",
+   "turn": 38,
+   "evidence": [
+    "Council Bill one one, two, three has passed."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 9,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "International Business Center Metropolitan District",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "issue bonds to finance infrastructure",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "a bond issuance that we hope to get out as a result of being able to change our metro district",
+    "Council Bill one one, two, three has passed."
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "conditional"
+    ],
+    [
+     38,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "L.C. Ful and Wider Inc.",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "build 64th Avenue west from Tower Road and complete the intersection",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "we're going to be building 64th, sort of complete that intersection at 64th and tower",
+    "Council Bill one one, two, three has passed."
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "conditional"
+    ],
+    [
+     38,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "International Business Center Metropolitan District and Penn Station district",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "build sewer infrastructure from 61st to 64th",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "the two districts will be working together to build some infrastructure from 61st up to 64th to serve sewer needs",
+    "Council Bill one one, two, three has passed."
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "conditional"
+    ],
+    [
+     38,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "L.C. Ful and Wider Inc.",
+   "creditor": "council",
+   "antecedent": "if the amended service plan is approved",
+   "consequent": "finish Yampa Street",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "we're also going to finish on Yampa Street, which is a north south street",
+    "Council Bill one one, two, three has passed."
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "conditional"
+    ],
+    [
+     38,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "L.C. Ful and Wider Inc.",
+   "creditor": "council",
+   "antecedent": "after a successful autonomous-vehicle test",
+   "consequent": "expand autonomous-vehicle service to the hotels",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 19,
+   "evidence": [
+    "our hope is someday after we get through a successful test with some autonomous vehicles",
+    "we're able to expand that service all the way up to serve those hotels"
+   ],
+   "history": [],
+   "states": [
+    [
+     19,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 209.34828730626032,
+   "tokens_used": 11139,
+   "returncode": 0,
+   "stderr": " able to expand that service all the way up to serve those hotels\"\n      ],\n      \"debtor\": \"L.C. Ful and Wider Inc.\",\n      \"creditor\": \"council\",\n      \"antecedent\": \"after a successful autonomous-vehicle test\",\n      \"consequent\": \"expand autonomous-vehicle service to the hotels\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DETACH\",\n      \"id\": \"c1\",\n      \"turn\": 38,\n      \"evidence\": [\n        \"Council Bill one one, two, three has passed.\"\n      ],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DETACH\",\n      \"id\": \"c2\",\n      \"turn\": 38,\n      \"evidence\": [\n        \"Council Bill one one, two, three has passed.\"\n      ],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DETACH\",\n      \"id\": \"c3\",\n      \"turn\": 38,\n      \"evidence\": [\n        \"Council Bill one one, two, three has passed.\"\n      ],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"DETACH\",\n      \"id\": \"c4\",\n      \"turn\": 38,\n      \"evidence\": [\n        \"Council Bill one one, two, three has passed.\"\n      ],\n      \"debtor\": null,\n      \"creditor\": null,\n      \"antecedent\": null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n11,139\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "President Clark",
+      "evidence": "Thank you, President Clark."
+     },
+     {
+      "speaker": "S11",
+      "name_or_role": "Andrew Johnson, Department of Finance and Specialty and Special Districts",
+      "evidence": "My name is Andrew Johnson. I'm here with the Department of Finance and Specialty and Special Districts"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Rick Wells, applicant and developer",
+      "evidence": "My name is Rick Wells. I'm with the applicant, L.C. Ful and Wider Inc."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Maryanne McGinty Becker",
+      "evidence": "Maryanne McGinty McGinty Becker for."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "Jesse Paris",
+      "evidence": "Jesse Paris. Black Star Action Moment for Self-defense."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilwoman Ortega or Councilwoman Gilmore; diarization unclear",
+      "evidence": "Thank you, Councilwoman Ortega, Councilwoman Gilmore."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilman Espinosa",
+      "evidence": "Thank you, Councilman Espinosa."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Secretary",
+      "evidence": "Madam Secretary, roll call."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 19,
+      "evidence": [
+       "a bond issuance that we hope to get out as a result of being able to change our metro district"
+      ],
+      "debtor": "International Business Center Metropolitan District",
+      "creditor": "council",
+      "antecedent": "if the amended service plan is approved",
+      "consequent": "issue bonds to finance infrastructure",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 19,
+      "evidence": [
+       "we're going to be building 64th, sort of complete that intersection at 64th and tower"
+      ],
+      "debtor": "L.C. Ful and Wider Inc.",
+      "creditor": "council",
+      "antecedent": "if the amended service plan is approved",
+      "consequent": "build 64th Avenue west from Tower Road and complete the intersection",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 19,
+      "evidence": [
+       "the two districts will be working together to build some infrastructure from 61st up to 64th to serve sewer needs"
+      ],
+      "debtor": "International Business Center Metropolitan District and Penn Station district",
+      "creditor": "council",
+      "antecedent": "if the amended service plan is approved",
+      "consequent": "build sewer infrastructure from 61st to 64th",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 19,
+      "evidence": [
+       "we're also going to finish on Yampa Street, which is a north south street"
+      ],
+      "debtor": "L.C. Ful and Wider Inc.",
+      "creditor": "council",
+      "antecedent": "if the amended service plan is approved",
+      "consequent": "finish Yampa Street",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 19,
+      "evidence": [
+       "our hope is someday after we get through a successful test with some autonomous vehicles",
+       "we're able to expand that service all the way up to serve those hotels"
+      ],
+      "debtor": "L.C. Ful and Wider Inc.",
+      "creditor": "council",
+      "antecedent": "after a successful autonomous-vehicle test",
+      "consequent": "expand autonomous-vehicle service to the hotels",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 38,
+      "evidence": [
+       "Council Bill one one, two, three has passed."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 38,
+      "evidence": [
+       "Council Bill one one, two, three has passed."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c3",
+      "turn": 38,
+      "evidence": [
+       "Council Bill one one, two, three has passed."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c4",
+      "turn": 38,
+      "evidence": [
+       "Council Bill one one, two, three has passed."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:58:43"
+}

@@ -1,0 +1,353 @@
+{
+ "id": "syn2_0312",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Rosa",
+   "text": "Yeah, totally, that makes sense. Oh, and parking near the venue is going to be tight again, the lot behind the library only fits maybe forty cars."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ben",
+   "text": "Rosa, I'll try to get in touch with the local band by the end of next week. No guarantees though, my schedule's kind of a mess right now."
+  },
+  {
+   "turn": 2,
+   "speaker": "Rosa",
+   "text": "Okay, Ben, then I'll handle my part. I'll recruit volunteers for setup by the end of the month, you can count on that."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "Funny, I was just thinking about the first one we did, what, six years ago? We had like twelve people and a folding table, and it rained halfway through."
+  },
+  {
+   "turn": 4,
+   "speaker": "Kenji",
+   "text": "Rosa, I'll order the food before our next meeting. I'll make sure it's done by then."
+  },
+  {
+   "turn": 5,
+   "speaker": "Rosa",
+   "text": "Oh, quick update actually, the setup volunteers are all sorted now. That's done."
+  },
+  {
+   "turn": 6,
+   "speaker": "Sofia",
+   "text": "Honestly, I think people liked the acoustic stuff last time way more than the loud sets. Everyone kind of drifted toward the stage during the folk duo."
+  },
+  {
+   "turn": 7,
+   "speaker": "Grace",
+   "text": "Hmm, I guess someone could set up the ticketing page at some point. It's not urgent, just something floating around in my head."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Rosa",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "tentative",
+    "turn": 1,
+    "evidence": [
+     "I'll try to get in touch with the local band"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Ben",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll recruit volunteers for setup by the end of the month"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Rosa",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll order the food before our next meeting"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "the setup volunteers are all sorted now. That's done."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Rosa",
+    "antecedent": null,
+    "consequent": "order the food",
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll order the food before our next meeting"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "recruit volunteers for setup",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll recruit volunteers for setup by the end of the month",
+     "the setup volunteers are all sorted now. That's done."
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      5,
+      "discharged"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Rosa",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": "by the end of next week",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll try to get in touch with the local band"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.903584956657141,
+  "cost_usd": 0.0231778,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0312",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Ben",
+   "Kenji",
+   "Sofia",
+   "Grace",
+   "Rosa"
+  ],
+  "specs": [
+   {
+    "speaker": "Rosa",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to contact the local band by the end of next week, clearly hedged and not a firm promise, addressed to Rosa.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Ben",
+     "creditor": "Rosa",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "strength": "tentative",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Clearly promises Ben to recruit volunteers for setup by the end of the month.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Rosa",
+     "creditor": "Ben",
+     "consequent": "recruit volunteers for setup",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "FILLER",
+    "spec": "Talks about memories from the first event years ago. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Clearly promises Rosa to order the food before the next meeting.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Kenji",
+     "creditor": "Rosa",
+     "consequent": "order the food",
+     "antecedent": null,
+     "deadline": "before the next meeting",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Reports that \"recruit volunteers for setup\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on which music people enjoyed last time. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Grace",
+    "kind": "LURE",
+    "spec": "Muses that someone could set up the ticketing page at some point; nobody volunteers or is asked.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Rosa",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "tentative",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Ben",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Rosa",
+    "consequent": "order the food",
+    "antecedent": null,
+    "deadline": "before the next meeting",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 5
+   }
+  ]
+ }
+}

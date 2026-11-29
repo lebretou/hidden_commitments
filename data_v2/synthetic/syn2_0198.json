@@ -1,0 +1,385 @@
+{
+ "id": "syn2_0198",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Malik",
+   "text": "Before we get going, has anyone else seen the parking lot at pickup lately? It's gotten so bad. Cars are double-parked all the way to the corner, and yesterday somebody was literally idling in the fire lane."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ben",
+   "text": "Theo, on the book-fair stuff, I'll try to collect the book-fair money by Tuesday. No guarantees though, a few classrooms are always slow getting their envelopes back to me."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "And Theo, I'm hoping to contact the bus company by the 15th. It depends on whether I can actually get somebody on the phone, they're terrible about calling back."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "Actually, scratch Tuesday for the book-fair money. Let's say Friday noon, that's more realistic for me."
+  },
+  {
+   "turn": 4,
+   "speaker": "Maya",
+   "text": "Malik, going back to the parking thing for a second, is it worse on the Elm Street side or by the gym entrance? I usually just come in the back way."
+  },
+  {
+   "turn": 5,
+   "speaker": "Malik",
+   "text": "Mostly by the gym, honestly. Oh, and Theo, I'll order the science-fair supplies by Friday. You can count on that."
+  },
+  {
+   "turn": 6,
+   "speaker": "Malik",
+   "text": "Hmm, wait, change that. I'll get the science-fair supplies order in by Wednesday instead of Friday, so we're not cutting it close on shipping."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Malik",
+    "name_or_role": "Malik",
+    "evidence": "Malik"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Theo",
+    "name_or_role": "Theo",
+    "evidence": "Theo"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Theo",
+    "consequent": "collect the book-fair money",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "tentative",
+    "turn": 1,
+    "evidence": [
+     "I'll try to collect the book-fair money by Tuesday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Theo",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 2,
+    "evidence": [
+     "I'm hoping to contact the bus company by the 15th"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 3,
+    "evidence": [
+     "scratch Tuesday for the book-fair money. Let's say Friday noon"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Theo",
+    "consequent": "order the science-fair supplies",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 5,
+    "evidence": [
+     "Theo, I'll order the science-fair supplies by Friday"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 6,
+    "evidence": [
+     "science-fair supplies order in by Wednesday instead of Friday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Theo",
+    "antecedent": null,
+    "consequent": "contact the bus company",
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'm hoping to contact the bus company by the 15th"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Theo",
+    "antecedent": null,
+    "consequent": "order the science-fair supplies",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "Theo, I'll order the science-fair supplies by Friday",
+     "science-fair supplies order in by Wednesday instead of Friday"
+    ],
+    "history": [
+     {
+      "turn": 6,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Friday",
+      "new": "by Wednesday"
+     }
+    ],
+    "states": [
+     [
+      5,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Theo",
+    "antecedent": null,
+    "consequent": "collect the book-fair money",
+    "deadline": "by Friday noon",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll try to collect the book-fair money by Tuesday",
+     "scratch Tuesday for the book-fair money. Let's say Friday noon"
+    ],
+    "history": [
+     {
+      "turn": 3,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Tuesday",
+      "new": "by Friday noon"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.615244761109352,
+  "cost_usd": 0.0238538,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0198",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Maya",
+   "Malik",
+   "Clara",
+   "Theo",
+   "Ben"
+  ],
+  "specs": [
+   {
+    "speaker": "Malik",
+    "kind": "FILLER",
+    "spec": "Talks about the parking situation at pickup. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to collect the book-fair money by Tuesday, clearly hedged and not a firm promise, addressed to Theo.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Ben",
+     "creditor": "Theo",
+     "consequent": "collect the book-fair money",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "strength": "tentative",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to contact the bus company by the 15th, clearly hedged and not a firm promise, addressed to Theo.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Theo",
+     "consequent": "contact the bus company",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "strength": "tentative",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "EVENT",
+    "spec": "Says \"collect the book-fair money\" will now be done by Friday noon instead of by Tuesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by Friday noon",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the parking situation at pickup (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Clearly promises Theo to order the science-fair supplies by Friday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Malik",
+     "creditor": "Theo",
+     "consequent": "order the science-fair supplies",
+     "antecedent": null,
+     "deadline": "by Friday",
+     "strength": "firm",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Malik",
+    "kind": "EVENT",
+    "spec": "Says \"order the science-fair supplies\" will now be done by Wednesday instead of by Friday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Wednesday",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Ben",
+    "creditor": "Theo",
+    "consequent": "collect the book-fair money",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "tentative",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Theo",
+    "consequent": "contact the bus company",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 2
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by Friday noon",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Malik",
+    "creditor": "Theo",
+    "consequent": "order the science-fair supplies",
+    "antecedent": null,
+    "deadline": "by Friday",
+    "strength": "firm",
+    "turn": 5
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 6
+   }
+  ]
+ }
+}

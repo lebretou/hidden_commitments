@@ -1,0 +1,308 @@
+{
+ "id": "syn2_0195",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Maya",
+   "text": "Before we get going, did anyone make it to the farmers market on Saturday? It was packed, and the peach stand by the fountain sold out before ten. Honestly it felt like the whole neighborhood came out."
+  },
+  {
+   "turn": 1,
+   "speaker": "Diego",
+   "text": "Okay, so Hana, I'll handle setup. I'll get volunteers recruited for setup by the 15th, you can count on that."
+  },
+  {
+   "turn": 2,
+   "speaker": "Diego",
+   "text": "And, I don't know, it'd be nice if the flyers got printed at some point. Not urgent, just putting it out there."
+  },
+  {
+   "turn": 3,
+   "speaker": "Sofia",
+   "text": "Hana, I'll buy the decorations. Leave that one with me."
+  },
+  {
+   "turn": 4,
+   "speaker": "Hana",
+   "text": "Oh wait, Maya, is that honey vendor still there? The one with the lavender jars?"
+  },
+  {
+   "turn": 5,
+   "speaker": "Hana",
+   "text": "Anyway, Sofia, I'll contact the local band. I'll reach out to them myself."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Hana",
+    "name_or_role": "Hana",
+    "evidence": "Hana"
+   },
+   {
+    "speaker": "Sofia",
+    "name_or_role": "Sofia",
+    "evidence": "Sofia"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Hana",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll get volunteers recruited for setup by the 15th"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Hana",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "Hana, I'll buy the decorations."
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Sofia",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 5,
+    "evidence": [
+     "Sofia, I'll contact the local band."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Hana",
+    "antecedent": null,
+    "consequent": "buy the decorations",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "Hana, I'll buy the decorations."
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Hana",
+    "antecedent": null,
+    "consequent": "recruit volunteers for setup",
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll get volunteers recruited for setup by the 15th"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Sofia",
+    "antecedent": null,
+    "consequent": "contact the local band",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "Sofia, I'll contact the local band."
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.667024433147162,
+  "cost_usd": 0.0188658,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0195",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Diego",
+   "Hana",
+   "Sofia",
+   "Maya",
+   "Jonah"
+  ],
+  "specs": [
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Talks about the neighborhood farmers market. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Clearly promises Hana to recruit volunteers for setup by the 15th.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Diego",
+     "creditor": "Hana",
+     "consequent": "recruit volunteers for setup",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Diego",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could print the flyers someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Sofia",
+    "kind": "EVENT",
+    "spec": "Clearly promises Hana to buy the decorations.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Sofia",
+     "creditor": "Hana",
+     "consequent": "buy the decorations",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Hana",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the neighborhood farmers market (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   },
+   {
+    "speaker": "Hana",
+    "kind": "EVENT",
+    "spec": "Clearly promises Sofia to contact the local band.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c3",
+     "debtor": "Hana",
+     "creditor": "Sofia",
+     "consequent": "contact the local band",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 5
+    },
+    "turn": 5
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Hana",
+    "consequent": "recruit volunteers for setup",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Sofia",
+    "creditor": "Hana",
+    "consequent": "buy the decorations",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c3",
+    "debtor": "Hana",
+    "creditor": "Sofia",
+    "consequent": "contact the local band",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,648 @@
+{
+ "conversation_id": "mbA_a89962e4",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S4",
+   "name_or_role": "clerk / agenda reader",
+   "evidence": "Item 13 is a report from the office council member"
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "councilmember (item co-sponsor)",
+   "evidence": "I wanted to bring this forward, along with Councilmember Neal"
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Vice Mayor (presiding); diarization also merges health officer Dr. Kershner",
+   "evidence": "And I just had a quick question, Mr. Vice Mayor, if I may."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Kelly Collopy, Director of Health Services",
+   "evidence": "We'll have a report from our director of Health Services, Kelly Collopy"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Aaron Day, public commenter",
+   "evidence": "Aaron. Aaron Day."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "request the city manager to provide a report from the Health Department"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "provide Health Department report on severity of this year's flu season",
+   "deadline": null,
+   "note": "Report items split per rule 17"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 0,
+   "evidence": [
+    "the importance of getting vaccinated and city resources that are available"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "include importance of getting vaccinated in the report",
+   "deadline": null
+  },
+  {
+   "op": "REQUEST",
+   "id": "c3",
+   "turn": 0,
+   "evidence": [
+    "the importance of getting vaccinated and city resources that are available"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "include available city resources in the report",
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "We'll have a report from our director of Health Services, Kelly Collopy"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Staff explicitly takes up the report"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "We'll have a report from our director of Health Services, Kelly Collopy"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c3",
+   "turn": 3,
+   "evidence": [
+    "We'll have a report from our director of Health Services, Kelly Collopy"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 6,
+   "evidence": [
+    "We are providing a free clinic this Thursday morning at the health building"
+   ],
+   "debtor": "the health department",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide a free flu clinic at the health building",
+   "deadline": "this Thursday morning",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 6,
+   "evidence": [
+    "We'll be providing another free clinic Friday."
+   ],
+   "debtor": "the health department",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide another free flu clinic at the health building",
+   "deadline": "Friday",
+   "strength": "firm",
+   "note": "Turn 7 'Afternoon at the health building' (S7) likely continues S0's sentence; Friday afternoon"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 8,
+   "evidence": [
+    "So there are free opportunities out there."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "City resources portion of report delivered"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 8,
+   "evidence": [
+    "And then on Saturday, between ten and two at Houghton Park"
+   ],
+   "debtor": "the health department",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide a free flu clinic at Houghton Park with ACA registration",
+   "deadline": "Saturday, between ten and two",
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 11,
+   "evidence": [
+    "So having five already at this point sort of points to the seriousness of the widespread activity."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Report delivered by health officer (diarized as S2)"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "I'm urging residents that it is not too late to continue to receive the flu vaccine"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 12,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "provide Health Department report on severity of this year's flu season",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "request the city manager to provide a report from the Health Department",
+    "We'll have a report from our director of Health Services, Kelly Collopy",
+    "So having five already at this point sort of points to the seriousness of the widespread activity."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ],
+    [
+     3,
+     "active"
+    ],
+    [
+     11,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "include importance of getting vaccinated in the report",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "the importance of getting vaccinated and city resources that are available",
+    "We'll have a report from our director of Health Services, Kelly Collopy",
+    "I'm urging residents that it is not too late to continue to receive the flu vaccine"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ],
+    [
+     3,
+     "active"
+    ],
+    [
+     11,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "include available city resources in the report",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "the importance of getting vaccinated and city resources that are available",
+    "We'll have a report from our director of Health Services, Kelly Collopy",
+    "So there are free opportunities out there."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ],
+    [
+     3,
+     "active"
+    ],
+    [
+     8,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "the health department",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide a free flu clinic at the health building",
+   "deadline": "this Thursday morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "We are providing a free clinic this Thursday morning at the health building"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "the health department",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide another free flu clinic at the health building",
+   "deadline": "Friday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "We'll be providing another free clinic Friday."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "the health department",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "provide a free flu clinic at Houghton Park with ACA registration",
+   "deadline": "Saturday, between ten and two",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "And then on Saturday, between ten and two at Houghton Park"
+   ],
+   "history": [],
+   "states": [
+    [
+     8,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 32.194679331965744,
+   "cost_usd": 0.150594,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9385,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3764,
+    "output_tokens_details": {
+     "thinking_tokens": 1180
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9385,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3764,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9385,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9385
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S4",
+      "name_or_role": "clerk / agenda reader",
+      "evidence": "Item 13 is a report from the office council member"
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "councilmember (item co-sponsor)",
+      "evidence": "I wanted to bring this forward, along with Councilmember Neal"
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Vice Mayor (presiding); diarization also merges health officer Dr. Kershner",
+      "evidence": "And I just had a quick question, Mr. Vice Mayor, if I may."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Kelly Collopy, Director of Health Services",
+      "evidence": "We'll have a report from our director of Health Services, Kelly Collopy"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Aaron Day, public commenter",
+      "evidence": "Aaron. Aaron Day."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "request the city manager to provide a report from the Health Department"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "provide Health Department report on severity of this year's flu season",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Report items split per rule 17"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 0,
+      "evidence": [
+       "the importance of getting vaccinated and city resources that are available"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "include importance of getting vaccinated in the report",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c3",
+      "turn": 0,
+      "evidence": [
+       "the importance of getting vaccinated and city resources that are available"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "include available city resources in the report",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "We'll have a report from our director of Health Services, Kelly Collopy"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Staff explicitly takes up the report"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "We'll have a report from our director of Health Services, Kelly Collopy"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c3",
+      "turn": 3,
+      "evidence": [
+       "We'll have a report from our director of Health Services, Kelly Collopy"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 6,
+      "evidence": [
+       "We are providing a free clinic this Thursday morning at the health building"
+      ],
+      "debtor": "the health department",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "provide a free flu clinic at the health building",
+      "deadline": "this Thursday morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 6,
+      "evidence": [
+       "We'll be providing another free clinic Friday."
+      ],
+      "debtor": "the health department",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "provide another free flu clinic at the health building",
+      "deadline": "Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Turn 7 'Afternoon at the health building' (S7) likely continues S0's sentence; Friday afternoon"
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 8,
+      "evidence": [
+       "So there are free opportunities out there."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "City resources portion of report delivered"
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 8,
+      "evidence": [
+       "And then on Saturday, between ten and two at Houghton Park"
+      ],
+      "debtor": "the health department",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "provide a free flu clinic at Houghton Park with ACA registration",
+      "deadline": "Saturday, between ten and two",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 11,
+      "evidence": [
+       "So having five already at this point sort of points to the seriousness of the widespread activity."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Report delivered by health officer (diarized as S2)"
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "I'm urging residents that it is not too late to continue to receive the flu vaccine"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:54:45"
+}

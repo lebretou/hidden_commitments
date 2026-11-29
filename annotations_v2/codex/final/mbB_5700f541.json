@@ -1,0 +1,416 @@
+{
+ "conversation_id": "mbB_5700f541",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "9b1580820ae5599e5ad0ac97a6fe6d5894666b8eb685a4d069c0510d8fedfdc5",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Harrell",
+   "evidence": "President Harrell."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "clerk",
+   "evidence": "Please call the roll on comes Bill 119636."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Bagshaw",
+   "evidence": "Councilmember Bagshaw."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Emily Alvarado",
+   "evidence": "Appointment of Emily Alvarado as Director of the Office of Housing."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Herbold; also attributed to Councilmember González at turn 109",
+   "evidence": "And Councilmember Herbold."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember Pacheco",
+   "evidence": "Thank you, Councilmember Pacheco."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember Mosqueda",
+   "evidence": "Councilmember Mosquito, you'd like to see some comments"
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilmember O'Brien",
+   "evidence": "Councilmember O'Brien Thank you, colleagues."
+  }
+ ],
+ "ops": [
+  {
+   "op": "OFFER",
+   "id": "c1",
+   "turn": 41,
+   "evidence": [
+    "I would be happy to email what we have and where it goes to the clerk."
+   ],
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "email the proposed amendment language to the clerk",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 42,
+   "evidence": [
+    "It sounds like you will have some language for us."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 117,
+   "evidence": [
+    "to advance racial equity, to scale up our investments in low income housing"
+   ],
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work to advance racial equity",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Appointment remarks express intentions rather than specific deliverables."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 117,
+   "evidence": [
+    "to scale up our investments in low income housing"
+   ],
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "scale up investments in low income housing",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 117,
+   "evidence": [
+    "to promote middle income housing, and to address displacement."
+   ],
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work to promote middle income housing",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 117,
+   "evidence": [
+    "to promote middle income housing, and to address displacement."
+   ],
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work to address displacement",
+   "deadline": null,
+   "strength": "tentative"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "email the proposed amendment language to the clerk",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 41,
+   "evidence": [
+    "I would be happy to email what we have and where it goes to the clerk.",
+    "It sounds like you will have some language for us."
+   ],
+   "history": [],
+   "states": [
+    [
+     41,
+     "offered"
+    ],
+    [
+     42,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work to advance racial equity",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 117,
+   "evidence": [
+    "to advance racial equity, to scale up our investments in low income housing"
+   ],
+   "history": [],
+   "states": [
+    [
+     117,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "scale up investments in low income housing",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 117,
+   "evidence": [
+    "to scale up our investments in low income housing"
+   ],
+   "history": [],
+   "states": [
+    [
+     117,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work to promote middle income housing",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 117,
+   "evidence": [
+    "to promote middle income housing, and to address displacement."
+   ],
+   "history": [],
+   "states": [
+    [
+     117,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S3",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work to address displacement",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 117,
+   "evidence": [
+    "to promote middle income housing, and to address displacement."
+   ],
+   "history": [],
+   "states": [
+    [
+     117,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 353.27124576317146,
+   "tokens_used": 24256,
+   "returncode": 0,
+   "stderr": " null,\n      \"consequent\": null,\n      \"deadline\": null,\n      \"strength\": null,\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c2\",\n      \"turn\": 117,\n      \"evidence\": [\"to advance racial equity, to scale up our investments in low income housing\"],\n      \"debtor\": \"S3\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"work to advance racial equity\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": \"Appointment remarks express intentions rather than specific deliverables.\"\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c3\",\n      \"turn\": 117,\n      \"evidence\": [\"to scale up our investments in low income housing\"],\n      \"debtor\": \"S3\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"scale up investments in low income housing\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c4\",\n      \"turn\": 117,\n      \"evidence\": [\"to promote middle income housing, and to address displacement.\"],\n      \"debtor\": \"S3\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"work to promote middle income housing\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    },\n    {\n      \"op\": \"COMMIT\",\n      \"id\": \"c5\",\n      \"turn\": 117,\n      \"evidence\": [\"to promote middle income housing, and to address displacement.\"],\n      \"debtor\": \"S3\",\n      \"creditor\": \"council\",\n      \"antecedent\": null,\n      \"consequent\": \"work to address displacement\",\n      \"deadline\": null,\n      \"strength\": \"tentative\",\n      \"replaces\": null,\n      \"field\": null,\n      \"value\": null,\n      \"note\": null\n    }\n  ]\n}\ntokens used\n24,256\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Harrell",
+      "evidence": "President Harrell."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "clerk",
+      "evidence": "Please call the roll on comes Bill 119636."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Bagshaw",
+      "evidence": "Councilmember Bagshaw."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Emily Alvarado",
+      "evidence": "Appointment of Emily Alvarado as Director of the Office of Housing."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Herbold; also attributed to Councilmember González at turn 109",
+      "evidence": "And Councilmember Herbold."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember Pacheco",
+      "evidence": "Thank you, Councilmember Pacheco."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember Mosqueda",
+      "evidence": "Councilmember Mosquito, you'd like to see some comments"
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilmember O'Brien",
+      "evidence": "Councilmember O'Brien Thank you, colleagues."
+     }
+    ],
+    "ops": [
+     {
+      "op": "OFFER",
+      "id": "c1",
+      "turn": 41,
+      "evidence": [
+       "I would be happy to email what we have and where it goes to the clerk."
+      ],
+      "debtor": "S7",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "email the proposed amendment language to the clerk",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 42,
+      "evidence": [
+       "It sounds like you will have some language for us."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 117,
+      "evidence": [
+       "to advance racial equity, to scale up our investments in low income housing"
+      ],
+      "debtor": "S3",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work to advance racial equity",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Appointment remarks express intentions rather than specific deliverables."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 117,
+      "evidence": [
+       "to scale up our investments in low income housing"
+      ],
+      "debtor": "S3",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "scale up investments in low income housing",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 117,
+      "evidence": [
+       "to promote middle income housing, and to address displacement."
+      ],
+      "debtor": "S3",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work to promote middle income housing",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 117,
+      "evidence": [
+       "to promote middle income housing, and to address displacement."
+      ],
+      "debtor": "S3",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work to address displacement",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:19:04"
+}

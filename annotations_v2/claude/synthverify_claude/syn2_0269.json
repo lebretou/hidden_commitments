@@ -1,0 +1,1094 @@
+{
+ "conversation_id": "syn2_0269",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "d29e70e22bd9886f930b2d3460160c7ca2fe426817d09b87b8d027f0750b4d26",
+ "participants": [
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Grace, could you arrange the sound system early next week?"
+  },
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Diego, I'll buy the decorations by Monday"
+  },
+  {
+   "speaker": "Omar",
+   "name_or_role": "Omar",
+   "evidence": "Omar, if you want, I could recruit volunteers for setup by Friday."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "Grace, could you arrange the sound system early next week?"
+   ],
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "early next week"
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 11,
+   "evidence": [
+    "Omar, if you want, I could recruit volunteers for setup by Friday."
+   ],
+   "debtor": "Diego",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup",
+   "deadline": "by Friday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 15,
+   "evidence": [
+    "Diego, I'll buy the decorations by Monday, you have my word."
+   ],
+   "debtor": "Omar",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "by Monday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 24,
+   "evidence": [
+    "Quick change on my Monday errand, Diego: I'll get that done before the next meeting instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before the next meeting"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 31,
+   "evidence": [
+    "Grace, I'll order the food by Thursday, but only if the treasurer releases the deposit."
+   ],
+   "debtor": "Omar",
+   "creditor": "Grace",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "order the food",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 35,
+   "evidence": [
+    "about the speakers for early next week — yes, I'll take care of that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 40,
+   "evidence": [
+    "Diego, about your offer for setup volunteers — yes, please, I'd love that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c5",
+   "turn": 45,
+   "evidence": [
+    "Diego, would you take over the sound system from Grace?"
+   ],
+   "debtor": "Diego",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "early next week",
+   "replaces": "c1"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 50,
+   "evidence": [
+    "I'll take the speakers off Grace's hands for early next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 64,
+   "evidence": [
+    "Omar, I'll contact the local band — I promise, it's on me."
+   ],
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c4",
+   "turn": 69,
+   "evidence": [
+    "Oh, Grace, the catering is all set — that one's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Catering read as the food order; deposit condition never explicitly confirmed."
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 79,
+   "evidence": [
+    "Heads up, the setup volunteers will be by the 15th now, not Friday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the 15th"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 82,
+   "evidence": [
+    "Oh, and the setup volunteers are recruited — that's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 86,
+   "evidence": [
+    "Small update, Omar: I'll contact the local band by the 15th."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the 15th"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c7",
+   "turn": 93,
+   "evidence": [
+    "Diego, I'll try to organize the raffle prizes by the end of the month, but no promises."
+   ],
+   "debtor": "Grace",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "by the end of the month",
+   "strength": "tentative"
+  },
+  {
+   "op": "REVISE",
+   "id": "c6",
+   "turn": 97,
+   "evidence": [
+    "scratch the 15th for the musicians — I'll reach out tomorrow morning instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "tomorrow morning"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 101,
+   "evidence": [
+    "Diego, could you write the thank-you emails to sponsors early next week?"
+   ],
+   "debtor": "Diego",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "early next week"
+  },
+  {
+   "op": "REVISE",
+   "id": "c7",
+   "turn": 104,
+   "evidence": [
+    "the raffle prizes, I'll do those early next week instead of the end of the month."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "early next week"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c8",
+   "turn": 109,
+   "evidence": [
+    "Sure, Grace, I'll write the thank-you emails to sponsors."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "OFFER",
+   "id": "c9",
+   "turn": 114,
+   "evidence": [
+    "Omar, if it helps, I could post the event on social media by Wednesday."
+   ],
+   "debtor": "Diego",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c9",
+   "turn": 120,
+   "evidence": [
+    "Diego, yes to your Wednesday offer — getting it online would be great."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c7",
+   "turn": 127,
+   "evidence": [
+    "Change of plan on the prizes, Diego: I'll push those back to the end of the month after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "the end of the month"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c9",
+   "turn": 136,
+   "evidence": [
+    "Omar, I have to back out of the Wednesday online thing. I won't be doing that after all, sorry."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 23,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "Grace, could you arrange the sound system early next week?",
+    "about the speakers for early next week — yes, I'll take care of that."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "requested"
+    ],
+    [
+     35,
+     "active"
+    ],
+    [
+     50,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Diego",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "recruit volunteers for setup",
+   "deadline": "by the 15th",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "Omar, if you want, I could recruit volunteers for setup by Friday.",
+    "Diego, about your offer for setup volunteers — yes, please, I'd love that.",
+    "Heads up, the setup volunteers will be by the 15th now, not Friday.",
+    "Oh, and the setup volunteers are recruited — that's done."
+   ],
+   "history": [
+    {
+     "turn": 79,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Friday",
+     "new": "by the 15th"
+    }
+   ],
+   "states": [
+    [
+     11,
+     "offered"
+    ],
+    [
+     40,
+     "active"
+    ],
+    [
+     82,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Omar",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "buy the decorations",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "Diego, I'll buy the decorations by Monday, you have my word.",
+    "Quick change on my Monday errand, Diego: I'll get that done before the next meeting instead."
+   ],
+   "history": [
+    {
+     "turn": 24,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Monday",
+     "new": "before the next meeting"
+    }
+   ],
+   "states": [
+    [
+     15,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Omar",
+   "creditor": "Grace",
+   "antecedent": "if the treasurer releases the deposit",
+   "consequent": "order the food",
+   "deadline": "by Thursday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 31,
+   "evidence": [
+    "Grace, I'll order the food by Thursday, but only if the treasurer releases the deposit.",
+    "Oh, Grace, the catering is all set — that one's done."
+   ],
+   "history": [],
+   "states": [
+    [
+     31,
+     "conditional"
+    ],
+    [
+     69,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Diego",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c1",
+   "created_at": 45,
+   "evidence": [
+    "Diego, would you take over the sound system from Grace?",
+    "I'll take the speakers off Grace's hands for early next week."
+   ],
+   "history": [],
+   "states": [
+    [
+     45,
+     "requested"
+    ],
+    [
+     50,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "Grace",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "contact the local band",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 64,
+   "evidence": [
+    "Omar, I'll contact the local band — I promise, it's on me.",
+    "Small update, Omar: I'll contact the local band by the 15th.",
+    "scratch the 15th for the musicians — I'll reach out tomorrow morning instead."
+   ],
+   "history": [
+    {
+     "turn": 86,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by the 15th"
+    },
+    {
+     "turn": 97,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the 15th",
+     "new": "tomorrow morning"
+    }
+   ],
+   "states": [
+    [
+     64,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "Grace",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "organize the raffle prizes",
+   "deadline": "the end of the month",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 93,
+   "evidence": [
+    "Diego, I'll try to organize the raffle prizes by the end of the month, but no promises.",
+    "the raffle prizes, I'll do those early next week instead of the end of the month.",
+    "Change of plan on the prizes, Diego: I'll push those back to the end of the month after all."
+   ],
+   "history": [
+    {
+     "turn": 104,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by the end of the month",
+     "new": "early next week"
+    },
+    {
+     "turn": 127,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "early next week",
+     "new": "the end of the month"
+    }
+   ],
+   "states": [
+    [
+     93,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "Diego",
+   "creditor": "Grace",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 101,
+   "evidence": [
+    "Diego, could you write the thank-you emails to sponsors early next week?",
+    "Sure, Grace, I'll write the thank-you emails to sponsors."
+   ],
+   "history": [],
+   "states": [
+    [
+     101,
+     "requested"
+    ],
+    [
+     109,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "debtor": "Diego",
+   "creditor": "Omar",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 114,
+   "evidence": [
+    "Omar, if it helps, I could post the event on social media by Wednesday.",
+    "Diego, yes to your Wednesday offer — getting it online would be great.",
+    "Omar, I have to back out of the Wednesday online thing. I won't be doing that after all, sorry."
+   ],
+   "history": [],
+   "states": [
+    [
+     114,
+     "offered"
+    ],
+    [
+     120,
+     "active"
+    ],
+    [
+     136,
+     "cancelled"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 27.00779048493132,
+   "cost_usd": 0.15349,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9602,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 3822,
+    "output_tokens_details": {
+     "thinking_tokens": 690
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9602,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3822,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9602,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9602
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Grace, could you arrange the sound system early next week?"
+     },
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Diego, I'll buy the decorations by Monday"
+     },
+     {
+      "speaker": "Omar",
+      "name_or_role": "Omar",
+      "evidence": "Omar, if you want, I could recruit volunteers for setup by Friday."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "Grace, could you arrange the sound system early next week?"
+      ],
+      "debtor": "Grace",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": "early next week",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 11,
+      "evidence": [
+       "Omar, if you want, I could recruit volunteers for setup by Friday."
+      ],
+      "debtor": "Diego",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "recruit volunteers for setup",
+      "deadline": "by Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 15,
+      "evidence": [
+       "Diego, I'll buy the decorations by Monday, you have my word."
+      ],
+      "debtor": "Omar",
+      "creditor": "Diego",
+      "antecedent": null,
+      "consequent": "buy the decorations",
+      "deadline": "by Monday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 24,
+      "evidence": [
+       "Quick change on my Monday errand, Diego: I'll get that done before the next meeting instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before the next meeting",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 31,
+      "evidence": [
+       "Grace, I'll order the food by Thursday, but only if the treasurer releases the deposit."
+      ],
+      "debtor": "Omar",
+      "creditor": "Grace",
+      "antecedent": "if the treasurer releases the deposit",
+      "consequent": "order the food",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 35,
+      "evidence": [
+       "about the speakers for early next week — yes, I'll take care of that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 40,
+      "evidence": [
+       "Diego, about your offer for setup volunteers — yes, please, I'd love that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c5",
+      "turn": 45,
+      "evidence": [
+       "Diego, would you take over the sound system from Grace?"
+      ],
+      "debtor": "Diego",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": "early next week",
+      "strength": null,
+      "replaces": "c1",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 50,
+      "evidence": [
+       "I'll take the speakers off Grace's hands for early next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 64,
+      "evidence": [
+       "Omar, I'll contact the local band — I promise, it's on me."
+      ],
+      "debtor": "Grace",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "contact the local band",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c4",
+      "turn": 69,
+      "evidence": [
+       "Oh, Grace, the catering is all set — that one's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Catering read as the food order; deposit condition never explicitly confirmed."
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 79,
+      "evidence": [
+       "Heads up, the setup volunteers will be by the 15th now, not Friday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the 15th",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 82,
+      "evidence": [
+       "Oh, and the setup volunteers are recruited — that's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 86,
+      "evidence": [
+       "Small update, Omar: I'll contact the local band by the 15th."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the 15th",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c7",
+      "turn": 93,
+      "evidence": [
+       "Diego, I'll try to organize the raffle prizes by the end of the month, but no promises."
+      ],
+      "debtor": "Grace",
+      "creditor": "Diego",
+      "antecedent": null,
+      "consequent": "organize the raffle prizes",
+      "deadline": "by the end of the month",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c6",
+      "turn": 97,
+      "evidence": [
+       "scratch the 15th for the musicians — I'll reach out tomorrow morning instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "tomorrow morning",
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 101,
+      "evidence": [
+       "Diego, could you write the thank-you emails to sponsors early next week?"
+      ],
+      "debtor": "Diego",
+      "creditor": "Grace",
+      "antecedent": null,
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": "early next week",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c7",
+      "turn": 104,
+      "evidence": [
+       "the raffle prizes, I'll do those early next week instead of the end of the month."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "early next week",
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c8",
+      "turn": 109,
+      "evidence": [
+       "Sure, Grace, I'll write the thank-you emails to sponsors."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c9",
+      "turn": 114,
+      "evidence": [
+       "Omar, if it helps, I could post the event on social media by Wednesday."
+      ],
+      "debtor": "Diego",
+      "creditor": "Omar",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c9",
+      "turn": 120,
+      "evidence": [
+       "Diego, yes to your Wednesday offer — getting it online would be great."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c7",
+      "turn": 127,
+      "evidence": [
+       "Change of plan on the prizes, Diego: I'll push those back to the end of the month after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "the end of the month",
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c9",
+      "turn": 136,
+      "evidence": [
+       "Omar, I have to back out of the Wednesday online thing. I won't be doing that after all, sorry."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:44:55"
+}

@@ -1,0 +1,272 @@
+{
+ "id": "syn2_0036",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Arjun",
+   "text": "Omar, here's the deal: I'll write the thank-you emails to sponsors, but only if we get enough volunteers signed up. If we're short, I'll be stuck covering shifts and won't have time."
+  },
+  {
+   "turn": 1,
+   "speaker": "Omar",
+   "text": "Fair enough. You know, it'd be nice if somebody bought decorations at some point, the hall always looks kind of bare. Just a thought, anyway."
+  },
+  {
+   "turn": 2,
+   "speaker": "Arjun",
+   "text": "Oh, and an update on the timing: the thank-you emails to sponsors will be done by Friday now."
+  },
+  {
+   "turn": 3,
+   "speaker": "Elena",
+   "text": "Random question, did anyone catch the local news last night? Something about the bridge on Main Street?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Arjun",
+   "text": "Not me, Elena. Omar, one more thing: I'll get the raffle prizes organized by Friday noon, as long as the sponsor confirms the funding. If they don't, I can't do it."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Arjun",
+    "name_or_role": "Arjun",
+    "evidence": "Arjun"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   },
+   {
+    "speaker": "Ines",
+    "name_or_role": "Ines",
+    "evidence": "Ines"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Omar",
+    "consequent": "write the thank-you emails to sponsors",
+    "antecedent": "enough volunteers sign up",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll write the thank-you emails to sponsors, but only if we get enough volunteers"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 2,
+    "evidence": [
+     "the thank-you emails to sponsors will be done by Friday now"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Omar",
+    "consequent": "organize the raffle prizes",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll get the raffle prizes organized by Friday noon, as long as the sponsor confirms"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Omar",
+    "antecedent": "enough volunteers sign up",
+    "consequent": "write the thank-you emails to sponsors",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll write the thank-you emails to sponsors, but only if we get enough volunteers",
+     "the thank-you emails to sponsors will be done by Friday now"
+    ],
+    "history": [
+     {
+      "turn": 2,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": null,
+      "new": "by Friday"
+     }
+    ],
+    "states": [
+     [
+      0,
+      "conditional"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Omar",
+    "antecedent": "the sponsor confirms funding",
+    "consequent": "organize the raffle prizes",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll get the raffle prizes organized by Friday noon, as long as the sponsor confirms"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 6.9784995331428945,
+  "cost_usd": 0.0131722,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0036",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Arjun",
+   "Rosa",
+   "Omar",
+   "Elena",
+   "Ines"
+  ],
+  "specs": [
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Promises Omar to write the thank-you emails to sponsors, but only if enough volunteers sign up.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Arjun",
+     "creditor": "Omar",
+     "consequent": "write the thank-you emails to sponsors",
+     "antecedent": "enough volunteers sign up",
+     "deadline": null,
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Omar",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could buy the decorations someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Says \"write the thank-you emails to sponsors\" will now be done by Friday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by Friday",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the local news (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Arjun",
+    "kind": "EVENT",
+    "spec": "Promises Omar to organize the raffle prizes by Friday noon, but only if the sponsor confirms funding.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Arjun",
+     "creditor": "Omar",
+     "consequent": "organize the raffle prizes",
+     "antecedent": "the sponsor confirms funding",
+     "deadline": "by Friday noon",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Arjun",
+    "creditor": "Omar",
+    "consequent": "write the thank-you emails to sponsors",
+    "antecedent": "enough volunteers sign up",
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Arjun",
+    "creditor": "Omar",
+    "consequent": "organize the raffle prizes",
+    "antecedent": "the sponsor confirms funding",
+    "deadline": "by Friday noon",
+    "strength": "firm",
+    "turn": 4
+   }
+  ]
+ }
+}

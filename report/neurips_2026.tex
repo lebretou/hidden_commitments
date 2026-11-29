@@ -1,0 +1,114 @@
+\documentclass{article}
+\usepackage[final]{neurips_2026}
+\makeatletter
+\renewcommand{\@notice}{}
+\makeatother
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{xcolor}
+
+\title{Commitments Hidden in Conversation\\\large CMSC848N Midterm Report}
+\author{Klaudiusz Rydzy \qquad Atharvan Dogra \qquad Zhongzheng Xu\\University of Maryland}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We test whether structured records preserve conversational commitments better than ordinary summaries. The prototype stores owners, actions, conditions, dates, status, and supporting quotations, and updates them as the conversation continues. We ran Qwen3.8-27B on 12 public meeting segments and 10 synthetic conversations. On the real-data pilot split, the tracker answered 21 of 24 questions correctly, compared with 22 for a generated summary and 24 for the transcript. A control given no conversation answered 17 correctly. All three methods with conversation context scored 24/24 on the synthetic pilot. These scores use AI-drafted labels that still need independent human review. The pilot does not show a tracker advantage. It identifies two evaluation problems: many questions are answerable without the conversation, and correct answers can hide errors in the stored records.
+\end{abstract}
+
+\section{Introduction}
+Suppose someone says, ``I'll run the experiment if the dataset arrives by Friday.'' A later message moves delivery to Monday. The original promise should not become an unconditional assignment. If the speaker then accepts the new delivery date, the record should reflect that revision.
+
+Our question is whether an agent can retain who agreed to do what, the conditions attached to the agreement, and its current status. We compare an explicit commitment record with an ordinary summary. Success would mean fewer lost conditions, incorrect owners, missed revisions, and unsupported commitments on independently checked data. The midterm covers a working prototype and a small diagnostic experiment. It does not include fine-tuning, forecasting, or a final cross-domain evaluation.
+
+\section{Related Work}
+\citet{hu2023meetingbank} provide public city-council transcripts and reference summaries. MeetingBank supplies the source material for our real examples, but its summaries are not commitment labels. We therefore add task-specific questions and draft annotations.
+
+\citet{heck2023dst} study zero-shot dialogue-state tracking with ChatGPT. Their work motivates a prompted language-model baseline; our target is commitments rather than their task-oriented dialogue state. \citet{rezazadeh2025memory} study shared agent memory with provenance and access control. Provenance is relevant to our evidence links, but that work does not evaluate commitment extraction. These papers motivate the design without establishing that a structured tracker will outperform summaries on our task.
+
+\section{Methodology}
+\paragraph{Data and labels.}
+We sampled 30 entries from the MeetingBank validation split with seed 848, inspected them, and selected 12 for manageable length and relevant examples. This selection was purposive, not representative. We also wrote 10 synthetic conversations covering failed conditions, changed deadlines, accepted and unaccepted reassignment, cancellation, and completion reports. Each conversation has three multiple-choice questions, giving 66 unique probes. Four real and two synthetic examples are development data; eight of each form the provisional pilot split. Source meetings do not cross these splits.
+
+The annotation guide distinguishes suggestions, intentions, accepted commitments, conditional commitments, and uncertain interpretations. A request or authorization does not establish personal acceptance. Approval of a prerequisite does not establish completion. The draft keys include exact source quotations and rationales. They were prepared with AI assistance and have not been independently human-validated. These questions probe selected facts; they are not complete annotations of every commitment.
+
+\paragraph{Representations and controls.}
+For each conversation, the same model answers the same three questions from four sources: the original transcript, the supplied reference summary, a newly generated prose summary, and the structured tracker. Synthetic conversations have no supplied reference summary, so that comparison is omitted. A fifth condition provides the questions and options but no conversation. It checks how much accuracy can come from the wording, answer choices, or model priors.
+
+The model builds summaries and records before seeing the questions. It never receives the answer keys. The tracker stores a stable record ID, owner, action, conditions, deadline, status, uncertainty, and evidence. It reads real transcripts in contiguous chunks of roughly 2,200 characters and synthetic conversations one speaker turn at a time. Updates preserve earlier versions so that previous owners or deadlines remain available.
+
+\paragraph{Evidence checks.}
+A program checks the output format and verifies that every update contains exact quotations from the conversation seen so far, including at least one from the new chunk. It allows one regeneration using the validation errors. If that also fails, it retains the previous record and marks the failed update. This checks where the words came from. It does not check whether they justify the claimed owner, status, or condition.
+
+\section{Preliminary Experiments and Results}
+\paragraph{Setup.}
+We ran Qwen3.8-27B\footnote{\url{https://huggingface.co/Qwen/Qwen3.8-27B}.\newline Checkpoint revision: \texttt{1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0}.} on one Colab A100 with 40 GB of memory. We used NF4 4-bit weights, BF16 computation, batch size one, greedy decoding, and disabled thinking. The code rejects inputs that exceed the 16,384-token input-plus-output budget rather than truncating them. Output limits are 512 tokens for summaries, 1,536 for tracker updates, and 640 for each three-question answer. The transcript, summaries, and tracker have different lengths and preprocessing costs; this is not a compute-matched comparison.
+
+All 22 examples completed. The run produced 100 representation-specific QA outputs and 300 scored answers across the 66 probes. Summed model-generation time was 68.9 minutes across 176 calls, excluding setup and downloads. Peak allocated GPU memory was 18.37 GiB. Of 53 tracker chunks, one remained invalid after a failed repair. No QA output failed format validation, and no call hit its output-token limit. Prompts, raw outputs, state histories, package versions, and timings are saved. Six unit tests passed, and a cache-only replay reproduced all scores without calling the model.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/qa_results.pdf}
+  \caption{Pilot QA accuracy against draft keys. Each domain contains eight conversations and 24 questions; development examples are excluded. Bars show correct answers, not commitment-extraction accuracy. The no-conversation control receives only the questions and options.}
+  \label{fig:results}
+\end{figure}
+
+\paragraph{Scores.}
+Figure~\ref{fig:results} reports exact option accuracy. Missing or malformed answers count as incorrect. On the real pilot, the transcript scores 24/24, generated summary 22/24, tracker 21/24, and reference summary 15/24. The tracker gains one answer over the generated summary, loses two, and ties on 21. A one-question difference across eight conversations does not establish a general ranking.
+
+The no-conversation control scores 17/24 on real data. Many probes ask whether an action was accepted or completed, and ``not established'' is often correct. Some distractors are also implausible. The high control score means that a high main score alone is weak evidence of conversation tracking. On the synthetic pilot, the transcript, generated summary, and tracker all score 24/24, while the control scores 10/24. These short cases do not distinguish the three methods.
+
+\paragraph{Errors behind the scores.}
+The tracker preserves the approval condition for releasing funds in example \texttt{mb\_29}, which the generated summary omits. In \texttt{mb\_17}, it loses a return date and a promise to resume public comment after a technical fix; the generated summary retains both. Both representations omit the chair's future signing action in \texttt{mb\_08}.
+
+Figure~\ref{fig:failure} shows a different problem. On development example \texttt{mb\_00}, the tracker answers all three questions correctly but stores an unqualified active task from an authorization. Its quoted vote occurs before the current agenda item. The quotation passes the exact-match check, but its attachment is wrong. This assistant-reviewed case shows why we must inspect the records themselves; it is not an estimate of the overall unsupported-record rate.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/record_failure.pdf}
+  \caption{A correct QA score can hide a wrong record. The source and record are abridged from \texttt{mb\_00}; the stored action is shortened for display. The saved ``Motion carries'' evidence points to the preceding item. Independent human review of this audit is pending.}
+  \label{fig:failure}
+\end{figure}
+
+\paragraph{Limits of the evidence.}
+The labels and synthetic conversations were AI-drafted, the real sample was selected for relevance, and questions from the same conversation are correlated. The model, quantization, and decoding settings were fixed; we have not tested other configurations. Noisy transcripts and missing context at segment boundaries can also affect attribution. These results measure selected QA probes, not extraction recall, field accuracy across all records, or semantic support for each claim.
+
+\section{Evaluation Plan and Milestones}
+First, two team members will independently answer the blind probes, record ambiguous cases, and resolve disagreements. We will report raw agreement before adjudication and rescore the saved outputs against the corrected keys. We will use shared speech-act categories for later category-level agreement; shuffled A--D choices are not those categories.
+
+Next, we will add plausible distractors and balance positive and negative cases. Paired examples will differ in one fact, such as whether a replacement accepts a task or whether a prerequisite is satisfied. We will annotate complete records at selected conversation prefixes, including owners, conditions, revisions, and evidence. This will support field-level accuracy, revision accuracy, and the fraction of predicted commitments without source support. Matched records will be checked by humans before calculating these measures.
+
+We will keep the current baselines and report token use and time alongside accuracy. Before a new test, we will freeze the prompts and select ten conversations from a public, nonmunicipal dialogue source. The first revised comparisons have a four-A100-hour budget; if needed, we will reduce the sample before looking at results. Midterm label review is budgeted at about two hours per reviewer; full-record annotation will need a separate, larger allocation. Forecasting remains out of scope until the records are reliable.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{p{0.15\linewidth}p{0.79\linewidth}}
+\toprule
+Target & Deliverable \\
+\midrule
+Oct. 28 & Two independent reviews of the pilot probes; disagreements logged. \\
+Oct. 30 & Adjudicated scores and revised midterm text. \\
+Nov. 6 & Revised probes and a documented sample of 30 real segments. \\
+Nov. 13 & Prefix-level record annotations and an agreement analysis. \\
+Nov. 20 & Fixed-baseline comparisons and a ten-conversation domain-transfer test. \\
+Dec. 4 & Error analysis and final-report draft, leaving a revision buffer. \\
+\bottomrule
+\end{tabular}
+\caption{Proposed team planning dates, not instructor deadlines. Later dates should be aligned with the final course schedule.}
+\end{table}
+
+\paragraph{AI assistance and team review.}
+Codex assisted with the implementation, draft annotations, synthetic examples, figures, and writing. The team must verify the labels and claims and add each member's actual contribution before submission. No independent human annotation or agreement measurement has been completed.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

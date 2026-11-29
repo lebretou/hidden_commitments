@@ -1,0 +1,205 @@
+{
+ "conversation_id": "mbB_94f7f85b",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "821a08e652cf71e7d36c1e29aebe7e0ec328b62dfd1b33a5cc64c17cfa8e5f41",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "Council President",
+   "evidence": "Thank you. Council President."
+  },
+  {
+   "speaker": "S0",
+   "name_or_role": "Councilmember Bagshaw",
+   "evidence": "comments are certainly welcome. Councilmember Bagshaw."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember, sponsor of Resolution 31900 (Holy Mountain Woman)",
+   "evidence": "to acknowledge my good friend, the Holy Mountain Woman"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "We will be working with Carmen, best chief, best mayor, durkan city attorney Pete Holmes"
+   ],
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "work with police chief, mayor, city attorney, prosecutor to improve data collection",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Spoken while describing what the resolution asks. Could be read as resolution content (rule 15) and left out."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "we want to and will leverage the government to government relationship we share with tribes"
+   ],
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "leverage government-to-government relationship with tribes",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Possibly resolution content and not a separate undertaking."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "work with police chief, mayor, city attorney, prosecutor to improve data collection",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "We will be working with Carmen, best chief, best mayor, durkan city attorney Pete Holmes"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the council",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "leverage government-to-government relationship with tribes",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "we want to and will leverage the government to government relationship we share with tribes"
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 16.29767085891217,
+   "cost_usd": 0.098622,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9256,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1217,
+    "output_tokens_details": {
+     "thinking_tokens": 630
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 9256,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1217,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 9256,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9256
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "Council President",
+      "evidence": "Thank you. Council President."
+     },
+     {
+      "speaker": "S0",
+      "name_or_role": "Councilmember Bagshaw",
+      "evidence": "comments are certainly welcome. Councilmember Bagshaw."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember, sponsor of Resolution 31900 (Holy Mountain Woman)",
+      "evidence": "to acknowledge my good friend, the Holy Mountain Woman"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "We will be working with Carmen, best chief, best mayor, durkan city attorney Pete Holmes"
+      ],
+      "debtor": "the council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "work with police chief, mayor, city attorney, prosecutor to improve data collection",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Spoken while describing what the resolution asks. Could be read as resolution content (rule 15) and left out."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "we want to and will leverage the government to government relationship we share with tribes"
+      ],
+      "debtor": "the council",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "leverage government-to-government relationship with tribes",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Possibly resolution content and not a separate undertaking."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:53:04"
+}

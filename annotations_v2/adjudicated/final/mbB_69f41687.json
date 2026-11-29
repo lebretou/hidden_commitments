@@ -1,0 +1,187 @@
+{
+ "conversation_id": "mbB_69f41687",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Juarez",
+   "evidence": "I thank you. Council President Juarez."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 56,
+   "evidence": [
+    "I would just encourage the Herold ministration to work in collaboration with the Council on initiatives like that"
+   ],
+   "debtor": "the Harrell administration",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "work with council on low-acuity response and mental health initiatives",
+   "deadline": null,
+   "note": "Phrased as encouragement; speaker appears to be Councilmember Lewis (S1 is a merged diarization label)."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 68,
+   "evidence": [
+    "The resolution is adopted as amended, and the chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 32050 as amended",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Guide rule 4/14 example; X's vague 'do more upstream programs' (turn 54) dropped as non-concrete aspiration."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the Harrell administration",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "work with council on low-acuity response and mental health initiatives",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 56,
+   "evidence": [
+    "I would just encourage the Herold ministration to work in collaboration with the Council on initiatives like that"
+   ],
+   "history": [],
+   "states": [
+    [
+     56,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 32050 as amended",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 68,
+   "evidence": [
+    "The resolution is adopted as amended, and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     68,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 15.768063637893647,
+   "cost_usd": 0.15411799999999998,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 15328,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1563,
+    "output_tokens_details": {
+     "thinking_tokens": 678
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 15328,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1563,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 15328,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 15328
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Juarez",
+      "evidence": "I thank you. Council President Juarez."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 56,
+      "evidence": [
+       "I would just encourage the Herold ministration to work in collaboration with the Council on initiatives like that"
+      ],
+      "debtor": "the Harrell administration",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "work with council on low-acuity response and mental health initiatives",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Phrased as encouragement; speaker appears to be Councilmember Lewis (S1 is a merged diarization label)."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 68,
+      "evidence": [
+       "The resolution is adopted as amended, and the chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Resolution 32050 as amended",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Guide rule 4/14 example; X's vague 'do more upstream programs' (turn 54) dropped as non-concrete aspiration."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:32:45"
+}

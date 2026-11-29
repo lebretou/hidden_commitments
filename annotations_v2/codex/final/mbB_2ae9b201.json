@@ -1,0 +1,297 @@
+{
+ "conversation_id": "mbB_2ae9b201",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "3853979044dfcf1d7affe5f73dce2898a7278959d28f51f0c68b29be9455f595",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "President Harrell",
+   "evidence": "Thank you, President Harrell."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Roll-call reader",
+   "evidence": "Seven in favor and unopposed bill passes."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember; this speaker ID appears to combine several councilmembers",
+   "evidence": "Thank you, Councilman Baxter."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Vice chair of the Housing, Health, Energy and Workers Rights Committee",
+   "evidence": "the vice chair of the Housing, Health, Energy."
+  },
+  {
+   "speaker": "S9",
+   "name_or_role": "Councilmember Mosqueda",
+   "evidence": "Thank you, Councilmember Mosqueda and your staff for your leadership"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 5,
+   "evidence": [
+    "Councilmember Herbold is committed to developing a companion ordinance that will be heard in committee on the on Tuesday, August 14th"
+   ],
+   "debtor": "Councilmember Herbold",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "develop a companion ordinance extending discrimination and harassment protections to domestic workers",
+   "deadline": "Tuesday, August 14th",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "a companion ordinance that will be heard in committee on the on Tuesday, August 14th"
+   ],
+   "debtor": "council committee",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hear the companion ordinance in committee",
+   "deadline": "Tuesday, August 14th",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "with you, we will be amending this piece of legislation in her committee so that the Seattle Fair Employment practices are extended to every domestic worker"
+   ],
+   "debtor": "council committee",
+   "creditor": "domestic workers",
+   "antecedent": null,
+   "consequent": "amend the legislation to extend fair employment practices to domestic workers",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c4",
+   "turn": 20,
+   "evidence": [
+    "I wanted all the workers to know that my office is at the ready to do whatever is required to help enact that legislation"
+   ],
+   "debtor": "S2's office",
+   "creditor": "domestic workers",
+   "antecedent": null,
+   "consequent": "help enact legislation protecting domestic workers from sexual harassment and discrimination",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Councilmember Herbold",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "develop a companion ordinance extending discrimination and harassment protections to domestic workers",
+   "deadline": "Tuesday, August 14th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "Councilmember Herbold is committed to developing a companion ordinance that will be heard in committee on the on Tuesday, August 14th"
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "council committee",
+   "creditor": "the public",
+   "antecedent": null,
+   "consequent": "hear the companion ordinance in committee",
+   "deadline": "Tuesday, August 14th",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "a companion ordinance that will be heard in committee on the on Tuesday, August 14th"
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "council committee",
+   "creditor": "domestic workers",
+   "antecedent": null,
+   "consequent": "amend the legislation to extend fair employment practices to domestic workers",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "with you, we will be amending this piece of legislation in her committee so that the Seattle Fair Employment practices are extended to every domestic worker"
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S2's office",
+   "creditor": "domestic workers",
+   "antecedent": null,
+   "consequent": "help enact legislation protecting domestic workers from sexual harassment and discrimination",
+   "deadline": null,
+   "strength": "firm",
+   "state": "offered",
+   "replaces": null,
+   "created_at": 20,
+   "evidence": [
+    "I wanted all the workers to know that my office is at the ready to do whatever is required to help enact that legislation"
+   ],
+   "history": [],
+   "states": [
+    [
+     20,
+     "offered"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 292.1164952670224,
+   "tokens_used": 12486,
+   "returncode": 0,
+   "stderr": "ghts Committee\",\"evidence\":\"the vice chair of the Housing, Health, Energy.\"},{\"speaker\":\"S9\",\"name_or_role\":\"Councilmember Mosqueda\",\"evidence\":\"Thank you, Councilmember Mosqueda and your staff for your leadership\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":5,\"evidence\":[\"Councilmember Herbold is committed to developing a companion ordinance that will be heard in committee on the on Tuesday, August 14th\"],\"debtor\":\"Councilmember Herbold\",\"creditor\":\"the public\",\"antecedent\":null,\"consequent\":\"develop a companion ordinance extending discrimination and harassment protections to domestic workers\",\"deadline\":\"Tuesday, August 14th\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":5,\"evidence\":[\"a companion ordinance that will be heard in committee on the on Tuesday, August 14th\"],\"debtor\":\"council committee\",\"creditor\":\"the public\",\"antecedent\":null,\"consequent\":\"hear the companion ordinance in committee\",\"deadline\":\"Tuesday, August 14th\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":5,\"evidence\":[\"with you, we will be amending this piece of legislation in her committee so that the Seattle Fair Employment practices are extended to every domestic worker\"],\"debtor\":\"council committee\",\"creditor\":\"domestic workers\",\"antecedent\":null,\"consequent\":\"amend the legislation to extend fair employment practices to domestic workers\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"OFFER\",\"id\":\"c4\",\"turn\":20,\"evidence\":[\"I wanted all the workers to know that my office is at the ready to do whatever is required to help enact that legislation\"],\"debtor\":\"S2's office\",\"creditor\":\"domestic workers\",\"antecedent\":null,\"consequent\":\"help enact legislation protecting domestic workers from sexual harassment and discrimination\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n12,486\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "President Harrell",
+      "evidence": "Thank you, President Harrell."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Roll-call reader",
+      "evidence": "Seven in favor and unopposed bill passes."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember; this speaker ID appears to combine several councilmembers",
+      "evidence": "Thank you, Councilman Baxter."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Vice chair of the Housing, Health, Energy and Workers Rights Committee",
+      "evidence": "the vice chair of the Housing, Health, Energy."
+     },
+     {
+      "speaker": "S9",
+      "name_or_role": "Councilmember Mosqueda",
+      "evidence": "Thank you, Councilmember Mosqueda and your staff for your leadership"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 5,
+      "evidence": [
+       "Councilmember Herbold is committed to developing a companion ordinance that will be heard in committee on the on Tuesday, August 14th"
+      ],
+      "debtor": "Councilmember Herbold",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "develop a companion ordinance extending discrimination and harassment protections to domestic workers",
+      "deadline": "Tuesday, August 14th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "a companion ordinance that will be heard in committee on the on Tuesday, August 14th"
+      ],
+      "debtor": "council committee",
+      "creditor": "the public",
+      "antecedent": null,
+      "consequent": "hear the companion ordinance in committee",
+      "deadline": "Tuesday, August 14th",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "with you, we will be amending this piece of legislation in her committee so that the Seattle Fair Employment practices are extended to every domestic worker"
+      ],
+      "debtor": "council committee",
+      "creditor": "domestic workers",
+      "antecedent": null,
+      "consequent": "amend the legislation to extend fair employment practices to domestic workers",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c4",
+      "turn": 20,
+      "evidence": [
+       "I wanted all the workers to know that my office is at the ready to do whatever is required to help enact that legislation"
+      ],
+      "debtor": "S2's office",
+      "creditor": "domestic workers",
+      "antecedent": null,
+      "consequent": "help enact legislation protecting domestic workers from sexual harassment and discrimination",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:26:16"
+}

@@ -1,0 +1,273 @@
+{
+ "conversation_id": "mbB_058738bc",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Madam President (council president)",
+   "evidence": "Thank you, Madam President."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Brandon Schaefer, staff presenter; later the applicant (Matt) under the same diarized ID",
+   "evidence": "I'm Brandon Schaefer, presenting the official map amendment application"
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Madam Secretary",
+   "evidence": "I stayed. Madam President."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilwoman Sandoval",
+   "evidence": "Thank you, Councilwoman. Councilwoman Sandoval."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 23,
+   "evidence": [
+    "met with the RINO's multiple times and will continue to do so as we move through the SDP portion"
+   ],
+   "debtor": "the applicant",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "continue meeting with the RNOs through the SDP process",
+   "deadline": "as we move through the SDP portion",
+   "strength": "firm",
+   "note": "The speaker is the applicant (Matt), but diarization labels him S2, the same ID as staff member Brandon Schaefer. The commitment is made to council, but it concerns the neighborhood groups."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 23,
+   "evidence": [
+    "Our intent is to develop the property and we will be taking those next steps after this decision."
+   ],
+   "debtor": "the applicant",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "take next steps to develop the property",
+   "deadline": "after this decision",
+   "strength": "firm",
+   "note": "'we will be taking those next steps' is firm. Turn 44 ('We intend to develop this project') restates the same undertaking, so it is not a new record."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 27,
+   "evidence": [
+    "We have opted to go towards the addressing that at the time of SDP."
+   ],
+   "debtor": "the applicant",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "address the affordable housing requirement",
+   "deadline": "at the time of SDP",
+   "strength": "tentative",
+   "note": "Marked tentative because the applicant says the financing has not been figured out yet."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the applicant",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "continue meeting with the RNOs through the SDP process",
+   "deadline": "as we move through the SDP portion",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "met with the RINO's multiple times and will continue to do so as we move through the SDP portion"
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the applicant",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "take next steps to develop the property",
+   "deadline": "after this decision",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 23,
+   "evidence": [
+    "Our intent is to develop the property and we will be taking those next steps after this decision."
+   ],
+   "history": [],
+   "states": [
+    [
+     23,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "the applicant",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "address the affordable housing requirement",
+   "deadline": "at the time of SDP",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 27,
+   "evidence": [
+    "We have opted to go towards the addressing that at the time of SDP."
+   ],
+   "history": [],
+   "states": [
+    [
+     27,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 19.198129339143634,
+   "cost_usd": 0.1628674,
+   "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 14233,
+    "cache_read_input_tokens": 14937,
+    "output_tokens": 2300,
+    "output_tokens_details": {
+     "thinking_tokens": 558
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 14233,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 896,
+      "cache_read_input_tokens": 13807,
+      "cache_creation_input_tokens": 1556,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1556
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Madam President (council president)",
+      "evidence": "Thank you, Madam President."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Brandon Schaefer, staff presenter; later the applicant (Matt) under the same diarized ID",
+      "evidence": "I'm Brandon Schaefer, presenting the official map amendment application"
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Madam Secretary",
+      "evidence": "I stayed. Madam President."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilwoman Sandoval",
+      "evidence": "Thank you, Councilwoman. Councilwoman Sandoval."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 23,
+      "evidence": [
+       "met with the RINO's multiple times and will continue to do so as we move through the SDP portion"
+      ],
+      "debtor": "the applicant",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "continue meeting with the RNOs through the SDP process",
+      "deadline": "as we move through the SDP portion",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker is the applicant (Matt), but diarization labels him S2, the same ID as staff member Brandon Schaefer. The commitment is made to council, but it concerns the neighborhood groups."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 23,
+      "evidence": [
+       "Our intent is to develop the property and we will be taking those next steps after this decision."
+      ],
+      "debtor": "the applicant",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "take next steps to develop the property",
+      "deadline": "after this decision",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "'we will be taking those next steps' is firm. Turn 44 ('We intend to develop this project') restates the same undertaking, so it is not a new record."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 27,
+      "evidence": [
+       "We have opted to go towards the addressing that at the time of SDP."
+      ],
+      "debtor": "the applicant",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "address the affordable housing requirement",
+      "deadline": "at the time of SDP",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Marked tentative because the applicant says the financing has not been figured out yet."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:10:57"
+}

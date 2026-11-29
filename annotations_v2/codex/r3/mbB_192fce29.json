@@ -1,0 +1,169 @@
+{
+ "conversation_id": "mbB_192fce29",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "38e7dbe7c0e3a7425df2700271f28b5cb6e1e91a835bf2add496fe85391d2471",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "chair",
+   "evidence": "The bill passes and the chair will sign it."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "clerk",
+   "evidence": "the clerk please read item three into the record."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Mosqueda",
+   "evidence": "Thank you so much, Governor Mosqueda."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "S0",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "sign the bill passed before item three",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 15,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "S0",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "sign Council Bill 120094",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "sign the bill passed before item three",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S0",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "sign Council Bill 120094",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     15,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 53.744665327016264,
+   "tokens_used": 5978,
+   "returncode": 0,
+   "stderr": "uccess to help our constituents, and that they will center equity while lowering access barriers to help those who have been most impacted. I'm excited by the opportunity to provide direct financial assistance to the individuals and families who have the greatest need for support, allowing them to share in the strong recovery that we hope the city and the region is about to experience. So huge thanks to OIRA and their contracted partner organizations in making sure we get these funds to the most deserving folks. So that being said, are there any additional comments on the bill? All right. Hearing that, will the court please call the roll on the passage of the bill?\n[5] S1: Moralez. Yes.\n[6] S3: Macheda and.\n[7] S0: Petersen.\n[8] S4: I.\n[9] S1: Want.\n[10] S2: Yes.\n[11] S3: Strauss What's.\n[12] S1: Turbo s? Suarez, I. Luis.\n[13] S4: Yes.\n[14] S1: And Council President Gonzalez, I am in favor and unopposed.\n[15] S0: The bill passes and the chair will sign it. Will the clerk please affix my signature to the legislation on my behalf? Well the clerk please read item four into the record.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"chair\",\"evidence\":\"The bill passes and the chair will sign it.\"},{\"speaker\":\"S1\",\"name_or_role\":\"clerk\",\"evidence\":\"the clerk please read item three into the record.\"},{\"speaker\":\"S5\",\"name_or_role\":\"Mosqueda\",\"evidence\":\"Thank you so much, Governor Mosqueda.\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":0,\"evidence\":[\"The bill passes and the chair will sign it.\"],\"debtor\":\"S0\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"sign the bill passed before item three\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":15,\"evidence\":[\"The bill passes and the chair will sign it.\"],\"debtor\":\"S0\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"sign Council Bill 120094\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,978\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "chair",
+      "evidence": "The bill passes and the chair will sign it."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "clerk",
+      "evidence": "the clerk please read item three into the record."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Mosqueda",
+      "evidence": "Thank you so much, Governor Mosqueda."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "S0",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "sign the bill passed before item three",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 15,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "S0",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "sign Council Bill 120094",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:49:51"
+}

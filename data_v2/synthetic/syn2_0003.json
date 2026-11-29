@@ -1,0 +1,497 @@
+{
+ "id": "syn2_0003",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Maya",
+   "text": "Honestly, the new standup format feels a lot lighter. I like that we're not going person by person anymore, though it still runs a little long some days."
+  },
+  {
+   "turn": 1,
+   "speaker": "Kenji",
+   "text": "Theo, could you set up the staging environment by the end of the month? We'll need it before the next release cycle kicks off."
+  },
+  {
+   "turn": 2,
+   "speaker": "Maya",
+   "text": "Kenji, if you want, I could audit the access permissions tomorrow morning for you. Only if that helps, no pressure."
+  },
+  {
+   "turn": 3,
+   "speaker": "Maya",
+   "text": "Also, Kenji, I'll try to update the onboarding flow mockups by the 15th. No guarantees though, it kind of depends on how the research notes come together."
+  },
+  {
+   "turn": 4,
+   "speaker": "Theo",
+   "text": "Yeah, sure, I'll set up the staging environment. That works for me."
+  },
+  {
+   "turn": 5,
+   "speaker": "Theo",
+   "text": "Side note on yesterday's outage: it looks like things started degrading mid-afternoon and recovered within a couple hours. The timeline's still a bit fuzzy around the middle part."
+  },
+  {
+   "turn": 6,
+   "speaker": "Maya",
+   "text": "Actually, Theo, would you be able to take over updating the onboarding flow mockups from me? My plate's getting pretty full."
+  },
+  {
+   "turn": 7,
+   "speaker": "Theo",
+   "text": "Sure, Maya, I'll take the onboarding flow mockups off your hands."
+  },
+  {
+   "turn": 8,
+   "speaker": "Maya",
+   "text": "Totally unrelated, but the new ramen spot around the corner is way better than the sandwich place. The line's just brutal at noon."
+  },
+  {
+   "turn": 9,
+   "speaker": "Kenji",
+   "text": "Oh, and Maya, yes please on the access permissions audit. I'll take you up on that."
+  },
+  {
+   "turn": 10,
+   "speaker": "Maya",
+   "text": "Okay, heads up though, the access permissions audit will land by the end of next week now, not tomorrow morning. Something came up."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Theo",
+    "name_or_role": "Theo",
+    "evidence": "Theo"
+   },
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Theo",
+    "creditor": "Kenji",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 1,
+    "evidence": [
+     "Theo, could you set up the staging environment by the end of the month?"
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Kenji",
+    "consequent": "audit the access permissions",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 2,
+    "evidence": [
+     "if you want, I could audit the access permissions tomorrow morning"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Kenji",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 3,
+    "evidence": [
+     "I'll try to update the onboarding flow mockups by the 15th"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 4,
+    "evidence": [
+     "Yeah, sure, I'll set up the staging environment."
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c1",
+    "debtor": "Theo",
+    "turn": 6,
+    "evidence": [
+     "Theo, would you be able to take over updating the onboarding flow mockups from me?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 7,
+    "evidence": [
+     "I'll take the onboarding flow mockups off your hands."
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 9,
+    "evidence": [
+     "yes please on the access permissions audit. I'll take you up on that."
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 10,
+    "evidence": [
+     "the access permissions audit will land by the end of next week now"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "update the onboarding flow mockups",
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll try to update the onboarding flow mockups by the 15th"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ],
+     [
+      7,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Theo",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "set up the staging environment",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Theo, could you set up the staging environment by the end of the month?",
+     "Yeah, sure, I'll set up the staging environment."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "audit the access permissions",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "if you want, I could audit the access permissions tomorrow morning",
+     "yes please on the access permissions audit. I'll take you up on that.",
+     "the access permissions audit will land by the end of next week now"
+    ],
+    "history": [
+     {
+      "turn": 10,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "tomorrow morning",
+      "new": "by the end of next week"
+     }
+    ],
+    "states": [
+     [
+      2,
+      "offered"
+     ],
+     [
+      9,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c4",
+    "debtor": "Theo",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "update the onboarding flow mockups",
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "state": "active",
+    "replaces": "c1",
+    "created_at": 6,
+    "evidence": [
+     "Theo, would you be able to take over updating the onboarding flow mockups from me?",
+     "I'll take the onboarding flow mockups off your hands."
+    ],
+    "history": [],
+    "states": [
+     [
+      6,
+      "requested"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.943032145034522,
+  "cost_usd": 0.022050200000000002,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0003",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Kenji",
+   "Theo",
+   "Maya"
+  ],
+  "specs": [
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Talks about how the new standup format feels. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Asks Theo to set up the staging environment by the end of the month. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Theo",
+     "creditor": "Kenji",
+     "consequent": "set up the staging environment",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Offers to audit the access permissions tomorrow morning for Kenji, if Kenji wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c3",
+     "debtor": "Maya",
+     "creditor": "Kenji",
+     "consequent": "audit the access permissions",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to update the onboarding flow mockups by the 15th, clearly hedged and not a firm promise, addressed to Kenji.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Maya",
+     "creditor": "Kenji",
+     "consequent": "update the onboarding flow mockups",
+     "antecedent": null,
+     "deadline": "by the 15th",
+     "strength": "tentative",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"set up the staging environment\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Theo",
+    "kind": "FILLER",
+    "spec": "Talks about yesterday's outage timeline in general terms. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Asks Theo to take over \"update the onboarding flow mockups\" from Maya. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c4",
+     "replaces": "c1",
+     "debtor": "Theo",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Theo",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"update the onboarding flow mockups\" from Maya.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c4",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Maya",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on lunch options near the office. No new tasks, promises, offers, or requests.",
+    "turn": 8
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Accepts Maya's offer about \"audit the access permissions\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 9
+    },
+    "turn": 9
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Says \"audit the access permissions\" will now be done by the end of next week instead of tomorrow morning.",
+    "op": {
+     "op": "REVISE",
+     "id": "c3",
+     "field": "deadline",
+     "value": "by the end of next week",
+     "turn": 10
+    },
+    "turn": 10
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Theo",
+    "creditor": "Kenji",
+    "consequent": "set up the staging environment",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "turn": 1
+   },
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Maya",
+    "creditor": "Kenji",
+    "consequent": "audit the access permissions",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Maya",
+    "creditor": "Kenji",
+    "consequent": "update the onboarding flow mockups",
+    "antecedent": null,
+    "deadline": "by the 15th",
+    "strength": "tentative",
+    "turn": 3
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 4
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c4",
+    "replaces": "c1",
+    "debtor": "Theo",
+    "turn": 6
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c4",
+    "turn": 7
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 9
+   },
+   {
+    "op": "REVISE",
+    "id": "c3",
+    "field": "deadline",
+    "value": "by the end of next week",
+    "turn": 10
+   }
+  ]
+ }
+}

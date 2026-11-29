@@ -1,0 +1,274 @@
+{
+ "conversation_id": "syn2_0129",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "41f62de6a3f8f9f25f8bac2bbd70473728dcbcad8ae671d5fabe6eef15b5d07c",
+ "participants": [
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "Aisha, if it helps"
+  },
+  {
+   "speaker": "Arjun",
+   "name_or_role": "Arjun",
+   "evidence": "Oh, yes please, Arjun."
+  },
+  {
+   "speaker": "Hana",
+   "name_or_role": "Hana",
+   "evidence": "Hana, I'll update the evaluation scripts by Friday"
+  }
+ ],
+ "ops": [
+  {
+   "op": "OFFER",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I could write the rebuttal paragraph on baselines by Friday",
+    "Only if you want me to, though, no pressure."
+   ],
+   "debtor": "Arjun",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "write the rebuttal paragraph on baselines",
+   "deadline": "by Friday",
+   "strength": "tentative"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "Oh, yes please, Arjun. That would be great, thank you."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "I won't be able to do the rebuttal paragraph on baselines after all."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 6,
+   "evidence": [
+    "Hana, I'll update the evaluation scripts by Friday, I promise."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "update the evaluation scripts",
+   "deadline": "by Friday",
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 4,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Arjun",
+   "creditor": "Aisha",
+   "antecedent": null,
+   "consequent": "write the rebuttal paragraph on baselines",
+   "deadline": "by Friday",
+   "strength": "tentative",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I could write the rebuttal paragraph on baselines by Friday",
+    "Only if you want me to, though, no pressure.",
+    "Oh, yes please, Arjun. That would be great, thank you.",
+    "I won't be able to do the rebuttal paragraph on baselines after all."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "offered"
+    ],
+    [
+     2,
+     "active"
+    ],
+    [
+     4,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Aisha",
+   "creditor": "Hana",
+   "antecedent": null,
+   "consequent": "update the evaluation scripts",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "Hana, I'll update the evaluation scripts by Friday, I promise."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 10.944153025280684,
+   "cost_usd": 0.062182,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5146,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1039,
+    "output_tokens_details": {
+     "thinking_tokens": 308
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5146,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1039,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5146,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5146
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "Aisha, if it helps"
+     },
+     {
+      "speaker": "Arjun",
+      "name_or_role": "Arjun",
+      "evidence": "Oh, yes please, Arjun."
+     },
+     {
+      "speaker": "Hana",
+      "name_or_role": "Hana",
+      "evidence": "Hana, I'll update the evaluation scripts by Friday"
+     }
+    ],
+    "ops": [
+     {
+      "op": "OFFER",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I could write the rebuttal paragraph on baselines by Friday",
+       "Only if you want me to, though, no pressure."
+      ],
+      "debtor": "Arjun",
+      "creditor": "Aisha",
+      "antecedent": null,
+      "consequent": "write the rebuttal paragraph on baselines",
+      "deadline": "by Friday",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "Oh, yes please, Arjun. That would be great, thank you."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "I won't be able to do the rebuttal paragraph on baselines after all."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 6,
+      "evidence": [
+       "Hana, I'll update the evaluation scripts by Friday, I promise."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Hana",
+      "antecedent": null,
+      "consequent": "update the evaluation scripts",
+      "deadline": "by Friday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:38:39"
+}

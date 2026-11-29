@@ -1,0 +1,530 @@
+{
+ "conversation_id": "syn2_0064",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "79a3eab269e15c316603c3aa7838789fd6b9bfff958916424b6d845a3927bcde",
+ "participants": [
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "Oh, before I forget, Sofia: I'll audit the access permissions"
+  },
+  {
+   "speaker": "Aisha",
+   "name_or_role": "Aisha",
+   "evidence": "I'm with you on the noodle place, Aisha."
+  },
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Diego, if it'd help, I could call the enterprise customer"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "I'll audit the access permissions early next week. You have my word on that one."
+   ],
+   "debtor": "Aisha",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c2",
+   "turn": 3,
+   "evidence": [
+    "I could call the enterprise customer before the next meeting for you"
+   ],
+   "debtor": "Aisha",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": "before the next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "I'll try to write the release notes, but I can't promise anything",
+    "If my week calms down, I'm hoping to get to them."
+   ],
+   "debtor": "Yuki",
+   "creditor": "Sofia",
+   "antecedent": "if my week calms down",
+   "consequent": "write the release notes",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 7,
+   "evidence": [
+    "the access permissions audit will now be done by Friday instead of early next week"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c1",
+   "turn": 10,
+   "evidence": [
+    "the permissions thing I'd said I'd have by Friday? That's done, finished it this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 13,
+   "evidence": [
+    "yes please, I'll take you up on calling the enterprise customer"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 17,
+   "evidence": [
+    "I'll run the load test for you, but only if QA passes the regression suite"
+   ],
+   "debtor": "Aisha",
+   "creditor": "Sofia",
+   "antecedent": "if QA passes the regression suite",
+   "consequent": "run the load test",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c3",
+   "turn": 20,
+   "evidence": [
+    "I'm going to have to drop that. I won't be doing them after all, sorry."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 24,
+   "evidence": [
+    "I'll get it done by Wednesday instead of before the next meeting"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Wednesday"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c4",
+   "turn": 31,
+   "evidence": [
+    "I need to pull back on the load test. I won't be running it anymore"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Aisha",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "audit the access permissions",
+   "deadline": "by Friday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "I'll audit the access permissions early next week. You have my word on that one.",
+    "the access permissions audit will now be done by Friday instead of early next week",
+    "the permissions thing I'd said I'd have by Friday? That's done, finished it this morning."
+   ],
+   "history": [
+    {
+     "turn": 7,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "early next week",
+     "new": "by Friday"
+    }
+   ],
+   "states": [
+    [
+     1,
+     "active"
+    ],
+    [
+     10,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Aisha",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "call the enterprise customer",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "I could call the enterprise customer before the next meeting for you",
+    "yes please, I'll take you up on calling the enterprise customer",
+    "I'll get it done by Wednesday instead of before the next meeting"
+   ],
+   "history": [
+    {
+     "turn": 24,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "before the next meeting",
+     "new": "by Wednesday"
+    }
+   ],
+   "states": [
+    [
+     3,
+     "offered"
+    ],
+    [
+     13,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Yuki",
+   "creditor": "Sofia",
+   "antecedent": "if my week calms down",
+   "consequent": "write the release notes",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "I'll try to write the release notes, but I can't promise anything",
+    "If my week calms down, I'm hoping to get to them.",
+    "I'm going to have to drop that. I won't be doing them after all, sorry."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "conditional"
+    ],
+    [
+     20,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Aisha",
+   "creditor": "Sofia",
+   "antecedent": "if QA passes the regression suite",
+   "consequent": "run the load test",
+   "deadline": null,
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 17,
+   "evidence": [
+    "I'll run the load test for you, but only if QA passes the regression suite",
+    "I need to pull back on the load test. I won't be running it anymore"
+   ],
+   "history": [],
+   "states": [
+    [
+     17,
+     "conditional"
+    ],
+    [
+     31,
+     "cancelled"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 15.826646787580103,
+   "cost_usd": 0.094326,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6504,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2103,
+    "output_tokens_details": {
+     "thinking_tokens": 621
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6504,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2103,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6504,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6504
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "Oh, before I forget, Sofia: I'll audit the access permissions"
+     },
+     {
+      "speaker": "Aisha",
+      "name_or_role": "Aisha",
+      "evidence": "I'm with you on the noodle place, Aisha."
+     },
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Diego, if it'd help, I could call the enterprise customer"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "I'll audit the access permissions early next week. You have my word on that one."
+      ],
+      "debtor": "Aisha",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "audit the access permissions",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c2",
+      "turn": 3,
+      "evidence": [
+       "I could call the enterprise customer before the next meeting for you"
+      ],
+      "debtor": "Aisha",
+      "creditor": "Diego",
+      "antecedent": null,
+      "consequent": "call the enterprise customer",
+      "deadline": "before the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "I'll try to write the release notes, but I can't promise anything",
+       "If my week calms down, I'm hoping to get to them."
+      ],
+      "debtor": "Yuki",
+      "creditor": "Sofia",
+      "antecedent": "if my week calms down",
+      "consequent": "write the release notes",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 7,
+      "evidence": [
+       "the access permissions audit will now be done by Friday instead of early next week"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday",
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c1",
+      "turn": 10,
+      "evidence": [
+       "the permissions thing I'd said I'd have by Friday? That's done, finished it this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 13,
+      "evidence": [
+       "yes please, I'll take you up on calling the enterprise customer"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 17,
+      "evidence": [
+       "I'll run the load test for you, but only if QA passes the regression suite"
+      ],
+      "debtor": "Aisha",
+      "creditor": "Sofia",
+      "antecedent": "if QA passes the regression suite",
+      "consequent": "run the load test",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c3",
+      "turn": 20,
+      "evidence": [
+       "I'm going to have to drop that. I won't be doing them after all, sorry."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 24,
+      "evidence": [
+       "I'll get it done by Wednesday instead of before the next meeting"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Wednesday",
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c4",
+      "turn": 31,
+      "evidence": [
+       "I need to pull back on the load test. I won't be running it anymore"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:35:55"
+}

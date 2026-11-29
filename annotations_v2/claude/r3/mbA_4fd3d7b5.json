@@ -1,0 +1,140 @@
+{
+ "conversation_id": "mbA_4fd3d7b5",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "e97f06e919ca8ef65379e58af61bc6caefc616376bdf8757f67851e747a1b049",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President (presiding)",
+   "evidence": "The bill passes and the chair will sign it."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "the clerk",
+   "evidence": "Morales. Councilmember Morales."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 21,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill (Council Bill 120006)",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The speaker labels are mixed up in the early turns. S0 is taken to be the presiding officer (the chair)."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill (Council Bill 120006)",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 7.845029816962779,
+   "cost_usd": 0.08094,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8564,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 621,
+    "output_tokens_details": {
+     "thinking_tokens": 297
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8564,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 621,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 8564,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8564
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President (presiding)",
+      "evidence": "The bill passes and the chair will sign it."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "the clerk",
+      "evidence": "Morales. Councilmember Morales."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 21,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill (Council Bill 120006)",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker labels are mixed up in the early turns. S0 is taken to be the presiding officer (the chair)."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:41:00"
+}

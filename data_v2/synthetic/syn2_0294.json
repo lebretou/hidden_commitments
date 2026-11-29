@@ -1,0 +1,345 @@
+{
+ "id": "syn2_0294",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Diego",
+   "text": "Elena, before I forget: I'll collect the human ratings. That one's on me, I'll get it done."
+  },
+  {
+   "turn": 1,
+   "speaker": "Aisha",
+   "text": "Is anyone else soaked? It's been pouring all week, and the bus took forever this morning. I swear the commute gets worse every November."
+  },
+  {
+   "turn": 2,
+   "speaker": "Felix",
+   "text": "Aisha, about the money you're owed: I'll send you the reimbursement forms by the end of the month. Promise."
+  },
+  {
+   "turn": 3,
+   "speaker": "Marcus",
+   "text": "Random question, but how long are everyone's training runs taking right now? Mine feel endless."
+  },
+  {
+   "turn": 4,
+   "speaker": "Felix",
+   "text": "Actually, Elena, could you take the reimbursement paperwork off my hands? I'm swamped with other stuff."
+  },
+  {
+   "turn": 5,
+   "speaker": "Marcus",
+   "text": "For me it's about three days per run now. That's up from maybe a day and a half last spring, mostly because the queue is packed."
+  },
+  {
+   "turn": 6,
+   "speaker": "Elena",
+   "text": "Sure, Felix, I can take that over from you. No problem."
+  },
+  {
+   "turn": 7,
+   "speaker": "Felix",
+   "text": "By the way, they moved the department seminar to Thursday afternoons this term. Honestly, it's a better slot than Monday mornings."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Aisha",
+    "name_or_role": "Aisha",
+    "evidence": "Aisha"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Elena",
+    "consequent": "collect the human ratings",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0,
+    "evidence": [
+     "I'll collect the human ratings. That one's on me"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Aisha",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll send you the reimbursement forms by the end of the month"
+    ]
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Elena",
+    "turn": 4,
+    "evidence": [
+     "Elena, could you take the reimbursement paperwork off my hands?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 6,
+    "evidence": [
+     "Sure, Felix, I can take that over from you."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Aisha",
+    "antecedent": null,
+    "consequent": "send the reimbursement forms",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "delegated",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll send you the reimbursement forms by the end of the month"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      6,
+      "delegated"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Elena",
+    "antecedent": null,
+    "consequent": "collect the human ratings",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I'll collect the human ratings. That one's on me"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Elena",
+    "creditor": "Aisha",
+    "antecedent": null,
+    "consequent": "send the reimbursement forms",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "active",
+    "replaces": "c1",
+    "created_at": 4,
+    "evidence": [
+     "Elena, could you take the reimbursement paperwork off my hands?",
+     "Sure, Felix, I can take that over from you."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      6,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.145765813067555,
+  "cost_usd": 0.0221258,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0294",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Felix",
+   "Diego",
+   "Aisha",
+   "Marcus",
+   "Elena"
+  ],
+  "specs": [
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Clearly promises Elena to collect the human ratings.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Diego",
+     "creditor": "Elena",
+     "consequent": "collect the human ratings",
+     "antecedent": null,
+     "deadline": null,
+     "strength": "firm",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Aisha",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on the weather and the commute. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Clearly promises Aisha to send the reimbursement forms by the end of the month.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Felix",
+     "creditor": "Aisha",
+     "consequent": "send the reimbursement forms",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how long training runs are taking these days (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Asks Elena to take over \"send the reimbursement forms\" from Felix. (No answer yet.)",
+    "op": {
+     "op": "DELEGATE",
+     "id": "c3",
+     "replaces": "c1",
+     "debtor": "Elena",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Marcus",
+    "kind": "FILLER",
+    "spec": "Talks about how long training runs are taking these days. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Agrees to take over \"send the reimbursement forms\" from Felix.",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c3",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Talks about the department seminar schedule. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Elena",
+    "consequent": "collect the human ratings",
+    "antecedent": null,
+    "deadline": null,
+    "strength": "firm",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Aisha",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "DELEGATE",
+    "id": "c3",
+    "replaces": "c1",
+    "debtor": "Elena",
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c3",
+    "turn": 6
+   }
+  ]
+ }
+}

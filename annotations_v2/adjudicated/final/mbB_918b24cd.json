@@ -1,0 +1,291 @@
+{
+ "conversation_id": "mbB_918b24cd",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "claude",
+  "Y": "codex"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "Good evening, Madam Mayor."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Vice Mayor Knox White",
+   "evidence": "Council Vice Mayor Knox White."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember Odie",
+   "evidence": "Any other councilmembers with clarifying questions, Councilmember Odie?"
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Janet Mckelvie, executive director of the Downtown Alameda Business Association",
+   "evidence": "My name is Janet Mckelvie, and I'm the executive director of the Downtown Alameda Business Association."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember Vela",
+   "evidence": "Councilmember Vela, take it away."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilmember de SA",
+   "evidence": "Councilmember de SA."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Chief of police",
+   "evidence": "Paul. Hillary, chief of police."
+  },
+  {
+   "speaker": "S8",
+   "name_or_role": "City attorney",
+   "evidence": "I'm looking to our city attorney about how to word this"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "And I'll forward that over to the city manager as well, so he can also see that next slide."
+   ],
+   "debtor": "S7",
+   "creditor": "the city manager",
+   "antecedent": null,
+   "consequent": "forward monthly recruiting application numbers to the city manager",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 29,
+   "evidence": [
+    "I will double check that, but I don't think that's the case."
+   ],
+   "debtor": "S7",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "double check POST minimum probationary period requirement",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 38,
+   "evidence": [
+    "So here's here's the definitive answer from post probation periods range from 12 to 24 months"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Chief reports the checked POST requirement in the meeting."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S7",
+   "creditor": "the city manager",
+   "antecedent": null,
+   "consequent": "forward monthly recruiting application numbers to the city manager",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "And I'll forward that over to the city manager as well, so he can also see that next slide."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S7",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "double check POST minimum probationary period requirement",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 29,
+   "evidence": [
+    "I will double check that, but I don't think that's the case.",
+    "So here's here's the definitive answer from post probation periods range from 12 to 24 months"
+   ],
+   "history": [],
+   "states": [
+    [
+     29,
+     "active"
+    ],
+    [
+     38,
+     "discharged"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 16.13109891070053,
+   "cost_usd": 0.19011399999999998,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 19450,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1714,
+    "output_tokens_details": {
+     "thinking_tokens": 432
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 19450,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1714,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 19450,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 19450
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "Good evening, Madam Mayor."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Vice Mayor Knox White",
+      "evidence": "Council Vice Mayor Knox White."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember Odie",
+      "evidence": "Any other councilmembers with clarifying questions, Councilmember Odie?"
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Janet Mckelvie, executive director of the Downtown Alameda Business Association",
+      "evidence": "My name is Janet Mckelvie, and I'm the executive director of the Downtown Alameda Business Association."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember Vela",
+      "evidence": "Councilmember Vela, take it away."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilmember de SA",
+      "evidence": "Councilmember de SA."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Chief of police",
+      "evidence": "Paul. Hillary, chief of police."
+     },
+     {
+      "speaker": "S8",
+      "name_or_role": "City attorney",
+      "evidence": "I'm looking to our city attorney about how to word this"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "And I'll forward that over to the city manager as well, so he can also see that next slide."
+      ],
+      "debtor": "S7",
+      "creditor": "the city manager",
+      "antecedent": null,
+      "consequent": "forward monthly recruiting application numbers to the city manager",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 29,
+      "evidence": [
+       "I will double check that, but I don't think that's the case."
+      ],
+      "debtor": "S7",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "double check POST minimum probationary period requirement",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 38,
+      "evidence": [
+       "So here's here's the definitive answer from post probation periods range from 12 to 24 months"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Chief reports the checked POST requirement in the meeting."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:47:26"
+}

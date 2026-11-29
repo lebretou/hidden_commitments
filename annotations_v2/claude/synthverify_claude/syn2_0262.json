@@ -1,0 +1,414 @@
+{
+ "conversation_id": "syn2_0262",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "74cfaee1807fb039ef4d7099895a5857efafca517f9178e6c6e953c71f363606",
+ "participants": [
+  {
+   "speaker": "Nadia",
+   "name_or_role": "Nadia",
+   "evidence": "Nadia, here's the deal"
+  },
+  {
+   "speaker": "Kenji",
+   "name_or_role": "Kenji",
+   "evidence": "And Kenji, the bubble station thing, I love it."
+  },
+  {
+   "speaker": "Arjun",
+   "name_or_role": "Arjun",
+   "evidence": "Arjun, I'll post the event on social media by Thursday."
+  },
+  {
+   "speaker": "Ines",
+   "name_or_role": "Ines",
+   "evidence": "Oh, and Ines, you don't need to do the thank-you emails"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 2,
+   "evidence": [
+    "if the city approves the permit, I'll contact the local band tomorrow morning"
+   ],
+   "debtor": "Ines",
+   "creditor": "Nadia",
+   "antecedent": "if the city approves the permit",
+   "consequent": "contact the local band",
+   "deadline": "tomorrow morning",
+   "strength": "firm"
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 6,
+   "evidence": [
+    "the city approved our permit. Got the email this afternoon."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 8,
+   "evidence": [
+    "Arjun, I'll post the event on social media by Thursday."
+   ],
+   "debtor": "Ines",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 10,
+   "evidence": [
+    "I'll write the thank-you emails to sponsors by Wednesday, assuming the sponsor actually confirms the funding"
+   ],
+   "debtor": "Ines",
+   "creditor": "Kenji",
+   "antecedent": "if the sponsor confirms the funding",
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "by Wednesday",
+   "strength": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 13,
+   "evidence": [
+    "scratch Thursday for the social media post. That's going to be early next week now."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "early next week"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 16,
+   "evidence": [
+    "The social media post, I'll have that up by Friday noon instead of early next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Friday noon"
+  },
+  {
+   "op": "RELEASE",
+   "id": "c3",
+   "turn": 21,
+   "evidence": [
+    "Ines, you don't need to do the thank-you emails to the sponsors anymore."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 7,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Ines",
+   "creditor": "Nadia",
+   "antecedent": "if the city approves the permit",
+   "consequent": "contact the local band",
+   "deadline": "tomorrow morning",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "if the city approves the permit, I'll contact the local band tomorrow morning",
+    "the city approved our permit. Got the email this afternoon."
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "conditional"
+    ],
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Ines",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "by Friday noon",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 8,
+   "evidence": [
+    "Arjun, I'll post the event on social media by Thursday.",
+    "scratch Thursday for the social media post. That's going to be early next week now.",
+    "The social media post, I'll have that up by Friday noon instead of early next week."
+   ],
+   "history": [
+    {
+     "turn": 13,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Thursday",
+     "new": "early next week"
+    },
+    {
+     "turn": 16,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "early next week",
+     "new": "by Friday noon"
+    }
+   ],
+   "states": [
+    [
+     8,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Ines",
+   "creditor": "Kenji",
+   "antecedent": "if the sponsor confirms the funding",
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "released",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "I'll write the thank-you emails to sponsors by Wednesday, assuming the sponsor actually confirms the funding",
+    "Ines, you don't need to do the thank-you emails to the sponsors anymore."
+   ],
+   "history": [],
+   "states": [
+    [
+     10,
+     "conditional"
+    ],
+    [
+     21,
+     "released"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 13.58610630594194,
+   "cost_usd": 0.07872599999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5929,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1553,
+    "output_tokens_details": {
+     "thinking_tokens": 378
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5929,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1553,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 5929,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5929
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Nadia",
+      "name_or_role": "Nadia",
+      "evidence": "Nadia, here's the deal"
+     },
+     {
+      "speaker": "Kenji",
+      "name_or_role": "Kenji",
+      "evidence": "And Kenji, the bubble station thing, I love it."
+     },
+     {
+      "speaker": "Arjun",
+      "name_or_role": "Arjun",
+      "evidence": "Arjun, I'll post the event on social media by Thursday."
+     },
+     {
+      "speaker": "Ines",
+      "name_or_role": "Ines",
+      "evidence": "Oh, and Ines, you don't need to do the thank-you emails"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 2,
+      "evidence": [
+       "if the city approves the permit, I'll contact the local band tomorrow morning"
+      ],
+      "debtor": "Ines",
+      "creditor": "Nadia",
+      "antecedent": "if the city approves the permit",
+      "consequent": "contact the local band",
+      "deadline": "tomorrow morning",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 6,
+      "evidence": [
+       "the city approved our permit. Got the email this afternoon."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 8,
+      "evidence": [
+       "Arjun, I'll post the event on social media by Thursday."
+      ],
+      "debtor": "Ines",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 10,
+      "evidence": [
+       "I'll write the thank-you emails to sponsors by Wednesday, assuming the sponsor actually confirms the funding"
+      ],
+      "debtor": "Ines",
+      "creditor": "Kenji",
+      "antecedent": "if the sponsor confirms the funding",
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": "by Wednesday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 13,
+      "evidence": [
+       "scratch Thursday for the social media post. That's going to be early next week now."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "early next week",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 16,
+      "evidence": [
+       "The social media post, I'll have that up by Friday noon instead of early next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Friday noon",
+      "note": null
+     },
+     {
+      "op": "RELEASE",
+      "id": "c3",
+      "turn": 21,
+      "evidence": [
+       "Ines, you don't need to do the thank-you emails to the sponsors anymore."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:44:26"
+}

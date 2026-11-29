@@ -1,0 +1,514 @@
+{
+ "conversation_id": "mbB_313eab08",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "9fd035905d6ed8d6fb3378547055b34d3b81c3018d6f11197f41f6329d1e6891",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "Mr. Mayor"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Richardson",
+   "evidence": "Councilmember Richardson."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilmember Pearce",
+   "evidence": "Councilmember Pearce."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Ted, Clean Power Alliance presenter",
+   "evidence": "Ted with clean power lines."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Mr. Modica, city staff",
+   "evidence": "Mr. Modica?"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 15,
+   "evidence": [
+    "If we can't, we're going to move on and do number ten du Chien and then we'll come back to six."
+   ],
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": "if we can't hear Ted",
+   "consequent": "come back to item six after item ten",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 30,
+   "evidence": [
+    "This fall, we are going to begin publicly providing incentives for publicly funded or sorry, publicly available electric vehicle chargers with a set aside for disadvantaged communities."
+   ],
+   "debtor": "Clean Power Alliance",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "provide incentives for public electric vehicle chargers, with a set aside for disadvantaged communities",
+   "deadline": "This fall",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 30,
+   "evidence": [
+    "Beginning next year, we have demand response available for commercial residential customers"
+   ],
+   "debtor": "Clean Power Alliance",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "make demand response available for commercial and residential customers",
+   "deadline": "Beginning next year",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 30,
+   "evidence": [
+    "where we will put clean. On essential facilities at no cost to our member agencies."
+   ],
+   "debtor": "Clean Power Alliance",
+   "creditor": "member agencies",
+   "antecedent": null,
+   "consequent": "put clean backup power on member agencies' essential facilities at no cost",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The transcript breaks the phrase after 'clean'; the preceding sentence describes backup power."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 30,
+   "evidence": [
+    "will also be beginning a roll out a program, a $1 million workforce development program beginning in 2021."
+   ],
+   "debtor": "Clean Power Alliance",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "roll out a $1 million workforce development program",
+   "deadline": "beginning in 2021",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 89,
+   "evidence": [
+    "we'll get to that when we get to the staff presentation will be able to give a little bit of that comparison."
+   ],
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "give a comparison of renewable energy from Southern California Edison",
+   "deadline": "when we get to the staff presentation",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c7",
+   "turn": 107,
+   "evidence": [
+    "City Council will direct staff to submit a letter."
+   ],
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "submit a letter of interest to Clean Power Alliance",
+   "deadline": null,
+   "note": "Public comment is split across speaker IDs; the preceding turn supplies 'I hope the' and the following turn identifies the letter."
+  },
+  {
+   "op": "REQUEST",
+   "id": "c8",
+   "turn": 111,
+   "evidence": [
+    "The city can consider other governance options, while CPA is completing this assessment and should do so in a timely manner"
+   ],
+   "debtor": "the city",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "consider other governance options while CPA completes its assessment",
+   "deadline": "in a timely manner",
+   "note": "Speaker attribution is uncertain because several public comments are merged into S2."
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "council",
+   "antecedent": "if we can't hear Ted",
+   "consequent": "come back to item six after item ten",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "If we can't, we're going to move on and do number ten du Chien and then we'll come back to six."
+   ],
+   "history": [],
+   "states": [
+    [
+     15,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Clean Power Alliance",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "provide incentives for public electric vehicle chargers, with a set aside for disadvantaged communities",
+   "deadline": "This fall",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "This fall, we are going to begin publicly providing incentives for publicly funded or sorry, publicly available electric vehicle chargers with a set aside for disadvantaged communities."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Clean Power Alliance",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "make demand response available for commercial and residential customers",
+   "deadline": "Beginning next year",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "Beginning next year, we have demand response available for commercial residential customers"
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Clean Power Alliance",
+   "creditor": "member agencies",
+   "antecedent": null,
+   "consequent": "put clean backup power on member agencies' essential facilities at no cost",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "where we will put clean. On essential facilities at no cost to our member agencies."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Clean Power Alliance",
+   "creditor": null,
+   "antecedent": null,
+   "consequent": "roll out a $1 million workforce development program",
+   "deadline": "beginning in 2021",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 30,
+   "evidence": [
+    "will also be beginning a roll out a program, a $1 million workforce development program beginning in 2021."
+   ],
+   "history": [],
+   "states": [
+    [
+     30,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "give a comparison of renewable energy from Southern California Edison",
+   "deadline": "when we get to the staff presentation",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 89,
+   "evidence": [
+    "we'll get to that when we get to the staff presentation will be able to give a little bit of that comparison."
+   ],
+   "history": [],
+   "states": [
+    [
+     89,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "city staff",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "submit a letter of interest to Clean Power Alliance",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 107,
+   "evidence": [
+    "City Council will direct staff to submit a letter."
+   ],
+   "history": [],
+   "states": [
+    [
+     107,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "debtor": "the city",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "consider other governance options while CPA completes its assessment",
+   "deadline": "in a timely manner",
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 111,
+   "evidence": [
+    "The city can consider other governance options, while CPA is completing this assessment and should do so in a timely manner"
+   ],
+   "history": [],
+   "states": [
+    [
+     111,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 338.86521579604596,
+   "tokens_used": 14310,
+   "returncode": 0,
+   "stderr": "cies' essential facilities at no cost\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The transcript breaks the phrase after 'clean'; the preceding sentence describes backup power.\"},{\"op\":\"COMMIT\",\"id\":\"c5\",\"turn\":30,\"evidence\":[\"will also be beginning a roll out a program, a $1 million workforce development program beginning in 2021.\"],\"debtor\":\"Clean Power Alliance\",\"creditor\":null,\"antecedent\":null,\"consequent\":\"roll out a $1 million workforce development program\",\"deadline\":\"beginning in 2021\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c6\",\"turn\":89,\"evidence\":[\"we'll get to that when we get to the staff presentation will be able to give a little bit of that comparison.\"],\"debtor\":\"city staff\",\"creditor\":\"S2\",\"antecedent\":null,\"consequent\":\"give a comparison of renewable energy from Southern California Edison\",\"deadline\":\"when we get to the staff presentation\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REQUEST\",\"id\":\"c7\",\"turn\":107,\"evidence\":[\"City Council will direct staff to submit a letter.\"],\"debtor\":\"city staff\",\"creditor\":\"S2\",\"antecedent\":null,\"consequent\":\"submit a letter of interest to Clean Power Alliance\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"Public comment is split across speaker IDs; the preceding turn supplies 'I hope the' and the following turn identifies the letter.\"},{\"op\":\"REQUEST\",\"id\":\"c8\",\"turn\":111,\"evidence\":[\"The city can consider other governance options, while CPA is completing this assessment and should do so in a timely manner\"],\"debtor\":\"the city\",\"creditor\":\"S2\",\"antecedent\":null,\"consequent\":\"consider other governance options while CPA completes its assessment\",\"deadline\":\"in a timely manner\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"Speaker attribution is uncertain because several public comments are merged into S2.\"}]}\ntokens used\n14,310\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "Mr. Mayor"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Richardson",
+      "evidence": "Councilmember Richardson."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilmember Pearce",
+      "evidence": "Councilmember Pearce."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Ted, Clean Power Alliance presenter",
+      "evidence": "Ted with clean power lines."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Mr. Modica, city staff",
+      "evidence": "Mr. Modica?"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 15,
+      "evidence": [
+       "If we can't, we're going to move on and do number ten du Chien and then we'll come back to six."
+      ],
+      "debtor": "S0",
+      "creditor": "council",
+      "antecedent": "if we can't hear Ted",
+      "consequent": "come back to item six after item ten",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 30,
+      "evidence": [
+       "This fall, we are going to begin publicly providing incentives for publicly funded or sorry, publicly available electric vehicle chargers with a set aside for disadvantaged communities."
+      ],
+      "debtor": "Clean Power Alliance",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "provide incentives for public electric vehicle chargers, with a set aside for disadvantaged communities",
+      "deadline": "This fall",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 30,
+      "evidence": [
+       "Beginning next year, we have demand response available for commercial residential customers"
+      ],
+      "debtor": "Clean Power Alliance",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "make demand response available for commercial and residential customers",
+      "deadline": "Beginning next year",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 30,
+      "evidence": [
+       "where we will put clean. On essential facilities at no cost to our member agencies."
+      ],
+      "debtor": "Clean Power Alliance",
+      "creditor": "member agencies",
+      "antecedent": null,
+      "consequent": "put clean backup power on member agencies' essential facilities at no cost",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The transcript breaks the phrase after 'clean'; the preceding sentence describes backup power."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 30,
+      "evidence": [
+       "will also be beginning a roll out a program, a $1 million workforce development program beginning in 2021."
+      ],
+      "debtor": "Clean Power Alliance",
+      "creditor": null,
+      "antecedent": null,
+      "consequent": "roll out a $1 million workforce development program",
+      "deadline": "beginning in 2021",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 89,
+      "evidence": [
+       "we'll get to that when we get to the staff presentation will be able to give a little bit of that comparison."
+      ],
+      "debtor": "city staff",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "give a comparison of renewable energy from Southern California Edison",
+      "deadline": "when we get to the staff presentation",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c7",
+      "turn": 107,
+      "evidence": [
+       "City Council will direct staff to submit a letter."
+      ],
+      "debtor": "city staff",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "submit a letter of interest to Clean Power Alliance",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public comment is split across speaker IDs; the preceding turn supplies 'I hope the' and the following turn identifies the letter."
+     },
+     {
+      "op": "REQUEST",
+      "id": "c8",
+      "turn": 111,
+      "evidence": [
+       "The city can consider other governance options, while CPA is completing this assessment and should do so in a timely manner"
+      ],
+      "debtor": "the city",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "consider other governance options while CPA completes its assessment",
+      "deadline": "in a timely manner",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker attribution is uncertain because several public comments are merged into S2."
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:03:17"
+}

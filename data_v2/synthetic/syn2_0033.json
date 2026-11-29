@@ -1,0 +1,329 @@
+{
+ "id": "syn2_0033",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Clara",
+   "text": "Before we get going, how are the new interns settling in? I saw them in the kitchen yesterday and they looked a little lost, honestly."
+  },
+  {
+   "turn": 1,
+   "speaker": "Diego",
+   "text": "Omar, could you send the reimbursement forms by Tuesday? Finance keeps pinging me about them."
+  },
+  {
+   "turn": 2,
+   "speaker": "Diego",
+   "text": "Anyway, yeah, sorry, admin stuff. Has anyone seen that new preprint on sparse attention for time series? I skimmed it last night and it's actually pretty clever."
+  },
+  {
+   "turn": 3,
+   "speaker": "Ben",
+   "text": "Oh, that reminds me, it'd be nice if someone drafted the related-work section at some point. Not urgent, just a someday thing, I guess."
+  },
+  {
+   "turn": 4,
+   "speaker": "Clara",
+   "text": "Ben, I'll get the poster ready for you by Thursday, I promise."
+  },
+  {
+   "turn": 5,
+   "speaker": "Diego",
+   "text": "Also, the department seminar schedule got shuffled again. I think the Wednesday talks are moving to the afternoon slot now, which is kind of annoying."
+  },
+  {
+   "turn": 6,
+   "speaker": "Clara",
+   "text": "Actually, hmm, Ben, small change: the poster's going to be Friday rather than Thursday."
+  },
+  {
+   "turn": 7,
+   "speaker": "Omar",
+   "text": "And Diego, about the reimbursement forms, they'll be Wednesday instead of Tuesday, sorry."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Omar",
+    "name_or_role": "Omar",
+    "evidence": "Omar"
+   },
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Diego",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 1,
+    "evidence": [
+     "could you send the reimbursement forms by Tuesday?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Ben",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll get the poster ready for you by Thursday"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 6,
+    "evidence": [
+     "the poster's going to be Friday rather than Thursday"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 7,
+    "evidence": [
+     "reimbursement forms, they'll be Wednesday instead of Tuesday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Ben",
+    "antecedent": null,
+    "consequent": "prepare the poster",
+    "deadline": "by Friday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll get the poster ready for you by Thursday",
+     "the poster's going to be Friday rather than Thursday"
+    ],
+    "history": [
+     {
+      "turn": 6,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Thursday",
+      "new": "by Friday"
+     }
+    ],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Diego",
+    "antecedent": null,
+    "consequent": "send the reimbursement forms",
+    "deadline": "by Wednesday",
+    "strength": "firm",
+    "state": "requested",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "could you send the reimbursement forms by Tuesday?",
+     "reimbursement forms, they'll be Wednesday instead of Tuesday"
+    ],
+    "history": [
+     {
+      "turn": 7,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "by Tuesday",
+      "new": "by Wednesday"
+     }
+    ],
+    "states": [
+     [
+      1,
+      "requested"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 11.471682684030384,
+  "cost_usd": 0.0189224,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0033",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Omar",
+   "Clara",
+   "Diego",
+   "Ben"
+  ],
+  "specs": [
+   {
+    "speaker": "Clara",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about how the new interns are settling in (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Asks Omar to send the reimbursement forms by Tuesday. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Omar",
+     "creditor": "Diego",
+     "consequent": "send the reimbursement forms",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions an interesting new preprint. No new tasks, promises, offers, or requests.",
+    "turn": 2
+   },
+   {
+    "speaker": "Ben",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could draft the related-work section someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 3
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Clearly promises Ben to prepare the poster by Thursday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Clara",
+     "creditor": "Ben",
+     "consequent": "prepare the poster",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Diego",
+    "kind": "FILLER",
+    "spec": "Talks about the department seminar schedule. No new tasks, promises, offers, or requests.",
+    "turn": 5
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Says \"prepare the poster\" will now be done by Friday instead of by Thursday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c1",
+     "field": "deadline",
+     "value": "by Friday",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Omar",
+    "kind": "EVENT",
+    "spec": "Says \"send the reimbursement forms\" will now be done by Wednesday instead of by Tuesday.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Wednesday",
+     "turn": 7
+    },
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Omar",
+    "creditor": "Diego",
+    "consequent": "send the reimbursement forms",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Clara",
+    "creditor": "Ben",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 4
+   },
+   {
+    "op": "REVISE",
+    "id": "c1",
+    "field": "deadline",
+    "value": "by Friday",
+    "turn": 6
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Wednesday",
+    "turn": 7
+   }
+  ]
+ }
+}

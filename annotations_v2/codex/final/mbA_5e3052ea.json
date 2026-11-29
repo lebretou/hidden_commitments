@@ -1,0 +1,345 @@
+{
+ "conversation_id": "mbA_5e3052ea",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "e2161588eba0a16634f18a6856f1c7ea6fbc438f18bdc204cf045cbdaba8bea7",
+ "participants": [
+  {
+   "speaker": "S5",
+   "name_or_role": "President Gonzalez",
+   "evidence": "Thank you, President Gonzalez."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "clerk",
+   "evidence": "Will the clerk please read into the record items two and three."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Herbold",
+   "evidence": "Thank you. Councilmember Herbold, any other comments from a salon?"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "chair of the Sustainability and Renter's Rights Committee",
+   "evidence": "I will be chairing the Sustainability and Renter's Rights Committee"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 5,
+   "evidence": [
+    "so we will have to revise that date"
+   ],
+   "debtor": "the Sustainability and Renter's Rights Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "revise the date of the first committee meeting",
+   "deadline": null,
+   "strength": "firm",
+   "note": "The speaker uses “we” for the committee."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 5,
+   "evidence": [
+    "I'll make sure my staff reach out to all your offices as soon as possible."
+   ],
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "ensure staff contact councilmembers' offices about the revised meeting date",
+   "deadline": "as soon as possible",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 6,
+   "evidence": [
+    "the motion carries and the resolution is adopted and the chair will sign it."
+   ],
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 31922",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 6,
+   "evidence": [
+    "We're going to move on to resolution 31923.",
+    "The resolution is adopted and the chair will sign it."
+   ],
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 31923",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 5,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign the bill",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the Sustainability and Renter's Rights Committee",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "revise the date of the first committee meeting",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "so we will have to revise that date"
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S1",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "ensure staff contact councilmembers' offices about the revised meeting date",
+   "deadline": "as soon as possible",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 5,
+   "evidence": [
+    "I'll make sure my staff reach out to all your offices as soon as possible."
+   ],
+   "history": [],
+   "states": [
+    [
+     5,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 31922",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "the motion carries and the resolution is adopted and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S5",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Resolution 31923",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 6,
+   "evidence": [
+    "We're going to move on to resolution 31923.",
+    "The resolution is adopted and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     6,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 38.71284926775843,
+   "tokens_used": 6658,
+   "returncode": 0,
+   "stderr": "s two and three.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Councilmember Herbold\",\"evidence\":\"Thank you. Councilmember Herbold, any other comments from a salon?\"},{\"speaker\":\"S1\",\"name_or_role\":\"chair of the Sustainability and Renter's Rights Committee\",\"evidence\":\"I will be chairing the Sustainability and Renter's Rights Committee\"}],\"ops\":[{\"op\":\"COMMIT\",\"id\":\"c1\",\"turn\":0,\"evidence\":[\"The bill passes and the chair will sign it.\"],\"debtor\":\"S5\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign the bill\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":5,\"evidence\":[\"so we will have to revise that date\"],\"debtor\":\"the Sustainability and Renter's Rights Committee\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"revise the date of the first committee meeting\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"The speaker uses “we” for the committee.\"},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":5,\"evidence\":[\"I'll make sure my staff reach out to all your offices as soon as possible.\"],\"debtor\":\"S1\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"ensure staff contact councilmembers' offices about the revised meeting date\",\"deadline\":\"as soon as possible\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c4\",\"turn\":6,\"evidence\":[\"the motion carries and the resolution is adopted and the chair will sign it.\"],\"debtor\":\"S5\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign Resolution 31922\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c5\",\"turn\":6,\"evidence\":[\"We're going to move on to resolution 31923.\",\"The resolution is adopted and the chair will sign it.\"],\"debtor\":\"S5\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"sign Resolution 31923\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n6,658\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S5",
+      "name_or_role": "President Gonzalez",
+      "evidence": "Thank you, President Gonzalez."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "clerk",
+      "evidence": "Will the clerk please read into the record items two and three."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Herbold",
+      "evidence": "Thank you. Councilmember Herbold, any other comments from a salon?"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "chair of the Sustainability and Renter's Rights Committee",
+      "evidence": "I will be chairing the Sustainability and Renter's Rights Committee"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "S5",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign the bill",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 5,
+      "evidence": [
+       "so we will have to revise that date"
+      ],
+      "debtor": "the Sustainability and Renter's Rights Committee",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "revise the date of the first committee meeting",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "The speaker uses “we” for the committee."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 5,
+      "evidence": [
+       "I'll make sure my staff reach out to all your offices as soon as possible."
+      ],
+      "debtor": "S1",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "ensure staff contact councilmembers' offices about the revised meeting date",
+      "deadline": "as soon as possible",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 6,
+      "evidence": [
+       "the motion carries and the resolution is adopted and the chair will sign it."
+      ],
+      "debtor": "S5",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Resolution 31922",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 6,
+      "evidence": [
+       "We're going to move on to resolution 31923.",
+       "The resolution is adopted and the chair will sign it."
+      ],
+      "debtor": "S5",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Resolution 31923",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:43:14"
+}

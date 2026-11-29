@@ -1,0 +1,309 @@
+{
+ "id": "syn2_0357",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Okay, first thing. Felix, could you fix the sign-up spreadsheet by the end of next week? Half the columns are broken and people keep signing up in the wrong slots."
+  },
+  {
+   "turn": 1,
+   "speaker": "Jonah",
+   "text": "And honestly, it'd be nice if the science-fair supplies got ordered at some point. Not urgent, just something that's been floating around."
+  },
+  {
+   "turn": 2,
+   "speaker": "Rosa",
+   "text": "Yuki, I'm going to try to get the parent volunteer list organized by the end of next week. No guarantees, my schedule's a bit of a mess, but I'm hoping to."
+  },
+  {
+   "turn": 3,
+   "speaker": "Jonah",
+   "text": "Fair enough, Rosa. Oh, on a totally different note, I was thinking about spirit week. What if we did a pajama day and a decades day back to back?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Felix",
+   "text": "Speaking of loose ends, it might be good if somebody looked over that playground safety report eventually. It's been sitting in the shared folder forever."
+  },
+  {
+   "turn": 5,
+   "speaker": "Rosa",
+   "text": "Oh wait, actually, update: the parent volunteer list is done. I finished organizing it last night, so that one's off the board."
+  },
+  {
+   "turn": 6,
+   "speaker": "Felix",
+   "text": "Nice. And Jonah, yes, I'll fix the sign-up spreadsheet. Consider it mine."
+  },
+  {
+   "turn": 7,
+   "speaker": "Felix",
+   "text": "Back to spirit week though, I love the decades idea. Maybe we could end it with a school-colors day before the Friday assembly? The kids always go all out for that."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Yuki",
+    "name_or_role": "Yuki",
+    "evidence": "Yuki"
+   },
+   {
+    "speaker": "Rosa",
+    "name_or_role": "Rosa",
+    "evidence": "Rosa"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Jonah",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 0,
+    "evidence": [
+     "Felix, could you fix the sign-up spreadsheet by the end of next week?"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Yuki",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "tentative",
+    "turn": 2,
+    "evidence": [
+     "I'm going to try to get the parent volunteer list organized by the end of next week"
+    ]
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 5,
+    "evidence": [
+     "the parent volunteer list is done. I finished organizing it last night"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 6,
+    "evidence": [
+     "Jonah, yes, I'll fix the sign-up spreadsheet."
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "fix the sign-up spreadsheet",
+    "deadline": "by the end of next week",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "Felix, could you fix the sign-up spreadsheet by the end of next week?",
+     "Jonah, yes, I'll fix the sign-up spreadsheet."
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "requested"
+     ],
+     [
+      6,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Yuki",
+    "antecedent": null,
+    "consequent": "organize the parent volunteer list",
+    "deadline": "by the end of next week",
+    "strength": "tentative",
+    "state": "discharged",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'm going to try to get the parent volunteer list organized by the end of next week",
+     "the parent volunteer list is done. I finished organizing it last night"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ],
+     [
+      5,
+      "discharged"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.304367036093026,
+  "cost_usd": 0.025457800000000003,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0357",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Felix",
+   "Yuki",
+   "Rosa",
+   "Jonah"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Asks Felix to fix the sign-up spreadsheet by the end of next week. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Felix",
+     "creditor": "Jonah",
+     "consequent": "fix the sign-up spreadsheet",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could order the science-fair supplies someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Says they will try / hope to organize the parent volunteer list by the end of next week, clearly hedged and not a firm promise, addressed to Yuki.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Rosa",
+     "creditor": "Yuki",
+     "consequent": "organize the parent volunteer list",
+     "antecedent": null,
+     "deadline": "by the end of next week",
+     "strength": "tentative",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions school spirit week ideas. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Felix",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could review the playground safety report someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 4
+   },
+   {
+    "speaker": "Rosa",
+    "kind": "EVENT",
+    "spec": "Reports that \"organize the parent volunteer list\" is now done.",
+    "op": {
+     "op": "DISCHARGE",
+     "id": "c2",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"fix the sign-up spreadsheet\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 6
+    },
+    "turn": 6
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Talks about school spirit week ideas. No new tasks, promises, offers, or requests.",
+    "turn": 7
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Felix",
+    "creditor": "Jonah",
+    "consequent": "fix the sign-up spreadsheet",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "turn": 0
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Rosa",
+    "creditor": "Yuki",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": null,
+    "deadline": "by the end of next week",
+    "strength": "tentative",
+    "turn": 2
+   },
+   {
+    "op": "DISCHARGE",
+    "id": "c2",
+    "turn": 5
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 6
+   }
+  ]
+ }
+}

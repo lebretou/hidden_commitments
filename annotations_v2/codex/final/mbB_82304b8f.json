@@ -1,0 +1,555 @@
+{
+ "conversation_id": "mbB_82304b8f",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "8053f4c1ec60af06932c0568b54c14e7ecfb42f5405522d9964ec9229f10db3e",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "roll-call clerk",
+   "evidence": "Council District one."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Mayor and city staff (mixed diarization)",
+   "evidence": "Thank you, Mr. Mayor."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "councilmembers, including Councilmember Austin (mixed diarization)",
+   "evidence": "I know Councilman Austin is in your district."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Teresa Chandler and councilmembers (mixed diarization)",
+   "evidence": "This is Teresa Chandler."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "we essentially would be contracting to do beds out at the North Library and the approval of this is recommended"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council approves the North Library shelter item",
+   "consequent": "contract for beds at the North Library",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "We will also be working with our partners in the community. Are the quality of life officers in that area"
+   ],
+   "debtor": "city staff",
+   "creditor": "the public",
+   "antecedent": "if council approves the North Library shelter item",
+   "consequent": "work with community partners and quality of life officers to keep the shelter area safe",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 15,
+   "evidence": [
+    "We hope to have another shelter open up later this week."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "open another shelter",
+   "deadline": "later this week",
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 15,
+   "evidence": [
+    "And as we identify sites will be, we'll be rolling those out as we can."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "as sites are identified",
+   "consequent": "roll out additional shelter sites",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 25,
+   "evidence": [
+    "I will try to help. Thank you very much and thank you all."
+   ],
+   "debtor": "S2",
+   "creditor": "city staff",
+   "antecedent": null,
+   "consequent": "help identify other shelter sites around the city",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Speaker attribution is uncertain because S2 covers multiple councilmembers."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 37,
+   "evidence": [
+    "we're working with our internal team to figure out how to best allocate those funds.",
+    "we'll be working through that this week."
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work out how to allocate the state shelter funds",
+   "deadline": "this week",
+   "strength": "firm"
+  },
+  {
+   "op": "OFFER",
+   "id": "c7",
+   "turn": 39,
+   "evidence": [
+    "So we can definitely talk offline about that."
+   ],
+   "debtor": "S3",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "talk offline about the winter shelter funding gap",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c7",
+   "turn": 40,
+   "evidence": [
+    "Perfect. Thank you. Thank."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c1",
+   "turn": 53,
+   "evidence": [
+    "Motion carries."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c2",
+   "turn": 53,
+   "evidence": [
+    "Motion carries."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "if council approves the North Library shelter item",
+   "consequent": "contract for beds at the North Library",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "we essentially would be contracting to do beds out at the North Library and the approval of this is recommended",
+    "Motion carries."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "conditional"
+    ],
+    [
+     53,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "city staff",
+   "creditor": "the public",
+   "antecedent": "if council approves the North Library shelter item",
+   "consequent": "work with community partners and quality of life officers to keep the shelter area safe",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "We will also be working with our partners in the community. Are the quality of life officers in that area",
+    "Motion carries."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "conditional"
+    ],
+    [
+     53,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "open another shelter",
+   "deadline": "later this week",
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "We hope to have another shelter open up later this week."
+   ],
+   "history": [],
+   "states": [
+    [
+     15,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": "as sites are identified",
+   "consequent": "roll out additional shelter sites",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 15,
+   "evidence": [
+    "And as we identify sites will be, we'll be rolling those out as we can."
+   ],
+   "history": [],
+   "states": [
+    [
+     15,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "S2",
+   "creditor": "city staff",
+   "antecedent": null,
+   "consequent": "help identify other shelter sites around the city",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "I will try to help. Thank you very much and thank you all."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "work out how to allocate the state shelter funds",
+   "deadline": "this week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 37,
+   "evidence": [
+    "we're working with our internal team to figure out how to best allocate those funds.",
+    "we'll be working through that this week."
+   ],
+   "history": [],
+   "states": [
+    [
+     37,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "debtor": "S3",
+   "creditor": "S2",
+   "antecedent": null,
+   "consequent": "talk offline about the winter shelter funding gap",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 39,
+   "evidence": [
+    "So we can definitely talk offline about that.",
+    "Perfect. Thank you. Thank."
+   ],
+   "history": [],
+   "states": [
+    [
+     39,
+     "offered"
+    ],
+    [
+     40,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 188.6088785631582,
+   "tokens_used": 9360,
+   "returncode": 0,
+   "stderr": "cedent\": null, \"consequent\": \"help identify other shelter sites around the city\",\n      \"deadline\": null, \"strength\": \"tentative\",\n      \"replaces\": null, \"field\": null, \"value\": null, \"note\": \"Speaker attribution is uncertain because S2 covers multiple councilmembers.\"\n    },\n    {\n      \"op\": \"COMMIT\", \"id\": \"c6\", \"turn\": 37,\n      \"evidence\": [\"we're working with our internal team to figure out how to best allocate those funds.\", \"we'll be working through that this week.\"],\n      \"debtor\": \"city staff\", \"creditor\": \"council\",\n      \"antecedent\": null, \"consequent\": \"work out how to allocate the state shelter funds\",\n      \"deadline\": \"this week\", \"strength\": \"firm\",\n      \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"OFFER\", \"id\": \"c7\", \"turn\": 39,\n      \"evidence\": [\"So we can definitely talk offline about that.\"],\n      \"debtor\": \"S3\", \"creditor\": \"S2\",\n      \"antecedent\": null, \"consequent\": \"talk offline about the winter shelter funding gap\",\n      \"deadline\": null, \"strength\": \"firm\",\n      \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"ACCEPT\", \"id\": \"c7\", \"turn\": 40,\n      \"evidence\": [\"Perfect. Thank you. Thank.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null,\n      \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"DETACH\", \"id\": \"c1\", \"turn\": 53,\n      \"evidence\": [\"Motion carries.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null,\n      \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    },\n    {\n      \"op\": \"DETACH\", \"id\": \"c2\", \"turn\": 53,\n      \"evidence\": [\"Motion carries.\"],\n      \"debtor\": null, \"creditor\": null, \"antecedent\": null, \"consequent\": null,\n      \"deadline\": null, \"strength\": null, \"replaces\": null, \"field\": null, \"value\": null, \"note\": null\n    }\n  ]\n}\ntokens used\n9,360\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "roll-call clerk",
+      "evidence": "Council District one."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Mayor and city staff (mixed diarization)",
+      "evidence": "Thank you, Mr. Mayor."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "councilmembers, including Councilmember Austin (mixed diarization)",
+      "evidence": "I know Councilman Austin is in your district."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Teresa Chandler and councilmembers (mixed diarization)",
+      "evidence": "This is Teresa Chandler."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "we essentially would be contracting to do beds out at the North Library and the approval of this is recommended"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "if council approves the North Library shelter item",
+      "consequent": "contract for beds at the North Library",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "We will also be working with our partners in the community. Are the quality of life officers in that area"
+      ],
+      "debtor": "city staff",
+      "creditor": "the public",
+      "antecedent": "if council approves the North Library shelter item",
+      "consequent": "work with community partners and quality of life officers to keep the shelter area safe",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 15,
+      "evidence": [
+       "We hope to have another shelter open up later this week."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "open another shelter",
+      "deadline": "later this week",
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 15,
+      "evidence": [
+       "And as we identify sites will be, we'll be rolling those out as we can."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": "as sites are identified",
+      "consequent": "roll out additional shelter sites",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 25,
+      "evidence": [
+       "I will try to help. Thank you very much and thank you all."
+      ],
+      "debtor": "S2",
+      "creditor": "city staff",
+      "antecedent": null,
+      "consequent": "help identify other shelter sites around the city",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Speaker attribution is uncertain because S2 covers multiple councilmembers."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 37,
+      "evidence": [
+       "we're working with our internal team to figure out how to best allocate those funds.",
+       "we'll be working through that this week."
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "work out how to allocate the state shelter funds",
+      "deadline": "this week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "OFFER",
+      "id": "c7",
+      "turn": 39,
+      "evidence": [
+       "So we can definitely talk offline about that."
+      ],
+      "debtor": "S3",
+      "creditor": "S2",
+      "antecedent": null,
+      "consequent": "talk offline about the winter shelter funding gap",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c7",
+      "turn": 40,
+      "evidence": [
+       "Perfect. Thank you. Thank."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c1",
+      "turn": 53,
+      "evidence": [
+       "Motion carries."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c2",
+      "turn": 53,
+      "evidence": [
+       "Motion carries."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:07:07"
+}

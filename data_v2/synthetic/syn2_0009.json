@@ -1,0 +1,370 @@
+{
+ "id": "syn2_0009",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Diego",
+   "text": "Clara, if it helps, I could review the camera-ready PDF for you before it goes out. Only if you want that, no pressure."
+  },
+  {
+   "turn": 1,
+   "speaker": "Nadia",
+   "text": "Ha, that's nice of you. Unrelated, but has anyone else noticed the coffee machine is making that grinding noise again? I swear it's on its last legs."
+  },
+  {
+   "turn": 2,
+   "speaker": "Clara",
+   "text": "Thanks, Diego, I really appreciate it, but I'll pass. I've already been through it a few times and I'd rather not hold things up."
+  },
+  {
+   "turn": 3,
+   "speaker": "Diego",
+   "text": "Okay, Nadia, about the poster: I'll have it ready for you by Thursday, but only if the advisor approves the budget. If that doesn't come through, I can't commit."
+  },
+  {
+   "turn": 4,
+   "speaker": "Clara",
+   "text": "Diego, while I have you, could you update the evaluation scripts? They're a bit out of date with the new data format."
+  },
+  {
+   "turn": 5,
+   "speaker": "Diego",
+   "text": "Yeah, sure, I'll update the evaluation scripts."
+  },
+  {
+   "turn": 6,
+   "speaker": "Nadia",
+   "text": "Oh, quick news: the advisor approved the budget this morning. It's official now."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Clara",
+    "name_or_role": "Clara",
+    "evidence": "Clara"
+   },
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Nadia",
+    "name_or_role": "Nadia",
+    "evidence": "Nadia"
+   }
+  ],
+  "ops": [
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Clara",
+    "consequent": "review the camera-ready PDF",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 0,
+    "evidence": [
+     "I could review the camera-ready PDF for you before it goes out"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c3",
+    "turn": 2,
+    "evidence": [
+     "I really appreciate it, but I'll pass"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Nadia",
+    "consequent": "prepare the poster",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll have it ready for you by Thursday, but only if the advisor approves the budget"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Clara",
+    "consequent": "update the evaluation scripts",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 4,
+    "evidence": [
+     "could you update the evaluation scripts?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "Yeah, sure, I'll update the evaluation scripts."
+    ]
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 6,
+    "evidence": [
+     "the advisor approved the budget this morning"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "update the evaluation scripts",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "could you update the evaluation scripts?",
+     "Yeah, sure, I'll update the evaluation scripts."
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      5,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Nadia",
+    "antecedent": "the advisor approves the budget",
+    "consequent": "prepare the poster",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll have it ready for you by Thursday, but only if the advisor approves the budget",
+     "the advisor approved the budget this morning"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "conditional"
+     ],
+     [
+      6,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Clara",
+    "antecedent": null,
+    "consequent": "review the camera-ready PDF",
+    "deadline": null,
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 0,
+    "evidence": [
+     "I could review the camera-ready PDF for you before it goes out",
+     "I really appreciate it, but I'll pass"
+    ],
+    "history": [],
+    "states": [
+     [
+      0,
+      "offered"
+     ],
+     [
+      2,
+      "declined"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.286858576349914,
+  "cost_usd": 0.015545599999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0009",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Clara",
+   "Diego",
+   "Nadia"
+  ],
+  "specs": [
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Offers to review the camera-ready PDF for Clara, if Clara wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c3",
+     "debtor": "Diego",
+     "creditor": "Clara",
+     "consequent": "review the camera-ready PDF",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 0
+    },
+    "turn": 0
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the lab coffee machine situation. No new tasks, promises, offers, or requests.",
+    "turn": 1
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Declines \"review the camera-ready PDF\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c3",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Promises Nadia to prepare the poster by Thursday, but only if the advisor approves the budget.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Diego",
+     "creditor": "Nadia",
+     "consequent": "prepare the poster",
+     "antecedent": "the advisor approves the budget",
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Clara",
+    "kind": "EVENT",
+    "spec": "Asks Diego to update the evaluation scripts. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Diego",
+     "creditor": "Clara",
+     "consequent": "update the evaluation scripts",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Diego",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"update the evaluation scripts\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Nadia",
+    "kind": "EVENT",
+    "spec": "Reports that the advisor approves the budget has now happened (state it as a fact; do not mention the task).",
+    "op": {
+     "op": "DETACH",
+     "id": "c2",
+     "turn": 6
+    },
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "OFFER",
+    "id": "c3",
+    "debtor": "Diego",
+    "creditor": "Clara",
+    "consequent": "review the camera-ready PDF",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 0
+   },
+   {
+    "op": "DECLINE",
+    "id": "c3",
+    "turn": 2
+   },
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Diego",
+    "creditor": "Nadia",
+    "consequent": "prepare the poster",
+    "antecedent": "the advisor approves the budget",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 3
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Diego",
+    "creditor": "Clara",
+    "consequent": "update the evaluation scripts",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 4
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 5
+   },
+   {
+    "op": "DETACH",
+    "id": "c2",
+    "turn": 6
+   }
+  ]
+ }
+}

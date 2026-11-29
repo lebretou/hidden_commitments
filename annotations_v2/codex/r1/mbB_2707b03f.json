@@ -1,0 +1,462 @@
+{
+ "conversation_id": "mbB_2707b03f",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r1",
+ "guide_sha256": "597b7fb089e63cb9bfb28f7beacd1b85c973a1eb79d4fc97401a3b18db40a14e",
+ "prompt_sha256": "a6f7e5f0a35d428ee02e28cc542483605bb5ea6bdfce9c18fea73b8cff95ab38",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Mayor",
+   "evidence": "Thank you, Madam Mayor."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilmember, addressed as “de sog”",
+   "evidence": "So member de sog understand you pulled up pulled this."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Nanette Mchunu, Community Development Department",
+   "evidence": "I'm Nanette Mchunu and the Community Development Department."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Councilmember",
+   "evidence": "I move that we approve the appointment as listed."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 0,
+   "evidence": [
+    "authorize the city manager to approve contract changes if necessary, up to 10% contingency"
+   ],
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": "if contract changes are necessary",
+   "consequent": "approve contract changes up to 10% contingency",
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 2,
+   "evidence": [
+    "I just wanted to hear the presentation and then I'll make a brief comment after the presentation."
+   ],
+   "debtor": "S5",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "make a brief comment",
+   "deadline": "after the presentation",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 25,
+   "evidence": [
+    "Of course, we will bid it out and see what the market says"
+   ],
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "once the city chooses pier repairs to pursue",
+   "consequent": "bid out the pier repairs",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 25,
+   "evidence": [
+    "we're going to put together a priority list of what we really need to take care of"
+   ],
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "if council approves the pier study",
+   "consequent": "put together a priority list of needed pier repairs",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 28,
+   "evidence": [
+    "the project will be completed next month"
+   ],
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "complete the sewer replacement project",
+   "deadline": "next month",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c6",
+   "turn": 28,
+   "evidence": [
+    "the project will be completed next month. So we'll stop doing that."
+   ],
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "once the sewer replacement project is completed",
+   "consequent": "stop pumping and trucking out the ships’ sewage",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 29,
+   "evidence": [
+    "Then just quick comments. Thank you, Madam Mayor. I pulled this because"
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DETACH",
+   "id": "c4",
+   "turn": 34,
+   "evidence": [
+    "I'll second all those in favor. A motion carried unanimously."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 8,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the city manager",
+   "creditor": "council",
+   "antecedent": "if contract changes are necessary",
+   "consequent": "approve contract changes up to 10% contingency",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 0,
+   "evidence": [
+    "authorize the city manager to approve contract changes if necessary, up to 10% contingency"
+   ],
+   "history": [],
+   "states": [
+    [
+     0,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S5",
+   "creditor": "S0",
+   "antecedent": null,
+   "consequent": "make a brief comment",
+   "deadline": "after the presentation",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 2,
+   "evidence": [
+    "I just wanted to hear the presentation and then I'll make a brief comment after the presentation.",
+    "Then just quick comments. Thank you, Madam Mayor. I pulled this because"
+   ],
+   "history": [],
+   "states": [
+    [
+     2,
+     "active"
+    ],
+    [
+     29,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "once the city chooses pier repairs to pursue",
+   "consequent": "bid out the pier repairs",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "Of course, we will bid it out and see what the market says"
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "conditional"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "if council approves the pier study",
+   "consequent": "put together a priority list of needed pier repairs",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 25,
+   "evidence": [
+    "we're going to put together a priority list of what we really need to take care of",
+    "I'll second all those in favor. A motion carried unanimously."
+   ],
+   "history": [],
+   "states": [
+    [
+     25,
+     "conditional"
+    ],
+    [
+     34,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "city staff",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "complete the sewer replacement project",
+   "deadline": "next month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 28,
+   "evidence": [
+    "the project will be completed next month"
+   ],
+   "history": [],
+   "states": [
+    [
+     28,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "debtor": "S7",
+   "creditor": "council",
+   "antecedent": "once the sewer replacement project is completed",
+   "consequent": "stop pumping and trucking out the ships’ sewage",
+   "deadline": null,
+   "strength": "firm",
+   "state": "conditional",
+   "replaces": null,
+   "created_at": 28,
+   "evidence": [
+    "the project will be completed next month. So we'll stop doing that."
+   ],
+   "history": [],
+   "states": [
+    [
+     28,
+     "conditional"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 96.06721124332398,
+   "tokens_used": 9701,
+   "returncode": 0,
+   "stderr": "rm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c3\",\"turn\":25,\"evidence\":[\"Of course, we will bid it out and see what the market says\"],\"debtor\":\"S7\",\"creditor\":\"council\",\"antecedent\":\"once the city chooses pier repairs to pursue\",\"consequent\":\"bid out the pier repairs\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c4\",\"turn\":25,\"evidence\":[\"we're going to put together a priority list of what we really need to take care of\"],\"debtor\":\"S7\",\"creditor\":\"council\",\"antecedent\":\"if council approves the pier study\",\"consequent\":\"put together a priority list of needed pier repairs\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c5\",\"turn\":28,\"evidence\":[\"the project will be completed next month\"],\"debtor\":\"city staff\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"complete the sewer replacement project\",\"deadline\":\"next month\",\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"COMMIT\",\"id\":\"c6\",\"turn\":28,\"evidence\":[\"the project will be completed next month. So we'll stop doing that.\"],\"debtor\":\"S7\",\"creditor\":\"council\",\"antecedent\":\"once the sewer replacement project is completed\",\"consequent\":\"stop pumping and trucking out the ships’ sewage\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DISCHARGE\",\"id\":\"c2\",\"turn\":29,\"evidence\":[\"Then just quick comments. Thank you, Madam Mayor. I pulled this because\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"DETACH\",\"id\":\"c4\",\"turn\":34,\"evidence\":[\"I'll second all those in favor. A motion carried unanimously.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n9,701\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Mayor",
+      "evidence": "Thank you, Madam Mayor."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilmember, addressed as “de sog”",
+      "evidence": "So member de sog understand you pulled up pulled this."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Nanette Mchunu, Community Development Department",
+      "evidence": "I'm Nanette Mchunu and the Community Development Department."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Councilmember",
+      "evidence": "I move that we approve the appointment as listed."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 0,
+      "evidence": [
+       "authorize the city manager to approve contract changes if necessary, up to 10% contingency"
+      ],
+      "debtor": "the city manager",
+      "creditor": "council",
+      "antecedent": "if contract changes are necessary",
+      "consequent": "approve contract changes up to 10% contingency",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 2,
+      "evidence": [
+       "I just wanted to hear the presentation and then I'll make a brief comment after the presentation."
+      ],
+      "debtor": "S5",
+      "creditor": "S0",
+      "antecedent": null,
+      "consequent": "make a brief comment",
+      "deadline": "after the presentation",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 25,
+      "evidence": [
+       "Of course, we will bid it out and see what the market says"
+      ],
+      "debtor": "S7",
+      "creditor": "council",
+      "antecedent": "once the city chooses pier repairs to pursue",
+      "consequent": "bid out the pier repairs",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 25,
+      "evidence": [
+       "we're going to put together a priority list of what we really need to take care of"
+      ],
+      "debtor": "S7",
+      "creditor": "council",
+      "antecedent": "if council approves the pier study",
+      "consequent": "put together a priority list of needed pier repairs",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 28,
+      "evidence": [
+       "the project will be completed next month"
+      ],
+      "debtor": "city staff",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "complete the sewer replacement project",
+      "deadline": "next month",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c6",
+      "turn": 28,
+      "evidence": [
+       "the project will be completed next month. So we'll stop doing that."
+      ],
+      "debtor": "S7",
+      "creditor": "council",
+      "antecedent": "once the sewer replacement project is completed",
+      "consequent": "stop pumping and trucking out the ships’ sewage",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 29,
+      "evidence": [
+       "Then just quick comments. Thank you, Madam Mayor. I pulled this because"
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c4",
+      "turn": 34,
+      "evidence": [
+       "I'll second all those in favor. A motion carried unanimously."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:21:14"
+}

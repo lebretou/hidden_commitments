@@ -1,0 +1,661 @@
+{
+ "conversation_id": "syn2_0110",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "7aad1043a2005383bfd40a3c799dce14ef6779a358cf2a65ca2e0cdd0ea5bb72",
+ "participants": [
+  {
+   "speaker": "Diego",
+   "name_or_role": "Diego",
+   "evidence": "Oh, Diego, before I forget"
+  },
+  {
+   "speaker": "Marcus",
+   "name_or_role": "Marcus",
+   "evidence": "I'm with Marcus"
+  },
+  {
+   "speaker": "Arjun",
+   "name_or_role": "Arjun",
+   "evidence": "Arjun, I'm going to try to get the login fix shipped"
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 4,
+   "evidence": [
+    "I'll translate the help pages for you by Thursday"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "by Thursday",
+   "strength": "firm"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c2",
+   "turn": 10,
+   "evidence": [
+    "Diego, could you update the onboarding flow mockups by Tuesday?"
+   ],
+   "debtor": "Diego",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "by Tuesday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 18,
+   "evidence": [
+    "I'm going to try to get the login fix shipped, but no promises"
+   ],
+   "debtor": "Marcus",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": null,
+   "strength": "tentative"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 28,
+   "evidence": [
+    "Diego, I'll set up the staging environment for you."
+   ],
+   "debtor": "Marcus",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c4",
+   "turn": 35,
+   "evidence": [
+    "Oh, and Diego, staging is done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 41,
+   "evidence": [
+    "That's going to land by the end of the month instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by the end of the month",
+   "note": "'the Thursday one, the help docs' refers to c1"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c2",
+   "turn": 52,
+   "evidence": [
+    "I'll have them before our next meeting instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Uptake with changed deadline"
+  },
+  {
+   "op": "REVISE",
+   "id": "c2",
+   "turn": 52,
+   "evidence": [
+    "they won't be ready by Tuesday. I'll have them before our next meeting instead."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "before our next meeting"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 60,
+   "evidence": [
+    "I can firm that up now: it'll be done by Wednesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "strength",
+   "value": "firm"
+  },
+  {
+   "op": "REVISE",
+   "id": "c3",
+   "turn": 60,
+   "evidence": [
+    "I can firm that up now: it'll be done by Wednesday."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "by Wednesday"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 71,
+   "evidence": [
+    "Marcus, I'll write the release notes for you early next week."
+   ],
+   "debtor": "Diego",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "early next week",
+   "strength": "firm"
+  },
+  {
+   "op": "CANCEL",
+   "id": "c5",
+   "turn": 77,
+   "evidence": [
+    "I have to back out of the notes I said I'd do early next week."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c3",
+   "turn": 83,
+   "evidence": [
+    "Arjun, good news, the login fix is shipped. It's done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 13,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Marcus",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "translate the help pages",
+   "deadline": "by the end of the month",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 4,
+   "evidence": [
+    "I'll translate the help pages for you by Thursday",
+    "That's going to land by the end of the month instead."
+   ],
+   "history": [
+    {
+     "turn": 41,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Thursday",
+     "new": "by the end of the month"
+    }
+   ],
+   "states": [
+    [
+     4,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Diego",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "update the onboarding flow mockups",
+   "deadline": "before our next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 10,
+   "evidence": [
+    "Diego, could you update the onboarding flow mockups by Tuesday?",
+    "I'll have them before our next meeting instead.",
+    "they won't be ready by Tuesday. I'll have them before our next meeting instead."
+   ],
+   "history": [
+    {
+     "turn": 52,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "by Tuesday",
+     "new": "before our next meeting"
+    }
+   ],
+   "states": [
+    [
+     10,
+     "requested"
+    ],
+    [
+     52,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Marcus",
+   "creditor": "Arjun",
+   "antecedent": null,
+   "consequent": "ship the login fix",
+   "deadline": "by Wednesday",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "I'm going to try to get the login fix shipped, but no promises",
+    "I can firm that up now: it'll be done by Wednesday.",
+    "I can firm that up now: it'll be done by Wednesday.",
+    "Arjun, good news, the login fix is shipped. It's done."
+   ],
+   "history": [
+    {
+     "turn": 60,
+     "op": "REVISE",
+     "field": "strength",
+     "old": "tentative",
+     "new": "firm"
+    },
+    {
+     "turn": 60,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": null,
+     "new": "by Wednesday"
+    }
+   ],
+   "states": [
+    [
+     18,
+     "active"
+    ],
+    [
+     83,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Marcus",
+   "creditor": "Diego",
+   "antecedent": null,
+   "consequent": "set up the staging environment",
+   "deadline": null,
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 28,
+   "evidence": [
+    "Diego, I'll set up the staging environment for you.",
+    "Oh, and Diego, staging is done."
+   ],
+   "history": [],
+   "states": [
+    [
+     28,
+     "active"
+    ],
+    [
+     35,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Diego",
+   "creditor": "Marcus",
+   "antecedent": null,
+   "consequent": "write the release notes",
+   "deadline": "early next week",
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 71,
+   "evidence": [
+    "Marcus, I'll write the release notes for you early next week.",
+    "I have to back out of the notes I said I'd do early next week."
+   ],
+   "history": [],
+   "states": [
+    [
+     71,
+     "active"
+    ],
+    [
+     77,
+     "cancelled"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 17.601376594044268,
+   "cost_usd": 0.113146,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8609,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2202,
+    "output_tokens_details": {
+     "thinking_tokens": 411
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8609,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2202,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 8609,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 8609
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Diego",
+      "name_or_role": "Diego",
+      "evidence": "Oh, Diego, before I forget"
+     },
+     {
+      "speaker": "Marcus",
+      "name_or_role": "Marcus",
+      "evidence": "I'm with Marcus"
+     },
+     {
+      "speaker": "Arjun",
+      "name_or_role": "Arjun",
+      "evidence": "Arjun, I'm going to try to get the login fix shipped"
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 4,
+      "evidence": [
+       "I'll translate the help pages for you by Thursday"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Diego",
+      "antecedent": null,
+      "consequent": "translate the help pages",
+      "deadline": "by Thursday",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REQUEST",
+      "id": "c2",
+      "turn": 10,
+      "evidence": [
+       "Diego, could you update the onboarding flow mockups by Tuesday?"
+      ],
+      "debtor": "Diego",
+      "creditor": "Marcus",
+      "antecedent": null,
+      "consequent": "update the onboarding flow mockups",
+      "deadline": "by Tuesday",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 18,
+      "evidence": [
+       "I'm going to try to get the login fix shipped, but no promises"
+      ],
+      "debtor": "Marcus",
+      "creditor": "Arjun",
+      "antecedent": null,
+      "consequent": "ship the login fix",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 28,
+      "evidence": [
+       "Diego, I'll set up the staging environment for you."
+      ],
+      "debtor": "Marcus",
+      "creditor": "Diego",
+      "antecedent": null,
+      "consequent": "set up the staging environment",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c4",
+      "turn": 35,
+      "evidence": [
+       "Oh, and Diego, staging is done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 41,
+      "evidence": [
+       "That's going to land by the end of the month instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by the end of the month",
+      "note": "'the Thursday one, the help docs' refers to c1"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c2",
+      "turn": 52,
+      "evidence": [
+       "I'll have them before our next meeting instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Uptake with changed deadline"
+     },
+     {
+      "op": "REVISE",
+      "id": "c2",
+      "turn": 52,
+      "evidence": [
+       "they won't be ready by Tuesday. I'll have them before our next meeting instead."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "before our next meeting",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 60,
+      "evidence": [
+       "I can firm that up now: it'll be done by Wednesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "strength",
+      "value": "firm",
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c3",
+      "turn": 60,
+      "evidence": [
+       "I can firm that up now: it'll be done by Wednesday."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "by Wednesday",
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 71,
+      "evidence": [
+       "Marcus, I'll write the release notes for you early next week."
+      ],
+      "debtor": "Diego",
+      "creditor": "Marcus",
+      "antecedent": null,
+      "consequent": "write the release notes",
+      "deadline": "early next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c5",
+      "turn": 77,
+      "evidence": [
+       "I have to back out of the notes I said I'd do early next week."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c3",
+      "turn": 83,
+      "evidence": [
+       "Arjun, good news, the login fix is shipped. It's done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:37:57"
+}

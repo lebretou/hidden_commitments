@@ -1,0 +1,214 @@
+{
+ "conversation_id": "mbB_9f26f07d",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "11f5cefcbaed0d048e094d923152f05786607a38d99fc66fa7ad8c021cb6b659",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President Gonzalez",
+   "evidence": "President Gonzalez high nine in favor."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Lewis",
+   "evidence": "Councilmember Lewis, you are the prime sponsor of Council Bill 119869"
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilmember Herbold",
+   "evidence": "Councilmember Lewis, I mean, Councilmember Herbold. Sorry, go ahead."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Madam Clerk",
+   "evidence": "Thank you, Madam Clerk."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 11,
+   "evidence": [
+    "I'm currently working on that councilmember verballed with the mayor's office."
+   ],
+   "debtor": "S4",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "work with mayor's office on updating previously enacted emergency orders",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Borderline: partly a description of ongoing work; S4 also hedges that reissuing may not be needed. S1 handles the roll call later, so diarization may be mixed."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 18,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 119869",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S4",
+   "creditor": "S1",
+   "antecedent": null,
+   "consequent": "work with mayor's office on updating previously enacted emergency orders",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "I'm currently working on that councilmember verballed with the mayor's office."
+   ],
+   "history": [],
+   "states": [
+    [
+     11,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "the chair",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "sign Council Bill 119869",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 18,
+   "evidence": [
+    "The bill passes and the chair will sign it."
+   ],
+   "history": [],
+   "states": [
+    [
+     18,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 11.366153690963984,
+   "cost_usd": 0.073754,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6390,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1120,
+    "output_tokens_details": {
+     "thinking_tokens": 510
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6390,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1120,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6390,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6390
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President Gonzalez",
+      "evidence": "President Gonzalez high nine in favor."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Lewis",
+      "evidence": "Councilmember Lewis, you are the prime sponsor of Council Bill 119869"
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilmember Herbold",
+      "evidence": "Councilmember Lewis, I mean, Councilmember Herbold. Sorry, go ahead."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Madam Clerk",
+      "evidence": "Thank you, Madam Clerk."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 11,
+      "evidence": [
+       "I'm currently working on that councilmember verballed with the mayor's office."
+      ],
+      "debtor": "S4",
+      "creditor": "S1",
+      "antecedent": null,
+      "consequent": "work with mayor's office on updating previously enacted emergency orders",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Borderline: partly a description of ongoing work; S4 also hedges that reissuing may not be needed. S1 handles the roll call later, so diarization may be mixed."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 18,
+      "evidence": [
+       "The bill passes and the chair will sign it."
+      ],
+      "debtor": "the chair",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "sign Council Bill 119869",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:50:25"
+}

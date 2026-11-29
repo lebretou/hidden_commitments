@@ -1,0 +1,550 @@
+{
+ "conversation_id": "syn2_0046",
+ "labeler": "claude",
+ "model": "claude-opus-5-5",
+ "tag": "synthverify_claude",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "940199189665a63697975e8cde1dd81450ad2e892b7c78c79f4f21662f52e00e",
+ "participants": [
+  {
+   "speaker": "Elena",
+   "name_or_role": "Elena",
+   "evidence": "Oh, and Elena, the online announcement I said I'd get up"
+  },
+  {
+   "speaker": "Grace",
+   "name_or_role": "Grace",
+   "evidence": "Tomas, would you be able to take over the sponsor notes from Grace?"
+  },
+  {
+   "speaker": "Sofia",
+   "name_or_role": "Sofia",
+   "evidence": "Sofia, if you want, I could arrange the sound system for you."
+  },
+  {
+   "speaker": "Tomas",
+   "name_or_role": "Tomas",
+   "evidence": "Tomas, if the sponsor confirms funding, I'll recruit volunteers"
+  }
+ ],
+ "ops": [
+  {
+   "op": "OFFER",
+   "id": "c1",
+   "turn": 3,
+   "evidence": [
+    "Sofia, if you want, I could arrange the sound system for you."
+   ],
+   "debtor": "Grace",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 7,
+   "evidence": [
+    "Elena, I'll post the event on social media before the next meeting, I promise."
+   ],
+   "debtor": "Sofia",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "before the next meeting",
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 9,
+   "evidence": [
+    "Sofia, I'll write the thank-you emails to sponsors."
+   ],
+   "debtor": "Grace",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "DELEGATE",
+   "id": "c4",
+   "turn": 13,
+   "evidence": [
+    "Tomas, would you be able to take over the sponsor notes from Grace?"
+   ],
+   "debtor": "Tomas",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": null,
+   "strength": "firm",
+   "replaces": "c3"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c4",
+   "turn": 16,
+   "evidence": [
+    "Sure, I'll take the sponsor notes over from Grace. No problem."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 18,
+   "evidence": [
+    "Grace, yes, I'd love your help with the speakers and audio."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "CANCEL",
+   "id": "c1",
+   "turn": 23,
+   "evidence": [
+    "I can't do the sound system anymore. I'm going to have to back out of that."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "DISCHARGE",
+   "id": "c2",
+   "turn": 32,
+   "evidence": [
+    "the online announcement I said I'd get up before the next meeting? It's live, done."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "COMMIT",
+   "id": "c5",
+   "turn": 35,
+   "evidence": [
+    "Tomas, if the sponsor confirms funding, I'll recruit volunteers for setup by the end of next week."
+   ],
+   "debtor": "Elena",
+   "creditor": "Tomas",
+   "antecedent": "if the sponsor confirms funding",
+   "consequent": "recruit volunteers for setup",
+   "deadline": "by the end of next week",
+   "strength": "firm"
+  },
+  {
+   "op": "DETACH",
+   "id": "c5",
+   "turn": 38,
+   "evidence": [
+    "the sponsor confirmed the funding this morning."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 10,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "Grace",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "arrange the sound system",
+   "deadline": null,
+   "strength": "firm",
+   "state": "cancelled",
+   "replaces": null,
+   "created_at": 3,
+   "evidence": [
+    "Sofia, if you want, I could arrange the sound system for you.",
+    "Grace, yes, I'd love your help with the speakers and audio.",
+    "I can't do the sound system anymore. I'm going to have to back out of that."
+   ],
+   "history": [],
+   "states": [
+    [
+     3,
+     "offered"
+    ],
+    [
+     18,
+     "active"
+    ],
+    [
+     23,
+     "cancelled"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "Sofia",
+   "creditor": "Elena",
+   "antecedent": null,
+   "consequent": "post the event on social media",
+   "deadline": "before the next meeting",
+   "strength": "firm",
+   "state": "discharged",
+   "replaces": null,
+   "created_at": 7,
+   "evidence": [
+    "Elena, I'll post the event on social media before the next meeting, I promise.",
+    "the online announcement I said I'd get up before the next meeting? It's live, done."
+   ],
+   "history": [],
+   "states": [
+    [
+     7,
+     "active"
+    ],
+    [
+     32,
+     "discharged"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "Grace",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": null,
+   "strength": "firm",
+   "state": "delegated",
+   "replaces": null,
+   "created_at": 9,
+   "evidence": [
+    "Sofia, I'll write the thank-you emails to sponsors."
+   ],
+   "history": [],
+   "states": [
+    [
+     9,
+     "active"
+    ],
+    [
+     16,
+     "delegated"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "Tomas",
+   "creditor": "Sofia",
+   "antecedent": null,
+   "consequent": "write the thank-you emails to sponsors",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": "c3",
+   "created_at": 13,
+   "evidence": [
+    "Tomas, would you be able to take over the sponsor notes from Grace?",
+    "Sure, I'll take the sponsor notes over from Grace. No problem."
+   ],
+   "history": [],
+   "states": [
+    [
+     13,
+     "requested"
+    ],
+    [
+     16,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "Elena",
+   "creditor": "Tomas",
+   "antecedent": "if the sponsor confirms funding",
+   "consequent": "recruit volunteers for setup",
+   "deadline": "by the end of next week",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 35,
+   "evidence": [
+    "Tomas, if the sponsor confirms funding, I'll recruit volunteers for setup by the end of next week.",
+    "the sponsor confirmed the funding this morning."
+   ],
+   "history": [],
+   "states": [
+    [
+     35,
+     "conditional"
+    ],
+    [
+     38,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 14.199582351837307,
+   "cost_usd": 0.08932999999999999,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6342,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 1918,
+    "output_tokens_details": {
+     "thinking_tokens": 359
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6342,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1918,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 6342,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6342
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "Elena",
+      "name_or_role": "Elena",
+      "evidence": "Oh, and Elena, the online announcement I said I'd get up"
+     },
+     {
+      "speaker": "Grace",
+      "name_or_role": "Grace",
+      "evidence": "Tomas, would you be able to take over the sponsor notes from Grace?"
+     },
+     {
+      "speaker": "Sofia",
+      "name_or_role": "Sofia",
+      "evidence": "Sofia, if you want, I could arrange the sound system for you."
+     },
+     {
+      "speaker": "Tomas",
+      "name_or_role": "Tomas",
+      "evidence": "Tomas, if the sponsor confirms funding, I'll recruit volunteers"
+     }
+    ],
+    "ops": [
+     {
+      "op": "OFFER",
+      "id": "c1",
+      "turn": 3,
+      "evidence": [
+       "Sofia, if you want, I could arrange the sound system for you."
+      ],
+      "debtor": "Grace",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "arrange the sound system",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 7,
+      "evidence": [
+       "Elena, I'll post the event on social media before the next meeting, I promise."
+      ],
+      "debtor": "Sofia",
+      "creditor": "Elena",
+      "antecedent": null,
+      "consequent": "post the event on social media",
+      "deadline": "before the next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 9,
+      "evidence": [
+       "Sofia, I'll write the thank-you emails to sponsors."
+      ],
+      "debtor": "Grace",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DELEGATE",
+      "id": "c4",
+      "turn": 13,
+      "evidence": [
+       "Tomas, would you be able to take over the sponsor notes from Grace?"
+      ],
+      "debtor": "Tomas",
+      "creditor": "Sofia",
+      "antecedent": null,
+      "consequent": "write the thank-you emails to sponsors",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": "c3",
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c4",
+      "turn": 16,
+      "evidence": [
+       "Sure, I'll take the sponsor notes over from Grace. No problem."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 18,
+      "evidence": [
+       "Grace, yes, I'd love your help with the speakers and audio."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "CANCEL",
+      "id": "c1",
+      "turn": 23,
+      "evidence": [
+       "I can't do the sound system anymore. I'm going to have to back out of that."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DISCHARGE",
+      "id": "c2",
+      "turn": 32,
+      "evidence": [
+       "the online announcement I said I'd get up before the next meeting? It's live, done."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c5",
+      "turn": 35,
+      "evidence": [
+       "Tomas, if the sponsor confirms funding, I'll recruit volunteers for setup by the end of next week."
+      ],
+      "debtor": "Elena",
+      "creditor": "Tomas",
+      "antecedent": "if the sponsor confirms funding",
+      "consequent": "recruit volunteers for setup",
+      "deadline": "by the end of next week",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "DETACH",
+      "id": "c5",
+      "turn": 38,
+      "evidence": [
+       "the sponsor confirmed the funding this morning."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:35:08"
+}

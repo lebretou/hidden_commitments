@@ -1,0 +1,406 @@
+{
+ "conversation_id": "amiD_TS3006a",
+ "labeler": "adjudicated",
+ "model": "claude-opus-5-5",
+ "tag": "final",
+ "blind_mapping": {
+  "X": "codex",
+  "Y": "claude"
+ },
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "participants": [
+  {
+   "speaker": "ME",
+   "name_or_role": "Marketing Expert",
+   "evidence": "Marketing Expert, yes."
+  },
+  {
+   "speaker": "UI",
+   "name_or_role": "Julian",
+   "evidence": "So, Julian."
+  },
+  {
+   "speaker": "ID",
+   "name_or_role": "Niels",
+   "evidence": "Your turn Niels."
+  }
+ ],
+ "ops": [
+  {
+   "op": "COMMIT",
+   "id": "c1",
+   "turn": 207,
+   "evidence": [
+    "I think I can get that information, yeah."
+   ],
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "gather user requirement information via internet search and user interviews",
+   "deadline": null,
+   "strength": "tentative",
+   "note": "Reply to PM's 'And you can get that information?'"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 229,
+   "evidence": [
+    "I will summarise the things we discussed and put it in the project folder."
+   ],
+   "debtor": "PM",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "summarise the discussion and put it in the project folder",
+   "deadline": null,
+   "strength": "firm"
+  },
+  {
+   "op": "COMMIT",
+   "id": "c3",
+   "turn": 254,
+   "evidence": [
+    "I am gonna work on the conceptual design already"
+   ],
+   "debtor": "ID",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "start working on the conceptual design",
+   "deadline": null,
+   "strength": "firm",
+   "note": "Role assignments at 173/177 dropped: they restate tasks already assigned by email, not undertakings made here. PM's 'I have to defend our design' (250) describes the process, so it is dropped too."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c4",
+   "turn": 288,
+   "evidence": [
+    "Whatever, I'll just put my ideas in uh"
+   ],
+   "debtor": "ID",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "put his ideas in the project folder for discussion at next meeting",
+   "deadline": "next meeting",
+   "strength": "firm",
+   "note": "Sentence continues across turns 290 and 293"
+  },
+  {
+   "op": "REQUEST",
+   "id": "c5",
+   "turn": 292,
+   "evidence": [
+    "you can always extend that so make sure it's extendible."
+   ],
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "make the design extendible, starting with TV and video only",
+   "deadline": null,
+   "note": "Addressee most plausibly ID"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c5",
+   "turn": 293,
+   "evidence": [
+    "meeting. Okay. Okay."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "note": "Weak uptake; also confirmed at 299 'Yeah. I understand.'"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 6,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "ME",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "gather user requirement information via internet search and user interviews",
+   "deadline": null,
+   "strength": "tentative",
+   "state": "active",
+   "replaces": null,
+   "created_at": 207,
+   "evidence": [
+    "I think I can get that information, yeah."
+   ],
+   "history": [],
+   "states": [
+    [
+     207,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "PM",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "summarise the discussion and put it in the project folder",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 229,
+   "evidence": [
+    "I will summarise the things we discussed and put it in the project folder."
+   ],
+   "history": [],
+   "states": [
+    [
+     229,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "debtor": "ID",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "start working on the conceptual design",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 254,
+   "evidence": [
+    "I am gonna work on the conceptual design already"
+   ],
+   "history": [],
+   "states": [
+    [
+     254,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "debtor": "ID",
+   "creditor": "the team",
+   "antecedent": null,
+   "consequent": "put his ideas in the project folder for discussion at next meeting",
+   "deadline": "next meeting",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 288,
+   "evidence": [
+    "Whatever, I'll just put my ideas in uh"
+   ],
+   "history": [],
+   "states": [
+    [
+     288,
+     "active"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "debtor": "ID",
+   "creditor": "PM",
+   "antecedent": null,
+   "consequent": "make the design extendible, starting with TV and video only",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 292,
+   "evidence": [
+    "you can always extend that so make sure it's extendible.",
+    "meeting. Okay. Okay."
+   ],
+   "history": [],
+   "states": [
+    [
+     292,
+     "requested"
+    ],
+    [
+     293,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 21.370731592644006,
+   "cost_usd": 0.164318,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 14978,
+    "cache_read_input_tokens": 1130,
+    "output_tokens": 2213,
+    "output_tokens_details": {
+     "thinking_tokens": 1091
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 14978,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2213,
+      "cache_read_input_tokens": 1130,
+      "cache_creation_input_tokens": 14978,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 14978
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "is_error": false,
+   "stderr": "",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "ME",
+      "name_or_role": "Marketing Expert",
+      "evidence": "Marketing Expert, yes."
+     },
+     {
+      "speaker": "UI",
+      "name_or_role": "Julian",
+      "evidence": "So, Julian."
+     },
+     {
+      "speaker": "ID",
+      "name_or_role": "Niels",
+      "evidence": "Your turn Niels."
+     }
+    ],
+    "ops": [
+     {
+      "op": "COMMIT",
+      "id": "c1",
+      "turn": 207,
+      "evidence": [
+       "I think I can get that information, yeah."
+      ],
+      "debtor": "ME",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "gather user requirement information via internet search and user interviews",
+      "deadline": null,
+      "strength": "tentative",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Reply to PM's 'And you can get that information?'"
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 229,
+      "evidence": [
+       "I will summarise the things we discussed and put it in the project folder."
+      ],
+      "debtor": "PM",
+      "creditor": "the team",
+      "antecedent": null,
+      "consequent": "summarise the discussion and put it in the project folder",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "COMMIT",
+      "id": "c3",
+      "turn": 254,
+      "evidence": [
+       "I am gonna work on the conceptual design already"
+      ],
+      "debtor": "ID",
+      "creditor": "the team",
+      "antecedent": null,
+      "consequent": "start working on the conceptual design",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Role assignments at 173/177 dropped: they restate tasks already assigned by email, not undertakings made here. PM's 'I have to defend our design' (250) describes the process, so it is dropped too."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c4",
+      "turn": 288,
+      "evidence": [
+       "Whatever, I'll just put my ideas in uh"
+      ],
+      "debtor": "ID",
+      "creditor": "the team",
+      "antecedent": null,
+      "consequent": "put his ideas in the project folder for discussion at next meeting",
+      "deadline": "next meeting",
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Sentence continues across turns 290 and 293"
+     },
+     {
+      "op": "REQUEST",
+      "id": "c5",
+      "turn": 292,
+      "evidence": [
+       "you can always extend that so make sure it's extendible."
+      ],
+      "debtor": "ID",
+      "creditor": "PM",
+      "antecedent": null,
+      "consequent": "make the design extendible, starting with TV and video only",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Addressee most plausibly ID"
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c5",
+      "turn": 293,
+      "evidence": [
+       "meeting. Okay. Okay."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Weak uptake; also confirmed at 299 'Yeah. I understand.'"
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T02:55:27"
+}

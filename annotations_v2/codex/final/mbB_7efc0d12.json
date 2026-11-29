@@ -1,0 +1,127 @@
+{
+ "conversation_id": "mbB_7efc0d12",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "888d147371d249693859d9debf8d060e93fb6e5c3590e5a6085a36bbbde85186",
+ "participants": [
+  {
+   "speaker": "S1",
+   "name_or_role": "President Herrell",
+   "evidence": "President Herrell."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "roll-call reader",
+   "evidence": "Seven in favor and unopposed."
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "agenda reader",
+   "evidence": "Agenda item to cancel bill 119161."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Councilmember Mosqueda",
+   "evidence": "Councilmember MOSQUEDA."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 1,
+   "evidence": [
+    "this is a council bill that authorizes the mayor to implement two memoranda of understanding",
+    "we recommend passage or approval of these agreements to allow the mayor to implement these memorandums of understanding."
+   ],
+   "debtor": "the mayor",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "implement two memoranda of understanding",
+   "deadline": null
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 1,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "the mayor",
+   "creditor": "council",
+   "antecedent": null,
+   "consequent": "implement two memoranda of understanding",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 1,
+   "evidence": [
+    "this is a council bill that authorizes the mayor to implement two memoranda of understanding",
+    "we recommend passage or approval of these agreements to allow the mayor to implement these memorandums of understanding."
+   ],
+   "history": [],
+   "states": [
+    [
+     1,
+     "requested"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 146.42514394875616,
+   "tokens_used": 5196,
+   "returncode": 0,
+   "stderr": "nd by the union, to come up with language ensuring equity around recruitment, hiring and retention. This is a responsibility that I see the city really shouldering in this contract to make sure that we are getting folks from diverse walks of life into these really great living wage jobs. And I appreciate the union's commitment to these same core values. We as the employer working hand in hand, I think we can create great, diverse workforce. And I appreciate the work that went into it.\n[3] S1: Thank you. Casper, I'm a skater. Any further comments? Okay I will move to pass counts bill 1191600 second. Okay. Please call the roll on the passage of the bill.\n[4] S2: By John Gonzalez. Hi Herbal.\n[5] S0: Hi.\n[6] S2: Johnson Musketeer, I O'Brien. President Herrell. All right. Seven in favor and unopposed.\n[7] S1: Bill pass in church No sign it please read Agenda item number two.\n[8] S3: Agenda item to cancel bill 119161. A approving correction to the properties in development agreement approved by ordinance 1 to 5 394 for property located at 1203 East Spruce Street and accepting and corrected to death.\n\ncodex\n{\"participants\":[{\"speaker\":\"S1\",\"name_or_role\":\"President Herrell\",\"evidence\":\"President Herrell.\"},{\"speaker\":\"S2\",\"name_or_role\":\"roll-call reader\",\"evidence\":\"Seven in favor and unopposed.\"},{\"speaker\":\"S3\",\"name_or_role\":\"agenda reader\",\"evidence\":\"Agenda item to cancel bill 119161.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Councilmember Mosqueda\",\"evidence\":\"Councilmember MOSQUEDA.\"}],\"ops\":[{\"op\":\"REQUEST\",\"id\":\"c1\",\"turn\":1,\"evidence\":[\"this is a council bill that authorizes the mayor to implement two memoranda of understanding\",\"we recommend passage or approval of these agreements to allow the mayor to implement these memorandums of understanding.\"],\"debtor\":\"the mayor\",\"creditor\":\"council\",\"antecedent\":null,\"consequent\":\"implement two memoranda of understanding\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n5,196\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S1",
+      "name_or_role": "President Herrell",
+      "evidence": "President Herrell."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "roll-call reader",
+      "evidence": "Seven in favor and unopposed."
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "agenda reader",
+      "evidence": "Agenda item to cancel bill 119161."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Councilmember Mosqueda",
+      "evidence": "Councilmember MOSQUEDA."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 1,
+      "evidence": [
+       "this is a council bill that authorizes the mayor to implement two memoranda of understanding",
+       "we recommend passage or approval of these agreements to allow the mayor to implement these memorandums of understanding."
+      ],
+      "debtor": "the mayor",
+      "creditor": "council",
+      "antecedent": null,
+      "consequent": "implement two memoranda of understanding",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:12:03"
+}

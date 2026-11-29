@@ -1,0 +1,556 @@
+{
+ "model": "muse30",
+ "tier": "tierC",
+ "split": "test",
+ "score_py": {
+  "subject": "muse30",
+  "n_conversations": 32,
+  "n_questions": 193,
+  "qa": {
+   "hybrid": {
+    "acc": 0.9896373056994818,
+    "ci95": [
+     0.9740932642487047,
+     1.0
+    ],
+    "n": 193,
+    "chance": 0.25
+   },
+   "q_only": {
+    "acc": 0.046632124352331605,
+    "ci95": [
+     0.013953488372093023,
+     0.0892018779342723
+    ],
+    "n": 193,
+    "chance": 0.25
+   },
+   "tracker_formal": {
+    "acc": 0.9430051813471503,
+    "ci95": [
+     0.8802395209580839,
+     0.9900497512437811
+    ],
+    "n": 193,
+    "chance": 0.25
+   },
+   "transcript": {
+    "acc": 0.9533678756476683,
+    "ci95": [
+     0.9095744680851063,
+     0.9887640449438202
+    ],
+    "n": 193,
+    "chance": 0.25
+   }
+  },
+  "qa_by_type": {
+   "hybrid": {
+    "hypothetical": {
+     "acc": 0.9896373056994818,
+     "n": 193
+    }
+   },
+   "q_only": {
+    "hypothetical": {
+     "acc": 0.046632124352331605,
+     "n": 193
+    }
+   },
+   "tracker_formal": {
+    "hypothetical": {
+     "acc": 0.9430051813471503,
+     "n": 193
+    }
+   },
+   "transcript": {
+    "hypothetical": {
+     "acc": 0.9533678756476683,
+     "n": 193
+    }
+   }
+  },
+  "qa_by_level": {
+   "hybrid": {
+    "hard": {
+     "acc": 0.9911504424778761,
+     "n": 113
+    },
+    "easy": {
+     "acc": 1.0,
+     "n": 31
+    },
+    "medium": {
+     "acc": 0.9795918367346939,
+     "n": 49
+    }
+   },
+   "q_only": {
+    "hard": {
+     "acc": 0.061946902654867256,
+     "n": 113
+    },
+    "easy": {
+     "acc": 0.03225806451612903,
+     "n": 31
+    },
+    "medium": {
+     "acc": 0.02040816326530612,
+     "n": 49
+    }
+   },
+   "tracker_formal": {
+    "hard": {
+     "acc": 0.9203539823008849,
+     "n": 113
+    },
+    "easy": {
+     "acc": 1.0,
+     "n": 31
+    },
+    "medium": {
+     "acc": 0.9591836734693877,
+     "n": 49
+    }
+   },
+   "transcript": {
+    "hard": {
+     "acc": 0.9292035398230089,
+     "n": 113
+    },
+    "easy": {
+     "acc": 1.0,
+     "n": 31
+    },
+    "medium": {
+     "acc": 0.9795918367346939,
+     "n": 49
+    }
+   }
+  },
+  "qa_by_selection": {
+   "hybrid": {},
+   "q_only": {},
+   "tracker_formal": {},
+   "transcript": {}
+  },
+  "qa_final_only": {
+   "hybrid": {
+    "acc": 1.0,
+    "n": 49
+   },
+   "q_only": {
+    "acc": 0.10204081632653061,
+    "n": 49
+   },
+   "tracker_formal": {
+    "acc": 0.9795918367346939,
+    "n": 49
+   },
+   "transcript": {
+    "acc": 0.9183673469387755,
+    "n": 49
+   }
+  },
+  "paired": {
+   "tracker_formal_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 1,
+    "other_only_correct": 10,
+    "p_mcnemar": 0.01171875
+   },
+   "tracker_formal_vs_q_only": {
+    "n": 193,
+    "ref_only_correct": 174,
+    "other_only_correct": 1,
+    "p_mcnemar": 7.350102952753538e-51
+   },
+   "tracker_formal_vs_transcript": {
+    "n": 193,
+    "ref_only_correct": 8,
+    "other_only_correct": 10,
+    "p_mcnemar": 0.8145294189453125
+   },
+   "transcript_vs_hybrid": {
+    "n": 193,
+    "ref_only_correct": 1,
+    "other_only_correct": 8,
+    "p_mcnemar": 0.0390625
+   },
+   "transcript_vs_q_only": {
+    "n": 193,
+    "ref_only_correct": 176,
+    "other_only_correct": 1,
+    "p_mcnemar": 1.8584067124859798e-51
+   },
+   "transcript_vs_tracker_formal": {
+    "n": 193,
+    "ref_only_correct": 10,
+    "other_only_correct": 8,
+    "p_mcnemar": 0.8145294189453125
+   }
+  },
+  "extraction": {},
+  "cost": {
+   "hybrid": {
+    "prompt": 5791.34375,
+    "completion": 536.71875,
+    "seconds": 12.302424680587137,
+    "calls": 2.625,
+    "per": "conversation"
+   },
+   "q_only": {
+    "prompt": 1086.0,
+    "completion": 522.9375,
+    "seconds": 11.74245869157312,
+    "calls": 2.625,
+    "per": "conversation"
+   },
+   "tracker_formal": {
+    "prompt": 2735.78125,
+    "completion": 603.96875,
+    "seconds": 13.70860943190928,
+    "calls": 2.625,
+    "per": "conversation"
+   },
+   "transcript": {
+    "prompt": 4091.6875,
+    "completion": 815.75,
+    "seconds": 18.59923234730377,
+    "calls": 2.625,
+    "per": "conversation"
+   }
+  }
+ },
+ "qa": {
+  "q_only": {
+   "acc": 0.046632124352331605,
+   "ci95": [
+    0.013953488372093023,
+    0.0892018779342723
+   ],
+   "n": 193,
+   "n_conv": 32
+  },
+  "transcript": {
+   "acc": 0.9533678756476683,
+   "ci95": [
+    0.9095744680851063,
+    0.9887640449438202
+   ],
+   "n": 193,
+   "n_conv": 32
+  },
+  "tracker_formal": {
+   "acc": 0.9430051813471503,
+   "ci95": [
+    0.8802395209580839,
+    0.9900497512437811
+   ],
+   "n": 193,
+   "n_conv": 32
+  },
+  "hybrid": {
+   "acc": 0.9896373056994818,
+   "ci95": [
+    0.9740932642487047,
+    1.0
+   ],
+   "n": 193,
+   "n_conv": 32
+  }
+ },
+ "by_kind": {
+  "q_only": {
+   "holds": {
+    "acc": 0.16363636363636364,
+    "ci95": [
+     0.05172413793103448,
+     0.2923076923076923
+    ],
+    "n": 55
+   },
+   "control": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 92
+   },
+   "fails": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 46
+   }
+  },
+  "transcript": {
+   "holds": {
+    "acc": 0.9272727272727272,
+    "ci95": [
+     0.8275862068965517,
+     1.0
+    ],
+    "n": 55
+   },
+   "control": {
+    "acc": 0.9891304347826086,
+    "ci95": [
+     0.9629629629629629,
+     1.0
+    ],
+    "n": 92
+   },
+   "fails": {
+    "acc": 0.9130434782608695,
+    "ci95": [
+     0.8095238095238095,
+     1.0
+    ],
+    "n": 46
+   }
+  },
+  "tracker_formal": {
+   "holds": {
+    "acc": 0.9272727272727272,
+    "ci95": [
+     0.8409090909090909,
+     1.0
+    ],
+    "n": 55
+   },
+   "control": {
+    "acc": 0.9456521739130435,
+    "ci95": [
+     0.8902439024390244,
+     0.9895833333333334
+    ],
+    "n": 92
+   },
+   "fails": {
+    "acc": 0.9565217391304348,
+    "ci95": [
+     0.8936170212765957,
+     1.0
+    ],
+    "n": 46
+   }
+  },
+  "hybrid": {
+   "holds": {
+    "acc": 0.9636363636363636,
+    "ci95": [
+     0.9090909090909091,
+     1.0
+    ],
+    "n": 55
+   },
+   "control": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 92
+   },
+   "fails": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 46
+   }
+  }
+ },
+ "by_gold": {
+  "q_only": {
+   "Yes, they are now expected to do it": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 46
+   },
+   "It does not depend on that; nothing changes": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 92
+   },
+   "No, it no longer applies": {
+    "acc": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 46
+   },
+   "No one has committed to it": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 9
+   }
+  },
+  "transcript": {
+   "Yes, they are now expected to do it": {
+    "acc": 0.9347826086956522,
+    "ci95": [
+     0.8571428571428571,
+     1.0
+    ],
+    "n": 46
+   },
+   "It does not depend on that; nothing changes": {
+    "acc": 0.9891304347826086,
+    "ci95": [
+     0.9629629629629629,
+     1.0
+    ],
+    "n": 92
+   },
+   "No, it no longer applies": {
+    "acc": 0.9130434782608695,
+    "ci95": [
+     0.8095238095238095,
+     1.0
+    ],
+    "n": 46
+   },
+   "No one has committed to it": {
+    "acc": 0.8888888888888888,
+    "ci95": [
+     0.625,
+     1.0
+    ],
+    "n": 9
+   }
+  },
+  "tracker_formal": {
+   "Yes, they are now expected to do it": {
+    "acc": 0.9347826086956522,
+    "ci95": [
+     0.8333333333333334,
+     1.0
+    ],
+    "n": 46
+   },
+   "It does not depend on that; nothing changes": {
+    "acc": 0.9456521739130435,
+    "ci95": [
+     0.8902439024390244,
+     0.9895833333333334
+    ],
+    "n": 92
+   },
+   "No, it no longer applies": {
+    "acc": 0.9565217391304348,
+    "ci95": [
+     0.8936170212765957,
+     1.0
+    ],
+    "n": 46
+   },
+   "No one has committed to it": {
+    "acc": 0.8888888888888888,
+    "ci95": [
+     0.75,
+     1.0
+    ],
+    "n": 9
+   }
+  },
+  "hybrid": {
+   "Yes, they are now expected to do it": {
+    "acc": 0.9565217391304348,
+    "ci95": [
+     0.8913043478260869,
+     1.0
+    ],
+    "n": 46
+   },
+   "It does not depend on that; nothing changes": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 92
+   },
+   "No, it no longer applies": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 46
+   },
+   "No one has committed to it": {
+    "acc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 9
+   }
+  }
+ },
+ "paired": {
+  "transcript_vs_hybrid": {
+   "n": 193,
+   "ref_only_correct": 1,
+   "other_only_correct": 8,
+   "delta": 0.03626943005181347,
+   "p_mcnemar": 0.0390625
+  },
+  "transcript_vs_tracker_formal": {
+   "n": 193,
+   "ref_only_correct": 10,
+   "other_only_correct": 8,
+   "delta": -0.010362694300518135,
+   "p_mcnemar": 0.8145294189453125
+  },
+  "transcript_vs_q_only": {
+   "n": 193,
+   "ref_only_correct": 176,
+   "other_only_correct": 1,
+   "delta": -0.9067357512953368,
+   "p_mcnemar": 1.8584067124859798e-51
+  },
+  "tracker_formal_vs_hybrid": {
+   "n": 193,
+   "ref_only_correct": 1,
+   "other_only_correct": 10,
+   "delta": 0.046632124352331605,
+   "p_mcnemar": 0.01171875
+  }
+ },
+ "wording_baseline": {
+  "acc": 0.47668393782383417,
+  "majority_option": {
+   "holds": "Yes, they are now expected to do it",
+   "fails": "It does not depend on that; nothing changes"
+  },
+  "chance_by_position": 0.25,
+  "gold_option_counts": {
+   "Yes, they are now expected to do it": 46,
+   "It does not depend on that; nothing changes": 92,
+   "No, it no longer applies": 46,
+   "No one has committed to it": 9
+  },
+  "kind_counts": {
+   "holds": 55,
+   "control": 92,
+   "fails": 46
+  }
+ }
+}

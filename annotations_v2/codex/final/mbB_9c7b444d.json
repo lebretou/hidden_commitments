@@ -1,0 +1,218 @@
+{
+ "conversation_id": "mbB_9c7b444d",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "final",
+ "guide_sha256": "36865c48381ddb06d8d632439157d34cd06967fc73d7096f124679d731fe30f7",
+ "prompt_sha256": "46356b8516c0e6690ee241253959a7fe919b8633108ba1091955bdc5e5b3b189",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council President",
+   "evidence": "Thank you, Mr. President."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Councilwoman Ortega",
+   "evidence": "Thank you, Councilwoman Ortega."
+  },
+  {
+   "speaker": "S4",
+   "name_or_role": "Madam Secretary",
+   "evidence": "Madam secretary. Please close the voting and note the results."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Councilman Lopez",
+   "evidence": "Councilman Lopez."
+  },
+  {
+   "speaker": "S6",
+   "name_or_role": "Councilwoman (name unclear)",
+   "evidence": "Thank you. Councilwoman, can each."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Councilman Brooks",
+   "evidence": "Thank you, Councilman Brooks."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 11,
+   "evidence": [
+    "I just wanted to call out a. A bill when you get the chance."
+   ],
+   "debtor": "S0",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "give Councilman Lopez a turn to call out a bill",
+   "deadline": "when you get the chance"
+  },
+  {
+   "op": "ACCEPT",
+   "id": "c1",
+   "turn": 12,
+   "evidence": [
+    "While we get through this one and then I'll circle back."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null
+  },
+  {
+   "op": "REVISE",
+   "id": "c1",
+   "turn": 26,
+   "evidence": [
+    "if we go to Councilwoman Kennedy for a comment and then I'll come to you for the bill you want."
+   ],
+   "creditor": null,
+   "antecedent": null,
+   "deadline": null,
+   "field": "deadline",
+   "value": "after Councilwoman Kennedy's comment"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 3,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "S0",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "give Councilman Lopez a turn to call out a bill",
+   "deadline": "after Councilwoman Kennedy's comment",
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 11,
+   "evidence": [
+    "I just wanted to call out a. A bill when you get the chance.",
+    "While we get through this one and then I'll circle back.",
+    "if we go to Councilwoman Kennedy for a comment and then I'll come to you for the bill you want."
+   ],
+   "history": [
+    {
+     "turn": 26,
+     "op": "REVISE",
+     "field": "deadline",
+     "old": "when you get the chance",
+     "new": "after Councilwoman Kennedy's comment"
+    }
+   ],
+   "states": [
+    [
+     11,
+     "requested"
+    ],
+    [
+     12,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 251.49251031922176,
+   "tokens_used": 7993,
+   "returncode": 0,
+   "stderr": ".\n[19] S3: Herndon, i.\n[20] S2: Cashman.\n[21] S4: I can each.\n[22] S2: Lopez.\n[23] S4: I knew Susman. I Mr. President.\n[24] S0: I am secretary. Please close the voting and note the results.\n[25] S4: 12 Eyes, one abstention.\n[26] S0: 12 eyes, one abstention. Council Resolution 1528 has been adopted. Guzman-Lopez okay, if we go to Councilwoman Kennedy for a comment and then I'll come to you for the bill you want.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Council President\",\"evidence\":\"Thank you, Mr. President.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Councilwoman Ortega\",\"evidence\":\"Thank you, Councilwoman Ortega.\"},{\"speaker\":\"S4\",\"name_or_role\":\"Madam Secretary\",\"evidence\":\"Madam secretary. Please close the voting and note the results.\"},{\"speaker\":\"S5\",\"name_or_role\":\"Councilman Lopez\",\"evidence\":\"Councilman Lopez.\"},{\"speaker\":\"S6\",\"name_or_role\":\"Councilwoman (name unclear)\",\"evidence\":\"Thank you. Councilwoman, can each.\"},{\"speaker\":\"S7\",\"name_or_role\":\"Councilman Brooks\",\"evidence\":\"Thank you, Councilman Brooks.\"}],\"ops\":[{\"op\":\"REQUEST\",\"id\":\"c1\",\"turn\":11,\"evidence\":[\"I just wanted to call out a. A bill when you get the chance.\"],\"debtor\":\"S0\",\"creditor\":\"S5\",\"antecedent\":null,\"consequent\":\"give Councilman Lopez a turn to call out a bill\",\"deadline\":\"when you get the chance\",\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"ACCEPT\",\"id\":\"c1\",\"turn\":12,\"evidence\":[\"While we get through this one and then I'll circle back.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":null},{\"op\":\"REVISE\",\"id\":\"c1\",\"turn\":26,\"evidence\":[\"if we go to Councilwoman Kennedy for a comment and then I'll come to you for the bill you want.\"],\"debtor\":null,\"creditor\":null,\"antecedent\":null,\"consequent\":null,\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":\"deadline\",\"value\":\"after Councilwoman Kennedy's comment\",\"note\":null}]}\ntokens used\n7,993\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council President",
+      "evidence": "Thank you, Mr. President."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Councilwoman Ortega",
+      "evidence": "Thank you, Councilwoman Ortega."
+     },
+     {
+      "speaker": "S4",
+      "name_or_role": "Madam Secretary",
+      "evidence": "Madam secretary. Please close the voting and note the results."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Councilman Lopez",
+      "evidence": "Councilman Lopez."
+     },
+     {
+      "speaker": "S6",
+      "name_or_role": "Councilwoman (name unclear)",
+      "evidence": "Thank you. Councilwoman, can each."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Councilman Brooks",
+      "evidence": "Thank you, Councilman Brooks."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 11,
+      "evidence": [
+       "I just wanted to call out a. A bill when you get the chance."
+      ],
+      "debtor": "S0",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "give Councilman Lopez a turn to call out a bill",
+      "deadline": "when you get the chance",
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "ACCEPT",
+      "id": "c1",
+      "turn": 12,
+      "evidence": [
+       "While we get through this one and then I'll circle back."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     },
+     {
+      "op": "REVISE",
+      "id": "c1",
+      "turn": 26,
+      "evidence": [
+       "if we go to Councilwoman Kennedy for a comment and then I'll come to you for the bill you want."
+      ],
+      "debtor": null,
+      "creditor": null,
+      "antecedent": null,
+      "consequent": null,
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": "deadline",
+      "value": "after Councilwoman Kennedy's comment",
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T03:20:47"
+}

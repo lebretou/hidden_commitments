@@ -1,0 +1,219 @@
+{
+ "conversation_id": "mbB_29dd6b13",
+ "labeler": "codex",
+ "model": "gpt-6-sol",
+ "tag": "r3",
+ "guide_sha256": "23b65987eeab677ba1ebcc4c1dc62f824cdf3216e7b56d882c75a103759f8c32",
+ "prompt_sha256": "78a7012fbed74c8366908ce7e8531552b618c0e9053d02a46201131a9004ebc6",
+ "participants": [
+  {
+   "speaker": "S0",
+   "name_or_role": "Council president",
+   "evidence": "Thank you, Mr. President."
+  },
+  {
+   "speaker": "S1",
+   "name_or_role": "Councilman Cashman",
+   "evidence": "Councilman Cashman."
+  },
+  {
+   "speaker": "S2",
+   "name_or_role": "Sam Sharpe",
+   "evidence": "And Sam Sharpe with D.A. Davidson"
+  },
+  {
+   "speaker": "S3",
+   "name_or_role": "Chairman Sekou",
+   "evidence": "My name is Chairman Sekou."
+  },
+  {
+   "speaker": "S5",
+   "name_or_role": "Florence Seaborn; this speaker ID is also used for other people",
+   "evidence": "My name is Florence Seaborn."
+  },
+  {
+   "speaker": "S7",
+   "name_or_role": "Madam Secretary; this speaker ID is also used for another person",
+   "evidence": "Madam Secretary, roll call."
+  },
+  {
+   "speaker": "S11",
+   "name_or_role": "Andrew Johnston, Department of Finance; this speaker ID is also used for another person",
+   "evidence": "My name is Andrew Johnston with the Department of Finance"
+  },
+  {
+   "speaker": "S12",
+   "name_or_role": "Jesse Paris",
+   "evidence": "My name is Jesse Paris."
+  }
+ ],
+ "ops": [
+  {
+   "op": "REQUEST",
+   "id": "c1",
+   "turn": 21,
+   "evidence": [
+    "I request that Arnaud's be courtesy noticed for all future metro districts."
+   ],
+   "debtor": "council",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "arrange courtesy notices to neighborhood organizations for all future metro districts",
+   "deadline": null,
+   "note": "Public request recorded because Councilman Cashman takes up the notification proposal at turn 37."
+  },
+  {
+   "op": "COMMIT",
+   "id": "c2",
+   "turn": 37,
+   "evidence": [
+    "I see no reason why Metro District shouldn't be added to the list of items that that are referred to are a notification. So I'll be carrying that forward from this point."
+   ],
+   "debtor": "S1",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "carry forward the proposal to add metro districts to neighborhood notifications",
+   "deadline": null,
+   "strength": "firm"
+  }
+ ],
+ "dropped": [],
+ "n_proposed": 2,
+ "final_state": [
+  {
+   "id": "c1",
+   "debtor": "council",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "arrange courtesy notices to neighborhood organizations for all future metro districts",
+   "deadline": null,
+   "strength": "firm",
+   "state": "requested",
+   "replaces": null,
+   "created_at": 21,
+   "evidence": [
+    "I request that Arnaud's be courtesy noticed for all future metro districts."
+   ],
+   "history": [],
+   "states": [
+    [
+     21,
+     "requested"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "debtor": "S1",
+   "creditor": "S5",
+   "antecedent": null,
+   "consequent": "carry forward the proposal to add metro districts to neighborhood notifications",
+   "deadline": null,
+   "strength": "firm",
+   "state": "active",
+   "replaces": null,
+   "created_at": 37,
+   "evidence": [
+    "I see no reason why Metro District shouldn't be added to the list of items that that are referred to are a notification. So I'll be carrying that forward from this point."
+   ],
+   "history": [],
+   "states": [
+    [
+     37,
+     "active"
+    ]
+   ]
+  }
+ ],
+ "calls": [
+  {
+   "seconds": 87.03169737989083,
+   "tokens_used": 10721,
+   "returncode": 0,
+   "stderr": "42] S0: Hi, Madam Secretary. Please. Because voting announced the results.\n[43] S5: Now, we were missing 112 eyes.\n\ncodex\n{\"participants\":[{\"speaker\":\"S0\",\"name_or_role\":\"Council president\",\"evidence\":\"Thank you, Mr. President.\"},{\"speaker\":\"S1\",\"name_or_role\":\"Councilman Cashman\",\"evidence\":\"Councilman Cashman.\"},{\"speaker\":\"S2\",\"name_or_role\":\"Sam Sharpe\",\"evidence\":\"And Sam Sharpe with D.A. Davidson\"},{\"speaker\":\"S3\",\"name_or_role\":\"Chairman Sekou\",\"evidence\":\"My name is Chairman Sekou.\"},{\"speaker\":\"S5\",\"name_or_role\":\"Florence Seaborn; this speaker ID is also used for other people\",\"evidence\":\"My name is Florence Seaborn.\"},{\"speaker\":\"S7\",\"name_or_role\":\"Madam Secretary; this speaker ID is also used for another person\",\"evidence\":\"Madam Secretary, roll call.\"},{\"speaker\":\"S11\",\"name_or_role\":\"Andrew Johnston, Department of Finance; this speaker ID is also used for another person\",\"evidence\":\"My name is Andrew Johnston with the Department of Finance\"},{\"speaker\":\"S12\",\"name_or_role\":\"Jesse Paris\",\"evidence\":\"My name is Jesse Paris.\"}],\"ops\":[{\"op\":\"REQUEST\",\"id\":\"c1\",\"turn\":21,\"evidence\":[\"I request that Arnaud's be courtesy noticed for all future metro districts.\"],\"debtor\":\"council\",\"creditor\":\"S5\",\"antecedent\":null,\"consequent\":\"arrange courtesy notices to neighborhood organizations for all future metro districts\",\"deadline\":null,\"strength\":null,\"replaces\":null,\"field\":null,\"value\":null,\"note\":\"Public request recorded because Councilman Cashman takes up the notification proposal at turn 37.\"},{\"op\":\"COMMIT\",\"id\":\"c2\",\"turn\":37,\"evidence\":[\"I see no reason why Metro District shouldn't be added to the list of items that that are referred to are a notification. So I'll be carrying that forward from this point.\"],\"debtor\":\"S1\",\"creditor\":\"S5\",\"antecedent\":null,\"consequent\":\"carry forward the proposal to add metro districts to neighborhood notifications\",\"deadline\":null,\"strength\":\"firm\",\"replaces\":null,\"field\":null,\"value\":null,\"note\":null}]}\ntokens used\n10,721\n",
+   "raw": {
+    "participants": [
+     {
+      "speaker": "S0",
+      "name_or_role": "Council president",
+      "evidence": "Thank you, Mr. President."
+     },
+     {
+      "speaker": "S1",
+      "name_or_role": "Councilman Cashman",
+      "evidence": "Councilman Cashman."
+     },
+     {
+      "speaker": "S2",
+      "name_or_role": "Sam Sharpe",
+      "evidence": "And Sam Sharpe with D.A. Davidson"
+     },
+     {
+      "speaker": "S3",
+      "name_or_role": "Chairman Sekou",
+      "evidence": "My name is Chairman Sekou."
+     },
+     {
+      "speaker": "S5",
+      "name_or_role": "Florence Seaborn; this speaker ID is also used for other people",
+      "evidence": "My name is Florence Seaborn."
+     },
+     {
+      "speaker": "S7",
+      "name_or_role": "Madam Secretary; this speaker ID is also used for another person",
+      "evidence": "Madam Secretary, roll call."
+     },
+     {
+      "speaker": "S11",
+      "name_or_role": "Andrew Johnston, Department of Finance; this speaker ID is also used for another person",
+      "evidence": "My name is Andrew Johnston with the Department of Finance"
+     },
+     {
+      "speaker": "S12",
+      "name_or_role": "Jesse Paris",
+      "evidence": "My name is Jesse Paris."
+     }
+    ],
+    "ops": [
+     {
+      "op": "REQUEST",
+      "id": "c1",
+      "turn": 21,
+      "evidence": [
+       "I request that Arnaud's be courtesy noticed for all future metro districts."
+      ],
+      "debtor": "council",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "arrange courtesy notices to neighborhood organizations for all future metro districts",
+      "deadline": null,
+      "strength": null,
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": "Public request recorded because Councilman Cashman takes up the notification proposal at turn 37."
+     },
+     {
+      "op": "COMMIT",
+      "id": "c2",
+      "turn": 37,
+      "evidence": [
+       "I see no reason why Metro District shouldn't be added to the list of items that that are referred to are a notification. So I'll be carrying that forward from this point."
+      ],
+      "debtor": "S1",
+      "creditor": "S5",
+      "antecedent": null,
+      "consequent": "carry forward the proposal to add metro districts to neighborhood notifications",
+      "deadline": null,
+      "strength": "firm",
+      "replaces": null,
+      "field": null,
+      "value": null,
+      "note": null
+     }
+    ]
+   }
+  }
+ ],
+ "created": "2026-11-01T08:49:24"
+}

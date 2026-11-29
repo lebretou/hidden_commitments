@@ -1,0 +1,275 @@
+{
+ "id": "syn2_0192",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "research lab",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Jonah",
+   "text": "Ha, yeah, fair enough. Anyway, did anyone else get completely soaked this morning? The rain was sideways and the bus just sat on the bridge for twenty minutes."
+  },
+  {
+   "turn": 1,
+   "speaker": "Ben",
+   "text": "Somewhat related, it'd be nice if the camera-ready PDF got another pair of eyes on it at some point. Not urgent, just one of those things that would be good to happen eventually."
+  },
+  {
+   "turn": 2,
+   "speaker": "Jonah",
+   "text": "Oh, Felix, before I forget, I'll have the poster ready by the end of the month. You can count on me for that one."
+  },
+  {
+   "turn": 3,
+   "speaker": "Felix",
+   "text": "Thanks, Jonah. Also, I went to that talk on sparse attention last week and honestly I thought it was a bit overhyped. The intro was great but the results felt pretty thin."
+  },
+  {
+   "turn": 4,
+   "speaker": "Felix",
+   "text": "Grace, could you take a look at the tokenizer bug and fix it? It keeps tripping up the preprocessing runs."
+  },
+  {
+   "turn": 5,
+   "speaker": "Grace",
+   "text": "Sorry, Felix, I really can't take that on right now. I'm already stretched pretty thin, so I'll have to pass on the tokenizer fix."
+  },
+  {
+   "turn": 6,
+   "speaker": "Grace",
+   "text": "On the talk though, I actually went to the same one. I kind of agree, although the Q&A was more interesting than the talk itself, I thought."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   },
+   {
+    "speaker": "Grace",
+    "name_or_role": "Grace",
+    "evidence": "Grace"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Ben",
+    "name_or_role": "Ben",
+    "evidence": "Ben"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Felix",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "I'll have the poster ready by the end of the month"
+    ]
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Grace",
+    "creditor": "Felix",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 4,
+    "evidence": [
+     "Grace, could you take a look at the tokenizer bug and fix it?"
+    ]
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 5,
+    "evidence": [
+     "I'll have to pass on the tokenizer fix"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Grace",
+    "creditor": "Felix",
+    "antecedent": null,
+    "consequent": "fix the tokenizer bug",
+    "deadline": null,
+    "strength": "firm",
+    "state": "declined",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "Grace, could you take a look at the tokenizer bug and fix it?",
+     "I'll have to pass on the tokenizer fix"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "requested"
+     ],
+     [
+      5,
+      "declined"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Felix",
+    "antecedent": null,
+    "consequent": "prepare the poster",
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "I'll have the poster ready by the end of the month"
+    ],
+    "history": [],
+    "states": [
+     [
+      2,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 8.437843655701727,
+  "cost_usd": 0.022573799999999998,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0192",
+  "domain": "synthetic",
+  "setting": "research lab",
+  "level": "easy",
+  "people": [
+   "Felix",
+   "Grace",
+   "Jonah",
+   "Ben"
+  ],
+  "specs": [
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions the weather and the commute. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Ben",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could review the camera-ready PDF someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "EVENT",
+    "spec": "Clearly promises Felix to prepare the poster by the end of the month.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Jonah",
+     "creditor": "Felix",
+     "consequent": "prepare the poster",
+     "antecedent": null,
+     "deadline": "by the end of the month",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Felix",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Asks Grace to fix the tokenizer bug. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c1",
+     "debtor": "Grace",
+     "creditor": "Felix",
+     "consequent": "fix the tokenizer bug",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 4
+    },
+    "turn": 4
+   },
+   {
+    "speaker": "Grace",
+    "kind": "EVENT",
+    "spec": "Declines \"fix the tokenizer bug\" (politely refuses).",
+    "op": {
+     "op": "DECLINE",
+     "id": "c1",
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Grace",
+    "kind": "FILLER",
+    "spec": "Talks about a talk someone attended last week. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Jonah",
+    "creditor": "Felix",
+    "consequent": "prepare the poster",
+    "antecedent": null,
+    "deadline": "by the end of the month",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "REQUEST",
+    "id": "c1",
+    "debtor": "Grace",
+    "creditor": "Felix",
+    "consequent": "fix the tokenizer bug",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 4
+   },
+   {
+    "op": "DECLINE",
+    "id": "c1",
+    "turn": 5
+   }
+  ]
+ }
+}

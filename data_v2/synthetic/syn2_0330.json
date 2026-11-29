@@ -1,0 +1,272 @@
+{
+ "id": "syn2_0330",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "school committee",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Tomas",
+   "text": "Before we get going, does anyone know how the library renovation's going? Last time I walked past it was all plastic sheeting and ladders."
+  },
+  {
+   "turn": 1,
+   "speaker": "Felix",
+   "text": "Oh, that reminds me, the playground safety report is still just sitting in the shared folder. Would be nice if someone gave it a proper look at some point, I guess. Anyway."
+  },
+  {
+   "turn": 2,
+   "speaker": "Felix",
+   "text": "Marcus, about the trip. If the principal approves it, I'll organize the parent volunteer list early next week. If she doesn't, there's no point, so it depends on that."
+  },
+  {
+   "turn": 3,
+   "speaker": "Felix",
+   "text": "Actually, small change. I'll have the parent volunteer list organized by Tuesday, not just sometime early next week."
+  },
+  {
+   "turn": 4,
+   "speaker": "Tomas",
+   "text": "Priya, don't worry about the book-fair money. I'll collect it tomorrow morning, first thing."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Diego",
+    "name_or_role": "Diego",
+    "evidence": "Diego"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   },
+   {
+    "speaker": "Marcus",
+    "name_or_role": "Marcus",
+    "evidence": "Marcus"
+   },
+   {
+    "speaker": "Priya",
+    "name_or_role": "Priya",
+    "evidence": "Priya"
+   },
+   {
+    "speaker": "Felix",
+    "name_or_role": "Felix",
+    "evidence": "Felix"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Marcus",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": "the principal approves the trip",
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 2,
+    "evidence": [
+     "If the principal approves it, I'll organize the parent volunteer list early next week"
+    ]
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Tuesday",
+    "turn": 3,
+    "evidence": [
+     "I'll have the parent volunteer list organized by Tuesday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Priya",
+    "consequent": "collect the book-fair money",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 4,
+    "evidence": [
+     "I'll collect it tomorrow morning, first thing"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Priya",
+    "antecedent": null,
+    "consequent": "collect the book-fair money",
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 4,
+    "evidence": [
+     "I'll collect it tomorrow morning, first thing"
+    ],
+    "history": [],
+    "states": [
+     [
+      4,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Marcus",
+    "antecedent": "the principal approves the trip",
+    "consequent": "organize the parent volunteer list",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "conditional",
+    "replaces": null,
+    "created_at": 2,
+    "evidence": [
+     "If the principal approves it, I'll organize the parent volunteer list early next week",
+     "I'll have the parent volunteer list organized by Tuesday"
+    ],
+    "history": [
+     {
+      "turn": 3,
+      "op": "REVISE",
+      "field": "deadline",
+      "old": "early next week",
+      "new": "by Tuesday"
+     }
+    ],
+    "states": [
+     [
+      2,
+      "conditional"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 6.686362840700895,
+  "cost_usd": 0.0196058,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0330",
+  "domain": "synthetic",
+  "setting": "school committee",
+  "level": "easy",
+  "people": [
+   "Diego",
+   "Tomas",
+   "Marcus",
+   "Priya",
+   "Felix"
+  ],
+  "specs": [
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the library renovation (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Felix",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could review the playground safety report someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 1
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Promises Marcus to organize the parent volunteer list early next week, but only if the principal approves the trip.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Felix",
+     "creditor": "Marcus",
+     "consequent": "organize the parent volunteer list",
+     "antecedent": "the principal approves the trip",
+     "deadline": "early next week",
+     "strength": "firm",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Felix",
+    "kind": "EVENT",
+    "spec": "Says \"organize the parent volunteer list\" will now be done by Tuesday instead of early next week.",
+    "op": {
+     "op": "REVISE",
+     "id": "c2",
+     "field": "deadline",
+     "value": "by Tuesday",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Clearly promises Priya to collect the book-fair money tomorrow morning.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Tomas",
+     "creditor": "Priya",
+     "consequent": "collect the book-fair money",
+     "antecedent": null,
+     "deadline": "tomorrow morning",
+     "strength": "firm",
+     "turn": 4
+    },
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Felix",
+    "creditor": "Marcus",
+    "consequent": "organize the parent volunteer list",
+    "antecedent": "the principal approves the trip",
+    "deadline": "early next week",
+    "strength": "firm",
+    "turn": 2
+   },
+   {
+    "op": "REVISE",
+    "id": "c2",
+    "field": "deadline",
+    "value": "by Tuesday",
+    "turn": 3
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Tomas",
+    "creditor": "Priya",
+    "consequent": "collect the book-fair money",
+    "antecedent": null,
+    "deadline": "tomorrow morning",
+    "strength": "firm",
+    "turn": 4
+   }
+  ]
+ }
+}

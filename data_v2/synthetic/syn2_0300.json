@@ -1,0 +1,233 @@
+{
+ "id": "syn2_0300",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "product team",
+ "level": "easy",
+ "split": "test",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Elena",
+   "text": "Ha, yeah, fair point. Totally unrelated, but has anyone tried that new ramen place around the corner? I'm getting a little sick of the sandwich shop."
+  },
+  {
+   "turn": 1,
+   "speaker": "Elena",
+   "text": "Oh, and Jonah, before I forget: I'll have the quarterly roadmap slides ready for you by Thursday. You can count on it."
+  },
+  {
+   "turn": 2,
+   "speaker": "Jonah",
+   "text": "Thanks, Elena. It'd be nice if the user interviews got scheduled at some point, too. Not urgent, just something that's been floating around in the back of my head."
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Lena, I saw your note about the support queue. I'll go through all the open support tickets and get them triaged by Tuesday, I promise."
+  },
+  {
+   "turn": 4,
+   "speaker": "Jonah",
+   "text": "Nice. Hey, random question, did the offsite photos ever end up somewhere? I keep hearing there's a pretty funny one from the kayaking."
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Lena",
+    "name_or_role": "Lena",
+    "evidence": "Lena"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Jonah",
+    "name_or_role": "Jonah",
+    "evidence": "Jonah"
+   },
+   {
+    "speaker": "Elena",
+    "name_or_role": "Elena",
+    "evidence": "Elena"
+   }
+  ],
+  "ops": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Jonah",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 1,
+    "evidence": [
+     "I'll have the quarterly roadmap slides ready for you by Thursday"
+    ]
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Lena",
+    "consequent": "triage the open support tickets",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 3,
+    "evidence": [
+     "I'll go through all the open support tickets and get them triaged by Tuesday"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Lena",
+    "antecedent": null,
+    "consequent": "triage the open support tickets",
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 3,
+    "evidence": [
+     "I'll go through all the open support tickets and get them triaged by Tuesday"
+    ],
+    "history": [],
+    "states": [
+     [
+      3,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Jonah",
+    "antecedent": null,
+    "consequent": "prepare the quarterly roadmap slides",
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "I'll have the quarterly roadmap slides ready for you by Thursday"
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 7.588547290768474,
+  "cost_usd": 0.018721799999999997,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0300",
+  "domain": "synthetic",
+  "setting": "product team",
+  "level": "easy",
+  "people": [
+   "Lena",
+   "Kenji",
+   "Jonah",
+   "Elena"
+  ],
+  "specs": [
+   {
+    "speaker": "Elena",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions lunch options near the office. No new tasks, promises, offers, or requests.",
+    "turn": 0
+   },
+   {
+    "speaker": "Elena",
+    "kind": "EVENT",
+    "spec": "Clearly promises Jonah to prepare the quarterly roadmap slides by Thursday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c2",
+     "debtor": "Elena",
+     "creditor": "Jonah",
+     "consequent": "prepare the quarterly roadmap slides",
+     "antecedent": null,
+     "deadline": "by Thursday",
+     "strength": "firm",
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could schedule the user interviews someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Clearly promises Lena to triage the open support tickets by Tuesday.",
+    "op": {
+     "op": "COMMIT",
+     "id": "c1",
+     "debtor": "Kenji",
+     "creditor": "Lena",
+     "consequent": "triage the open support tickets",
+     "antecedent": null,
+     "deadline": "by Tuesday",
+     "strength": "firm",
+     "turn": 3
+    },
+    "turn": 3
+   },
+   {
+    "speaker": "Jonah",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about the team offsite photos (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 4
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "COMMIT",
+    "id": "c2",
+    "debtor": "Elena",
+    "creditor": "Jonah",
+    "consequent": "prepare the quarterly roadmap slides",
+    "antecedent": null,
+    "deadline": "by Thursday",
+    "strength": "firm",
+    "turn": 1
+   },
+   {
+    "op": "COMMIT",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Lena",
+    "consequent": "triage the open support tickets",
+    "antecedent": null,
+    "deadline": "by Tuesday",
+    "strength": "firm",
+    "turn": 3
+   }
+  ]
+ }
+}

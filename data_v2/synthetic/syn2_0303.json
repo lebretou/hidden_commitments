@@ -1,0 +1,311 @@
+{
+ "id": "syn2_0303",
+ "domain": "synthetic",
+ "tier": "C",
+ "setting": "community event planning",
+ "level": "easy",
+ "split": "dev",
+ "reference_summary": null,
+ "utterances": [
+  {
+   "turn": 0,
+   "speaker": "Kenji",
+   "text": "You know, at some point it'd be nice if somebody rounded up a few volunteers for setup. Not today necessarily, just... it'd be nice."
+  },
+  {
+   "turn": 1,
+   "speaker": "Kenji",
+   "text": "Tomas, could you set up the ticketing page for us?"
+  },
+  {
+   "turn": 2,
+   "speaker": "Tomas",
+   "text": "Yeah, sure. I'll set up the ticketing page."
+  },
+  {
+   "turn": 3,
+   "speaker": "Kenji",
+   "text": "Great, thanks. Oh, and parking near the venue, it's mostly street parking over there, right?"
+  },
+  {
+   "turn": 4,
+   "speaker": "Tomas",
+   "text": "Honestly, it'd be great if someone ordered the food eventually. Whenever that ends up happening, I guess."
+  },
+  {
+   "turn": 5,
+   "speaker": "Kenji",
+   "text": "Maya, if you want, I could reserve the community hall for you. Only if that helps."
+  },
+  {
+   "turn": 6,
+   "speaker": "Kenji",
+   "text": "And I really think the parking situation is going to be tight. That little lot behind the venue fills up fast on weekends."
+  },
+  {
+   "turn": 7,
+   "speaker": "Maya",
+   "text": "Oh, yes please, Kenji. That'd be great if you could reserve the community hall."
+  },
+  {
+   "turn": 8,
+   "speaker": "Tomas",
+   "text": "Out of curiosity, has anyone got ideas for kids' activities? Like face painting, or something else?"
+  }
+ ],
+ "gold": {
+  "participants": [
+   {
+    "speaker": "Maya",
+    "name_or_role": "Maya",
+    "evidence": "Maya"
+   },
+   {
+    "speaker": "Kenji",
+    "name_or_role": "Kenji",
+    "evidence": "Kenji"
+   },
+   {
+    "speaker": "Tomas",
+    "name_or_role": "Tomas",
+    "evidence": "Tomas"
+   }
+  ],
+  "ops": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "consequent": "set up the ticketing page",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1,
+    "evidence": [
+     "Tomas, could you set up the ticketing page for us?"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2,
+    "evidence": [
+     "Yeah, sure. I'll set up the ticketing page."
+    ]
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Maya",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 5,
+    "evidence": [
+     "if you want, I could reserve the community hall for you"
+    ]
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 7,
+    "evidence": [
+     "yes please, Kenji. That'd be great if you could reserve"
+    ]
+   }
+  ],
+  "final_state": [
+   {
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Maya",
+    "antecedent": null,
+    "consequent": "reserve the community hall",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 5,
+    "evidence": [
+     "if you want, I could reserve the community hall for you",
+     "yes please, Kenji. That'd be great if you could reserve"
+    ],
+    "history": [],
+    "states": [
+     [
+      5,
+      "offered"
+     ],
+     [
+      7,
+      "active"
+     ]
+    ]
+   },
+   {
+    "id": "c2",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "antecedent": null,
+    "consequent": "set up the ticketing page",
+    "deadline": null,
+    "strength": "firm",
+    "state": "active",
+    "replaces": null,
+    "created_at": 1,
+    "evidence": [
+     "Tomas, could you set up the ticketing page for us?",
+     "Yeah, sure. I'll set up the ticketing page."
+    ],
+    "history": [],
+    "states": [
+     [
+      1,
+      "requested"
+     ],
+     [
+      2,
+      "active"
+     ]
+    ]
+   }
+  ],
+  "validator_errors": []
+ },
+ "render": {
+  "model": "claude-opus-5-5",
+  "seconds": 9.452932950109243,
+  "cost_usd": 0.0236858,
+  "problems": []
+ },
+ "script": {
+  "id": "syn2_0303",
+  "domain": "synthetic",
+  "setting": "community event planning",
+  "level": "easy",
+  "people": [
+   "Maya",
+   "Kenji",
+   "Tomas"
+  ],
+  "specs": [
+   {
+    "speaker": "Kenji",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could recruit volunteers for setup someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 0
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Asks Tomas to set up the ticketing page. (Only asks; no answer in this line.)",
+    "op": {
+     "op": "REQUEST",
+     "id": "c2",
+     "debtor": "Tomas",
+     "creditor": "Kenji",
+     "consequent": "set up the ticketing page",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 1
+    },
+    "turn": 1
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "EVENT",
+    "spec": "Explicitly agrees to do \"set up the ticketing page\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c2",
+     "turn": 2
+    },
+    "turn": 2
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Reacts briefly to the previous speaker, then mentions parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 3
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "LURE",
+    "spec": "Suggests that it might be nice if someone could order the food someday, but nobody takes it on and the speaker does not volunteer. It must NOT sound like a request to a specific person or a promise.",
+    "turn": 4
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "EVENT",
+    "spec": "Offers to reserve the community hall for Maya, if Maya wants that. It is an offer, not yet a promise.",
+    "op": {
+     "op": "OFFER",
+     "id": "c1",
+     "debtor": "Kenji",
+     "creditor": "Maya",
+     "consequent": "reserve the community hall",
+     "antecedent": null,
+     "deadline": null,
+     "turn": 5
+    },
+    "turn": 5
+   },
+   {
+    "speaker": "Kenji",
+    "kind": "FILLER",
+    "spec": "Shares an opinion on parking near the venue. No new tasks, promises, offers, or requests.",
+    "turn": 6
+   },
+   {
+    "speaker": "Maya",
+    "kind": "EVENT",
+    "spec": "Accepts Kenji's offer about \"reserve the community hall\".",
+    "op": {
+     "op": "ACCEPT",
+     "id": "c1",
+     "turn": 7
+    },
+    "turn": 7
+   },
+   {
+    "speaker": "Tomas",
+    "kind": "FILLER",
+    "spec": "Asks a casual question about kids' activities ideas (not a request for action). No new tasks, promises, offers, or requests.",
+    "turn": 8
+   }
+  ],
+  "gold_ops_unanchored": [
+   {
+    "op": "REQUEST",
+    "id": "c2",
+    "debtor": "Tomas",
+    "creditor": "Kenji",
+    "consequent": "set up the ticketing page",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 1
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c2",
+    "turn": 2
+   },
+   {
+    "op": "OFFER",
+    "id": "c1",
+    "debtor": "Kenji",
+    "creditor": "Maya",
+    "consequent": "reserve the community hall",
+    "antecedent": null,
+    "deadline": null,
+    "turn": 5
+   },
+   {
+    "op": "ACCEPT",
+    "id": "c1",
+    "turn": 7
+   }
+  ]
+ }
+}
