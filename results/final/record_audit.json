@@ -1,0 +1,38 @@
+{
+ "annotators": {
+  "gpt6luna": {
+   "conversations": 46,
+   "records": 258,
+   "valid": 229,
+   "borderline": 14,
+   "invalid": 15,
+   "missed_clear": 27,
+   "missed_borderline": 12,
+   "precision_strict": 0.888,
+   "precision_lenient": 0.942,
+   "recall_vs_clear_misses": 0.895,
+   "recall_vs_all_misses": 0.854
+  },
+  "sonnet55": {
+   "conversations": 46,
+   "records": 258,
+   "valid": 149,
+   "borderline": 101,
+   "invalid": 8,
+   "missed_clear": 1,
+   "missed_borderline": 17,
+   "precision_strict": 0.578,
+   "precision_lenient": 0.969,
+   "recall_vs_clear_misses": 0.993,
+   "recall_vs_all_misses": 0.892
+  }
+ },
+ "between": {
+  "n_records": 258,
+  "agreement": 0.616,
+  "kappa": 0.17363874599631163,
+  "both_valid": 147,
+  "both_invalid": 2,
+  "either_invalid": 21
+ }
+}

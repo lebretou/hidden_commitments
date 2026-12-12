@@ -9,7 +9,7 @@ which is in the corpus metadata. The human abstractive summary's <actions> sente
 Selection: seeded random choice of 15 scenario meetings with a non-empty <actions> section and
 8k-60k characters of transcript, at most one meeting per scenario series (ES2008a-d count as one series).
 
-Usage: python -m hc2.data_ami /p/lustre1/rydzy1/hc2/raw/ami data_v2/ami_tierD.json
+Usage: python -m hc2.data_ami <ami_dir> data/ami_tierD.json
 """
 import hashlib
 import json

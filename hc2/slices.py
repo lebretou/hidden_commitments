@@ -5,7 +5,7 @@
    expired at or before the checkpoint. Accuracy per method with cluster-bootstrap CIs, plus paired McNemar tests
    of each method against the transcript on that slice.
 
-  python3 -m hc2.slices --out results_v2/slices_test.json
+  python3 -m hc2.slices --out results/slices_test.json
 """
 from __future__ import annotations
 
@@ -33,17 +33,17 @@ def acc(items):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--out', default='results_v2/slices_test.json')
+    ap = argparse.ArgumentParser(); ap.add_argument('--out', default='results/slices_test.json')
     a = ap.parse_args()
     out = {'mix': {}, 'changed': {}}
     for t in TIERS:
-        bundle = {c['id']: c for c in json.loads((REPO / 'data_v2' / 'gold' / f'{t}.json').read_text())}
-        qa = [q for q in json.loads((REPO / 'data_v2' / 'qa' / f'{t}.json').read_text()) if bundle[q['conversation_id']]['split'] == 'test']
+        bundle = {c['id']: c for c in json.loads((REPO / 'data' / 'gold' / f'{t}.json').read_text())}
+        qa = [q for q in json.loads((REPO / 'data' / 'qa' / f'{t}.json').read_text()) if bundle[q['conversation_id']]['split'] == 'test']
         flag = {q['id']: changed(q, bundle[q['conversation_id']]) for q in qa}
         mix = Counter(q['type'] for q in qa)
         out['mix'][t] = {'n': len(qa), 'types': dict(mix), 'n_changed': sum(flag.values())}
         for m in MODELS:
-            runs = [json.loads(f.read_text()) for f in (REPO / 'results_v2' / 'runs' / m / t).glob('*.json')]
+            runs = [json.loads(f.read_text()) for f in (REPO / 'results' / 'runs' / m / t).glob('*.json')]
             runs = {r['conversation_id']: r for r in runs if r['conversation_id'] in bundle and bundle[r['conversation_id']]['split'] == 'test'}
             res = {}
             sub = [q for q in qa if flag[q['id']] and q['conversation_id'] in runs]

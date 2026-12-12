@@ -7,8 +7,8 @@ from pathlib import Path
 from .judge import compare_with_judge
 from .metrics import summarize, compare_states
 
-ANN = Path(__file__).resolve().parents[1] / 'annotations_v2'
-ids = (Path(__file__).resolve().parents[1] / 'logs_v2' / 'relabel_fixed40.txt').read_text().strip().split(',')
+ANN = Path(__file__).resolve().parents[1] / 'annotations'
+ids = (Path(__file__).resolve().parents[1] / 'logs' / 'relabel_fixed40.txt').read_text().strip().split(',')
 res = {}
 for tag in ('final', 'r3'):
     rows = []
@@ -20,4 +20,4 @@ for tag in ('final', 'r3'):
 d_f1 = res['r3']['f1'] - res['final']['f1']; d_st = (res['r3']['state_acc'] or 0) - (res['final']['state_acc'] or 0)
 res['decision'] = {'delta_f1': d_f1, 'delta_state_acc': d_st, 'adopt': d_f1 >= 0.03 and d_st >= -0.02}
 print(json.dumps({k: ({x: round(v[x], 3) if isinstance(v[x], float) else v[x] for x in v} if isinstance(v, dict) else v) for k, v in res.items()}, indent=1))
-(Path(__file__).resolve().parents[1] / 'results_v2' / 'relabel_test_v25.json').write_text(json.dumps(res, indent=1))
+(Path(__file__).resolve().parents[1] / 'results' / 'relabel_test_v25.json').write_text(json.dumps(res, indent=1))

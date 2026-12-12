@@ -6,7 +6,7 @@ gold-record recall >= 0.9, lifecycle-state accuracy on matched records >= 0.9, a
 Precision is looser because lure turns may legitimately read as weak offers. Matching uses the open-model
 judge (hc2.judge), with lexical matching as fallback.
 
-Usage: python -m hc2.verify_synth --dir data_v2/synthetic --out data_v2/synthetic_verification.json --workers 4
+Usage: python -m hc2.verify_synth --dir data/synthetic --out data/synthetic_verification.json --workers 4
 """
 from __future__ import annotations
 

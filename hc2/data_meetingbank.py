@@ -11,7 +11,7 @@ has no speaker turns.) Selection is seeded and rule-based, with no hand-picking:
           (keeping commitment-poor items, so that "no commitment" cases are represented).
   Split: by meeting, using sha256(meeting_id + salt): about 25% dev, 75% test.
 
-Usage: python -m hc2.data_meetingbank /p/lustre1/rydzy1/hc2/raw/meetingbank/uploaded data_v2
+Usage: python -m hc2.data_meetingbank <meetingbank_dir> data
 """
 import hashlib
 import json

@@ -1,6 +1,6 @@
 """Aggregate scores into report tables and figures.
 
-Reads results_v2/scores/<subject>_<tier>.json; writes results_v2/summary.json, report/figures/*.pdf|png and
+Reads results/scores/<subject>_<tier>.json; writes results/summary.json, report/figures/*.pdf|png and
 report/tables/*.tex. Palette: validated categorical slots 1-3 (dataviz reference palette, all-pairs PASS);
 the aqua slot is below 3:1 contrast, so each model also gets a distinct marker shape and the legend is always
 shown (secondary encoding).
@@ -15,7 +15,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
-SC = REPO / 'results_v2' / 'scores'
+SC = REPO / 'results' / 'scores'
 FIG = REPO / 'report' / 'figures'; TAB = REPO / 'report' / 'tables'
 SUBJECTS = [('qwen38', 'Qwen3.8-27B'), ('muse30', 'Muse-Glimmer-30B'), ('gemma4moe', 'Gemma-4-26B-A4B')]
 COLORS = {'qwen38': '#2a78d6', 'muse30': '#eb6834', 'gemma4moe': '#1baf7a'}
@@ -178,7 +178,7 @@ def fig_supplement(S, ladder=None, tier_names=None, name='supplement'):
     plt.close(fig)
 
 
-FDR = {}  # table name -> {cell key: {'p': raw, 'q': BH-adjusted}}; written to results_v2/fdr.json
+FDR = {}  # table name -> {cell key: {'p': raw, 'q': BH-adjusted}}; written to results/fdr.json
 
 
 def bh(ps):
@@ -255,7 +255,7 @@ def tables_ablation(S):
 
 
 def tables_slices():
-    f = REPO / 'results_v2' / 'slices_test.json'
+    f = REPO / 'results' / 'slices_test.json'
     if not f.exists():
         return
     d = json.loads(f.read_text())
@@ -291,7 +291,7 @@ def tables_slices():
 
 
 def tables_hypo():
-    f = REPO / 'results_v2' / 'scores_hypo' / 'conditional_only_test.json'
+    f = REPO / 'results' / 'scores_hypo' / 'conditional_only_test.json'
     if not f.exists():
         return
     d = json.loads(f.read_text())
@@ -341,10 +341,10 @@ def main():
     S = load()
     summary = {f'{s}_{t}': {'qa': v['qa'], 'extraction': v['extraction'], 'paired': v['paired'], 'cost': v['cost'],
                             'n_questions': v['n_questions'], 'n_conversations': v['n_conversations']} for (s, t), v in S.items()}
-    (REPO / 'results_v2' / 'summary.json').write_text(json.dumps(summary, indent=1))
+    (REPO / 'results' / 'summary.json').write_text(json.dumps(summary, indent=1))
     fig_qa(S); fig_levels(S); tables(S); fig_supplement(S); tables_ablation(S); tables_slices(); tables_hypo(); table_short(S)
     fig_supplement(S, SHORT_LADDER, SHORT_TIERS, 'supplement_short')
-    (REPO / 'results_v2' / 'fdr.json').write_text(json.dumps(FDR, indent=1))
+    (REPO / 'results' / 'fdr.json').write_text(json.dumps(FDR, indent=1))
     print('wrote', sorted(f'{s}_{t}' for s, t in S))
 
 

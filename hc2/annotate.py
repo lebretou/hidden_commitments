@@ -1,11 +1,11 @@
 """AI labelers for commitment event logs: Claude Opus (headless `claude -p`) and Codex (`codex exec`).
 
-Each call is cached under annotations_v2/<labeler>/<tag>/<conv_id>.json together with the full prompt
+Each call is cached under annotations/<labeler>/<tag>/<conv_id>.json together with the full prompt
 hash, raw output, validator errors, an optional repair round, and cost/latency. Labelers never see
 each other's output. Invalid ops that remain after one repair round are dropped and recorded.
 
 Usage:
-  python -m hc2.annotate --labeler claude --data data_v2/meetingbank_tierA.json --tag r0 [--ids a,b] [--workers 6]
+  python -m hc2.annotate --labeler claude --data data/meetingbank_tierA.json --tag r0 [--ids a,b] [--workers 6]
 """
 from __future__ import annotations
 
@@ -22,8 +22,8 @@ from pathlib import Path
 from .commitments import OPS, REVISABLE, validate_log, state_as_json
 
 REPO = Path(__file__).resolve().parents[1]
-GUIDE = REPO / 'ANNOTATION_GUIDE_v2.md'
-OUT = REPO / 'annotations_v2'
+GUIDE = REPO / 'docs' / 'ANNOTATION_GUIDE_v2.4.md'
+OUT = REPO / 'annotations'
 
 LABELERS = {
     'claude': {'model': 'claude-opus-5-5'},

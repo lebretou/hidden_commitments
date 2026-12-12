@@ -9,8 +9,8 @@
    blind. Items whose replayed state disagrees with the script beyond a threshold are discarded.
 
 Usage:
-  python -m hc2.synth sample --n 360 --out data_v2/synthetic_scripts.json
-  python -m hc2.synth render --scripts data_v2/synthetic_scripts.json --out data_v2/synthetic_rendered.json
+  python -m hc2.synth sample --n 360 --out data/synthetic_scripts.json
+  python -m hc2.synth render --scripts data/synthetic_scripts.json --out data/synthetic_rendered.json
 """
 from __future__ import annotations
 

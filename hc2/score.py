@@ -1,8 +1,8 @@
 """Score runs: QA accuracy (with cluster-bootstrap CIs and paired McNemar tests), extraction metrics against
 gold state at each checkpoint (lexical and judge alignment), and token cost per method.
 
-  python -m hc2.score --run results_v2/runs/qwen38/tierA --qa data_v2/qa/tierA.json --bundle data_v2/gold/tierA.json \
-      [--judge] --out results_v2/scores/qwen38_tierA.json
+  python -m hc2.score --run results/runs/qwen38/tierA --qa data/qa/tierA.json --bundle data/gold/tierA.json \
+      [--judge] --out results/scores/qwen38_tierA.json
 """
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ from .commitments import replay, state_as_json
 from .metrics import cluster_bootstrap, compare_states, mcnemar_exact, summarize
 
 REPO = Path(__file__).resolve().parents[1]
-CALLS = REPO / 'results_v2' / 'calls'
+CALLS = REPO / 'results' / 'calls'
 STRUCTURED = ['legacy_ledger', 'oneshot_formal', 'tracker_formal', 'tracker_novalid', 'tracker_drop', 'tracker_dropS', 'tracker_recall']
 
 

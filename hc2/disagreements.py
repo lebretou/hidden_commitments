@@ -7,7 +7,7 @@ lifecycle state differs. A classifier (Claude Opus, headless) sees the guide, th
 For each item it returns: whether the record is in scope under the guide, the error type, the guide rule involved
 (or NOT_COVERED), and a proposed rule text when NOT_COVERED or AMBIGUOUS.
 
-Usage: python -m hc2.disagreements --n 240 --out results_v2/disagreements_v24.json
+Usage: python -m hc2.disagreements --n 240 --out results/disagreements_v24.json
 """
 from __future__ import annotations
 
@@ -23,8 +23,8 @@ from .annotate import GUIDE, call
 from .judge import judge_match
 
 REPO = Path(__file__).resolve().parents[1]
-ANN = REPO / 'annotations_v2'
-DATA = ['data_v2/meetingbank_tierA.json', 'data_v2/ami_tierD.json', 'data_v2/meetingbank_tierB.json']
+ANN = REPO / 'annotations'
+DATA = ['data/meetingbank_tierA.json', 'data/ami_tierD.json', 'data/meetingbank_tierB.json']
 
 SCHEMA = {'type': 'object', 'additionalProperties': False, 'required': ['items'], 'properties': {'items': {
     'type': 'array', 'items': {'type': 'object', 'additionalProperties': False,

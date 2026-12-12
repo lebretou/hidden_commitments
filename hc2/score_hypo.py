@@ -1,13 +1,13 @@
 """Score the hypothetical-premise slice (hc2/qa_hypo.py, hc2/run_hypo.py).
 
-  python3 -m hc2.score_hypo --split test            # all models x tiers found under results_v2/runs_hypo/
+  python3 -m hc2.score_hypo --split test            # all models x tiers found under results/runs_hypo/
 
 Per (model, tier) the overall numbers come from hc2.score.score (cluster bootstrap over conversations, exact
 McNemar on paired questions), unchanged. Added here: accuracy by premise kind (holds / fails / control) and by
 gold option, a pooled row over tiers (bootstrap over conversations of all tiers), and the premise-wording
 baseline: the best accuracy reachable from the premise polarity alone ("has happened" vs "will not happen"),
 i.e. the majority gold option per polarity on the same items. q_only should not exceed it.
-Writes results_v2/scores_hypo/<model>_<tier>_<split>.json and results_v2/scores_hypo/summary_<split>.json.
+Writes results/scores_hypo/<model>_<tier>_<split>.json and results/scores_hypo/summary_<split>.json.
 """
 from __future__ import annotations
 
@@ -20,8 +20,8 @@ from .metrics import cluster_bootstrap, mcnemar_exact
 from .score import score
 
 REPO = Path(__file__).resolve().parents[1]
-RUNS = REPO / 'results_v2' / 'runs_hypo'
-OUT = REPO / 'results_v2' / 'scores_hypo'
+RUNS = REPO / 'results' / 'runs_hypo'
+OUT = REPO / 'results' / 'scores_hypo'
 PAIRS = [('transcript', 'hybrid'), ('transcript', 'tracker_formal'), ('transcript', 'q_only'), ('tracker_formal', 'hybrid')]
 
 
@@ -103,7 +103,7 @@ def main():
             run_dir = RUNS / model / tier
             if not run_dir.exists() or not any(run_dir.glob('*.json')):
                 continue
-            qa_path = REPO / 'data_v2' / 'qa_hypo' / f'{tier}.json'; bundle_path = REPO / 'data_v2' / 'gold' / f'{tier}.json'
+            qa_path = REPO / 'data' / 'qa_hypo' / f'{tier}.json'; bundle_path = REPO / 'data' / 'gold' / f'{tier}.json'
             qa = json.loads(qa_path.read_text()); bundle = {c['id']: c for c in json.loads(bundle_path.read_text())}
             base = score(run_dir, qa_path, bundle_path, use_judge=False, split=a.split)   # hc2/score.py, unchanged
             rows = rows_for(run_dir, qa, bundle, a.split); pooled += rows

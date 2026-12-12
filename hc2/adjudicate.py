@@ -5,7 +5,7 @@ random order (it is not told which model wrote which). It returns one final log,
 FSM/quote validator. The X/Y mapping is saved, so adjudicator bias toward either labeler can be measured
 (hc2.agreement on adjudicated vs each labeler).
 
-Usage: python -m hc2.adjudicate --data data_v2/meetingbank_tierA.json ... --tag final --workers 6
+Usage: python -m hc2.adjudicate --data data/meetingbank_tierA.json ... --tag final --workers 6
 """
 from __future__ import annotations
 

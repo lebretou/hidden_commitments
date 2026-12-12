@@ -16,6 +16,7 @@ The subject model never sees gold labels, questions, or other methods' outputs w
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -27,7 +28,7 @@ from .commitments import OPS as _OPS
 OPS_SET = set(_OPS)
 
 REPO = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO))
+sys.path.insert(0, str(REPO / 'legacy_pilot'))
 import pilot  # noqa: E402  (v0.2 legacy tracker prompt and validator)
 
 GUIDE = (REPO / 'docs' / 'ANNOTATION_GUIDE_v2.4.md').read_text()  # pinned: frozen prompts use v2.4 (D-038)
@@ -79,6 +80,15 @@ QA_PROMPT = ('Answer the multiple-choice questions using only SOURCE. The questi
              'one answer per question.')
 
 
+# Questions-only control without the abstain instruction (D-065): QA_PROMPT tells the model to prefer the option
+# saying that SOURCE does not establish something, so with no source it always picks the "nothing/none" option.
+# This variant asks for the most plausible guess instead, which is the fair test for answer leakage.
+GUESS_PROMPT = ('No conversation is available. Answer the multiple-choice questions with your best guess of the most '
+                'plausible option, using only the question wording and the options. Do not default to options saying '
+                'that nothing was said. Return JSON {"answers":[{"id":..., "answer":"A|B|C|D"}]} with one answer per '
+                'question.')
+
+
 def render(utts):
     return '\n'.join(f"[{u['turn']}] {u['speaker'] or 'UNK'}: {u['text']}" for u in utts)
 
@@ -117,8 +127,9 @@ def state_text(store_json, participants):
 
 # Extra generation budget for hidden reasoning (added to every task's output limit). Muse-Glimmer always
 # reasons (lowest strength = 'low'); Qwen thinking mode reasons at length.
-REASONING_BUDGET = {('muse30', False): 2048, ('muse30', True): 8192}
-THINKING_BUDGET = 8192
+REASONING_BUDGET = {('muse30', False): 2048, ('muse30', True): 16384, ('gptoss120', False): 2048}
+# 8,192 truncated 33% of Qwen's tracker calls in the Tier A thinking pilot (D-030), so the final runs use 16,384.
+THINKING_BUDGET = 16384
 
 
 FRAME = ('COMMITMENT NOTES (extracted automatically; they may be incomplete or wrong. The transcript is authoritative, '
@@ -193,8 +204,13 @@ class Subject:
         self.extra = REASONING_BUDGET.get((name, thinking), THINKING_BUDGET if thinking else 0)
 
     def chat(self, prompt, max_tokens, tag, schema=None):
-        return llm.chat(self.name, [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}],
-                        max_tokens=max_tokens + self.extra, thinking=self.thinking, json_schema=schema, tag=tag)
+        msgs = [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]
+        r = llm.chat(self.name, msgs, max_tokens=max_tokens + self.extra, thinking=self.thinking, json_schema=schema, tag=tag)
+        if self.thinking and r.get('finish_reason') == 'length' and self.name not in llm.CLI_MODELS and not os.environ.get('HC2_NO_RETRY'):
+            # D-066: reasoning used the whole budget without an answer; retry once with twice the reasoning budget
+            r = llm.chat(self.name, msgs, max_tokens=max_tokens + 2 * self.extra, thinking=self.thinking, json_schema=schema,
+                         tag=tag + ':retry2x')
+        return r
 
     # ---------------- summaries
     def summary(self, conv, t):
@@ -370,9 +386,9 @@ class Subject:
         return {'snapshots': snaps, 'calls': calls}
 
     # ---------------- QA
-    def answer(self, conv_id, method, t, source, questions):
+    def answer(self, conv_id, method, t, source, questions, head=None):
         qs = [{'id': q['id'], 'question': q['text'], 'options': q['options']} for q in questions]
-        prompt = QA_PROMPT + '\nSOURCE:\n' + source + '\nQUESTIONS:\n' + json.dumps(qs, ensure_ascii=False)
+        prompt = (head or QA_PROMPT) + '\nSOURCE:\n' + source + '\nQUESTIONS:\n' + json.dumps(qs, ensure_ascii=False)
         r = self.chat(prompt, 80 + 40 * len(qs), f'{conv_id}:qa:{method}:{t}', QA_SCHEMA)
         try:
             ans = {a['id']: a['answer'] for a in llm.parse_json(r['text'])['answers']}

@@ -1,15 +1,15 @@
-"""Answer the hypothetical-premise questions (data_v2/qa_hypo/<tier>.json; hc2/qa_hypo.py) for one subject model.
+"""Answer the hypothetical-premise questions (data/qa_hypo/<tier>.json; hc2/qa_hypo.py) for one subject model.
 
   python3 -m hc2.run_hypo --subject gemma4moe --tier tierB --split dev --workers 8
 
 Methods: q_only, transcript, tracker_formal, hybrid. Sources are built exactly as in hc2/run.py; the tracker state
-is NOT recomputed but read from the existing main run file results_v2/runs/<subject>/<tier>/<conv>.json
+is NOT recomputed but read from the existing main run file results/runs/<subject>/<tier>/<conv>.json
 (states.tracker_formal[t], tracker_participants), which this module only reads. Answers use the unchanged
 Subject.answer (QA_PROMPT, QA_SCHEMA); the only new text is the premise inside each question (qa_hypo.prompt_texts).
 
 Batching (D-045): questions at a checkpoint are split so that no call contains two questions about the same
 record (a main item and its control differ only in the premise; seeing both side by side would let the model
-contrast them). Output: results_v2/runs_hypo/<subject>/<tier>/<conv>.json, in the same layout as hc2/run.py
+contrast them). Output: results/runs_hypo/<subject>/<tier>/<conv>.json, in the same layout as hc2/run.py
 output so hc2.score.score can read it.
 """
 from __future__ import annotations
@@ -81,7 +81,7 @@ def run_conversation(subj: Subject, tier: str, conv: dict, questions: list, meth
 
     tracker = None
     if {'tracker_formal', 'hybrid'} & set(methods):
-        f = REPO / 'results_v2' / 'runs' / subj.name / tier / f"{conv['id']}.json"
+        f = REPO / 'results' / 'runs' / subj.name / tier / f"{conv['id']}.json"
         main = read_json(f)
         snaps = main['states']['tracker_formal']
         tracker = {'snapshots': {t: snaps[str(t)] for t in cps}, 'participants': main['tracker_participants']}
@@ -119,9 +119,9 @@ def main():
     methods = a.methods.split(',')
     assert set(methods) <= set(METHODS), methods
     workers = min(a.workers, MAX_WORKERS)   # GPU servers are shared with running jobs
-    bundle = json.loads((REPO / 'data_v2' / 'gold' / f'{a.tier}.json').read_text())
+    bundle = json.loads((REPO / 'data' / 'gold' / f'{a.tier}.json').read_text())
     qs = {}
-    for q in json.loads((REPO / 'data_v2' / 'qa_hypo' / f'{a.tier}.json').read_text()):
+    for q in json.loads((REPO / 'data' / 'qa_hypo' / f'{a.tier}.json').read_text()):
         qs.setdefault(q['conversation_id'], []).append(q)
     convs = [c for c in bundle if (a.split == 'all' or c['split'] == a.split) and c['id'] in qs]
     if a.ids:
@@ -129,7 +129,7 @@ def main():
     if a.limit:
         convs = convs[:a.limit]
     subj = Subject(a.subject)
-    out = REPO / 'results_v2' / 'runs_hypo' / a.subject / a.tier
+    out = REPO / 'results' / 'runs_hypo' / a.subject / a.tier
     print(f'{a.subject} {a.tier} {a.split}: {len(convs)} conversations, {sum(len(qs[c["id"]]) for c in convs)} questions, '
           f'methods={methods}, workers={workers}', flush=True)
     t0 = time.monotonic(); done = 0

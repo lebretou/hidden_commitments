@@ -1,11 +1,11 @@
 """Run all methods for one subject model over a gold bundle + frozen question file.
 
-  python -m hc2.run --subject qwen38 --bundle data_v2/gold/tierA.json --qa data_v2/qa/tierA.json \
+  python -m hc2.run --subject qwen38 --bundle data/gold/tierA.json --qa data/qa/tierA.json \
       --split test --methods all --workers 16
 
-Output: results_v2/runs/<subject>[_think]/<bundle-stem>/<conv_id>.json, containing per-method sources (hashes),
+Output: results/runs/<subject>[_think]/<bundle-stem>/<conv_id>.json, containing per-method sources (hashes),
 answers per question, predicted states per checkpoint (structured methods), and the call keys used to
-build each source (for token and latency accounting from results_v2/calls). Gold is used only to select
+build each source (for token and latency accounting from results/calls). Gold is used only to select
 checkpoints and questions, never in a prompt.
 """
 from __future__ import annotations
@@ -20,7 +20,7 @@ import traceback
 from pathlib import Path
 
 from . import llm
-from .methods import Subject, compact_text, inline_text, legacy_to_records, render, state_text
+from .methods import GUESS_PROMPT, Subject, compact_text, inline_text, legacy_to_records, render, state_text
 
 REPO = Path(__file__).resolve().parents[1]
 TIER_OF = {'mbA': 'tierA', 'mbB': 'tierB', 'syn': 'tierC', 'ami': 'tierD'}
@@ -65,8 +65,8 @@ def run_conversation(subj: Subject, conv: dict, questions: list, methods: list, 
             methods = [m for m in methods if m not in prev['methods_done']]
     t0 = time.monotonic()
 
-    def qa(method, t, source):
-        ans, r = subj.answer(conv['id'], method, t, source, by_cp[t])
+    def qa(method, t, source, head=None):
+        ans, r = subj.answer(conv['id'], method, t, source, by_cp[t], head)
         res['answers'].setdefault(method, {}).update({q['id']: ans.get(q['id']) for q in by_cp[t]})
         res['source_calls'].setdefault(method, []).append(r['key'])
         res['source_chars'].setdefault(method, {})[str(t)] = len(source)
@@ -76,6 +76,21 @@ def run_conversation(subj: Subject, conv: dict, questions: list, methods: list, 
         try:
             if m == 'q_only':
                 for t in cps: qa(m, t, NO_SOURCE)
+            elif m == 'q_only_guess':  # D-065: same control without the abstain instruction
+                for t in cps: qa(m, t, NO_SOURCE, GUESS_PROMPT)
+            elif m in ('q_only_guess_single', 'transcript_single', 'transcript_oracle_para_single'):  # D-065: one question per request (no sibling questions)
+                for t in cps:
+                    src = NO_SOURCE if m == 'q_only_guess_single' else render(conv['utterances'][:t + 1])
+                    if m == 'transcript_oracle_para_single':  # same source text as transcript_oracle_para
+                        from .commitments import replay as _replay, state_as_json as _saj
+                        from .paraphrase import load as _lp, paraphrased_ops as _po
+                        _mp = _lp(conv.get('tier_name') or TIER_OF.get(conv['id'][:3], ''))['maps'].get(conv['id'], {})
+                        _st = state_text(_saj(_replay(_po(conv['gold']['ops'], _mp), t)), conv['gold']['participants'])
+                        src = src + '\n\nCOMMITMENT TRACKER STATE (derived from the transcript above):\n' + _st
+                    for q in by_cp[t]:
+                        ans, rr = subj.answer(conv['id'], f"{m}:{q['id']}", t, src, [q], GUESS_PROMPT if m == 'q_only_guess_single' else None)
+                        res['answers'].setdefault(m, {})[q['id']] = ans.get(q['id'])
+                        res['source_calls'].setdefault(m, []).append(rr['key'])
             elif m == 'transcript':
                 for t in cps: qa(m, t, render(conv['utterances'][:t + 1]))
             elif m == 'reference_summary':
@@ -181,7 +196,7 @@ def main():
     if a.limit:
         convs = convs[:a.limit]
     subj = Subject(a.subject, thinking=a.thinking)
-    out = REPO / 'results_v2' / 'runs' / (a.subject + ('_think' if a.thinking else '')) / Path(a.bundle).stem
+    out = REPO / 'results' / 'runs' / (a.subject + ('_think' if a.thinking else '')) / Path(a.bundle).stem
     print(f'{a.subject} thinking={a.thinking}: {len(convs)} conversations, methods={methods}', flush=True)
     t0 = time.monotonic(); done = 0
     with cf.ThreadPoolExecutor(a.workers) as ex:

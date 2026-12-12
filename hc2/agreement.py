@@ -4,7 +4,7 @@ Compares two labelers' replayed states at the final turn and at shared checkpoin
 alignment (and judge alignment when available). Prints a summary plus per-conversation unmatched records
 for qualitative calibration.
 
-Usage: python -m hc2.agreement --a annotations_v2/claude/r1 --b annotations_v2/codex/r1 [--show]
+Usage: python -m hc2.agreement --a annotations/claude/r1 --b annotations/codex/r1 [--show]
 """
 from __future__ import annotations
 

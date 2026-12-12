@@ -1,9 +1,9 @@
 """Assemble a gold bundle (conversations + gold ops) and its frozen question file.
 
-  python -m hc2.build_gold --name tierA --data data_v2/meetingbank_tierA.json --ann annotations_v2/adjudicated/final
-  python -m hc2.build_gold --name tierC --synthetic data_v2/synthetic --verified data_v2/synthetic_verification.json
+  python -m hc2.build_gold --name tierA --data data/meetingbank_tierA.json --ann annotations/adjudicated/final
+  python -m hc2.build_gold --name tierC --synthetic data/synthetic --verified data/synthetic_verification.json
 
-Writes data_v2/gold/<name>.json and data_v2/qa/<name>.json (with answers) plus data_v2/qa/<name>.blind.json
+Writes data/gold/<name>.json and data/qa/<name>.json (with answers) plus data/qa/<name>.blind.json
 (answers removed). The question file is what every subject model is evaluated on.
 """
 from __future__ import annotations
@@ -54,10 +54,10 @@ def main():
         foreign = [q for cid, q in cons if cid != c['id']]
         qs += generate(c, c['gold']['ops'], c['gold']['participants'], foreign)
     for d in ('gold', 'qa'):
-        (REPO / 'data_v2' / d).mkdir(parents=True, exist_ok=True)
-    (REPO / 'data_v2' / 'gold' / f'{a.name}.json').write_text(json.dumps(bundle, ensure_ascii=False, indent=1))
-    (REPO / 'data_v2' / 'qa' / f'{a.name}.json').write_text(json.dumps(qs, ensure_ascii=False, indent=1))
-    (REPO / 'data_v2' / 'qa' / f'{a.name}.blind.json').write_text(json.dumps(strip_answers(qs), ensure_ascii=False, indent=1))
+        (REPO / 'data' / d).mkdir(parents=True, exist_ok=True)
+    (REPO / 'data' / 'gold' / f'{a.name}.json').write_text(json.dumps(bundle, ensure_ascii=False, indent=1))
+    (REPO / 'data' / 'qa' / f'{a.name}.json').write_text(json.dumps(qs, ensure_ascii=False, indent=1))
+    (REPO / 'data' / 'qa' / f'{a.name}.blind.json').write_text(json.dumps(strip_answers(qs), ensure_ascii=False, indent=1))
     by_split = collections.Counter(c['split'] for c in bundle)
     print(json.dumps({'name': a.name, 'conversations': len(bundle), 'splits': by_split, 'questions': len(qs),
                       'by_type': collections.Counter(q['type'] for q in qs),

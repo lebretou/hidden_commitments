@@ -2,7 +2,7 @@
 at the final turn, for the conversations of the given data files. For Tier D it also reports how many of AMI's
 human-written <actions> sentences are covered by the gold records (judge decides coverage).
 
-Usage: python -m hc2.label_quality --data data_v2/meetingbank_tierA.json data_v2/ami_tierD.json --out results_v2/label_quality_AD.json
+Usage: python -m hc2.label_quality --data data/meetingbank_tierA.json data/ami_tierD.json --out results/label_quality_AD.json
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from . import llm
 from .judge import compare_with_judge
 from .metrics import cohen_kappa, compare_states, summarize, align
 
-ANN = Path(__file__).resolve().parents[1] / 'annotations_v2'
+ANN = Path(__file__).resolve().parents[1] / 'annotations'
 
 COVER_SCHEMA = {'type': 'object', 'additionalProperties': False, 'required': ['covered'],
                 'properties': {'covered': {'type': 'array', 'items': {'type': 'boolean'}}}}

@@ -1,7 +1,7 @@
 """Paraphrase gold record fields (consequent, antecedent, deadline) for the fair oracle control (D-037).
 
 One judge-model call per conversation rewrites every distinct field string with the same meaning and as few shared
-content words as possible. The map is stored per tier in data_v2/gold_paraphrase/<tier>.json. `paraphrased_ops`
+content words as possible. The map is stored per tier in data/gold_paraphrase/<tier>.json. `paraphrased_ops`
 applies it to a gold op log. The lexical overlap (Jaccard of content words) between original and paraphrase is
 recorded so the report can show the rewording took.
 
@@ -18,7 +18,7 @@ from . import llm
 from .metrics import jaccard
 
 REPO = Path(__file__).resolve().parents[1]
-OUT = REPO / 'data_v2' / 'gold_paraphrase'
+OUT = REPO / 'data' / 'gold_paraphrase'
 FIELDS = ('consequent', 'antecedent', 'deadline', 'value')
 SCHEMA = {'type': 'object', 'additionalProperties': False, 'required': ['paraphrases'],
           'properties': {'paraphrases': {'type': 'array', 'items': {'type': 'string', 'maxLength': 240}}}}
@@ -70,7 +70,7 @@ def load(tier):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--tier', required=True); ap.add_argument('--workers', type=int, default=16)
     a = ap.parse_args()
-    bundle = json.loads((REPO / 'data_v2' / 'gold' / f'{a.tier}.json').read_text())
+    bundle = json.loads((REPO / 'data' / 'gold' / f'{a.tier}.json').read_text())
     with cf.ThreadPoolExecutor(a.workers) as ex:
         maps = dict(zip([c['id'] for c in bundle], ex.map(paraphrase_conv, bundle)))
     pairs = [(p, q) for m in maps.values() for p, q in m.items()]

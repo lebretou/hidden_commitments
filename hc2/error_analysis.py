@@ -25,9 +25,9 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--subject', required=True); ap.add_argument('--tier', required=True)
     ap.add_argument('--method', default='tracker_formal'); ap.add_argument('--ref', default='transcript')
     a = ap.parse_args()
-    qa = {q['id']: q for q in json.loads((REPO / 'data_v2' / 'qa' / f'{a.tier}.json').read_text())}
-    B = {c['id']: c for c in json.loads((REPO / 'data_v2' / 'gold' / f'{a.tier}.json').read_text())}
-    runs = [json.loads(f.read_text()) for f in (REPO / 'results_v2' / 'runs' / a.subject / a.tier).glob('*.json')]
+    qa = {q['id']: q for q in json.loads((REPO / 'data' / 'qa' / f'{a.tier}.json').read_text())}
+    B = {c['id']: c for c in json.loads((REPO / 'data' / 'gold' / f'{a.tier}.json').read_text())}
+    runs = [json.loads(f.read_text()) for f in (REPO / 'results' / 'runs' / a.subject / a.tier).glob('*.json')]
     cnt = Counter(); examples = []
     cache = {}
     for r in runs:
@@ -61,8 +61,8 @@ def main():
                                  'tracker': q['options'].get(ans) if ans else None})
     out = {'subject': a.subject, 'tier': a.tier, 'counts': {f'{k[0]}|{k[1]}': v for k, v in sorted(cnt.items())}, 'examples': examples}
     print(json.dumps(out, indent=1))
-    (REPO / 'results_v2' / 'error_analysis').mkdir(parents=True, exist_ok=True)
-    (REPO / 'results_v2' / 'error_analysis' / f'{a.subject}_{a.tier}_{a.method}.json').write_text(json.dumps(out, indent=1))
+    (REPO / 'results' / 'error_analysis').mkdir(parents=True, exist_ok=True)
+    (REPO / 'results' / 'error_analysis' / f'{a.subject}_{a.tier}_{a.method}.json').write_text(json.dumps(out, indent=1))
 
 
 if __name__ == '__main__':

@@ -1,0 +1,21 @@
+{
+ "seed": 848,
+ "pool_size": 978,
+ "cues": [
+  "\\bI(?:'ll| will| am going to|'m going to| can| would be happy to)\\b",
+  "\\bwe(?:'ll| will| are going to|'re going to| can| would)\\b",
+  "\\b(?:staff|the department|the city|my office|our office) (?:will|would|can|is going to)\\b",
+  "\\b(?:come|bring (?:it|this|that)?|get|report) back\\b",
+  "\\bfollow(?:[- ]up| up)\\b",
+  "\\b(?:could|can|would|will) you\\b",
+  "\\b(?:direct(?:s|ing)?|ask(?:ing)?|request(?:ing)?) (?:staff|the city manager|the department)\\b",
+  "\\bif (?:you|council|the council|we|this) (?:approve|pass|adopt|vote|agree)",
+  "\\b(?:by|before|until|no later than) (?:next |the end of )?(?:monday|tuesday|wednesday|thursday|friday|week|month|january|february|march|april|may|june|july|august|september|october|november|december|\\d)",
+  "\\b(?:commit(?:ted|ment)?|promise[ds]?|pledge[ds]?)\\b",
+  "\\b(?:postpone|defer|continue[ds]? (?:this|the item)|table[ds]?)\\b",
+  "\\b(?:make sure|ensure|look into|take care of)\\b"
+ ],
+ "source": "MeetingBank Zenodo record 7989108 (CC-BY-NC-SA-4.0), MeetingBank.json itemInfo transcripts",
+ "source_sha256": "10516004e6ba41c7007b75d996a803e9ab89b9010af06d6d18910f22d643b26b",
+ "rule": "Build Tier A (gold candidates) and Tier B (silver) MeetingBank conversations.\n\nSource: the original MeetingBank release (Zenodo record 7989108), whose MeetingBank.json carries\nspeaker-diarized turns per agenda item. (The v0.2 pilot used the HuggingFace plain-text version, which\nhas no speaker turns.) Selection is seeded and rule-based, with no hand-picking:\n\n  pool  = agenda items in the official validation+test splits, 3k-60k characters, >= 3 speakers\n  score = commissive-cue density (cues per 1k words, regex list below)\n  Tier A: 40 items, Tier B: 360 items, from disjoint meetings. In each tier, 75% of items are sampled\n          with probability proportional to (score + 0.5) (oversampling commitment-rich talk) and 25% uniformly\n          (keeping commitment-poor items, so that \"no commitment\" cases are represented).\n  Split: by meeting, using sha256(meeting_id + salt): about 25% dev, 75% test.\n\nUsage: python -m hc2.data_meetingbank <meetingbank_dir> data_v2\n"
+}

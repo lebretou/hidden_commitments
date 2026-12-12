@@ -147,7 +147,7 @@ class FrozenFiles(unittest.TestCase):
         import json, os
         os.environ['HC2_OFFLINE'] = '1'   # real-tier controls replay the cached judge calls; a cache miss fails the test
         for tier in H.TIERS:
-            f = H.REPO / 'data_v2' / 'qa_hypo' / f'{tier}.json'
+            f = H.REPO / 'data' / 'qa_hypo' / f'{tier}.json'
             if not f.exists():
                 continue
             self.assertEqual(json.loads(f.read_text()), H.build(tier)[0], tier)

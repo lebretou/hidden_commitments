@@ -1,37 +1,16 @@
-.DS_Store
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .venv/
 venv/
 .env
 .env.*
-!.env.example
-.ipynb_checkpoints/
-reviews/
-*UI_TEST_ONLY*
-*UI_TEST_SECOND*
+.DS_Store
 *.tmp
-*.zip
-*.safetensors
-*.pt
-*.pth
-*.bin
-legacy_report/*.pdf
-legacy_report/midterm_report_editable.txt
-__pycache__/
-*.tmp
-results_v2/calls/
 
-# LaTeX build outputs
-*.aux
-*.bbl
-*.blg
-*.fdb_latexmk
-*.fls
-*.out
-*.synctex.gz
-report/*.log
-CMSC848N_Midterm_short_latex/*.log
+# model call cache (2.5 GB) and serving endpoints
+results/calls/
+endpoints/
 
-# local copies of the compiled reports (the tracked PDFs live in report/)
-/CMSC848N_Hidden_Commitments_Midterm_Report_*.pdf
+# the report is submitted separately; table and figure scripts write here
+report/

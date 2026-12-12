@@ -14,7 +14,7 @@ Items (per checkpoint t of the existing QA for the conversation, per gold record
 The gold option is a function of r's state before and after the replay (`option_for`), never hand-written.
 Options are fixed and generic; positions are balanced with qa.Builder.
 
-Run:  python3 -m hc2.qa_hypo            (writes data_v2/qa_hypo/<tier>.json for tierA..tierD)
+Run:  python3 -m hc2.qa_hypo            (writes data/qa_hypo/<tier>.json for tierA..tierD)
 """
 from __future__ import annotations
 
@@ -163,7 +163,7 @@ def judge_independent(conv: dict, ops: list, r: dict, o: dict, model: str = 'jud
     return all(oks), keys
 
 
-REVIEW_PATH = REPO / 'data_v2' / 'qa_hypo' / 'control_review.json'
+REVIEW_PATH = REPO / 'data' / 'qa_hypo' / 'control_review.json'
 
 
 def load_review() -> dict:
@@ -270,8 +270,8 @@ def checkpoints_from_qa(qa: list) -> dict:
 
 
 def build(tier: str) -> tuple[list, dict]:
-    bundle = json.loads((REPO / 'data_v2' / 'gold' / f'{tier}.json').read_text())
-    cps = checkpoints_from_qa(json.loads((REPO / 'data_v2' / 'qa' / f'{tier}.json').read_text()))
+    bundle = json.loads((REPO / 'data' / 'gold' / f'{tier}.json').read_text())
+    cps = checkpoints_from_qa(json.loads((REPO / 'data' / 'qa' / f'{tier}.json').read_text()))
     import concurrent.futures as cf
     qs, skips = [], collections.Counter()
     convs = [c for c in bundle if c['id'] in cps]
@@ -291,13 +291,13 @@ def build(tier: str) -> tuple[list, dict]:
 
 
 def prompt_texts() -> dict:
-    """The only new prompt text this slice adds (hashed into logs_v2/frozen_prompts.json, key HYPOTHETICAL)."""
+    """The only new prompt text this slice adds (hashed into logs/frozen_prompts.json, key HYPOTHETICAL)."""
     return {'PREMISE_HOLDS': PREMISE['holds'], 'PREMISE_FAILS': PREMISE['fails'], 'ASK': ASK, 'OPTIONS': list(OPTIONS),
             'INDEP_PROMPT': INDEP_PROMPT, 'INDEP_SCHEMA': INDEP_SCHEMA}
 
 
 def main():
-    out = REPO / 'data_v2' / 'qa_hypo'
+    out = REPO / 'data' / 'qa_hypo'
     out.mkdir(parents=True, exist_ok=True)
     for tier in TIERS:
         qs, stats = build(tier)
