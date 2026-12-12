@@ -25,7 +25,7 @@ def cell(sec, s, key, m, ci=False):
         return '--'
     if not r:
         return '--'
-    return f"{r['acc']:.2f} {{\\scriptsize[{r['lo']:.2f}, {r['hi']:.2f}]}}" if ci else f"{r['acc']:.2f}"
+    return f"\\ci{{{r['acc']:.2f}}}{{{r['lo']:.2f}}}{{{r['hi']:.2f}}}" if ci else f"{r['acc']:.2f}"
 
 
 def n_of(sec, s, key='ai_gold'):
@@ -140,8 +140,8 @@ def qonly():
 
 def appendix_full():
     """Every accuracy with its 95% interval, per section."""
-    M = [('q_only', 'Q only'), ('q_only_guess', 'Q guess'), ('tracker_formal', 'Tracker'), ('transcript', 'Transcript'), ('hybrid', 'T + tracker'),
-         ('transcript_oracle_para', 'T + list (reworded)'), ('transcript_oracle', 'T + list')]
+    M = [('q_only_guess', '\\hd{Q}{guess}'), ('tracker_formal', '\\hd{Tracker}{list}'), ('transcript', '\\hd{T}{alone}'), ('hybrid', '\\hd{T +}{tracker}'),
+         ('transcript_oracle_para', '\\hd{T + list}{reworded}')]
     secs = [('primary_V', 'Panel-checked subset V'), ('frontier_cross_family_V', 'V, frontier readers under cross-family keys'), ('frontier_cross_family_E', 'Fresh set E, frontier readers under cross-family keys'), ('primary_V_status', 'V, status questions'), ('primary_V_changed', 'V, changed plans'),
             ('SB_all', 'Reasoning subset (MeetingBank large)'), ('SB_status', 'Reasoning subset, status questions'), ('SB_changed', 'Reasoning subset, changed plans'),
             ('fresh_E', 'Fresh set E'), ('fresh_E_changed', 'Fresh set E, changed plans'), ('fresh_F', 'Fresh set F'), ('fresh_F_changed', 'Fresh set F, changed plans'), ('full_real_test', 'Full real-meeting test sets'),
@@ -218,7 +218,7 @@ def numbers():
     flag = '\\newif\\ifhuman\n' + ('\\humantrue' if h else '\\humanfalse') + '\n'
     write('final_numbers.tex', flag + '\n'.join(f'\\newcommand{{\\{k}}}{{{v}}}' for k, v in M.items()) + '\n')
     # panel table
-    names = {'opus55': 'Claude Opus 5.5$^\\dagger$', 'sonnet55': 'Claude Sonnet 5.5', 'gpt6sol': 'GPT-6-sol$^\\dagger$', 'gpt6luna': 'GPT-6-luna'}
+    names = {'opus55': 'Opus 5.5$^\\dagger$', 'sonnet55': 'Sonnet 5.5', 'gpt6sol': 'GPT-6-sol$^\\dagger$', 'gpt6luna': 'GPT-6-luna'}
     order = list(names)
     L = ['\\begin{tabular}{lccccc}', '\\toprule', ' & Opus & Sonnet & sol & luna & vs.\\ AI labels \\\\', '\\midrule']
     for i, a in enumerate(order):
